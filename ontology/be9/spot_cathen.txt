@@ -1,0 +1,145 @@
+#01 [name_match 0.90] entry "Priesthood"  ->  theme:priesthood (Theme, 0 verses)
+     entry: The word priest (Germ. Priester; Fr. prêtre; Ital. prete) is derived from the Greek presbyteros (the elder, as distinguished from neoteros, the younger), and is, in the hieratical sense, equivalent to the Latin sacerdos, the Greek iereus, and the Hebrew kahane
+     evidence: entry title equals the full ontology label "Priesthood"
+     old  isbe "Priesthood": prest'-hood:1. Priesthood Is an Office2. In the Old Testament3. Hereditary Priesthood4. In the New Testament5. ConclusionsLITERATUREAll worship is based on prie
+#02 [name_match 0.90] entry "St. John the Evangelist"  ->  person:john-the-apostle (Person, 35 verses)
+     entry: I. New Testament Accounts II. The Alleged Presbyter John III. The Later Accounts of John IV. Feasts of St. John V. St. John in Christian Art  I. NEW TESTAMENT ACCOUNTS  John was the son of Zebedee and Salome, and the brother of James the Greater. In the Gospel
+     evidence: entry title equals the full ontology label "John the Apostle"
+     old  isbe "John, the Apostle": Sources of the Life of John:The sources for the life of the apostle John are of various kinds, and of different degrees of trustworthiness. There are the refere
+     old  smith "John the Apostle": was the son of Zebedee, a fisherman on the Lake of Galilee, and of Salome, and brother of James, also an apostle. Peter and James and John come within the inner
+#03 [name_match 0.80] entry "Jerusalem (A.D. 71-1099)"  ->  place:jerusalem (Place, 1709 verses)
+     entry: From a.d. 71 to a.d. 1099.—(I). To the time of Constantine (71-312).—When Titus took Jerusalem (April-September, A.D. 70) he ordered his soldiers to destroy the city (Josephus, "De bello Jud.", VI, ix). They spared only the three great towers at the north of H
+     evidence: entry title equals the name (type cue: Place)
+     old  isbe "Jerusalem": je-roo'-sa-lem:I. THE NAME1. In Cuneiform2. In Hebrew3. In Greek and Latin4. The Meaning of Jerusalem5. Other NamesII. GEOLOGY, CLIMATE AND SPRINGS1. Geology2. 
+     old  easton "Jerusalem": Called also Salem, Ariel, Jebus, the “city of God,” the “holy city;” by the modern Arabs el-Khuds, meaning “the holy;” once “the city of Judah” (2 Chr. 25:28). 
+#04 [name_match 0.90] entry "Eve"  ->  person:eve (Person, 4 verses)
+     entry: Eve (Heb. CHWH, hawwah).— The name of the first woman, the wife of Adam, the mother of Cain, Abel, and Seth. The name occurs only five times in the Bible. In Gen., iii, 20, it is connected etymologically with the verb CHYH or CHWH, "to live": "And Adam called 
+     evidence: entry title equals the full ontology label "Eve"
+     old  easton "Eve": Life; living, the name given by Adam to his wife (Gen. 3:20; 4:1). The account of her creation is given in Gen. 2:21, 22. The Creator, by declaring that it was 
+     old  smith "Eve": (life), the name given in Scripture to the first woman. The account of Eve�s creation is found at (Genesis 2:21,22) Perhaps that which we are chiefly intended t
+#05 [name_match 0.90] entry "Philippi (1)"  ->  place:philippi (Place, 8 verses)
+     entry: (Gr. Phílippoi, Lat. Philippi).  Philippi was a Macedonian town, on the borders of Thracia. Situated on the summit of a hill, it dominated a large and fertile plain, intersected by the Egnatian Way. It was north-west of Mount Pangea, near the River Gangites, a
+     evidence: entry title equals the full ontology label "Philippi"
+     old  isbe "Philippi": fi-lip'-i (Philippoi, ethnic Philippesios, Php 4:15):1. Position and Name:A city of Macedonia, situated in 41ø 5' North latitude and 24ø 16' East longitude. It 
+     old  easton "Philippi": (1.) Formerly Crenides, “the fountain,” the capital of the province of Macedonia. It stood near the head of the Sea, about 8 miles north-west of Kavalla. It is 
+#06 [name_match 0.55] entry "Jonathan"  ->  person:jonathan-1692 (Person, 83 verses)
+     entry: (Hebrew, "Yahweh hath given", cf. Theodore; Sept. 'Ionáthan.)  Name of several persons mentioned in the Old Testament.  Among these may be mentioned the following:  (1) JONATHAN, the son of Gersam the son of Moses, mentioned by name in Judges, xviii, 30, and a
+     evidence: entry title equals the name (type cue: Person); several namesakes: linked to the most-mentioned one (83 vs 6 verses)
+     old  isbe "Jonathan (1)": jon'-a-than (yehonathan, yonathan, "Yahweh has given"; Ionathan; compare JEHONATHAN):(1) (Hebrew yehonathan): The young "Levite" of Judges 17; 18 referred to by
+     old  isbe "Jonathan (2)": (yehonathan; also yonathan, "Yahweh has given"; Ionathan): The eldest son of Saul, the first king of Israel, of the tribe of Benjamin.1. Three Periods:The life 
+#07 [name_match 0.70] entry "Red Sea"  ->  place:red-sea-3 (Place, 3 verses)
+     entry: (Heb. Yâm-Sûph; Sept. e 'eruthrà thálassa; Greek writings of the Old and New Testaments e 'eruthrà thálasse; Vulg. Mare rubrum).  The name of Red (or Erythræan) Sea was used by classical historians and geographers to designate the waters of the Indian Ocean an
+     evidence: entry title equals the full ontology label "Red Sea 3"
+     old  isbe "Red Sea": (yam-cuph (Ex 10:19 and often), but in many passages it is simply hayam, "the sea"' Septuagint with 2 or 3 exceptions renders it by he eruthra thalassa, "the Re
+     old  easton "Red Sea": The sea so called extends along the west coast of Arabia for about 1,400 miles, and separates Asia from Africa. It is connected with the Indian Ocean, of which 
+#08 [name_match 0.90] entry "Egypt"  ->  place:egypt (Place, 1222 verses)
+     entry: Egypt.— This subject will be treated under the following main divisions: I. GENERAL DESCRIPTION; II. Ancient EGYPTIAN HISTORY; III. Ancient EGYPTIAN RELIGION; IV. LITERARY MONUMENTS OF Ancient EGYPT; V. THE COPTIC CHURCH; VI. COPTIC LITERATURE; VII. COPTO-ARAB
+     evidence: entry title equals the full ontology label "Egypt"
+     old  isbe "Egypt": e'-jipt:I. THE COUNTRY1. The Basis of the Land 2. The Nile Valley 3. Earliest Human Remains 4. Climate 5. Conditions of Life 6. The Nile 7. The Fauna 8. The Flo
+     old  easton "Egypt": The land of the Nile and the pyramids, the oldest kingdom of which we have any record, holds a place of great significance in Scripture. The Egyptians belonged 
+#09 [name_match 0.90] entry "Susa"  ->  place:susa (Place, 40 verses)
+     entry: (Gr. Sousan, Sousa)  The capital of the Kingdom of Elam, and from the time of Cyrus, or more probably of Darius I, the winter residence of the kings of Persia. It was situated on the River Ulai or Eulaeus (Dan., viii, 2, 16; Pliny, "Hist. Nat.", VI, 27), which
+     evidence: entry title equals the full ontology label "Susa"
+     old  isbe "Susa": su'-sa, soo'-sa (Additions to Esther 11:3).See SHUSHAN.
+     old  smith "Susa": (Esther 11:3; 16:18) [SHUSHAN, OR SUSA].
+#10 [name_match 0.60] entry "Aser"  ->  person:asher (Person, 6 verses)
+     entry: Though the form Aser uniformly appears in the Septuagint, Vulgate, and Douay versions, an inspection of the original text clearly shows that the correct form of the name is Asher.  I. Aser was the eighth son of Jacob, born to him in Paddan-Aram. He was the sec
+     evidence: entry title equals the name (type cue: Person); matched an alternate name of the entity, so the entry may be about someone else
+     old  isbe "Aser": a'-ser (Aser): the King James Version: Greek form of Asher (thus the Revised Version (British and American)) (Lu 2:36; Re 7:6).
+     old  isbe "Asher (1)": ash'-er ('asher; Aser).1. Biblical Account:According to the Biblical account Asher was the eighth of Jacob's sons, the second borne to him by Zilpah the handmai
+#11 [name_match 0.60] entry "Eliseus"  ->  person:elisha (Person, 53 verses)
+     entry: Eliseus (Elisha; Heb. ??yes45 t, God is salvation), a Prophet of Israel—After learning, on Mount Horeb, that Eliseus, the son of Saphat, had been selected by God as his successor in the prophetic office, Elias set out to make known the Divine will. This he did
+     evidence: entry title equals the name (type cue: Person); matched an alternate name of the entity, so the entry may be about someone else
+     old  isbe "Eliseus": el-i-se'-us.See ELISHA.
+     old  isbe "Elisha": e-li'-sha 'elisha`, "God is salvalion"; Septuagint Eleisaie; New Testament Elisaios, Eliseus, (Lu 4:27 the King James Version):ContentsI. HIS CALL AND PREPARATI
+#12 [name_match 0.60] entry "Jeremias (the Prophet)"  ->  person:jeremiah-853 (Person, 124 verses)
+     entry: (The Prophet.)  Jeremias lived at the close of the seventh and in the first part of the sixth century before Christ; a contemporary of Draco and Solon of Athens. In the year 627, during the reign of Josias, he was called at a youthful age to be a prophet, and 
+     evidence: entry title equals the name (type cue: Person); matched an alternate name of the entity, so the entry may be about someone else
+     old  isbe "Jeremiah (1)": jer-e-mi'-a(a) yirmeyahu, or(b) shorter form, yirmeyah, both differently explained as "Yah establishes (so Giesebrecht), whom Yahweh casts," i.e. possibly, as G
+     old  isbe "Jeremiah (2)": jer-e-mi'-a:1. Name and Person2. Life of Jeremiah3. The Personal Character of Jeremiah4. The Prophecies of Jeremiah5. The Book of Jeremiah6. Authenticity and In
+#13 [name_match 0.90] entry "Abila"  ->  place:abila (Place, 0 verses)
+     entry: Abila, a titular see of Phœnicia, in the region of Mt. Libanus, now Suk Wady Barada, near Damascus, and the capital and stronghold of Abilina (Luke, iii, 1).
+     evidence: entry title equals the full ontology label "Abila"
+     old  isbe "Abila": ab'-i-la. See ABILENE.
+     old  smith "Abila": [ABILENE]
+#14 [name_match 0.90] entry "Attalia"  ->  place:attalia (Place, 3 verses)
+     entry: (Also ATTALEIA.)  A titular metropolitan see of Pamphylia in Asia Minor. Its episcopal list (431-879) is given in Gams (450). It is probably identical with the present Adalia, the chief port and largest place on the southern coast of Asia Minor. Remains of scu
+     evidence: entry title equals the full ontology label "Attalia"
+     old  isbe "Attalia": at-a-li'-a Attalia: A city on the southern coast of Asia Minor in ancient Pamphylia which, according to Ac 14:25, was visited by Paul and Barnabas on the way to
+     old  smith "Attalia": (from Attalus), a coast-town of Pamphylia, mentioned (Acts 14:25) It was built by Attalus Philadelphus, king of Pergamos, and named after the monarch. All its r
+#15 [name_match 0.90] entry "Sadducees"  ->  group:sadducees (Group, 3 verses)
+     entry: A politico-religious sect of the Jews during the late post-Exile and New-Testament period. The old derivation of the name from tsaddiqim, i.e. the righteous; with assumed reference to the adherence of the Sadducees to the letter of the Law as opposed to the ph
+     evidence: entry title equals the full ontology label "Sadducees"
+     old  isbe "Sadducees": sad'-u-sez (tsadduqim; Saddoukaioi):I. INTRODUCTORY1. Name: Rival Etymologies. Probably from Zadok the High Priest2. Authorities: New Testament, Josephus, Talmu
+     old  easton "Sadducees": The origin of this Jewish sect cannot definitely be traced. It was probably the outcome of the influence of Grecian customs and philosophy during the period of 
+#16 [name_match 0.90] entry "Abarim"  ->  place:abarim (Place, 10 verses)
+     entry: Abarim (Heb. hár hā'ăbhārîm, hārê hā'ăbhārîm; Sept. τὸ ὅρος τὸ Ἀβαρίμ, ἐν τῷ πέραν τοῦ Ἰορδάνου), mountain Abarim, mountains of Abarim, a mountain range across Jordan, extending from Mount Nebo in the north, perhaps to the Arabian desert in the south. The Vulg
+     evidence: entry title equals the full ontology label "Abarim"
+     old  isbe "Abarim": ab'-a-rim, a-ba'-rim (`abharim): The stem idea is that of going across a space or a dividing line, or for example a river. It is the same stem that appears in t
+     old  easton "Abarim": Regions beyond; i.e., on the east of Jordan, a mountain, or rather a mountain-chain, over against Jericho, to the east and south-east of the Dead Sea, in the la
+#17 [name_match 0.90] entry "Lot"  ->  person:lot (Person, 34 verses)
+     entry: Son of Abraham's brother Aran (Gen., xi, 27), therefore Abraham's nephew (his "brother": xiii, 8, 11; xiv, 14, 16) and grandson of Thare, father of Abraham (xi, 31). Lot was among those whom Thare took with him out of Ur of the Chaldees, to go to the land of C
+     evidence: entry title equals the full ontology label "Lot"
+     old  isbe "Lot (1)": lot:I. Personality.The man who bore the name Lot (lot; Lot) is mentioned for the first time in Ge 11:27, at the beginning of that section of Genesis which is en
+     old  easton "Lot": (Heb. goral, a “pebble”), a small stone used in casting lots (Num. 33:54; Jonah 1:7). The lot was always resorted to by the Hebrews with strictest reference to 
+#18 [name_match 0.90] entry "Anathoth"  ->  place:anathoth (Place, 33 verses)
+     entry: Anathoth, possibly plural of Anath, a feminine Chaldean deity, worshipped in Chanaan [Enc. Bib. s. v. Anath; Lagrange, "Juges" (Paris, 1903), 62–63]. (1) Anathoth is identified with Anata, about two and a half miles north-east of Jerusalem, and everything favo
+     evidence: entry title equals the full ontology label "Anathoth"
+     old  easton "Anathoth": The name of one of the cities of refuge, in the tribe of Benjamin (Josh. 21:18). The Jews, as a rule, did not change the names of the towns they found in Palest
+     old  smith "Anathoth": a priests� city belonging to the tribe of Benjamin, with "suburbs." (Joshua 21:18; 1�Chronicles 6:60) Anathoth lay about three miles from Jerusalem. (Isaiah 10:
+#19 [name_match 0.90] entry "St. Mary Magdalen"  ->  person:mary-magdalene (Person, 14 verses)
+     entry: Mary Magdalen was so called either from Magdala near Tiberias, on the west shore of Galilee, or possibly from a Talmudic expression meaning "curling women's hair," which the Talmud explains as of an adulteress.  In the New Testament she is mentioned among the 
+     evidence: entry title equals the full ontology label "Mary Magdalene"
+#20 [name_match 0.90] entry "Crescens"  ->  person:crescens (Person, 1 verses)
+     entry: Crescens, a companion of St. Paul during his second Roman captivity, appears but once in the New Testament, when he is mentioned as having left the Apostle to go into Galatia: "Make haste to come to me quickly", St. Paul writes to Timothy, "for Demas hath left
+     evidence: entry title equals the full ontology label "Crescens"
+     old  isbe "Crescens": kres'-enz (Kreskes, "increasing"): An assistant of Paul, mentioned in 2Ti 4:10 as having gone to Galatia. That he was one of the Seventy, and that he founded th
+     old  easton "Crescens": Increasing, probably one of the seventy disciples of Christ. He was one of Paul’s assistants (2 Tim. 4:10), probably a Christian of Rome.
+#21 [name_match 0.70] entry "Esther"  ->  person:esther (Person, 46 verses)
+     entry: Esther (Heb. ASTR, star, happiness; Sept. Esther), Queen of Persia and wife of Assuerus, who is identified with Xerxes (485-465 B.C.). She was a Jewess of the tribe of Benjamin, daughter of Abihail, and bore before her accession to the throne the name of Ediss
+     evidence: entry title equals the full ontology label "Esther"
+     old  isbe "Esther": es'-ter ('ecter, akin to the Zend tstara, the Sanskrit stri, the Greek aster, "a star," Esther):Esther was a Jewish orphan, who became the queen of Xerxes, in s
+     old  isbe "Hadassah": ha-das'-a (hadhaqqah, "myrtle"): The Hebrew name (Es 2:7) formerly borne by ESTHER (which see).
+#22 [name_match 0.70] entry "Bethlehem (1)"  ->  place:bethlehem-2 (Place, 1 verses)
+     entry: A titular see of Palestine. The early name of the city was Ephrata; afterwards Bethlehem, "House of Bread"; today Beith-Lahm, "House of Flesh." There died Rachel, Jacob's wife (Gen., xxxv, 19); David was born there (I Kings, xvii, 12), and many other Biblical 
+     evidence: entry title equals the full ontology label "Bethlehem 2"
+     old  isbe "Bethlehem": beth'-le-hem (bethlechem; Baithleem, or Bethleem, "house of David," or possibly "the house of Lakhmu," an Assyrian deity):I. Bethlehem Judah:Bethlehem Judah, or
+     old  easton "Bethlehem": House of bread. (1.) A city in the “hill country” of Judah. It was originally called Ephrath (Gen. 35:16, 19; 48:7; Ruth 4:11). It was also called Beth-lehem Ep
+#23 [name_match 0.90] entry "Achaia"  ->  place:achaia (Place, 20 verses)
+     entry: Achaia' (Ægialeia), the name, before the Roman conquest in 146 b. c. of a strip of land between the gulf of Corinth in the north and Elis and Arcadia in the south, embracing twelve cities leagued together. The Achæan League was prominent in the struggle of the
+     evidence: entry title equals the full ontology label "Achaia"
+     old  isbe "Achaia": a-ka'-ya (Achaia): The smallest country in the Peloponnesus lying along the southern shore of the Corinthian Gulf, north of Arcadia and east of Elis. The origin
+     old  easton "Achaia": The name originally of a narrow strip of territory in Greece, on the north-west of the Peloponnesus. Subsequently it was applied by the Romans to the whole Pelo
+#24 [name_match 0.70] entry "Judea"  ->  place:judea (Place, 96 verses)
+     entry: Like the adjective Ioudaios, the noun Ioudaia comes from the Aramæan Iehûdai (I Esd., iv, 12). It designates the part of Palestine adjacent to Jerusalem and inhabited by the Jewish community after their return from captivity. Its original limits may be assigne
+     evidence: entry title equals the full ontology label "Judea"
+     old  isbe "Judea": joo-de'-a: In Ezr 5:8 for "Judah"; thus the Revised Version (British and American). In the New Testament the form is JUDAEA (which see).
+     old  easton "Judea": After the Captivity this name was applied to the whole of the country west of the Jordan (Hag. 1:1, 14; 2:2). But under the Romans, in the time of Christ, it de
+#25 [name_match 0.90] entry "Philadelphia"  ->  place:philadelphia (Place, 4 verses)
+     entry: A titular see in Lydia, suffragan of Sardes. The city was founded by Philadelphus, King of Pergamon (159-38 B. C.), in the vicinity of Callatebus on the left bank of the Cogamus (Kouzou Tchai); its location was most favourable for commercial and strategical pu
+     evidence: entry title equals the full ontology label "Philadelphia"
+     old  isbe "Philadelphia": fil-a-del-'fi-a (Philadelphia: A city of ancient Lydia in Asia Minor on the Cogamus River, 105 miles from Smyrna. It stood upon a terrace 650 ft. above the sea.
+     old  easton "Philadelphia": Brotherly love, a city of Lydia in Asia Minor, about 25 miles south-east of Sardis. It was the seat of one of the “seven churches” (Rev. 3:7-12). It came into t
+#26 [name_match 0.70] entry "Job"  ->  person:job (Person, 53 verses)
+     entry: One of the books of the Old Testament, and the chief personage in it. In this article it is primarily the book which is treated. As opportunity, however, occurs, and so far as is permissible, Job himself will be considered. The subject will be discussed under 
+     evidence: entry title equals the full ontology label "Job"
+     old  isbe "Job": job ('iyobh, meaning of name doubtful; some conjecturing "object of enmity," others "he who turns," etc., to God; both uncertain guesses; Iob): The titular hero
+     old  easton "Job": Persecuted, an Arabian patriarch who resided in the land of Uz (q.v.). While living in the midst of great prosperity, he was suddenly overwhelmed by a series of
+#27 [name_match 0.90] entry "Lydda"  ->  place:lydda (Place, 3 verses)
+     entry: A titular see of Palestina Prima in the Patriarchate of Jerusalem. The town was formerly called Lod, and was founded by Samad of the tribe of Benjamin (I Par., viii, 12). Some of its inhabitants were taken in captivity to Babylon, and some of them returned lat
+     evidence: entry title equals the full ontology label "Lydda"
+     old  isbe "Lydda": lid'-a.See LOD.
+     old  easton "Lydda": A town in the tribe of Ephraim, mentioned only in the New Testament (Acts 9:32, 35, 38) as the scene of Peter’s miracle in healing the paralytic AEneas. It lay 
+#28 [name_match 0.90] entry "Tiberias"  ->  place:tiberias (Place, 2 verses)
+     entry: Titular see, suffragan of Scythopolis, in Palaestina Secunda. The town of Tiberias was founded on the lake in A.D. 17 by Herod Antipas, tetrarch of Galilee, who gave it the name of the reigning emperor, Tiberius. As tombs were discovered there at the time of i
+     evidence: entry title equals the full ontology label "Tiberias"
+     old  isbe "Tiberias": ti-be'-ri-as ([Tiberias], Joh 6:23): About the middle of the western shore of the Sea of Galilee, the mountains fall back from the coast, and leave a roughly cr
+     old  easton "Tiberias": A city, the modern Tubarich, on the western shore of the Sea of Tiberias. It is said to have been founded by Herod Antipas (A.D. 16), on the site of the ruins o
+#29 [name_match 0.55] entry "Transfiguration"  ->  event:the-transfiguration (Event, 34 verses)
+     entry: The Transfiguration of Christ is the culminating point of His public life, as His Baptism is its starting point, and His Ascension its end. Moreover, this glorious event has been related in detail by St. Matthew (17:1-6), St. Mark (9:1-8), and St. Luke (9:28-3
+     evidence: entry title equals the name; several namesakes: linked to the most-mentioned one (34 vs 1 verses)
+#30 [name_match 0.90] entry "Moses"  ->  person:moses (Person, 774 verses)
+     entry: Hebrew liberator, leader, lawgiver, prophet, and historian, lived in the thirteenth and early part of the twelfth century, B. C.  NAME  Moshéh (M. T.), Mouses, Moses. In Ex., ii, 10, a derivation from the Hebrew Mashah (to draw) is implied. Josephus and the Fa
+     evidence: entry title equals the full ontology label "Moses"
+     old  isbe "Moses": mo'-zez, mo'-ziz (mosheh; Egyptian mes, "drawn out," "born"; Septuagint Mouse(s)). The great Hebrew national hero, leader, author, law-giver and prophet.I. LIFE
+     old  easton "Moses": Drawn (or Egypt. mesu, “son;” hence Rameses, royal son). On the invitation of Pharaoh (Gen. 45:17-25), Jacob and his sons went down into Egypt. This immigration

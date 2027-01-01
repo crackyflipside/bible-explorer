@@ -1,0 +1,108 @@
+{
+ "build": "onto-1.0.0",
+ "golden_total": 140,
+ "golden_pass": 140,
+ "positives": 123,
+ "positive_recall": 1.0,
+ "negatives": 17,
+ "false_positive_rate": 0.0,
+ "accuracy": 1.0,
+ "by_relation": {
+  "covenant": "5/5",
+  "covenant_text": "1/1",
+  "divine_anchor": "9/9",
+  "fulfils": "18/18",
+  "has_theme": "4/4",
+  "member_of": "2/2",
+  "object": "3/3",
+  "occurs_in": "11/11",
+  "parallel_to": "4/4",
+  "parent_of": "35/35",
+  "quotes": "23/23",
+  "sibling_of": "5/5",
+  "spouse_of": "12/12",
+  "succeeded_by": "4/4",
+  "uses_divine_name": "4/4"
+ },
+ "failures": [],
+ "integrity": {
+  "dangling_open": 0,
+  "dangling_open_examples": [],
+  "dangling_private": 0,
+  "dangling_private_examples": [],
+  "edges_missing_provenance": 0,
+  "objects_missing_provenance": 0,
+  "edges_outside_vocab": 0,
+  "esv_rows_in_open_db": 0
+ },
+ "attribution_gate": {
+  "interpretive_edges_without_attribution": {
+   "open": {},
+   "private": {}
+  },
+  "disputed_same_as_without_attribution": 0,
+  "prefigures_without_specific_text_or_tradition": 0,
+  "edges_with_unknown_method": 0,
+  "pass": true
+ },
+ "audit_regression": {
+  "total": 54,
+  "pass": 54,
+  "failures": []
+ },
+ "grok_quotes_vs_esvsb_chart": {
+  "grok_quotes": 231,
+  "also_in_chart": 224,
+  "precision_vs_chart": 0.97,
+  "chart_pairs": 506,
+  "chart_pairs_found_by_grok": 239,
+  "recall_vs_chart": 0.472
+ },
+ "runs": [
+  {
+   "id": "b01-foundations",
+   "items": 130,
+   "rejected": 18
+  },
+  {
+   "id": "b02-pentateuch",
+   "items": 88,
+   "rejected": 2
+  },
+  {
+   "id": "b03-historical",
+   "items": 137,
+   "rejected": 5
+  },
+  {
+   "id": "b04-wisdom-poetry",
+   "items": 59,
+   "rejected": 0
+  },
+  {
+   "id": "b05-major-prophets",
+   "items": 70,
+   "rejected": 5
+  },
+  {
+   "id": "b06-minor-prophets",
+   "items": 59,
+   "rejected": 3
+  },
+  {
+   "id": "b07-gospels",
+   "items": 224,
+   "rejected": 7
+  },
+  {
+   "id": "b08-acts-epistles-rev",
+   "items": 217,
+   "rejected": 4
+  },
+  {
+   "id": "b09-every-book",
+   "items": 152,
+   "rejected": 21
+  }
+ ]
+}

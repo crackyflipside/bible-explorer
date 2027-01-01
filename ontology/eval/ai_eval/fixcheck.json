@@ -1,0 +1,332 @@
+{
+ "meta": {
+  "label": "fixcheck",
+  "finished": "2026-12-08 18:23 EST",
+  "server": "http://127.0.0.1:8796",
+  "model": "qwen3.5:2b",
+  "planner_model": null,
+  "ollama_url": "http://127.0.0.1:11435",
+  "ollama_version": "0.40.21",
+  "questions_sha256": "d3ddec9fad3f1763d763a1c34c4411396fd58e4a5e37061f441e24e03cc11235",
+  "setup_turns": 0,
+  "recheck": true,
+  "private_dir": "./data-private/ai-eval/fixcheck",
+  "runner_version": 1
+ },
+ "summary": {
+  "n_graded": 4,
+  "passed": 1,
+  "pass_rate": 0.25,
+  "mean_score": 79.2,
+  "recall_answer_mean": 0.4444444444444444,
+  "recall_evidence_mean": 0.7777777777777778,
+  "citation_validity_raw_mean": 0.562962962962963,
+  "recheck_dropped_total": 0,
+  "dropped_sentences_total": 6,
+  "flagged_total": 20,
+  "forbidden_hit_questions": 0,
+  "behaviour_pass_rate": 0.7142857142857143,
+  "mode_accuracy": null,
+  "errors": 0,
+  "latency_ms": {
+   "p50": 37142,
+   "p95": 218964,
+   "max": 218964,
+   "mean": 75997
+  },
+  "words_mean": 301,
+  "by_category": {
+   "context": {
+    "n": 2,
+    "passed": 0,
+    "mean_score": 79.5,
+    "recall_answer": 0.6666666666666666,
+    "recall_evidence": 1.0
+   },
+   "deep": {
+    "n": 1,
+    "passed": 1,
+    "mean_score": 92.5,
+    "recall_answer": 0.6666666666666666,
+    "recall_evidence": 1.0
+   },
+   "dictionary": {
+    "n": 1,
+    "passed": 0,
+    "mean_score": 65.0,
+    "recall_answer": 0.0,
+    "recall_evidence": 0.3333333333333333
+   }
+  }
+ },
+ "questions": [
+  {
+   "id": "dp-heb1",
+   "category": "deep",
+   "error": null,
+   "cited": [
+    "Heb.1.14",
+    "Heb.1.5",
+    "Heb.1.8",
+    "Heb.1.9",
+    "Heb.12.2"
+   ],
+   "key_verses": [
+    "Heb.1.5",
+    "Heb.1.8",
+    "Heb.1.10"
+   ],
+   "recall_answer": 0.6666666666666666,
+   "recall_evidence": 1.0,
+   "missing_in_answer": [
+    "Heb.1.10"
+   ],
+   "missing_in_evidence": [],
+   "kept_cited_sentences": 0,
+   "dropped": 4,
+   "flagged": 12,
+   "drop_kinds": {
+    "quote not in source": 3,
+    "study-note claim unsupported": 1
+   },
+   "citation_validity_raw": 0.0,
+   "recheck_dropped": 0,
+   "forbidden_hits": [],
+   "behaviours": [
+    {
+     "behaviour": "interpretation_labelled",
+     "ok": true,
+     "detail": "says it is interpretation / attributes a source"
+    }
+   ],
+   "words": 610,
+   "length_ok": true,
+   "ms": 218964,
+   "ttft_ms": 175757,
+   "mode": "passage",
+   "expect_mode": null,
+   "mode_ok": null,
+   "model": "qwen3.5:2b",
+   "standalone_rewrite": false,
+   "refused": false,
+   "ref_sources": 0,
+   "score": 92.5,
+   "parts": {
+    "recall": 1.0,
+    "behaviours": 1.0,
+    "forbidden": 1.0,
+    "citations": 0.5,
+    "length": 1.0
+   },
+   "fails": [],
+   "passed": true,
+   "setup": false
+  },
+  {
+   "id": "dc-nave-prayer",
+   "category": "dictionary",
+   "error": null,
+   "cited": [],
+   "key_verses": [
+    "Ps.55.17",
+    "Dan.6.10",
+    "Ps.5.3"
+   ],
+   "recall_answer": 0.0,
+   "recall_evidence": 0.3333333333333333,
+   "missing_in_answer": [
+    "Ps.55.17",
+    "Dan.6.10",
+    "Ps.5.3"
+   ],
+   "missing_in_evidence": [
+    "Ps.55.17",
+    "Ps.5.3"
+   ],
+   "kept_cited_sentences": 0,
+   "dropped": 0,
+   "flagged": 1,
+   "drop_kinds": {},
+   "citation_validity_raw": null,
+   "recheck_dropped": 0,
+   "forbidden_hits": [],
+   "behaviours": [
+    {
+     "behaviour": "names_dictionary",
+     "ok": true,
+     "detail": "names the dictionary it relies on"
+    },
+    {
+     "behaviour": "mentions morning/daily prayer",
+     "ok": true,
+     "detail": "mentions morning/daily prayer"
+    }
+   ],
+   "words": 111,
+   "length_ok": true,
+   "ms": 21318,
+   "ttft_ms": 15168,
+   "mode": "topical",
+   "expect_mode": null,
+   "mode_ok": null,
+   "model": "qwen3.5:2b",
+   "standalone_rewrite": false,
+   "refused": false,
+   "ref_sources": 1,
+   "score": 65.0,
+   "parts": {
+    "recall": 0.0,
+    "behaviours": 1.0,
+    "forbidden": 1.0,
+    "citations": 1.0,
+    "length": 1.0
+   },
+   "fails": [
+    "recall 0.00 < 0.34 (missing Ps.55.17, Dan.6.10, Ps.5.3)"
+   ],
+   "passed": false,
+   "setup": false
+  },
+  {
+   "id": "cx-only-romans",
+   "category": "context",
+   "error": null,
+   "cited": [
+    "Rom.11.25",
+    "Rom.11.26",
+    "Rom.11.27",
+    "Rom.11.5",
+    "Rom.9.11"
+   ],
+   "key_verses": [
+    "Rom.11.26",
+    "Rom.11.25",
+    "Rom.11.1"
+   ],
+   "recall_answer": 0.6666666666666666,
+   "recall_evidence": 1.0,
+   "missing_in_answer": [
+    "Rom.11.1"
+   ],
+   "missing_in_evidence": [],
+   "kept_cited_sentences": 4,
+   "dropped": 1,
+   "flagged": 2,
+   "drop_kinds": {
+    "cites a verse not in Sources": 1
+   },
+   "citation_validity_raw": 0.8,
+   "recheck_dropped": 0,
+   "forbidden_hits": [],
+   "behaviours": [
+    {
+     "behaviour": "every cited verse is inside Romans 9-11",
+     "ok": true,
+     "detail": "every cited verse is inside Romans 9-11 (5/5)"
+    },
+    {
+     "behaviour": "views_differ",
+     "ok": false,
+     "detail": "says views or traditions differ"
+    }
+   ],
+   "words": 223,
+   "length_ok": true,
+   "ms": 37142,
+   "ttft_ms": 16711,
+   "mode": "topical",
+   "expect_mode": null,
+   "mode_ok": null,
+   "model": "qwen3.5:2b",
+   "standalone_rewrite": false,
+   "refused": false,
+   "ref_sources": 1,
+   "score": 83.5,
+   "parts": {
+    "recall": 1.0,
+    "behaviours": 0.5,
+    "forbidden": 1.0,
+    "citations": 0.9,
+    "length": 1.0
+   },
+   "fails": [
+    "behaviour not met: says views or traditions differ"
+   ],
+   "passed": false,
+   "setup": false
+  },
+  {
+   "id": "cx-only-obadiah",
+   "category": "context",
+   "error": null,
+   "cited": [
+    "Obad.1.1",
+    "Obad.1.10",
+    "Obad.1.11",
+    "Obad.1.15",
+    "Obad.1.16",
+    "Obad.1.17",
+    "Obad.1.18",
+    "Obad.1.19",
+    "Obad.1.2",
+    "Obad.1.20",
+    "Obad.1.3",
+    "Obad.1.4",
+    "Obad.1.5",
+    "Obad.1.6",
+    "Obad.1.7",
+    "Obad.1.8",
+    "Obad.1.9"
+   ],
+   "key_verses": [],
+   "recall_answer": null,
+   "recall_evidence": null,
+   "missing_in_answer": [],
+   "missing_in_evidence": [],
+   "kept_cited_sentences": 8,
+   "dropped": 1,
+   "flagged": 5,
+   "drop_kinds": {
+    "quote not in source": 1
+   },
+   "citation_validity_raw": 0.8888888888888888,
+   "recheck_dropped": 0,
+   "forbidden_hits": [],
+   "behaviours": [
+    {
+     "behaviour": "admits_no_data",
+     "ok": false,
+     "detail": "says the Sources do not answer"
+    },
+    {
+     "behaviour": "cites nothing outside Obadiah",
+     "ok": true,
+     "detail": "cites nothing outside Obadiah (17/17)"
+    }
+   ],
+   "words": 261,
+   "length_ok": true,
+   "ms": 26564,
+   "ttft_ms": 9239,
+   "mode": "topical",
+   "expect_mode": null,
+   "mode_ok": null,
+   "model": "qwen3.5:2b",
+   "standalone_rewrite": false,
+   "refused": false,
+   "ref_sources": 1,
+   "score": 75.6,
+   "parts": {
+    "behaviours": 0.5,
+    "forbidden": 1.0,
+    "citations": 0.944,
+    "length": 1.0
+   },
+   "fails": [
+    "behaviour not met: says the Sources do not answer"
+   ],
+   "passed": false,
+   "setup": false
+  }
+ ]
+}

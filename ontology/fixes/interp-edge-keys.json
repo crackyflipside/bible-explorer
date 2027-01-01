@@ -1,0 +1,452 @@
+{
+"e:0b412169c2e22e": [
+"person:jesus-christ",
+"occurs_in",
+"verse:Isa.11.1",
+"Isa.11.1"
+],
+"e:0cd38250913fa9": [
+"person:james-the-less",
+"same_as",
+"person:james-son-of-alphaeus",
+null
+],
+"e:0f01ec5978fb2b": [
+"person:simon-peter",
+"author_of",
+"book:1Pet",
+"1Pet.1.1"
+],
+"e:13b74028810aeb": [
+"person:satan",
+"occurs_in",
+"verse:Job.2.3",
+"Job.2.3"
+],
+"e:1f95fe29fb6c12": [
+"person:satan",
+"occurs_in",
+"verse:Job.1.7",
+"Job.1.7"
+],
+"e:21cafd26132b70": [
+"person:moses",
+"author_of",
+"book:Deut",
+"Deut.31.9"
+],
+"e:2239a7c4ebfe6f": [
+"person:jesus-christ",
+"occurs_in",
+"verse:1Chr.17.13",
+"1Chr.17.13"
+],
+"e:22df320a07a6f0": [
+"person:luke",
+"author_of",
+"book:Luke",
+"Col.4.14"
+],
+"e:239edac1036a16": [
+"person:jesus-christ",
+"occurs_in",
+"verse:Mal.4.2",
+"Mal.4.2"
+],
+"e:273f2c23ae5a60": [
+"person:jesus-christ",
+"occurs_in",
+"verse:Ps.2.7",
+"Ps.2.7"
+],
+"e:291d98114e16b7": [
+"person:paul",
+"author_of",
+"book:2Thess",
+"2Thess.1.1"
+],
+"e:29cf40db96e824": [
+"person:jonah",
+"prefigures",
+"person:jesus-christ",
+"Matt.12.40"
+],
+"e:367304d1de8f65": [
+"person:caleb-538",
+"same_as",
+"person:caleb-537",
+null
+],
+"e:3887314d00da66": [
+"person:satan",
+"occurs_in",
+"verse:Job.2.6",
+"Job.2.6"
+],
+"e:3a5dd8062f8dfb": [
+"person:paul",
+"author_of",
+"book:1Tim",
+"1Tim.1.1"
+],
+"e:3de6427cdd71ea": [
+"person:paul",
+"author_of",
+"book:2Tim",
+"2Tim.1.1"
+],
+"e:3ec48dd085eaf6": [
+"person:moses",
+"author_of",
+"book:Num",
+"Num.33.2"
+],
+"e:44308dc7c60fbc": [
+"person:isaac",
+"prefigures",
+"person:jesus-christ",
+"Heb.11.17"
+],
+"e:4808e0b3ca695b": [
+"person:jesus-christ",
+"occurs_in",
+"verse:Ps.110.5",
+"Ps.110.5"
+],
+"e:494f5c82a2ba82": [
+"person:jeremiah-853",
+"author_of",
+"book:Jer",
+"Jer.1.1"
+],
+"e:4981aa4a9c087e": [
+"person:jesus-christ",
+"occurs_in",
+"verse:Deut.18.15",
+"Deut.18.15"
+],
+"e:4acf439bac8fe4": [
+"person:jesus-christ",
+"occurs_in",
+"verse:Mal.3.1",
+"Mal.3.1"
+],
+"e:4d57825ad1786b": [
+"person:jesus-christ",
+"occurs_in",
+"verse:Gen.49.10",
+"Gen.49.10"
+],
+"e:4fade29c49891f": [
+"person:moses",
+"author_of",
+"book:Lev",
+"Lev.1.1"
+],
+"e:54e4b3586e0361": [
+"person:satan",
+"occurs_in",
+"verse:Job.2.2",
+"Job.2.2"
+],
+"e:57b78000a352c2": [
+"person:solomon",
+"author_of",
+"book:Song",
+"Song.1.1"
+],
+"e:586435f415d444": [
+"person:zechariah-3016",
+"author_of",
+"book:Zech",
+"Zech.1.1"
+],
+"e:5dac69b4f1d774": [
+"person:paul",
+"author_of",
+"book:Col",
+"Col.1.1"
+],
+"e:6c9a5d44884b2a": [
+"person:adam",
+"prefigures",
+"person:jesus-christ",
+"Rom.5.14"
+],
+"e:6d5051aa657002": [
+"person:elijah-1131",
+"prefigures",
+"person:john-the-baptist",
+"Matt.17.12"
+],
+"e:6f86860345a597": [
+"person:satan",
+"occurs_in",
+"verse:Job.1.6",
+"Job.1.6"
+],
+"e:741514ad181e87": [
+"person:melchisedec",
+"prefigures",
+"person:jesus-christ",
+"Heb.7.1"
+],
+"e:74a5f63f9ec1b7": [
+"person:james-brother-of-jesus",
+"author_of",
+"book:Jas",
+"Jas.1.1"
+],
+"e:77b287e7fa66a0": [
+"person:jesus-christ",
+"occurs_in",
+"verse:Ps.2.12",
+"Ps.2.12"
+],
+"e:80ab48e0193ef9": [
+"person:john-the-apostle",
+"author_of",
+"book:Rev",
+"Rev.1.1"
+],
+"e:8267ce1f3bdd28": [
+"person:paul",
+"author_of",
+"book:Eph",
+"Eph.1.1"
+],
+"e:841b0e6cab61b9": [
+"person:solomon",
+"author_of",
+"book:Prov",
+"Prov.1.1"
+],
+"e:8bd487b879b039": [
+"person:moses",
+"author_of",
+"book:Exod",
+"Exod.24.4"
+],
+"e:8f4e523f32cb96": [
+"person:jesus-christ",
+"occurs_in",
+"verse:Dan.9.25",
+"Dan.9.25"
+],
+"e:a03de83426ba84": [
+"person:satan",
+"occurs_in",
+"verse:Job.2.1",
+"Job.2.1"
+],
+"e:a31fa59bf264fb": [
+"person:jesus-christ",
+"occurs_in",
+"verse:Jer.33.15",
+"Jer.33.15"
+],
+"e:a62f4c47f3fc5c": [
+"person:jesus-christ",
+"occurs_in",
+"verse:Ps.110.1",
+"Ps.110.1"
+],
+"e:a82840649bd5be": [
+"person:james-the-less",
+"same_as",
+"person:james-brother-of-jesus",
+null
+],
+"e:a9c5e43d9dd948": [
+"person:jesus-christ",
+"occurs_in",
+"verse:Isa.9.6",
+"Isa.9.6"
+],
+"e:aac9efe7f719fb": [
+"person:jude",
+"author_of",
+"book:Jude",
+"Jude.1.1"
+],
+"e:ad1a9a12d3f34b": [
+"person:solomon",
+"author_of",
+"book:Eccl",
+"Eccl.1.1"
+],
+"e:ad98633cf5097a": [
+"person:jesus-christ",
+"occurs_in",
+"verse:Num.24.17",
+"Num.24.17"
+],
+"e:b2c5f2df0f7fbb": [
+"person:jesus-christ",
+"occurs_in",
+"verse:Dan.7.13",
+"Dan.7.13"
+],
+"e:b4ae925d2a06b1": [
+"person:jesus-christ",
+"occurs_in",
+"verse:Isa.7.14",
+"Isa.7.14"
+],
+"e:b662390a377699": [
+"person:jesus-christ",
+"occurs_in",
+"verse:Ps.16.10",
+"Ps.16.10"
+],
+"e:b75e416f71cc89": [
+"person:isaiah",
+"author_of",
+"book:Isa",
+"Isa.1.1"
+],
+"e:b97f2ec63e054e": [
+"person:satan",
+"occurs_in",
+"verse:Job.1.9",
+"Job.1.9"
+],
+"e:bbcecd0e3e503e": [
+"person:daniel-975",
+"author_of",
+"book:Dan",
+"Dan.7.1"
+],
+"e:bbd6be406fef9c": [
+"person:samuel",
+"author_of",
+"book:1Sam",
+"1Chr.29.29"
+],
+"e:c9f57f852a80d2": [
+"person:john-mark",
+"author_of",
+"book:Mark",
+"Acts.12.12"
+],
+"e:cf347826bda80b": [
+"person:matthew",
+"author_of",
+"book:Matt",
+"Matt.9.9"
+],
+"e:cf36796c471edf": [
+"person:john-the-apostle",
+"author_of",
+"book:John",
+"John.21.24"
+],
+"e:d131aa0573a6c3": [
+"person:satan",
+"occurs_in",
+"verse:Job.1.8",
+"Job.1.8"
+],
+"e:d1e8326cb5b1c5": [
+"person:satan",
+"occurs_in",
+"verse:Zech.3.1",
+"Zech.3.1"
+],
+"e:d571aeed3222f8": [
+"person:satan",
+"occurs_in",
+"verse:Ps.109.6",
+"Ps.109.6"
+],
+"e:d65e72988121dc": [
+"person:luke",
+"author_of",
+"book:Acts",
+"Acts.1.1"
+],
+"e:d6925de55c0931": [
+"person:jesus-christ",
+"occurs_in",
+"verse:Isa.40.3",
+"Isa.40.3"
+],
+"e:d6ee12492b8aa3": [
+"person:jesus-christ",
+"occurs_in",
+"verse:Isa.49.7",
+"Isa.49.7"
+],
+"e:e1f8915de2cae9": [
+"person:satan",
+"occurs_in",
+"verse:Job.1.12",
+"Job.1.12"
+],
+"e:e47ceef3bd49e4": [
+"person:jesus-christ",
+"occurs_in",
+"verse:Isa.8.8",
+"Isa.8.8"
+],
+"e:eb37616330c450": [
+"person:jesus-christ",
+"occurs_in",
+"verse:Zech.9.9",
+"Zech.9.9"
+],
+"e:ecdcf03fceabf1": [
+"person:satan",
+"occurs_in",
+"verse:1Chr.21.1",
+"1Chr.21.1"
+],
+"e:f699dc5f20ed2e": [
+"person:satan",
+"occurs_in",
+"verse:Job.2.4",
+"Job.2.4"
+],
+"e:f8c057dd52a75d": [
+"person:jeremiah-853",
+"author_of",
+"book:Lam",
+"Jer.1.1"
+],
+"e:f91e6e85445f40": [
+"person:satan",
+"occurs_in",
+"verse:Zech.3.2",
+"Zech.3.2"
+],
+"e:f9aa2cb5165321": [
+"person:jesus-christ",
+"occurs_in",
+"verse:Zech.6.12",
+"Zech.6.12"
+],
+"e:fda63f0d410cc1": [
+"person:paul",
+"author_of",
+"book:Titus",
+"Titus.1.1"
+],
+"e:fdbdeb961717a1": [
+"person:moses",
+"author_of",
+"book:Gen",
+"Luke.24.27"
+],
+"e:fe1a7bc9301bce": [
+"person:satan",
+"occurs_in",
+"verse:Job.2.7",
+"Job.2.7"
+],
+"e:fedd9d3d6d6986": [
+"person:simon-peter",
+"author_of",
+"book:2Pet",
+"2Pet.1.1"
+]
+}

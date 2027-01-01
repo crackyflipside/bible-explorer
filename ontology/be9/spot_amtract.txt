@@ -1,0 +1,147 @@
+#01 [name_match 0.90] entry "Trachonitis"  ->  place:trachonitis (Place, 2 verses)
+     entry: In the time of Christ, was, as its name imports, a rugged province, lying on the northeast border of Palestine, south of Damascus, between the mountains of Arabia Deserta on the east, and Iturea, Auranitis, and Batania on the west and south, Lu 3:1. Herod the 
+     evidence: entry title equals the full ontology label "Trachonitis"
+     old  isbe "Trachonitis": trak-o-ni'-tis: Appears in Scripture only in the phrase tes Itouraias kai Trachbnitidos choras, literally, "of the Iturean and Trachonian region" (Lu 3:1). Trac
+     old  easton "Trachonitis": A rugged region, corresponds to the Heb. Argob (q.v.), the Greek name of a region on the east of Jordan (Luke 3:1); one of the five Roman provinces into which t
+#02 [name_match 0.70] entry "Migdol"  ->  place:migdol (Place, 8 verses)
+     entry: A tower, a frontier town in Northern Egypt towards the Red Sea, Jer 44:1; 46:14; Eze 29:10; 30:6. The Hebrews, on leaving Egypt, encamped between it and the sea, Ex 14:2; Nu 33:7.
+     evidence: entry title equals the full ontology label "Migdol"
+     old  isbe "Migdol": mig'-dol, mig'-dol (mighdol; Magdolon): This name ("the tower") is applied to two places on the east frontier of Egypt.1. Exodus 14:2; Numbers 33:7:In Ex 14:2; 
+     old  easton "Migdol": Tower. (1.) A strongly-fortified place 12 miles from Pelusium, in the north of Egypt (Jer. 44:1; 46:14). This word is rendered “tower” in Ezek. 29:10, but the m
+#03 [name_match 0.90] entry "Medan"  ->  person:medan (Person, 2 verses)
+     entry: A son of Abraham and Keturah, Ge 25:2. He is supposed to have settled in Arabia, near Midian his brother.
+     evidence: entry title equals the full ontology label "Medan"
+     old  isbe "Medan": me'-dan (medhan, "strife"): One of the sons of Abraham by Keturah (Ge 25:2; 1Ch 1:32). The tribe and its place remain unidentified, and the conjecture that the 
+     old  easton "Medan": Contention, the third son of Abraham by Keturah (Gen. 25:2).
+#04 [name_match 0.90] entry "Tema"  ->  place:tema (Place, 6 verses)
+     entry: An Ishmaelite tribe and district, in the north of Arabia Deserta towards Damascus, Ge 25:15. It is associated with Dedan, Isa 21:14; Jer 25:23, and was famous for its caravans, Job 6:19. The region is still called Tema by the Arabs.
+     evidence: entry title equals the full ontology label "Tema"
+     old  isbe "Tema": te'-ma (tema', "south country"; Thaiman): The name of a son of Ishmael (Ge 25:15; 1Ch 1:30), of the tribe descended from him (Jer 25:23), and of the place where
+     old  easton "Tema": South; desert, one of the sons of Ishmael, and father of a tribe so called (Gen. 25:15; 1 Chr. 1:30; Job 6:19; Isa. 21:14; Jer. 25:23) which settled at a place 
+#05 [name_match 0.90] entry "Minnith"  ->  place:minnith (Place, 4 verses)
+     entry: A town of the Ammonites in the time of Jephthah, Jud 11:33, four miles northeast of Heshbon. It furnished fine wheat for the market of Tyre, Eze 27:17.
+     evidence: entry title equals the full ontology label "Minnith"
+     old  isbe "Minnith": min'-ith (minnith; Codex Vaticanus achris Arnon; Codex Alexandrinus eis Semoeith): After Jephthah defeated the Ammonites, he is said to have smitten them from A
+     old  easton "Minnith": Distribution, an Ammonitish town (Judg. 11:33) from which wheat was exported to Tyre (Ezek. 27:17). It was probably somewhere in the Mishor or table-land on the
+#06 [name_match 0.55] entry "Zedekiah"  ->  person:zedekiah-1950 (Person, 52 verses)
+     entry: 1. The twentieth and last king of Judah, son of Josiah and Hamutal, and uncle to Jeconiah his predecessor, 2Ki 24:17,19 Jer 52:1. When Nebuchadnezzar took Jerusalem, he carried Jeconiah to Babylon, with his wives, children, officers, and the best artificers in
+     evidence: entry title equals the name (type cue: Person); several namesakes: linked to the most-mentioned one (52 vs 5 verses)
+     old  isbe "Zedekiah (1)": zed-e-ki'-a (tsidhqiyahu, tsidhqiyah, "Yah my righteousness"; Sedekia, Sedekias):(1) The son of Chenaanah (1Ki 22:11,24; 2Ch 18:10,23). Zedekiah was apparently 
+     old  isbe "Zedekiah (2)": (tsidhqiyahu, "Yah my righteousness"; name changed from Mattaniah (mattanyah, "gift of Yah"; Sedekias):I. SOURCES FOR HIS REGION AND TIME1. Annalistic2. Prophet
+#07 [name_match 0.90] entry "Berea"  ->  place:berea (Place, 8 verses)
+     entry: A city of Macedonia, not far from Pella towards the southwest, and near Mount Bermius. It was afterwards called Irenopolis, and is now called by the Turks, Boor; by others, Cara Veria. Paul preached the gospel here with success; the ingenuous Bereans examined 
+     evidence: entry title equals the full ontology label "Berea"
+     old  isbe "Berea": be-re'-a.See BEROEA.
+     old  easton "Berea": A city of Macedonia to which Paul with Silas and Timotheus went when persecuted at Thessalonica (Acts 17:10, 13), and from which also he was compelled to withdr
+#08 [name_match 0.90] entry "Madmannah"  ->  place:madmannah (Place, 4 verses)
+     entry: A city near Gaza, first assigned to Judah, and afterwards to Simeon, Jos 15:31 1Ch 2:49.
+     evidence: entry title equals the full ontology label "Madmannah"
+     old  isbe "Madmannah": mad-man'-a (madhmannah; Septuagint: Codex Vaticanus Macharim; Codex Alexandrinus Bedebena (Jos 15:31); Codex Vaticanus Marmena; Codex Alexandrinus Madmena (1Ch 
+     old  easton "Madmannah": Dunghill, the modern el-Minyay, 15 miles south-south-west of Gaza (Josh. 15:31; 1 Chr. 2:49), in the south of Judah. The Pal. Mem., however, suggest Umm Deimneh
+#09 [name_match 0.90] entry "Agabus"  ->  person:agabus (Person, 2 verses)
+     entry: "A prophet" of the early church, perhaps one of "the seventy" disciples of Christ. He foretold the famine, of which Suetonious and others speak, in the days of Claudius, A. D. 44. It was very severe in Judea; and aid was sent to the church at Jerusalem from An
+     evidence: entry title equals the full ontology label "Agabus"
+     old  isbe "Agabus": ag'-a-bus (Agabos): A Christian prophet of Jerusalem, twice mentioned in Acts.(1) In Ac 11:27 f, we find him at Antioch foretelling "a great famine over all the
+     old  easton "Agabus": A “prophet,” probably one of the seventy disciples of Christ. He prophesied at Antioch of an approaching famine (Acts 11:27, 28). Many years afterwards he met P
+#10 [name_match 0.55] entry "Beth-shemesh"  ->  place:beth-shemesh-234 (Place, 34 verses)
+     entry: House of the sun,   1. A city of Judah given to the priests, Jos 21:16 1Ch 6:59 1Sa 6:15. It lay fifteen miles west of Jerusalem, near the border of Dan and of the Philistines, Jos 15:10 1Sa 6:12. Probably the same as Irshemesh, Jos 19:41. It is memorable for 
+     evidence: entry title equals the name (type cue: Place); several namesakes: linked to the most-mentioned one (34 vs 4 verses)
+     old  isbe "Beth-shemesh": beth-she'-mesh, beth'-shemesh (beth-shemesh; Baithsamus, "house of the sun"): This name for a place doubtless arose in every instance from the presence of a san
+#11 [name_match 0.90] entry "Absalom"  ->  person:absalom (Person, 91 verses)
+     entry: Only son of David by Maacah, 2Sa 3:3. He was remarkable for his beauty and for his fine head of hair, 2Sa 14:25, which being cut from time to time when it incommoded him, used to weigh 200 shekels by the king’s standard, that is, probable about thirty ounces, 
+     evidence: entry title equals the full ontology label "Absalom"
+     old  isbe "Abishalom": a-bish'-a-lom: Variant of ABSALOM, which see.
+     old  isbe "Absalom (1)": ab'-sa-lom ('abhshalom, "father is peace," written also Abishalom, 1Ki 15:2,10): David's third son by Maacah, daughter of Talmai, king of Geshur, a small territ
+#12 [name_match 0.90] entry "Pharisees"  ->  group:pharisees (Group, 3 verses)
+     entry: A numerous and dominant sect of the Jews, agreeing on some main points of doctrine and practice, but divided into different parties or schools on minor points; as for instance, the schools or followers of Hillel and Shammai, who were celebrated rabbins or teac
+     evidence: entry title equals the full ontology label "Pharisees"
+     old  isbe "Pharisees": far'-i-sez (perushim; Pharisaioi):1. Name and General Character2. Authorities--Josephus--New Testament--TalmudI. HISTORY OF THE SECT1. Associated at First with 
+     old  easton "Pharisees": Separatists (Heb. persahin, from parash, “to separate”). They were probably the successors of the Assideans (i.e., the “pious”), a party that originated in the 
+#13 [name_match 0.90] entry "Artemas"  ->  person:artemas (Person, 1 verses)
+     entry: Apparently a faithful minister, cooperating with Paul, Ti 3:12, who thought him worthy to take the place of Titus at Crete, while the latter spent the winter with the apostle at Nicopolis.
+     evidence: entry title equals the full ontology label "Artemas"
+     old  isbe "Artemas": ar'-te-mas (Artemas): One of the seventy disciples and bishop of Lystra, according to Dorotheus (Bibl. Maxima (Lugd. 1677), III, 429). He is mentioned in Titus 
+     old  smith "Artemas": (gift of Artemis), a companion of St. Paul. (Titus 3:12) According to tradition he was bishop of Lystra.
+#14 [name_match 0.60] entry "Raguel"  ->  person:jethro (Person, 16 verses)
+     entry: Nu 10:29, or REUEL, Ex 2:15,18,21, the Hebrew word being the same in both places. These passages represent him as the father of Hobab and Zipporah, and he is generally supposed to be the same as Jethro, Moses’ father-in-law. Some, however, think he was Jethro’
+     evidence: entry title equals the name (type cue: Person); matched an alternate name of the entity, so the entry may be about someone else
+     old  isbe "Jethro": jeth'-ro, je'-thro (yithro, "excellence," Ex 3:1; 4:18 b; 18:1-12 (in 4:18a, probably a textual error, yether, "Iether," the King James Version margin, the Revi
+     old  isbe "Raguel (2)": ra-gu'-el, rag'-u-el (re`u'-el; Septuagint: Rhagouel): The Midianite chothen, i.e. either father-in-law or brother-in-law of Moses (Nu 10:29 the King James Vers
+#15 [name_match 0.90] entry "Eunice"  ->  person:eunice (Person, 1 verses)
+     entry: The mother of Timothy and daughter of Lois; she was a Jewess though her husband was a Greek, Ac 16:1 2Ti 1:5. She transmitted to her son the lessons of truth she herself had received from a pious mother; and Paul, on his arrival at Lystra, found them rooted an
+     evidence: entry title equals the full ontology label "Eunice"
+     old  isbe "Eunice": u-ni'-se, u'-nis (Eunike, is the correct reading, and not Euneike, which is read by the Textus Receptus of the New Testament of Stephen, three syllables: Eu-ni-
+     old  easton "Eunice": Happily conquering, the mother of Timothy, a believing Jewess, but married to a Greek (Acts 16:1). She trained her son from his childhood in the knowledge of th
+#16 [name_match 0.90] entry "Crescens"  ->  person:crescens (Person, 1 verses)
+     entry: An assistant of the apostle Paul, and probably one of the seventy disciples; supposed to have exercised his ministry in Galatia, 2Ti 4:10.
+     evidence: entry title equals the full ontology label "Crescens"
+     old  isbe "Crescens": kres'-enz (Kreskes, "increasing"): An assistant of Paul, mentioned in 2Ti 4:10 as having gone to Galatia. That he was one of the Seventy, and that he founded th
+     old  easton "Crescens": Increasing, probably one of the seventy disciples of Christ. He was one of Paul’s assistants (2 Tim. 4:10), probably a Christian of Rome.
+#17 [name_match 0.55] entry "Amaziah"  ->  person:amaziah-214 (Person, 34 verses)
+     entry: 1. Eighth king of Judah, son of Joash, began to reign B. C. 835, and reigned twenty-nine years in Jerusalem. He did well in the sight of the Lord, but not with a perfect heart. Having established himself in his throne and slain the murderers of his father, he 
+     evidence: entry title equals the name (type cue: Person); several namesakes: linked to the most-mentioned one (34 vs 3 verses)
+     old  isbe "Amaziah": am-a-zi'-a ('amatsyah, 'amatsyahu, "Yahweh is mighty"; 2Ki 14:1-20; 2Ch 25). Son of Jehoash, and tenth king of Judah. Amaziah had a peaceable accession at the a
+     old  easton "Amaziah": Strengthened by Jehovah. (1.) A Levite, son of Hilkiah, of the descendants of Ethan the Merarite (1 Chr. 6:45). (2.) The son and successor of Joash, and eighth 
+#18 [name_match 0.90] entry "Nicolas"  ->  person:nicolas (Person, 1 verses)
+     entry: A proselyte of Antioch, that is, one converted from paganism to the religion of the Jews. He afterwards embraced Christianity, and was among the most zealous of the first Christians; so that he was chosen one of the first seven deacons of the church at Jerusal
+     evidence: entry title equals the full ontology label "Nicolas"
+     old  easton "Nicolas": The victory of the people, a proselyte of Antioch, one of the seven deacons (Acts 6:5).
+     old  smith "Nicolas": (victor of the people), (Acts 6:5) a native of Antioch and a proselyte to the Jewish faith. When the church was still confined to Jerusalem, he became a convert
+#19 [name_match 0.90] entry "Stachys"  ->  person:stachys (Person, 1 verses)
+     entry: A disciple of Paul, by whom he is honorably mentioned, Ro 16:9. From his name it would seem that he was a Greek, though residing at Rome.
+     evidence: entry title equals the full ontology label "Stachys"
+     old  isbe "Stachys": sta'-kis (Stachus): The name of a Roman Christian to whom Paul sent greetings. The name is Greek and uncommon; it has been found in inscriptions connected with 
+     old  easton "Stachys": Spike; an ear of corn, a convert at Rome whom Paul salutes (Rom. 16:9).
+#20 [name_match 0.90] entry "Michal"  ->  person:michal (Person, 16 verses)
+     entry: The younger of Saul’s two daughters, in love with David, and whom Saul reluctantly gave to him in marriage, 1Sa 14:49 18:20-29. She saved her husband’s life from assassins sent by her father, by a stratagem that gave him time to escape, 1Sa 19:14-15. Her fathe
+     evidence: entry title equals the full ontology label "Michal"
+     old  isbe "Michal": mi'-kal (mikhal, contracted from mikha'el, "Michael" (which see); Melchol): Saul's younger daughter (1Sa 14:49), who, falling in love with David after his victo
+     old  easton "Michal": Rivulet, or who as God?, the younger of Saul’s two daughters by his wife Ahinoam (1 Sam. 14:49, 50). “Attracted by the graces of his person and the gallantry of
+#21 [name_match 0.90] entry "Philippi"  ->  place:philippi (Place, 8 verses)
+     entry: A city of proconsular Macedonia, so called from Philip king of Macedon, who repaired and beautified it; whence it lost its former name of Dathos. It was constituted a Roman "colony" by Augustus, and as such possessed certain peculiar privileges, which made it 
+     evidence: entry title equals the full ontology label "Philippi"
+     old  isbe "Philippi": fi-lip'-i (Philippoi, ethnic Philippesios, Php 4:15):1. Position and Name:A city of Macedonia, situated in 41ø 5' North latitude and 24ø 16' East longitude. It 
+     old  easton "Philippi": (1.) Formerly Crenides, “the fountain,” the capital of the province of Macedonia. It stood near the head of the Sea, about 8 miles north-west of Kavalla. It is 
+#22 [name_match 0.90] entry "Crete"  ->  place:crete (Place, 5 verses)
+     entry: A large island, now called Candia, in the Mediterranean, originally people probably by a branch of the Caphtorim. It is celebrated by Homer for its hundred cities. Being surrounded by the sea, its inhabitants were excellent sailors, and its vessels visited all
+     evidence: entry title equals the full ontology label "Crete"
+     old  isbe "Crete": kret (Krete, ethnic Kretes, Ac 2:11; Tit 1:12): An island bounding the Aegean Sea on the South. It stretches from 34 degrees 50' to 35 degrees 40' North latitud
+     old  easton "Crete": Now called Candia, one of the largest islands in the Meditterranean, about 140 miles long and 35 broad. It was at one time a very prosperous and populous island
+#23 [name_match 0.90] entry "Rachel"  ->  person:rachel (Person, 45 verses)
+     entry: Ewe or sheep, Ru 4:11, the younger sister of Leah, daughter of Laban, and the chosen wife of Jacob, though her sister was favored with more children. Rachel was the mother of Joseph and Benjamin, and died soon after the birth of the latter. See her history in 
+     evidence: entry title equals the full ontology label "Rachel"
+     old  isbe "Rachel": ra'-chel (rachel, "ewe"; Rhachel (Ge 29:6; Jer 31:15, the King James Version "Rahel")):1. Biography:An ancestress of Israel, wife of Jacob, mother of Joseph and
+     old  isbe "Rahel": ra'-hel (Jer 31:15 the King James Version).See RACHEL.
+#24 [name_match 0.70] entry "Rhodes"  ->  place:rhodes-2 (Place, 1 verses)
+     entry: An island and a famous city in the Levant, the ancient name of which was Ophiusa. Its modern name alludes to the great quantity and beauty of the roses that grew there. The island is about forty miles long and fifteen wide; its mountains are well wooded, and i
+     evidence: entry title equals the full ontology label "Rhodes 2"
+     old  isbe "Rhodes": rodz (Rhodos): An island (and city) in the Aegean Sea, West of Caria, rough and rocky in parts, but well watered and productive, though at present not extensive
+     old  easton "Rhodes": A rose, an island to the south of the western extremity of Asia Minor, between Coos and Patara, about 46 miles long and 18 miles broad. Here the apostle probabl
+#25 [name_match 0.90] entry "Baasha"  ->  person:baasha (Person, 26 verses)
+     entry: Son of Ahijah, and commander of the armies of Nadab, king of Israel. He killed his master treacherously at the siege of Gibbethon, and usurped the kingdom, B.C. 953, which he possessed twenty-three years. He exterminated the whole race of Jeroboam, as had been
+     evidence: entry title equals the full ontology label "Baasha"
+     old  isbe "Baasha": ba'-a-sha ba`sha', ("boldness"): King of Israel. Baasha, son of Ahijah, and of common birth (1Ki 16:2), usurped the throne of Nadab, the son of Jeroboam, killed
+     old  easton "Baasha": Bravery, the third king of the separate kingdom of Israel, and founder of its second dynasty (1 Kings 15; 16; 2 Chr. 16:1-6). He was the son of Ahijah of the tr
+#26 [name_match 0.90] entry "Heliopolis"  ->  place:heliopolis (Place, 6 verses)
+     entry: City of the sun,   1. A celebrated city of Egypt, called in Coptic, Hebrew, and the English version, ON, sun, light, Ge 41:45. The Seventy mention expressly, Ex 1:11, that On is Heliopolis. Jeremiah, Jer 43:13, calls this city Beth-shemesh, that is, house or t
+     evidence: entry title equals the full ontology label "Heliopolis"
+     old  isbe "Heliopolis": he-li-op'-o-lis.See ON.
+     old  smith "Heliopolis": [See ON]
+#27 [name_match 0.90] entry "Evil-merodach"  ->  person:evil-merodach (Person, 2 verses)
+     entry: The son and successor of Nebuchadnezzar, king of Babylon, B. C. 561. His friendly treatment of Jehoiachin the captive king of Judah, in releasing him from prison and variously distinguishing him above other captives, is mentioned to his praise, 2Ki 25:27; Jer 
+     evidence: entry title equals the full ontology label "Evil-merodach"
+     old  isbe "Evil-merodach": e-vil-me-ro'-dak; -mer'-o-dak 'ewil merodhakh; Septuagint Eueialmarodek; so B in K, but B in Jeremiah, and A and Q in both places much corrupted:The name of the
+     old  easton "Evil-merodach": Merodach’s man, the son and successor of Nebuchadnezzar, king of Babylon (2 Kings 25:27; Jer. 52:31, 34). He seems to have reigned but two years (B.C. 562-560).
+#28 [name_match 0.90] entry "Thessalonica"  ->  place:thessalonica (Place, 15 verses)
+     entry: A city and seaport of the second part of Macedonia, at the head of the Thermaic gulf. When Emilius Paulus, after his conquest of Macedonia, divided the country into four districts, this city as made the capital of the second division, and was the station of a 
+     evidence: entry title equals the full ontology label "Thessalonica"
+     old  isbe "Thessalonica": thes-a-lo-ni'-ka (Thessalonike, ethnic Thessalonikeus):1. Position and Name:One of the chief towns of Macedonia from Hellenistic times down to the present day. 
+     old  easton "Thessalonica": A large and populous city on the Thermaic bay. It was the capital of one of the four Roman districts of Macedonia, and was ruled by a praetor. It was named afte
+#29 [name_match 0.90] entry "Zoar"  ->  place:zoar (Place, 9 verses)
+     entry: A city on the south-east side of the Dead sea, was destined, with the other four cities, to be consumed by fire from heaven; but at the intercession of Lot it was preserved, Ge 14:2; 19:20-23,30. It was originally called Bela; but after Lot entreated the angel
+     evidence: entry title equals the full ontology label "Zoar"
+     old  isbe "Zoar": zo'-ar (tso`ar; the Septuagint usually Segor, Zogora): The name of the city to which Lot escaped from Sodom (Ge 19:20-23,30), previously mentioned in Ge 13:10; 
+     old  easton "Zoar": Small, a town on the east or south-east of the Dead Sea, to which Lot and his daughters fled from Sodom (Gen. 19:22, 23). It was originally called Bela (14:2, 8
+#30 [name_match 0.90] entry "Israelites"  ->  group:israelites (Group, 3 verses)
+     entry: The "children of Israel," a name of the twelve tribes unitedly until the separation under Rehoboam, when it became the usual designation of the ten tribes forming the kingdom of Israel. Ephraim, the leading tribe among the ten, seems to have shown an early spi
+     evidence: entry title equals the full ontology label "Israelites"

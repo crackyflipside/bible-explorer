@@ -1,0 +1,145 @@
+#01 [name_match 0.90] entry "Ur"  ->  person:ur (Person, 1 verses)
+     entry: UR (light), the father of one of David's men, 1 Chr 11:35; called Ahasbai in 2 Sam 23:34.
+     evidence: entry title equals the full ontology label "Ur"
+     old  isbe "Ur": ur ('ur, "flame"; Codex Vaticanus Sthur; Codex Sinaiticus Ora): Father of Eliphal, one of David's "mighty men," in 1Ch 11:35; in the parallel 2Sa 23:34 called "
+     old  smith "Ur": was the land of Haran�s nativity, (Genesis 11:28) the place from which Terah and Abraham started "to go into the land of Canaan." (Genesis 11:31) It is called i
+#02 [name_match 0.90] entry "Tehinnah"  ->  person:tehinnah (Person, 1 verses)
+     entry: TEHIN'NAH (cry for mercy), the father or founder of Ir-nahash - the city of Nahash - and son of Eshton. 1 Chr 4:12.
+     evidence: entry title equals the full ontology label "Tehinnah"
+     old  isbe "Tehinnah": te-hin'-a (techinnah, "supplication"; Codex Vaticanus Thaiman; Codex Alexandrinus Thana; Lucian, Theenna): "The father of the city Nahash" (1Ch 4:12). The verse
+     old  smith "Tehinnah": (supplication), the father or founder of Ir-nahash, the city of Nahash, and son of Eshton. (1�Chronicles 4:12) (B.C. about 1083.)
+#03 [name_match 0.90] entry "Zalaph"  ->  person:zalaph (Person, 1 verses)
+     entry: ZA'LAPH (bruise), the father of one who helped to build the wall. Neh 3:30.
+     evidence: entry title equals the full ontology label "Zalaph"
+     old  isbe "Zalaph": za'-laf (tsalaph, "caper-plant"): Father of Hanun, one of the repairers of the wall (Ne 3:30).
+     old  smith "Zalaph": (wound) father of Hanun, who assisted in rebuilding the city wall. (Nehemiah 3:30)
+#04 [name_match 0.90] entry "Dalaiah"  ->  person:dalaiah (Person, 1 verses)
+     entry: DALAI'AH (whom Jehovah hath freed), a man of David's posterity. 1 Chr 3:24.
+     evidence: entry title equals the full ontology label "Dalaiah"
+     old  isbe "Dalaiah": da-la'-a, da-la-i'-a.See DELAIAH.
+     old  smith "Dalaiah": (freed by Jehovah) a descendant of the royal family of Judah. (1�Chronicles 3:24)
+#05 [name_match 0.90] entry "Shobek"  ->  person:shobek (Person, 1 verses)
+     entry: SHO'BEK (forsaking), one who sealed the covenant. Neh 10:24.
+     evidence: entry title equals the full ontology label "Shobek"
+     old  isbe "Shobek": sho'-bek (shobheq; Sobek): One of those who sealed the covenant under Nehemiah after the Babylonian captivity (Ne 10:24).
+     old  smith "Shobek": (free), one of the heads of the people who sealed the covenant with Nehemiah. (Nehemiah 10:24) (B.C. 446.)
+#06 [name_match 0.90] entry "Ain"  ->  place:ain-3 (Place, 1 verses)
+     entry: A'IN (eye, spring). 1. A place, or probably a fountain, and one of the landmarks on the eastern boundary of Canaan. Num 34:11. It is now known as Ain el-Azy, a remarkable spring, one of the sources of the Orontes, and about 10 miles west of Riblah.  A city of 
+     evidence: entry title equals the full ontology label "Ain 3"
+     old  smith "Ain": (spring, well). One of the landmarks on the eastern boundary of Palestine. (Numbers 34:11) It is probably �Ain el-�Azy , the main source of the Orontes. One of 
+#07 [name_match 0.90] entry "Ebed-Melech"  ->  person:ebed-melech (Person, 6 verses)
+     entry: E'BED-ME'LECH (slave of the king), an Ethiopian eunuch of Zedekiah, king of Judah, who was instrumental in saving the prophet Jeremiah from death by famine, and who for his kindness in his behalf was promised deliverance when the city should fall into the enem
+     evidence: entry title equals the full ontology label "Ebed-melech"
+     old  isbe "Ebed-melech": e-bed-me'-lek, eb-ed-me'-lek (`ebhedh-mekekh, "servant of the king" or "of (god) Melek"):An Ethiopian eunuch in the service of King Zedekiah, who interceded wit
+     old  easton "Ebed-melech": A servant of the king; probably an official title, an Ethiopian, “one of the eunuchs which was in the king’s house;” i.e., in the palace of Zedekiah, king of Ju
+#08 [name_match 0.90] entry "Adalia"  ->  person:adalia (Person, 1 verses)
+     entry: ADALI'A (strong of heart ?), a son of Haman. Esth 9:8.
+     evidence: entry title equals the full ontology label "Adalia"
+     old  isbe "Adalia": a-da-li'-a ('adhalya', probably a Persian name, meaning unknown): One of the ten sons of Haman who were put to death by the Jews (Es 9:8).
+     old  smith "Adalia": (a fire-god), the fifth son of Haman. (Esther 9:8)
+#09 [name_match 0.90] entry "Bela"  ->  place:bela (Place, 11 verses)
+     entry: BE'LA (swallowing, or destruction). Gen 14:2, 1 Kgs 15:8. See Zoar.
+     evidence: entry title equals the full ontology label "Bela"
+     old  isbe "Bela": be'-la.See ZOAR.
+     old  smith "Bela": (destruction). One of the five cities of the plain which was spared at the intercession of Lot, and received the name of Zoar, (Genesis 14:2; 19:22) [ZOAR] Son 
+#10 [name_match 0.90] entry "Jehoaddan"  ->  person:jehoaddan (Person, 2 verses)
+     entry: JEHOAD'DAN (the feminine form of the above), the queen of Joash and mother of Amaziah, the succeeding king of Judah. 2 Kgs 14:2; 2 Chr 25:1.
+     evidence: entry title equals the full ontology label "Jehoaddan"
+     old  isbe "Jehoaddan": je-ho-ad'-an (yeho`addan, meaning unknown): In 2Ch 25:1; and Qere, the King James Version in 2Ki 14:2, where Kethibh and the Revised Version (British and Americ
+     old  easton "Jehoaddan": Jehovah his ornament, the wife of King Jehoash, and mother of King Amaziah (2 Kings 14:2).
+#11 [name_match 0.90] entry "Gob"  ->  place:gob (Place, 4 verses)
+     entry: GOB (ditch, or cistern). 2 Sam 21:18-19. The Greek version reads Goth, while in the account of this encounter of David's men in 1 Chr 20:4 the name is Gezer,
+     evidence: entry title equals the full ontology label "Gob"
+     old  isbe "Gob": gob (gobh): A place mentioned in 2Sa 21:18 f as the scene of two of David's battles with the Philistines. The name appears here only. In the parallel passage, 1
+     old  easton "Gob": A pit, a place mentioned in 2 Sam. 21:18, 19; called also Gezer, in 1 Chr. 20:4.
+#12 [name_match 0.90] entry "Apollonia"  ->  place:apollonia (Place, 2 verses)
+     entry: APOLLO'NIA (belonging to Apollo), the name of several places in Europe and Asia, of which Apollonia in Illyria was the most celebrated. But the Apollonia through which Paul passed, Acts 17:1, was a city of Macedonia, about 36 miles east of Thessalonica, and 30
+     evidence: entry title equals the full ontology label "Apollonia"
+     old  isbe "Apollonia": ap-o-lo'-ni-a (Apollonia): A town in Mygdonia, a district in Macedonia. It was situated a little to the south of Lake Bolbe, on the Via Egnatia, the great Roman
+     old  easton "Apollonia": A city of Macedonia between Amphipolis and Thessalonica, from which it was distant about 36 miles. Paul and Silas passed through it on their way to Thessalonica
+#13 [name_match 0.90] entry "Tubal"  ->  place:tubal (Place, 10 verses)
+     entry: TU'BAL fifth son of Japheth, whose descendants probably peopled a country lying south of the Caucasus, between the Black Sea and the Aranes, whose inhabitants were the Tibareni of the Greeks. Gen 10:2. The Circassians, who inhabit this region, are slave-dealer
+     evidence: entry title equals the full ontology label "Tubal"
+     old  isbe "Tubal": tu'-bal (tubhal, tubhal; Septuagint Thobel, Codex Alexandrinus in Eze 39:1, Thober): As the text stands, Tubal and Meshech are always coupled, except in Isa 66:
+     old  smith "Tubal": is reckoned with Javan and Meshech among the sons of Japheth. (Genesis 10:2; 1�Chronicles 1:5) The three are again associated in the enumeration of the sources 
+#14 [name_match 0.90] entry "Golgotha"  ->  place:golgotha (Place, 7 verses)
+     entry: GOL'GOTHA (skull), the Hebrew name of the spot where Jesus was crucified. Matt 27:33. See Calvary.
+     evidence: entry title equals the full ontology label "Golgotha"
+     old  isbe "Calvary": kal'-va-ri.See GOLGOTHA.
+     old  isbe "Golgotha": gol'-go-tha (Golgotha, from "a skull"): In three references (Mt 27:33; Mr 15:22; Joh 19:17) it is interpreted to mean kraniou topos, "the place of a skull." In 
+#15 [name_match 0.90] entry "Caesarea"  ->  place:caesarea (Place, 34 verses)
+     entry: CAESARE'A, the chief Roman city of Palestine in New Testament times. It was on the Mediterranean, about 44 miles south of Acre, and 47 miles in a direct line north-west of Jerusalem. It had a harbor protected by an artificial wall or breakwater.  History — Ori
+     evidence: entry title equals the full ontology label "Caesarea"
+     old  isbe "Caesarea": ses-a-re'-a, se-za-re'-a (Kaisareia):(1) Caesarea Palestina (pal-es-ti'na).The ancient name in the Arabic form Qaisariyeh still clings to the ruins on the sea s
+     old  easton "Caesarea": (Palestinae), a city on the shore of the Mediterranean, on the great road from Tyre to Egypt, about 70 miles northwest of Jerusalem, at the northern extremity o
+#16 [name_match 0.70] entry "Meshech"  ->  person:meshech (Person, 7 verses)
+     entry: ME'SHECH. Eze 27:13. See Mesech.
+     evidence: entry title equals the full ontology label "Meshech"
+     old  isbe "Mesech": me'-sek.See MESHECH.
+     old  easton "Meshech": Drawing out, the sixth son of Japheth (Gen. 10:2), the founder of a tribe (1 Chr. 1:5; Ezek. 27:13; 38:2,3). They were in all probability the Moschi, a people i
+#17 [name_match 0.90] entry "Jekabzeel"  ->  place:jekabzeel (Place, 5 verses)
+     entry: JEKAB'ZEEL (which God gathers), a place in the southern part of Judah, Neh 11:25; also called Kabzeel (God's gathering*), Josh 15:21; 2 Sam 23:20.
+     evidence: entry title equals the full ontology label "Jekabzeel"
+     old  smith "Jekabzeel": (what God gathers), a fuller form of the name of KABZEEL, the most remote city of Judah on the southern frontier. (Nehemiah 11:25)
+#18 [name_match 0.90] entry "Nebuzar-Adan"  ->  person:nebuzar-adan (Person, 15 verses)
+     entry: NEBUZAR-A'DAN (Nebo sends posterity), captain of the body-guard of Nebuchadnezzar. 2 Kgs 25:8. He conducted the siege of Jerusalem to a successful issue, the particulars of which are given in 2 Kgs 25:8-21. He treated Jeremiah with generous consideration, as N
+     evidence: entry title equals the full ontology label "Nebuzar-adan"
+#19 [name_match 0.90] entry "Moriah"  ->  place:moriah (Place, 2 verses)
+     entry: MORI'AH (chosen of Jehovah?).  The land where Abraham was directed to go and offer Isaac as a sacrifice. Gen 22:2.   A mount on which Solomon built the temple in Jerusalem. 2 Chr 3:1. It was in the eastern part of the city, overlooking the valley of the Kedron
+     evidence: entry title equals the full ontology label "Moriah"
+     old  easton "Moriah": The chosen of Jehovah. Some contend that Mount Gerizim is meant, but most probably we are to regard this as one of the hills of Jerusalem. Here Solomon’s temple
+     old  smith "Moriah": (chosen by Jehovah). The land of Moriah --On "one of the mountains" in this district took place the sacrifice of Isaac. (Genesis 22:2) Its position is doubtful,
+#20 [name_match 0.90] entry "Elymas"  ->  person:elymas (Person, 2 verses)
+     entry: EL'YMAS. See Bar-jesus, Sergius Paulus.
+     evidence: entry title equals the full ontology label "Elymas"
+     old  isbe "Elymas": el'-i-mas (Elumas, "wise"; Ac 13:8).See BAR-JESUS.
+     old  easton "Elymas": Magician or sorcerer, the Arabic name of the Jew Bar-jesus, who withstood Paul and Barnabas in Cyprus. He was miraculously struck with blindness (Acts 13:11).
+#21 [name_match 0.90] entry "Garmite, the"  ->  person:garmite (Person, 1 verses)
+     entry: GAR'MITE, THE (the strong). Keilah the Garmite is mentioned 1 Chr 4:19.
+     evidence: entry title equals the full ontology label "Garmite"
+     old  isbe "Garmite": gar'-mit (garmi):A gentilic name applied to Keilah in 1Ch 4:19.The reason for this is not known.
+     old  smith "Garmite, the": Keilah the Garmite, i.e. the descendant of Gerem, is mentioned in the obscure genealogical lists of the families of Judah. (1�Chronicles 4:19)
+#22 [name_match 0.90] entry "Gehazi"  ->  person:gehazi (Person, 12 verses)
+     entry: GEHA'ZI (valley of vision), the servant and constant attendant of Elisha. On three occasions he comes into prominence in connection with the Shunammite, 2 Kgs 4:12-37;2 Kgs 8:4, and later he was guilty of deception in the matter of Naaman the Syrian, and in pu
+     evidence: entry title equals the full ontology label "Gehazi"
+     old  easton "Gehazi": Valley of vision, Elisha’s trusted servant (2 Kings 4:31; 5:25; 8:4, 5). He appears in connection with the history of the Shunammite (2 Kings 4:14, 31) and of N
+     old  smith "Gehazi": (valley of vision), the servant or boy of Elisha. He was sent as the prophet�s messenger on two occasions to the good Shunammite, (2�Kings 4:1) ... (B.C. 889-88
+#23 [name_match 0.90] entry "Nicodemus"  ->  person:nicodemus (Person, 5 verses)
+     entry: NICODE'MUS (victor of the people), a ruler of the Jews, and a distinguished member of the sect of the Pharisees, whose conversation with the Messiah, as recorded in John 3, reveals one of the grand doctrines of the Christian system - viz., regeneration by the 
+     evidence: entry title equals the full ontology label "Nicodemus"
+     old  isbe "Nicodemus": nik-o-de'-mus (Nikodemos): A Pharisee and a "ruler of the Jews," mentioned only by John. He(1) interviewed Christ at Jerusalem and was taught by Him the doctrin
+     old  easton "Nicodemus": The people is victor, a Pharisee and a member of the Sanhedrin. He is first noticed as visiting Jesus by night (John 3:1-21) for the purpose of learning more of
+#24 [name_match 0.90] entry "Mahanaim"  ->  place:mahanaim (Place, 29 verses)
+     entry: MAHANA'IM (two camps), a town east of the Jordan; named by Jacob. Gen 32:1-2. It was assigned to the Levites, Josh 13:26, 1 Kgs 20:30; Josh 21:38;1 Chr 6:80, and lay within the territory of Gad, north of the torrent Jabbok. Mahanaim became in the time of the m
+     evidence: entry title equals the full ontology label "Mahanaim"
+     old  isbe "Mahanaim": ma-ha-na'-im (machanayim; the Greek is different in every case where the name occurs, Codex Vaticanus and Codex Alexandrinus also giving variant forms; the dual
+     old  easton "Mahanaim": Two camps, a place near the Jabbok, beyond Jordan, where Jacob was met by the “angels of God,” and where he divided his retinue into “two hosts” on his return f
+#25 [name_match 0.70] entry "Gath"  ->  place:gath (Place, 70 verses)
+     entry: GATH (wine-press), one of the five cities of the Philistines, Josh 13:3; 1 Sam 6:17; Am 6:2; Mic 1:10; a stronghold of the Anakim, Josh 11:22; home of Goliath, 1 Sam 17:4; place whither the ark was carried, 1 Sam 5:8; where David sought refuge, 1 Sam 21:10-15;
+     evidence: entry title equals the full ontology label "Gath"
+     old  isbe "Gath": gath (gath; Septuagint Geth, "winepress"):One of the five chief cities of the Philistines (Jos 13:3; 1Sa 6:17). It was a walled town (2Ch 26:6) and was not take
+     old  smith "Gath": (a wine press), one of the five royal cities of the Philistines; (Joshua 13:3; 1�Samuel 6:17) and the native place of the giant Goliath. (1�Samuel 17:4,23) It p
+#26 [name_match 0.90] entry "Nogah"  ->  person:nogah (Person, 2 verses)
+     entry: NO'GAH (brightness), a son of David, born at Jerusalem. 1 Chr 3:7; 1 Chr 14:6.
+     evidence: entry title equals the full ontology label "Nogah"
+     old  isbe "Nogah": no'-ga (noghah, "splendor"): A son of David born at Jerusalem (1Ch 3:7; 14:6). In the parallel list (2Sa 5:14,15) this name is wanting. In its Greek form (Nagga
+     old  easton "Nogah": Splendour, one of David’s sons, born at Jerusalem (1 Chr. 3:7).
+#27 [name_match 0.90] entry "Ismaiah"  ->  person:ismaiah (Person, 1 verses)
+     entry: ISMAI'AH (Jehovah hears), a Gibeonite chief who joined David at Ziklag. 1 Chr 12:4.
+     evidence: entry title equals the full ontology label "Ismaiah"
+     old  isbe "Ismaiah": is-ma'-ya.See ISHMAIAH.
+#28 [name_match 0.90] entry "Tadmor"  ->  place:tadmor (Place, 2 verses)
+     entry: TAD'MOR(Heb. Tamar-,"palms"), a city in the wilderness, built by Solomon. 1 Kgs 9:18; 2 Chr 8:4. There is no  Temple of the Sun. Tadmor (Palmyra). Street of Columns.  other Scripture mention of this city, and hence no other clue to its site or after-history. I
+     evidence: entry title equals the full ontology label "Tadmor"
+     old  isbe "Tadmor": tad'-mor, tad'-mor (tadhmor): A city built by Solomon in the wilderness (2Ch 8:4), the Roman Palmyra. Tadmor is the native name and is found on inscriptions. It
+     old  easton "Tadmor": Palm, a city built by Solomon “in the wilderness” (2 Chr. 8:4). In 1 Kings 9:18, where the word occurs in the Authorized Version, the Hebrew text and the Revise
+#29 [name_match 0.90] entry "Ephai"  ->  person:ephai (Person, 1 verses)
+     entry: E'PHAI (weary), a Netophathite whose sons repaired unto Gedaliah. Jer 40:8.
+     evidence: entry title equals the full ontology label "Ephai"
+     old  isbe "Ephai": e'-fi, e'-fa-i (`ephay, in Qere, `ophai, in Kethibh; Iophe, Ophe, "gloomy," "obscuring," in the Septuagint, Septuagint):"The Netophathite," whose sons were numb
+     old  smith "Ephai": (gloomy), a Netophathite, whose sons were among the "captains of the forces" left in Judah after the deportation to Babylon. (Jeremiah 40:8; 41:3) comp. Jere 40
+#30 [name_match 0.70] entry "Canaan"  ->  person:canaan (Person, 84 verses)
+     entry: CA'NAAN (low, humbled), the fourth son of Ham, Gen 10:6; 1 Chr 1:8, and the progenitor of those peoples who inhabited the country on the west of the Jordan. Noah, his grandfather, cursed him on awaking from his drunken sleep because of the conduct of Ham, his 
+     evidence: entry title equals the full ontology label "Canaan"
+     old  easton "Canaan": (1.) The fourth son of Ham (Gen. 10:6). His descendants were under a curse in consequence of the transgression of his father (9:22-27). His eldest son, Zidon, w
+     old  smith "Canaan": (Ca�nan) (low, flat). The fourth son of Ham, (Genesis 10:6; 1�Chronicles 1:8) the progenitor of the Phoenicians [ZIDON, OR SIDON], and of the various nations wh

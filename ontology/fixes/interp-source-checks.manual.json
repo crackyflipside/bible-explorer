@@ -1,0 +1,247 @@
+{
+"Eusebius, Ecclesiastical History 3.25 (homologoumena / antilegomena)": {
+"source_verified": true,
+"level": "passage",
+"how": "newadvent.org (NPNF2 vol. 1): chapter 3.25 lists the accepted and disputed books",
+"url": "https://www.newadvent.org/fathers/250103.htm",
+"note": null
+},
+"Papias, in Eusebius, Ecclesiastical History 2.15.2": {
+"source_verified": true,
+"level": "passage",
+"how": "newadvent.org: chapter 2.15 quotes Papias on Mark",
+"url": "https://www.newadvent.org/fathers/250102.htm",
+"note": null
+},
+"Papias in Eusebius, Ecclesiastical History 3.39.15": {
+"source_verified": true,
+"level": "passage",
+"how": "newadvent.org: chapter 3.39 gives the Papias report on Mark as Peter's interpreter",
+"url": "https://www.newadvent.org/fathers/250103.htm",
+"note": null
+},
+"Irenaeus, Against Heresies 1.16.3 (cites 2 John as the Lord's disciple)": {
+"source_verified": true,
+"level": "passage",
+"how": "newadvent.org (ANF1): Against Heresies 1.16.3 quotes the disciple of the Lord forbidding greeting to deceivers (2 John 10-11)",
+"url": "https://www.newadvent.org/fathers/0103116.htm",
+"note": null
+},
+"Irenaeus, Against Heresies 3.14.1": {
+"source_verified": true,
+"level": "locator",
+"how": "newadvent.org (ANF1): chapter 3.14 exists and treats Luke; the specific claim was not checked",
+"url": "https://www.newadvent.org/fathers/0103314.htm",
+"note": null
+},
+"Cyril of Jerusalem, Catechetical Lectures 12.16": {
+"source_verified": true,
+"level": "locator",
+"how": "newadvent.org (NPNF2 vol. 7): Catechetical Lecture 12 exists; section 16 not checked",
+"url": "https://www.newadvent.org/fathers/310112.htm",
+"note": null
+},
+"Ignatius of Antioch, Letter to the Magnesians 9": {
+"source_verified": true,
+"level": "passage",
+"how": "newadvent.org (ANF1, Roberts-Donaldson): Magnesians ch. 9 speaks of no longer keeping the Sabbath but living by the Lord's day",
+"url": "https://www.newadvent.org/fathers/0105.htm",
+"note": null
+},
+"Jerome, Against Helvidius (c. 383)": {
+"source_verified": true,
+"level": "work",
+"how": "newadvent.org (NPNF2 vol. 6): the work exists and answers Helvidius",
+"url": "https://www.newadvent.org/fathers/3007.htm",
+"note": null
+},
+"Augustine, De consensu evangelistarum 3.7.28-31": {
+"source_verified": true,
+"level": "work",
+"how": "newadvent.org (NPNF1 vol. 6): the work exists; section 3.7.28-31 not individually checked",
+"url": "https://www.newadvent.org/fathers/1602.htm",
+"note": null
+},
+"Augustine, Letters 28, 40, 82": {
+"source_verified": true,
+"level": "locator",
+"how": "newadvent.org (NPNF1 vol. 1): Letter 28 exists (Jerome-Augustine letters 40 and 82 not each opened)",
+"url": "https://www.newadvent.org/fathers/1102028.htm",
+"note": null
+},
+"Lumen Gentium 10": {
+"source_verified": true,
+"level": "passage",
+"how": "vatican.va: Lumen Gentium 10 on the common priesthood of the faithful and the ministerial priesthood",
+"url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_en.html",
+"note": null
+},
+"Council of Trent, Session 4 (1546)": {
+"source_verified": true,
+"level": "work",
+"how": "papalencyclicals.net (Waterworth translation): the Fourth Session decree on the canonical Scriptures, with all their parts",
+"url": "https://www.papalencyclicals.net/councils/trent/fourth-session.htm",
+"note": null
+},
+"Council of Trent, Session 5": {
+"source_verified": true,
+"level": "work",
+"how": "papalencyclicals.net (Waterworth translation): the Fifth Session decree on original sin",
+"url": "https://www.papalencyclicals.net/councils/trent/fifth-session.htm",
+"note": null
+},
+"Qur'an 11:44 (al-Judi)": {
+"source_verified": true,
+"level": "passage",
+"how": "api.alquran.cloud (Sahih International): Qur'an 11:44 says the ark came to rest on al-Judi",
+"url": "https://api.alquran.cloud/v1/ayah/11:44/en.sahih",
+"note": null
+},
+"Masoretic text, Ps 8:6": {
+"source_verified": true,
+"level": "passage",
+"how": "Sefaria (Masoretic Hebrew): Ps 8:6 (Eng. 8:5) reads me-elohim, \"than God/gods/angels\"",
+"url": "https://www.sefaria.org/api/texts/Psalms.8.6?context=0&lang=he",
+"note": null
+},
+"Westminster Confession 6.3-4": {
+"source_verified": true,
+"level": "passage",
+"how": "opc.org (Westminster Confession of Faith): WCF ch. 6 (Of the Fall of Man, of Sin) on the corruption of nature",
+"url": "https://www.opc.org/wcf.html",
+"note": null
+},
+"Westminster Confession 32.1": {
+"source_verified": true,
+"level": "passage",
+"how": "opc.org (Westminster Confession of Faith): WCF 32.1 on the state of the soul after death",
+"url": "https://www.opc.org/wcf.html",
+"note": null
+},
+"Westminster Confession 28.4": {
+"source_verified": true,
+"level": "passage",
+"how": "opc.org (Westminster Confession of Faith): WCF 28.4 on baptising the infants of believers",
+"url": "https://www.opc.org/wcf.html",
+"note": null
+},
+"Westminster Confession 13.2": {
+"source_verified": true,
+"level": "passage",
+"how": "opc.org (Westminster Confession of Faith): WCF 13.2 on sanctification being imperfect in this life",
+"url": "https://www.opc.org/wcf.html",
+"note": null
+},
+"Doctrine and Covenants 107": {
+"source_verified": true,
+"level": "locator",
+"how": "churchofjesuschrist.org: D&C section 107 exists and concerns the priesthood",
+"url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/107?lang=eng",
+"note": null
+},
+"Evangelical Lutheran Church in America, Human Sexuality: Gift and Trust (2009)": {
+"source_verified": true,
+"level": "work",
+"how": "elca.org: social statement page for \"Human Sexuality: Gift and Trust\"",
+"url": "https://www.elca.org/Faith/Faith-and-Society/Social-Statements/Human-Sexuality",
+"note": null
+},
+"King James Version (1611)": {
+"source_verified": true,
+"level": "dataset",
+"how": "the KJV text is in this app's own Bible database (public domain, src:kjv)",
+"url": null,
+"note": null
+},
+"Targum Jonathan on Zech 6:12": {
+"source_verified": true,
+"level": "locator",
+"how": "Sefaria: Aramaic Targum to Zechariah 6:12 exists",
+"url": "https://www.sefaria.org/api/texts/Targum_Jonathan_on_Zechariah.6.12?context=0",
+"note": null
+},
+"Targum Jonathan on Mic 5:1": {
+"source_verified": true,
+"level": "locator",
+"how": "Sefaria: Aramaic Targum to Micah 5:1 exists",
+"url": "https://www.sefaria.org/api/texts/Targum_Jonathan_on_Micah.5.1?context=0",
+"note": null
+},
+"David Kimhi (Radak) on Judg 11:31": {
+"source_verified": true,
+"level": "locator",
+"how": "Sefaria: Radak on Judges 11:31 exists",
+"url": "https://www.sefaria.org/api/texts/Radak_on_Judges.11.31?context=0",
+"note": null
+},
+"Great Moscow Council (1666-67), canons on icons": {
+"source_verified": true,
+"level": "work",
+"how": "Wikipedia has an article on this work, council or topic (\"Great Moscow Synod\"); the specific passage or locator was not checked",
+"url": "https://en.wikipedia.org/wiki/Great_Moscow_Synod",
+"note": null
+},
+"Quinisext Council (692), canons 6, 12-13": {
+"source_verified": true,
+"level": "work",
+"how": "Wikipedia has an article on this work, council or topic (\"Quinisext Council\"); the specific passage or locator was not checked",
+"url": "https://en.wikipedia.org/wiki/Quinisext_Council",
+"note": null
+},
+"Protoevangelium of James 9": {
+"source_verified": true,
+"level": "work",
+"how": "Wikipedia has an article on this work, council or topic (\"Gospel of James\"); the specific passage or locator was not checked",
+"url": "https://en.wikipedia.org/wiki/Gospel_of_James",
+"note": null
+},
+"Maimonides, Thirteen Principles (13th)": {
+"source_verified": true,
+"level": "work",
+"how": "Wikipedia has an article on this work, council or topic (\"Jewish principles of faith\"); the specific passage or locator was not checked",
+"url": "https://en.wikipedia.org/wiki/Jewish_principles_of_faith",
+"note": null
+},
+"Galileo Galilei, Letter to the Grand Duchess Christina (1615)": {
+"source_verified": true,
+"level": "work",
+"how": "Wikipedia has an article on this work, council or topic (\"Letter to the Grand Duchess Christina\"); the specific passage or locator was not checked",
+"url": "https://en.wikipedia.org/wiki/Letter_to_the_Grand_Duchess_Christina",
+"note": null
+},
+"Bordeaux Pilgrim (Itinerarium Burdigalense, 333)": {
+"source_verified": true,
+"level": "work",
+"how": "Wikipedia has an article on this work, council or topic (\"Itinerarium Burdigalense\"); the specific passage or locator was not checked",
+"url": "https://en.wikipedia.org/wiki/Itinerarium_Burdigalense",
+"note": null
+},
+"Helvidius (as reported by Jerome)": {
+"source_verified": true,
+"level": "work",
+"how": "Wikipedia has an article on this work, council or topic (\"Helvidius\"); the specific passage or locator was not checked",
+"url": "https://en.wikipedia.org/wiki/Helvidius",
+"note": null
+},
+"General Roman Calendar (29 September)": {
+"source_verified": true,
+"level": "work",
+"how": "Wikipedia has an article on this work, council or topic (\"General Roman Calendar\"); the specific passage or locator was not checked",
+"url": "https://en.wikipedia.org/wiki/General_Roman_Calendar",
+"note": null
+},
+"Catholic and Orthodox calendars (Jude Thaddeus)": {
+"source_verified": true,
+"level": "work",
+"how": "Wikipedia has an article on this work, council or topic (\"Jude the Apostle\"); the specific passage or locator was not checked",
+"url": "https://en.wikipedia.org/wiki/Jude_the_Apostle",
+"note": null
+},
+"New World Translation (1950; rev. 2013)": {
+"source_verified": true,
+"level": "work",
+"how": "Wikipedia has an article on this work, council or topic (\"New World Translation\"); the specific passage or locator was not checked",
+"url": "https://en.wikipedia.org/wiki/New_World_Translation",
+"note": null
+}
+}

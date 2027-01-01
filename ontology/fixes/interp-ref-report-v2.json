@@ -1,0 +1,2320 @@
+{
+ "tags": 477,
+ "refs_checked": 2900,
+ "refs_missing": [],
+ "refs_not_in_db": [
+  {
+   "tag": "event:the-fall",
+   "ref": "Wis.2.24"
+  },
+  {
+   "tag": "event:the-fall-g",
+   "ref": "Wis.2.24"
+  },
+  {
+   "tag": "verse:1Cor.3.15",
+   "ref": "2Macc.12.46"
+  }
+ ],
+ "topic_flagged": [
+  {
+   "tag": "person:lucifer",
+   "label": "Lucifer",
+   "ref": "Isa.14.15",
+   "where": "key_texts"
+  },
+  {
+   "tag": "person:jesus-christ",
+   "label": "Jesus Christ",
+   "ref": "Isa.2.4",
+   "where": "reading:Rabbinic Jewish"
+  },
+  {
+   "tag": "person:jesus-christ",
+   "label": "Jesus Christ",
+   "ref": "Phil.2.6",
+   "where": "key_texts"
+  },
+  {
+   "tag": "person:mary-mother-of-jesus",
+   "label": "Mary (Mother of Jesus)",
+   "ref": "Luke.1.28",
+   "where": "reading:Catholic"
+  },
+  {
+   "tag": "person:mary-mother-of-jesus",
+   "label": "Mary (Mother of Jesus)",
+   "ref": "Luke.1.28",
+   "where": "key_texts"
+  },
+  {
+   "tag": "person:john-the-baptist",
+   "label": "John the Baptist",
+   "ref": "John.3.30",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "person:adam",
+   "label": "Adam",
+   "ref": "Gen.2.7",
+   "where": "reading:Evangelical (archetypal view)"
+  },
+  {
+   "tag": "person:adam",
+   "label": "Adam",
+   "ref": "Gen.2.7",
+   "where": "key_texts"
+  },
+  {
+   "tag": "person:job",
+   "label": "Job",
+   "ref": "Job.1.1",
+   "where": "reading:Rabbinic Jewish"
+  },
+  {
+   "tag": "person:job",
+   "label": "Job",
+   "ref": "Jas.5.11",
+   "where": "reading:Traditional Christian"
+  },
+  {
+   "tag": "person:job",
+   "label": "Job",
+   "ref": "Job.1.1",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "person:job",
+   "label": "Job",
+   "ref": "Job.1.1",
+   "where": "key_texts"
+  },
+  {
+   "tag": "person:job",
+   "label": "Job",
+   "ref": "Jas.5.11",
+   "where": "key_texts"
+  },
+  {
+   "tag": "divine:elohim",
+   "label": "Elohim (God)",
+   "ref": "Gen.1.1",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "divine:elohim",
+   "label": "Elohim (God)",
+   "ref": "Gen.1.1",
+   "where": "reading:Christian (some Trinitarian readers)"
+  },
+  {
+   "tag": "divine:elohim",
+   "label": "Elohim (God)",
+   "ref": "Gen.1.26",
+   "where": "reading:Christian (some Trinitarian readers)"
+  },
+  {
+   "tag": "divine:elohim",
+   "label": "Elohim (God)",
+   "ref": "Ps.82.6",
+   "where": "reading:Divine-council reading"
+  },
+  {
+   "tag": "divine:elohim",
+   "label": "Elohim (God)",
+   "ref": "Gen.1.1",
+   "where": "key_texts"
+  },
+  {
+   "tag": "divine:elohim",
+   "label": "Elohim (God)",
+   "ref": "Gen.1.26",
+   "where": "key_texts"
+  },
+  {
+   "tag": "divine:ehyeh",
+   "label": "Ehyeh asher ehyeh",
+   "ref": "Exod.3.14",
+   "where": "reading:Rabbinic Jewish"
+  },
+  {
+   "tag": "divine:ehyeh",
+   "label": "Ehyeh asher ehyeh",
+   "ref": "Exod.3.14",
+   "where": "reading:Catholic"
+  },
+  {
+   "tag": "divine:ehyeh",
+   "label": "Ehyeh asher ehyeh",
+   "ref": "Exod.3.14",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "divine:ehyeh",
+   "label": "Ehyeh asher ehyeh",
+   "ref": "Exod.3.14",
+   "where": "key_texts"
+  },
+  {
+   "tag": "divine:ehyeh",
+   "label": "Ehyeh asher ehyeh",
+   "ref": "John.8.58",
+   "where": "key_texts"
+  },
+  {
+   "tag": "divine:attiq-yomin",
+   "label": "Ancient of Days",
+   "ref": "Rev.1.14",
+   "where": "reading:Eastern Orthodox"
+  },
+  {
+   "tag": "divine:attiq-yomin",
+   "label": "Ancient of Days",
+   "ref": "Rev.1.14",
+   "where": "key_texts"
+  },
+  {
+   "tag": "divine:ego-eimi",
+   "label": "Ego eimi (I am)",
+   "ref": "Exod.3.14",
+   "where": "reading:Nicene Christian"
+  },
+  {
+   "tag": "divine:ego-eimi",
+   "label": "Ego eimi (I am)",
+   "ref": "Isa.43.10",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "divine:ego-eimi",
+   "label": "Ego eimi (I am)",
+   "ref": "John.8.24",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "divine:ego-eimi",
+   "label": "Ego eimi (I am)",
+   "ref": "John.8.24",
+   "where": "key_texts"
+  },
+  {
+   "tag": "divine:ego-eimi",
+   "label": "Ego eimi (I am)",
+   "ref": "Isa.43.10",
+   "where": "key_texts"
+  },
+  {
+   "tag": "covenant:new-covenant",
+   "label": "New covenant",
+   "ref": "Rom.11.29",
+   "where": "reading:Catholic"
+  },
+  {
+   "tag": "covenant:mosaic",
+   "label": "Sinai (Mosaic) covenant",
+   "ref": "Matt.5.17",
+   "where": "reading:Reformed"
+  },
+  {
+   "tag": "covenant:mosaic",
+   "label": "Sinai (Mosaic) covenant",
+   "ref": "Matt.5.17-18",
+   "where": "key_texts"
+  },
+  {
+   "tag": "covenant:noahic",
+   "label": "Covenant with Noah",
+   "ref": "Acts.15.20",
+   "where": "key_texts"
+  },
+  {
+   "tag": "theme:atonement",
+   "label": "Atonement and sacrifice",
+   "ref": "Isa.53.5",
+   "where": "reading:Reformed"
+  },
+  {
+   "tag": "theme:atonement",
+   "label": "Atonement and sacrifice",
+   "ref": "Isa.53.5",
+   "where": "key_texts"
+  },
+  {
+   "tag": "theme:atonement",
+   "label": "Atonement and sacrifice",
+   "ref": "Heb.9.22",
+   "where": "key_texts"
+  },
+  {
+   "tag": "theme:faith",
+   "label": "Faith and trust",
+   "ref": "2Pet.1.4",
+   "where": "reading:Eastern Orthodox"
+  },
+  {
+   "tag": "theme:sabbath",
+   "label": "Sabbath",
+   "ref": "Acts.20.7",
+   "where": "reading:Catholic"
+  },
+  {
+   "tag": "theme:sabbath",
+   "label": "Sabbath",
+   "ref": "Acts.20.7",
+   "where": "reading:Reformed"
+  },
+  {
+   "tag": "theme:wrath",
+   "label": "Wrath of God",
+   "ref": "Rom.1.24",
+   "where": "reading:Expiation reading"
+  },
+  {
+   "tag": "theme:sin",
+   "label": "Sin and iniquity",
+   "ref": "Gen.4.7",
+   "where": "reading:Rabbinic Jewish"
+  },
+  {
+   "tag": "theme:marriage",
+   "label": "Marriage",
+   "ref": "Mark.10.9",
+   "where": "reading:Catholic"
+  },
+  {
+   "tag": "theme:marriage",
+   "label": "Marriage",
+   "ref": "1Cor.7.15",
+   "where": "reading:Protestant (general)"
+  },
+  {
+   "tag": "theme:marriage",
+   "label": "Marriage",
+   "ref": "Gen.2.24",
+   "where": "key_texts"
+  },
+  {
+   "tag": "theme:holiness",
+   "label": "Holiness",
+   "ref": "1John.1.8",
+   "where": "reading:Reformed"
+  },
+  {
+   "tag": "theme:holiness",
+   "label": "Holiness",
+   "ref": "Lev.19.2",
+   "where": "key_texts"
+  },
+  {
+   "tag": "theme:holiness",
+   "label": "Holiness",
+   "ref": "1John.1.8",
+   "where": "key_texts"
+  },
+  {
+   "tag": "theme:land",
+   "label": "The land promise",
+   "ref": "Heb.11.16",
+   "where": "reading:Covenant theology / many Catholic and Orthodox"
+  },
+  {
+   "tag": "theme:land",
+   "label": "The land promise",
+   "ref": "Heb.11.16",
+   "where": "key_texts"
+  },
+  {
+   "tag": "theme:resurrection",
+   "label": "Resurrection",
+   "ref": "Dan.12.2",
+   "where": "reading:Rabbinic Jewish"
+  },
+  {
+   "tag": "theme:resurrection",
+   "label": "Resurrection",
+   "ref": "Dan.12.2",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "theme:resurrection",
+   "label": "Resurrection",
+   "ref": "Dan.12.2",
+   "where": "key_texts"
+  },
+  {
+   "tag": "event:creation-week",
+   "label": "Creation in six days and the seventh-day rest",
+   "ref": "Gen.1.2",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "event:creation-of-all-things",
+   "label": "Creation of all things",
+   "ref": "Gen.1.2",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "event:creation-of-adam-and-eve",
+   "label": "Creation of Adam and Eve",
+   "ref": "Gen.2.7",
+   "where": "reading:Evangelical (archetypal view)"
+  },
+  {
+   "tag": "event:creation-of-adam-and-eve",
+   "label": "Creation of Adam and Eve",
+   "ref": "Gen.2.7",
+   "where": "key_texts"
+  },
+  {
+   "tag": "event:the-great-flood",
+   "label": "The Great Flood",
+   "ref": "Gen.41.57",
+   "where": "reading:Old-earth evangelical"
+  },
+  {
+   "tag": "event:the-great-flood",
+   "label": "The Great Flood",
+   "ref": "Gen.6.19",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "event:the-great-flood",
+   "label": "The Great Flood",
+   "ref": "Gen.7.2",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "event:flood-and-ark",
+   "label": "The flood and Noah's ark",
+   "ref": "Gen.41.57",
+   "where": "reading:Old-earth evangelical"
+  },
+  {
+   "tag": "event:flood-and-ark",
+   "label": "The flood and Noah's ark",
+   "ref": "Gen.6.19",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "event:flood-and-ark",
+   "label": "The flood and Noah's ark",
+   "ref": "Gen.7.2",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "event:sodom-destroyed",
+   "label": "Sodom Destroyed",
+   "ref": "Gen.19.5",
+   "where": "reading:Traditional Christian"
+  },
+  {
+   "tag": "event:sodom-destroyed",
+   "label": "Sodom Destroyed",
+   "ref": "Gen.19.5",
+   "where": "reading:Revisionist Christian / critical"
+  },
+  {
+   "tag": "event:sodom-destroyed-g",
+   "label": "Abraham intercedes; Sodom and Gomorrah destroyed",
+   "ref": "Gen.19.5",
+   "where": "reading:Traditional Christian"
+  },
+  {
+   "tag": "event:sodom-destroyed-g",
+   "label": "Abraham intercedes; Sodom and Gomorrah destroyed",
+   "ref": "Gen.19.5",
+   "where": "reading:Revisionist Christian / critical"
+  },
+  {
+   "tag": "event:binding-of-isaac",
+   "label": "The binding of Isaac on Mount Moriah",
+   "ref": "Rom.8.32",
+   "where": "reading:Christian"
+  },
+  {
+   "tag": "event:crossing-the-red-sea",
+   "label": "Crossing of the Red Sea",
+   "ref": "Exod.14.21-29",
+   "where": "key_texts"
+  },
+  {
+   "tag": "event:fall-of-jericho",
+   "label": "Fall of Jericho",
+   "ref": "Josh.6.20",
+   "where": "reading:Traditional / some evangelical archaeologists"
+  },
+  {
+   "tag": "event:fall-of-jericho",
+   "label": "Fall of Jericho",
+   "ref": "Josh.8.28",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "event:fall-of-jericho",
+   "label": "Fall of Jericho",
+   "ref": "Josh.6.20",
+   "where": "reading:Patristic"
+  },
+  {
+   "tag": "event:conquest-of-ai",
+   "label": "Capture of Ai",
+   "ref": "Josh.6.20",
+   "where": "reading:Traditional / some evangelical archaeologists"
+  },
+  {
+   "tag": "event:conquest-of-ai",
+   "label": "Capture of Ai",
+   "ref": "Josh.8.28",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "event:conquest-of-ai",
+   "label": "Capture of Ai",
+   "ref": "Josh.6.20",
+   "where": "reading:Patristic"
+  },
+  {
+   "tag": "event:achans-sin",
+   "label": "Achan's sin and the defeat at Ai",
+   "ref": "Josh.6.20",
+   "where": "reading:Traditional / some evangelical archaeologists"
+  },
+  {
+   "tag": "event:achans-sin",
+   "label": "Achan's sin and the defeat at Ai",
+   "ref": "Josh.8.28",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "event:achans-sin",
+   "label": "Achan's sin and the defeat at Ai",
+   "ref": "Josh.6.20",
+   "where": "reading:Patristic"
+  },
+  {
+   "tag": "event:jephthahs-vow",
+   "label": "Jephthah's vow",
+   "ref": "Judg.11.39",
+   "where": "reading:Second Temple Jewish"
+  },
+  {
+   "tag": "event:jephthahs-vow",
+   "label": "Jephthah's vow",
+   "ref": "Judg.11.31",
+   "where": "reading:Rabbinic Jewish"
+  },
+  {
+   "tag": "event:saul-and-medium-of-endor",
+   "label": "Saul and the medium of Endor",
+   "ref": "Deut.18.11",
+   "where": "reading:Patristic / later Protestant (various)"
+  },
+  {
+   "tag": "event:prophecies-of-daniel",
+   "label": "Prophecies of Daniel",
+   "ref": "Dan.11.21-45",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "event:prophecies-of-daniel",
+   "label": "Prophecies of Daniel",
+   "ref": "Dan.11.21-45",
+   "where": "key_texts"
+  },
+  {
+   "tag": "event:birth-of-jesus",
+   "label": "Birth of Jesus",
+   "ref": "Luke.2.1-2",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "event:birth-of-jesus-luke",
+   "label": "Birth of Jesus in Bethlehem",
+   "ref": "Luke.2.1-2",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "event:visit-of-the-magi",
+   "label": "Visit of the magi",
+   "ref": "Matt.2.1",
+   "where": "reading:Syriac and other Eastern traditions"
+  },
+  {
+   "tag": "event:crucifixion-of-jesus",
+   "label": "Crucifixion of Jesus",
+   "ref": "John.19.14",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "event:crucifixion-and-burial",
+   "label": "Crucifixion and Burial",
+   "ref": "John.19.14",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "event:resurrection-of-jesus",
+   "label": "Resurrection of Jesus",
+   "ref": "Luke.24.39",
+   "where": "reading:Christian"
+  },
+  {
+   "tag": "event:resurrection-and-ascension",
+   "label": "Resurrection and Ascension",
+   "ref": "Luke.24.39",
+   "where": "reading:Christian"
+  },
+  {
+   "tag": "event:woman-caught-in-adultery",
+   "label": "Woman Caught in Adultery",
+   "ref": "John.7.53",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "event:woman-caught-in-adultery",
+   "label": "Woman Caught in Adultery",
+   "ref": "John.8.11",
+   "where": "reading:Catholic"
+  },
+  {
+   "tag": "event:woman-caught-in-adultery",
+   "label": "Woman Caught in Adultery",
+   "ref": "John.8.1",
+   "where": "reading:Byzantine-priority / Textus Receptus"
+  },
+  {
+   "tag": "event:jerusalem-council-g",
+   "label": "The Jerusalem council",
+   "ref": "Acts.11.30",
+   "where": "reading:Ramsay-Bruce view"
+  },
+  {
+   "tag": "event:new-temple-vision",
+   "label": "Vision of the new temple",
+   "ref": "Ezek.43.10-11",
+   "where": "reading:Rabbinic Jewish"
+  },
+  {
+   "tag": "event:new-temple-vision",
+   "label": "Vision of the new temple",
+   "ref": "Ezek.43.18-27",
+   "where": "reading:Dispensationalist"
+  },
+  {
+   "tag": "event:josiahs-reform",
+   "label": "Book of the Law found; Josiah's reform",
+   "ref": "Deut.12.1-14",
+   "where": "key_texts"
+  },
+  {
+   "tag": "place:red-sea",
+   "label": "Red Sea (Yam Suph)",
+   "ref": "Exod.13.18",
+   "where": "key_texts"
+  },
+  {
+   "tag": "place:red-sea",
+   "label": "Red Sea (Yam Suph)",
+   "ref": "Exod.15.4",
+   "where": "key_texts"
+  },
+  {
+   "tag": "place:red-sea",
+   "label": "Red Sea (Yam Suph)",
+   "ref": "1Kgs.9.26",
+   "where": "key_texts"
+  },
+  {
+   "tag": "place:golgotha",
+   "label": "Golgotha",
+   "ref": "Heb.13.12",
+   "where": "key_texts"
+  },
+  {
+   "tag": "place:skull",
+   "label": "Skull",
+   "ref": "Heb.13.12",
+   "where": "key_texts"
+  },
+  {
+   "tag": "place:place-954",
+   "label": "Place (of the Skull)",
+   "ref": "Heb.13.12",
+   "where": "key_texts"
+  },
+  {
+   "tag": "place:place-1153",
+   "label": "Place (of the Skull)",
+   "ref": "Heb.13.12",
+   "where": "key_texts"
+  },
+  {
+   "tag": "place:ai-36",
+   "label": "Ai",
+   "ref": "Josh.7.2",
+   "where": "key_texts"
+  },
+  {
+   "tag": "place:ai-36",
+   "label": "Ai",
+   "ref": "Josh.8.28",
+   "where": "key_texts"
+  },
+  {
+   "tag": "place:uz",
+   "label": "Uz",
+   "ref": "Jer.25.20",
+   "where": "key_texts"
+  },
+  {
+   "tag": "place:rameses",
+   "label": "Rameses",
+   "ref": "Exod.1.11",
+   "where": "key_texts"
+  },
+  {
+   "tag": "book:Josh",
+   "label": "Joshua",
+   "ref": "2Kgs.25.27",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "book:Josh",
+   "label": "Joshua",
+   "ref": "2Kgs.25.27",
+   "where": "key_texts"
+  },
+  {
+   "tag": "book:Judg",
+   "label": "Judges",
+   "ref": "2Kgs.25.27",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "book:Judg",
+   "label": "Judges",
+   "ref": "2Kgs.25.27",
+   "where": "key_texts"
+  },
+  {
+   "tag": "book:1Sam",
+   "label": "1 Samuel",
+   "ref": "2Kgs.25.27",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "book:1Sam",
+   "label": "1 Samuel",
+   "ref": "2Kgs.25.27",
+   "where": "key_texts"
+  },
+  {
+   "tag": "book:2Sam",
+   "label": "2 Samuel",
+   "ref": "2Kgs.25.27",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "book:2Sam",
+   "label": "2 Samuel",
+   "ref": "2Kgs.25.27",
+   "where": "key_texts"
+  },
+  {
+   "tag": "book:1Kgs",
+   "label": "1 Kings",
+   "ref": "2Kgs.25.27",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "book:1Kgs",
+   "label": "1 Kings",
+   "ref": "2Kgs.25.27",
+   "where": "key_texts"
+  },
+  {
+   "tag": "book:2Kgs",
+   "label": "2 Kings",
+   "ref": "2Kgs.25.27",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "book:2Kgs",
+   "label": "2 Kings",
+   "ref": "2Kgs.25.27",
+   "where": "key_texts"
+  },
+  {
+   "tag": "book:Ruth",
+   "label": "Ruth",
+   "ref": "Ruth.4.17-22",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "book:Ruth",
+   "label": "Ruth",
+   "ref": "Ruth.1.1",
+   "where": "key_texts"
+  },
+  {
+   "tag": "book:Ruth",
+   "label": "Ruth",
+   "ref": "Ruth.4.17-22",
+   "where": "key_texts"
+  },
+  {
+   "tag": "book:Esth",
+   "label": "Esther",
+   "ref": "Esth.1.1",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "book:Esth",
+   "label": "Esther",
+   "ref": "Esth.1.1",
+   "where": "key_texts"
+  },
+  {
+   "tag": "book:Esth",
+   "label": "Esther",
+   "ref": "Esth.4.14",
+   "where": "key_texts"
+  },
+  {
+   "tag": "book:Job",
+   "label": "Job",
+   "ref": "Job.1.1",
+   "where": "reading:Rabbinic Jewish"
+  },
+  {
+   "tag": "book:Job",
+   "label": "Job",
+   "ref": "Jas.5.11",
+   "where": "reading:Traditional Christian"
+  },
+  {
+   "tag": "book:Job",
+   "label": "Job",
+   "ref": "Job.1.1",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "book:Job",
+   "label": "Job",
+   "ref": "Job.1.1",
+   "where": "key_texts"
+  },
+  {
+   "tag": "book:Ps",
+   "label": "Psalms",
+   "ref": "Ps.137.1",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "book:Ps",
+   "label": "Psalms",
+   "ref": "Ps.90.1",
+   "where": "key_texts"
+  },
+  {
+   "tag": "book:Ps",
+   "label": "Psalms",
+   "ref": "Ps.137.1",
+   "where": "key_texts"
+  },
+  {
+   "tag": "book:Prov",
+   "label": "Proverbs",
+   "ref": "Prov.22.17",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "book:Eccl",
+   "label": "Ecclesiastes",
+   "ref": "Eccl.12.9-14",
+   "where": "key_texts"
+  },
+  {
+   "tag": "book:Isa",
+   "label": "Isaiah",
+   "ref": "Isa.40.1",
+   "where": "key_texts"
+  },
+  {
+   "tag": "book:Lam",
+   "label": "Lamentations",
+   "ref": "Lam.1.1",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "book:Lam",
+   "label": "Lamentations",
+   "ref": "Lam.1.1",
+   "where": "key_texts"
+  },
+  {
+   "tag": "book:Zech",
+   "label": "Zechariah",
+   "ref": "Zech.9.1",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "book:Zech",
+   "label": "Zechariah",
+   "ref": "Zech.12.1",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "book:Zech",
+   "label": "Zechariah",
+   "ref": "Zech.9.1",
+   "where": "key_texts"
+  },
+  {
+   "tag": "book:Matt",
+   "label": "Matthew",
+   "ref": "Luke.1.1-4",
+   "where": "key_texts"
+  },
+  {
+   "tag": "book:Mark",
+   "label": "Mark",
+   "ref": "Luke.1.1-4",
+   "where": "key_texts"
+  },
+  {
+   "tag": "book:Luke",
+   "label": "Luke",
+   "ref": "Luke.1.1-4",
+   "where": "key_texts"
+  },
+  {
+   "tag": "book:Acts",
+   "label": "Acts",
+   "ref": "Acts.16.10",
+   "where": "reading:Patristic"
+  },
+  {
+   "tag": "book:Acts",
+   "label": "Acts",
+   "ref": "Acts.1.1",
+   "where": "key_texts"
+  },
+  {
+   "tag": "book:Acts",
+   "label": "Acts",
+   "ref": "Acts.16.10",
+   "where": "key_texts"
+  },
+  {
+   "tag": "book:Heb",
+   "label": "Hebrews",
+   "ref": "Heb.2.3",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "book:Heb",
+   "label": "Hebrews",
+   "ref": "Heb.2.3",
+   "where": "key_texts"
+  },
+  {
+   "tag": "book:Heb",
+   "label": "Hebrews",
+   "ref": "Heb.13.23-24",
+   "where": "key_texts"
+  },
+  {
+   "tag": "book:1Pet",
+   "label": "1 Peter",
+   "ref": "1Pet.5.13",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "prophecy:ps2-son-begotten",
+   "label": "Psalm 2, the Son addressed by the LORD",
+   "ref": "Ps.2.8",
+   "where": "reading:Rabbinic Jewish"
+  },
+  {
+   "tag": "prophecy:ps22-forsaken",
+   "label": "My God, my God, why have you forsaken me",
+   "ref": "Ps.22.22-31",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "prophecy:ps22-forsaken",
+   "label": "My God, my God, why have you forsaken me",
+   "ref": "Ps.22.16",
+   "where": "key_texts"
+  },
+  {
+   "tag": "prophecy:new-covenant-promise",
+   "label": "I will make a new covenant",
+   "ref": "Rom.11.29",
+   "where": "reading:Catholic"
+  },
+  {
+   "tag": "prophecy:land-to-abrams-seed",
+   "label": "The land given to Abraham's offspring",
+   "ref": "Heb.11.16",
+   "where": "reading:Covenant theology / many Catholic and Orthodox"
+  },
+  {
+   "tag": "prophecy:land-to-abrams-seed",
+   "label": "The land given to Abraham's offspring",
+   "ref": "Heb.11.16",
+   "where": "key_texts"
+  },
+  {
+   "tag": "prophecy:ps8-son-of-man-crowned",
+   "label": "What is man... crowned with glory",
+   "ref": "1Cor.15.27",
+   "where": "reading:Christian (NT application)"
+  },
+  {
+   "tag": "prophecy:ps8-son-of-man-crowned",
+   "label": "What is man... crowned with glory",
+   "ref": "Ps.8.4",
+   "where": "reading:Rabbinic Jewish"
+  },
+  {
+   "tag": "verse:Matt.17.21",
+   "label": "Matthew 17:21",
+   "ref": "Matt.17.21",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "verse:Matt.17.21",
+   "label": "Matthew 17:21",
+   "ref": "Matt.17.21",
+   "where": "reading:Byzantine-priority / Textus Receptus"
+  },
+  {
+   "tag": "verse:Matt.17.21",
+   "label": "Matthew 17:21",
+   "ref": "Matt.17.21",
+   "where": "key_texts"
+  },
+  {
+   "tag": "verse:Matt.18.11",
+   "label": "Matthew 18:11",
+   "ref": "Matt.18.11",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "verse:Matt.18.11",
+   "label": "Matthew 18:11",
+   "ref": "Matt.18.11",
+   "where": "reading:Byzantine-priority / Textus Receptus"
+  },
+  {
+   "tag": "verse:Matt.18.11",
+   "label": "Matthew 18:11",
+   "ref": "Matt.18.11",
+   "where": "key_texts"
+  },
+  {
+   "tag": "verse:Mark.7.16",
+   "label": "Mark 7:16",
+   "ref": "Mark.7.16",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "verse:Mark.7.16",
+   "label": "Mark 7:16",
+   "ref": "Mark.7.16",
+   "where": "reading:Byzantine-priority / Textus Receptus"
+  },
+  {
+   "tag": "verse:Mark.7.16",
+   "label": "Mark 7:16",
+   "ref": "Mark.7.16",
+   "where": "key_texts"
+  },
+  {
+   "tag": "verse:Mark.9.44",
+   "label": "Mark 9:44",
+   "ref": "Mark.9.44",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "verse:Mark.9.44",
+   "label": "Mark 9:44",
+   "ref": "Mark.9.44",
+   "where": "reading:Byzantine-priority / Textus Receptus"
+  },
+  {
+   "tag": "verse:Mark.9.44",
+   "label": "Mark 9:44",
+   "ref": "Mark.9.44",
+   "where": "key_texts"
+  },
+  {
+   "tag": "verse:Mark.9.46",
+   "label": "Mark 9:46",
+   "ref": "Mark.9.46",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "verse:Mark.9.46",
+   "label": "Mark 9:46",
+   "ref": "Mark.9.46",
+   "where": "reading:Byzantine-priority / Textus Receptus"
+  },
+  {
+   "tag": "verse:Mark.9.46",
+   "label": "Mark 9:46",
+   "ref": "Mark.9.46",
+   "where": "key_texts"
+  },
+  {
+   "tag": "verse:Mark.11.26",
+   "label": "Mark 11:26",
+   "ref": "Mark.11.26",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "verse:Mark.11.26",
+   "label": "Mark 11:26",
+   "ref": "Mark.11.26",
+   "where": "reading:Byzantine-priority / Textus Receptus"
+  },
+  {
+   "tag": "verse:Mark.11.26",
+   "label": "Mark 11:26",
+   "ref": "Mark.11.26",
+   "where": "key_texts"
+  },
+  {
+   "tag": "verse:Mark.15.28",
+   "label": "Mark 15:28",
+   "ref": "Mark.15.28",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "verse:Mark.15.28",
+   "label": "Mark 15:28",
+   "ref": "Mark.15.28",
+   "where": "reading:Byzantine-priority / Textus Receptus"
+  },
+  {
+   "tag": "verse:Mark.15.28",
+   "label": "Mark 15:28",
+   "ref": "Mark.15.28",
+   "where": "key_texts"
+  },
+  {
+   "tag": "verse:Luke.17.36",
+   "label": "Luke 17:36",
+   "ref": "Luke.17.36",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "verse:Luke.17.36",
+   "label": "Luke 17:36",
+   "ref": "Luke.17.36",
+   "where": "reading:Byzantine-priority / Textus Receptus"
+  },
+  {
+   "tag": "verse:Luke.17.36",
+   "label": "Luke 17:36",
+   "ref": "Luke.17.36",
+   "where": "key_texts"
+  },
+  {
+   "tag": "verse:Luke.23.17",
+   "label": "Luke 23:17",
+   "ref": "Luke.23.17",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "verse:Luke.23.17",
+   "label": "Luke 23:17",
+   "ref": "Luke.23.17",
+   "where": "reading:Byzantine-priority / Textus Receptus"
+  },
+  {
+   "tag": "verse:Luke.23.17",
+   "label": "Luke 23:17",
+   "ref": "Luke.23.17",
+   "where": "key_texts"
+  },
+  {
+   "tag": "verse:Acts.8.37",
+   "label": "Acts 8:37",
+   "ref": "Acts.8.37",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "verse:Acts.8.37",
+   "label": "Acts 8:37",
+   "ref": "Acts.8.37",
+   "where": "reading:Byzantine-priority / Textus Receptus"
+  },
+  {
+   "tag": "verse:Acts.8.37",
+   "label": "Acts 8:37",
+   "ref": "Acts.8.37",
+   "where": "key_texts"
+  },
+  {
+   "tag": "verse:Acts.15.34",
+   "label": "Acts 15:34",
+   "ref": "Acts.15.34",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "verse:Acts.15.34",
+   "label": "Acts 15:34",
+   "ref": "Acts.15.34",
+   "where": "reading:Byzantine-priority / Textus Receptus"
+  },
+  {
+   "tag": "verse:Acts.15.34",
+   "label": "Acts 15:34",
+   "ref": "Acts.15.34",
+   "where": "key_texts"
+  },
+  {
+   "tag": "verse:Acts.28.29",
+   "label": "Acts 28:29",
+   "ref": "Acts.28.29",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "verse:Acts.28.29",
+   "label": "Acts 28:29",
+   "ref": "Acts.28.29",
+   "where": "reading:Byzantine-priority / Textus Receptus"
+  },
+  {
+   "tag": "verse:Acts.28.29",
+   "label": "Acts 28:29",
+   "ref": "Acts.28.29",
+   "where": "key_texts"
+  },
+  {
+   "tag": "verse:Rom.16.24",
+   "label": "Romans 16:24",
+   "ref": "Rom.16.24",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "verse:Rom.16.24",
+   "label": "Romans 16:24",
+   "ref": "Rom.16.24",
+   "where": "reading:Byzantine-priority / Textus Receptus"
+  },
+  {
+   "tag": "verse:Rom.16.24",
+   "label": "Romans 16:24",
+   "ref": "Rom.16.24",
+   "where": "key_texts"
+  },
+  {
+   "tag": "verse:Matt.6.13",
+   "label": "Matthew 6:13",
+   "ref": "Matt.6.13",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "verse:Matt.6.13",
+   "label": "Matthew 6:13",
+   "ref": "Matt.6.13",
+   "where": "reading:Byzantine-priority / Textus Receptus"
+  },
+  {
+   "tag": "verse:Matt.6.13",
+   "label": "Matthew 6:13",
+   "ref": "Matt.6.13",
+   "where": "key_texts"
+  },
+  {
+   "tag": "verse:Mark.16.9",
+   "label": "Mark 16:9",
+   "ref": "Mark.16.8",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "verse:Mark.16.9",
+   "label": "Mark 16:9",
+   "ref": "Mark.16.19",
+   "where": "reading:Catholic"
+  },
+  {
+   "tag": "verse:Mark.16.9",
+   "label": "Mark 16:9",
+   "ref": "Mark.16.9",
+   "where": "reading:Byzantine-priority / Textus Receptus"
+  },
+  {
+   "tag": "verse:Mark.16.9",
+   "label": "Mark 16:9",
+   "ref": "Mark.16.8",
+   "where": "key_texts"
+  },
+  {
+   "tag": "verse:Mark.16.10",
+   "label": "Mark 16:10",
+   "ref": "Mark.16.8",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "verse:Mark.16.10",
+   "label": "Mark 16:10",
+   "ref": "Mark.16.19",
+   "where": "reading:Catholic"
+  },
+  {
+   "tag": "verse:Mark.16.10",
+   "label": "Mark 16:10",
+   "ref": "Mark.16.9",
+   "where": "reading:Byzantine-priority / Textus Receptus"
+  },
+  {
+   "tag": "verse:Mark.16.10",
+   "label": "Mark 16:10",
+   "ref": "Mark.16.8",
+   "where": "key_texts"
+  },
+  {
+   "tag": "verse:Mark.16.11",
+   "label": "Mark 16:11",
+   "ref": "Mark.16.8",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "verse:Mark.16.11",
+   "label": "Mark 16:11",
+   "ref": "Mark.16.19",
+   "where": "reading:Catholic"
+  },
+  {
+   "tag": "verse:Mark.16.11",
+   "label": "Mark 16:11",
+   "ref": "Mark.16.9",
+   "where": "reading:Byzantine-priority / Textus Receptus"
+  },
+  {
+   "tag": "verse:Mark.16.11",
+   "label": "Mark 16:11",
+   "ref": "Mark.16.8",
+   "where": "key_texts"
+  },
+  {
+   "tag": "verse:Mark.16.12",
+   "label": "Mark 16:12",
+   "ref": "Mark.16.8",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "verse:Mark.16.12",
+   "label": "Mark 16:12",
+   "ref": "Mark.16.19",
+   "where": "reading:Catholic"
+  },
+  {
+   "tag": "verse:Mark.16.12",
+   "label": "Mark 16:12",
+   "ref": "Mark.16.9",
+   "where": "reading:Byzantine-priority / Textus Receptus"
+  },
+  {
+   "tag": "verse:Mark.16.12",
+   "label": "Mark 16:12",
+   "ref": "Mark.16.8",
+   "where": "key_texts"
+  },
+  {
+   "tag": "verse:Mark.16.13",
+   "label": "Mark 16:13",
+   "ref": "Mark.16.8",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "verse:Mark.16.13",
+   "label": "Mark 16:13",
+   "ref": "Mark.16.19",
+   "where": "reading:Catholic"
+  },
+  {
+   "tag": "verse:Mark.16.13",
+   "label": "Mark 16:13",
+   "ref": "Mark.16.9",
+   "where": "reading:Byzantine-priority / Textus Receptus"
+  },
+  {
+   "tag": "verse:Mark.16.13",
+   "label": "Mark 16:13",
+   "ref": "Mark.16.8",
+   "where": "key_texts"
+  },
+  {
+   "tag": "verse:Mark.16.14",
+   "label": "Mark 16:14",
+   "ref": "Mark.16.8",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "verse:Mark.16.14",
+   "label": "Mark 16:14",
+   "ref": "Mark.16.19",
+   "where": "reading:Catholic"
+  },
+  {
+   "tag": "verse:Mark.16.14",
+   "label": "Mark 16:14",
+   "ref": "Mark.16.9",
+   "where": "reading:Byzantine-priority / Textus Receptus"
+  },
+  {
+   "tag": "verse:Mark.16.14",
+   "label": "Mark 16:14",
+   "ref": "Mark.16.8",
+   "where": "key_texts"
+  },
+  {
+   "tag": "verse:Mark.16.15",
+   "label": "Mark 16:15",
+   "ref": "Mark.16.8",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "verse:Mark.16.15",
+   "label": "Mark 16:15",
+   "ref": "Mark.16.19",
+   "where": "reading:Catholic"
+  },
+  {
+   "tag": "verse:Mark.16.15",
+   "label": "Mark 16:15",
+   "ref": "Mark.16.9",
+   "where": "reading:Byzantine-priority / Textus Receptus"
+  },
+  {
+   "tag": "verse:Mark.16.15",
+   "label": "Mark 16:15",
+   "ref": "Mark.16.8",
+   "where": "key_texts"
+  },
+  {
+   "tag": "verse:Mark.16.16",
+   "label": "Mark 16:16",
+   "ref": "Mark.16.8",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "verse:Mark.16.16",
+   "label": "Mark 16:16",
+   "ref": "Mark.16.19",
+   "where": "reading:Catholic"
+  },
+  {
+   "tag": "verse:Mark.16.16",
+   "label": "Mark 16:16",
+   "ref": "Mark.16.9",
+   "where": "reading:Byzantine-priority / Textus Receptus"
+  },
+  {
+   "tag": "verse:Mark.16.16",
+   "label": "Mark 16:16",
+   "ref": "Mark.16.8",
+   "where": "key_texts"
+  },
+  {
+   "tag": "verse:Mark.16.17",
+   "label": "Mark 16:17",
+   "ref": "Mark.16.8",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "verse:Mark.16.17",
+   "label": "Mark 16:17",
+   "ref": "Mark.16.19",
+   "where": "reading:Catholic"
+  },
+  {
+   "tag": "verse:Mark.16.17",
+   "label": "Mark 16:17",
+   "ref": "Mark.16.9",
+   "where": "reading:Byzantine-priority / Textus Receptus"
+  },
+  {
+   "tag": "verse:Mark.16.17",
+   "label": "Mark 16:17",
+   "ref": "Mark.16.8",
+   "where": "key_texts"
+  },
+  {
+   "tag": "verse:Mark.16.18",
+   "label": "Mark 16:18",
+   "ref": "Mark.16.8",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "verse:Mark.16.18",
+   "label": "Mark 16:18",
+   "ref": "Mark.16.19",
+   "where": "reading:Catholic"
+  },
+  {
+   "tag": "verse:Mark.16.18",
+   "label": "Mark 16:18",
+   "ref": "Mark.16.9",
+   "where": "reading:Byzantine-priority / Textus Receptus"
+  },
+  {
+   "tag": "verse:Mark.16.18",
+   "label": "Mark 16:18",
+   "ref": "Mark.16.8",
+   "where": "key_texts"
+  },
+  {
+   "tag": "verse:Mark.16.19",
+   "label": "Mark 16:19",
+   "ref": "Mark.16.8",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "verse:Mark.16.19",
+   "label": "Mark 16:19",
+   "ref": "Mark.16.19",
+   "where": "reading:Catholic"
+  },
+  {
+   "tag": "verse:Mark.16.19",
+   "label": "Mark 16:19",
+   "ref": "Mark.16.9",
+   "where": "reading:Byzantine-priority / Textus Receptus"
+  },
+  {
+   "tag": "verse:Mark.16.19",
+   "label": "Mark 16:19",
+   "ref": "Mark.16.8",
+   "where": "key_texts"
+  },
+  {
+   "tag": "verse:Mark.16.20",
+   "label": "Mark 16:20",
+   "ref": "Mark.16.8",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "verse:Mark.16.20",
+   "label": "Mark 16:20",
+   "ref": "Mark.16.19",
+   "where": "reading:Catholic"
+  },
+  {
+   "tag": "verse:Mark.16.20",
+   "label": "Mark 16:20",
+   "ref": "Mark.16.9",
+   "where": "reading:Byzantine-priority / Textus Receptus"
+  },
+  {
+   "tag": "verse:Mark.16.20",
+   "label": "Mark 16:20",
+   "ref": "Mark.16.8",
+   "where": "key_texts"
+  },
+  {
+   "tag": "verse:John.7.53",
+   "label": "John 7:53",
+   "ref": "John.7.53",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "verse:John.7.53",
+   "label": "John 7:53",
+   "ref": "John.8.11",
+   "where": "reading:Catholic"
+  },
+  {
+   "tag": "verse:John.7.53",
+   "label": "John 7:53",
+   "ref": "John.8.1",
+   "where": "reading:Byzantine-priority / Textus Receptus"
+  },
+  {
+   "tag": "verse:John.8.1",
+   "label": "John 8:1",
+   "ref": "John.7.53",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "verse:John.8.1",
+   "label": "John 8:1",
+   "ref": "John.8.11",
+   "where": "reading:Catholic"
+  },
+  {
+   "tag": "verse:John.8.1",
+   "label": "John 8:1",
+   "ref": "John.8.1",
+   "where": "reading:Byzantine-priority / Textus Receptus"
+  },
+  {
+   "tag": "verse:John.8.1",
+   "label": "John 8:1",
+   "ref": "John.7.53-8.11",
+   "where": "key_texts"
+  },
+  {
+   "tag": "verse:John.8.2",
+   "label": "John 8:2",
+   "ref": "John.7.53",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "verse:John.8.2",
+   "label": "John 8:2",
+   "ref": "John.8.11",
+   "where": "reading:Catholic"
+  },
+  {
+   "tag": "verse:John.8.2",
+   "label": "John 8:2",
+   "ref": "John.8.1",
+   "where": "reading:Byzantine-priority / Textus Receptus"
+  },
+  {
+   "tag": "verse:John.8.2",
+   "label": "John 8:2",
+   "ref": "John.7.53-8.11",
+   "where": "key_texts"
+  },
+  {
+   "tag": "verse:John.8.3",
+   "label": "John 8:3",
+   "ref": "John.7.53",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "verse:John.8.3",
+   "label": "John 8:3",
+   "ref": "John.8.11",
+   "where": "reading:Catholic"
+  },
+  {
+   "tag": "verse:John.8.3",
+   "label": "John 8:3",
+   "ref": "John.8.1",
+   "where": "reading:Byzantine-priority / Textus Receptus"
+  },
+  {
+   "tag": "verse:John.8.3",
+   "label": "John 8:3",
+   "ref": "John.7.53-8.11",
+   "where": "key_texts"
+  },
+  {
+   "tag": "verse:John.8.4",
+   "label": "John 8:4",
+   "ref": "John.7.53",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "verse:John.8.4",
+   "label": "John 8:4",
+   "ref": "John.8.11",
+   "where": "reading:Catholic"
+  },
+  {
+   "tag": "verse:John.8.4",
+   "label": "John 8:4",
+   "ref": "John.8.1",
+   "where": "reading:Byzantine-priority / Textus Receptus"
+  },
+  {
+   "tag": "verse:John.8.4",
+   "label": "John 8:4",
+   "ref": "John.7.53-8.11",
+   "where": "key_texts"
+  },
+  {
+   "tag": "verse:John.8.5",
+   "label": "John 8:5",
+   "ref": "John.7.53",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "verse:John.8.5",
+   "label": "John 8:5",
+   "ref": "John.8.11",
+   "where": "reading:Catholic"
+  },
+  {
+   "tag": "verse:John.8.5",
+   "label": "John 8:5",
+   "ref": "John.8.1",
+   "where": "reading:Byzantine-priority / Textus Receptus"
+  },
+  {
+   "tag": "verse:John.8.5",
+   "label": "John 8:5",
+   "ref": "John.7.53-8.11",
+   "where": "key_texts"
+  },
+  {
+   "tag": "verse:John.8.6",
+   "label": "John 8:6",
+   "ref": "John.7.53",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "verse:John.8.6",
+   "label": "John 8:6",
+   "ref": "John.8.11",
+   "where": "reading:Catholic"
+  },
+  {
+   "tag": "verse:John.8.6",
+   "label": "John 8:6",
+   "ref": "John.8.1",
+   "where": "reading:Byzantine-priority / Textus Receptus"
+  },
+  {
+   "tag": "verse:John.8.6",
+   "label": "John 8:6",
+   "ref": "John.7.53-8.11",
+   "where": "key_texts"
+  },
+  {
+   "tag": "verse:John.8.7",
+   "label": "John 8:7",
+   "ref": "John.7.53",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "verse:John.8.7",
+   "label": "John 8:7",
+   "ref": "John.8.11",
+   "where": "reading:Catholic"
+  },
+  {
+   "tag": "verse:John.8.7",
+   "label": "John 8:7",
+   "ref": "John.8.1",
+   "where": "reading:Byzantine-priority / Textus Receptus"
+  },
+  {
+   "tag": "verse:John.8.7",
+   "label": "John 8:7",
+   "ref": "John.7.53-8.11",
+   "where": "key_texts"
+  },
+  {
+   "tag": "verse:John.8.8",
+   "label": "John 8:8",
+   "ref": "John.7.53",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "verse:John.8.8",
+   "label": "John 8:8",
+   "ref": "John.8.11",
+   "where": "reading:Catholic"
+  },
+  {
+   "tag": "verse:John.8.8",
+   "label": "John 8:8",
+   "ref": "John.8.1",
+   "where": "reading:Byzantine-priority / Textus Receptus"
+  },
+  {
+   "tag": "verse:John.8.8",
+   "label": "John 8:8",
+   "ref": "John.7.53-8.11",
+   "where": "key_texts"
+  },
+  {
+   "tag": "verse:John.8.9",
+   "label": "John 8:9",
+   "ref": "John.7.53",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "verse:John.8.9",
+   "label": "John 8:9",
+   "ref": "John.8.11",
+   "where": "reading:Catholic"
+  },
+  {
+   "tag": "verse:John.8.9",
+   "label": "John 8:9",
+   "ref": "John.8.1",
+   "where": "reading:Byzantine-priority / Textus Receptus"
+  },
+  {
+   "tag": "verse:John.8.9",
+   "label": "John 8:9",
+   "ref": "John.7.53-8.11",
+   "where": "key_texts"
+  },
+  {
+   "tag": "verse:John.8.10",
+   "label": "John 8:10",
+   "ref": "John.7.53",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "verse:John.8.10",
+   "label": "John 8:10",
+   "ref": "John.8.11",
+   "where": "reading:Catholic"
+  },
+  {
+   "tag": "verse:John.8.10",
+   "label": "John 8:10",
+   "ref": "John.8.1",
+   "where": "reading:Byzantine-priority / Textus Receptus"
+  },
+  {
+   "tag": "verse:John.8.10",
+   "label": "John 8:10",
+   "ref": "John.7.53-8.11",
+   "where": "key_texts"
+  },
+  {
+   "tag": "verse:John.8.11",
+   "label": "John 8:11",
+   "ref": "John.7.53",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "verse:John.8.11",
+   "label": "John 8:11",
+   "ref": "John.8.11",
+   "where": "reading:Catholic"
+  },
+  {
+   "tag": "verse:John.8.11",
+   "label": "John 8:11",
+   "ref": "John.8.1",
+   "where": "reading:Byzantine-priority / Textus Receptus"
+  },
+  {
+   "tag": "verse:John.8.11",
+   "label": "John 8:11",
+   "ref": "John.7.53-8.11",
+   "where": "key_texts"
+  },
+  {
+   "tag": "verse:Deut.32.8",
+   "label": "Deuteronomy 32:8",
+   "ref": "Ps.82.1",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "verse:Gen.1.1",
+   "label": "Genesis 1:1",
+   "ref": "Heb.11.3",
+   "where": "reading:Christian (traditional)"
+  },
+  {
+   "tag": "verse:Gen.1.26",
+   "label": "Genesis 1:26",
+   "ref": "John.1.3",
+   "where": "reading:Patristic"
+  },
+  {
+   "tag": "verse:Gen.1.26",
+   "label": "Genesis 1:26",
+   "ref": "Isa.6.8",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "verse:Gen.1.26",
+   "label": "Genesis 1:26",
+   "ref": "Gen.3.22",
+   "where": "key_texts"
+  },
+  {
+   "tag": "verse:Gen.1.26",
+   "label": "Genesis 1:26",
+   "ref": "Gen.11.7",
+   "where": "key_texts"
+  },
+  {
+   "tag": "verse:Gen.1.26",
+   "label": "Genesis 1:26",
+   "ref": "Isa.6.8",
+   "where": "key_texts"
+  },
+  {
+   "tag": "verse:Lev.18.22",
+   "label": "Leviticus 18:22",
+   "ref": "Lev.18.22",
+   "where": "reading:Catholic"
+  },
+  {
+   "tag": "verse:Lev.18.22",
+   "label": "Leviticus 18:22",
+   "ref": "Lev.18.22",
+   "where": "reading:Revisionist mainline Protestant"
+  },
+  {
+   "tag": "verse:Lev.18.22",
+   "label": "Leviticus 18:22",
+   "ref": "Lev.18.22",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "verse:Lev.18.22",
+   "label": "Leviticus 18:22",
+   "ref": "Lev.18.22",
+   "where": "key_texts"
+  },
+  {
+   "tag": "verse:Ps.2.12",
+   "label": "Psalms 2:12",
+   "ref": "Ps.2.7",
+   "where": "reading:Christian (traditional)"
+  },
+  {
+   "tag": "verse:Ps.51.5",
+   "label": "Psalms 51:5",
+   "ref": "Gen.4.7",
+   "where": "reading:Rabbinic Jewish"
+  },
+  {
+   "tag": "verse:Ezek.28.14",
+   "label": "Ezekiel 28:14",
+   "ref": "Ezek.28.15",
+   "where": "reading:Patristic"
+  },
+  {
+   "tag": "verse:Ezek.28.13",
+   "label": "Ezekiel 28:13",
+   "ref": "Ezek.28.15",
+   "where": "reading:Patristic"
+  },
+  {
+   "tag": "verse:John.15.26",
+   "label": "John 15:26",
+   "ref": "John.16.7",
+   "where": "key_texts"
+  },
+  {
+   "tag": "verse:John.20.23",
+   "label": "John 20:23",
+   "ref": "Matt.18.18",
+   "where": "key_texts"
+  },
+  {
+   "tag": "verse:Rom.3.28",
+   "label": "Romans 3:28",
+   "ref": "2Pet.1.4",
+   "where": "reading:Eastern Orthodox"
+  },
+  {
+   "tag": "verse:Jas.2.24",
+   "label": "James 2:24",
+   "ref": "2Pet.1.4",
+   "where": "reading:Eastern Orthodox"
+  },
+  {
+   "tag": "verse:Rom.5.12",
+   "label": "Romans 5:12",
+   "ref": "Ps.51.5",
+   "where": "reading:Catholic"
+  },
+  {
+   "tag": "verse:Rom.5.12",
+   "label": "Romans 5:12",
+   "ref": "Gen.4.7",
+   "where": "reading:Rabbinic Jewish"
+  },
+  {
+   "tag": "verse:1Cor.13.10",
+   "label": "1 Corinthians 13:10",
+   "ref": "1Cor.13.12",
+   "where": "reading:Continuationist (Pentecostal, charismatic, most commentators)"
+  },
+  {
+   "tag": "verse:2Thess.2.3",
+   "label": "2 Thessalonians 2:3",
+   "ref": "2Thess.2.3-4",
+   "where": "reading:Patristic"
+  },
+  {
+   "tag": "verse:2Thess.2.3",
+   "label": "2 Thessalonians 2:3",
+   "ref": "2Thess.2.4",
+   "where": "reading:Historicist Protestant"
+  },
+  {
+   "tag": "verse:2Thess.2.3",
+   "label": "2 Thessalonians 2:3",
+   "ref": "2Thess.2.4",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "verse:2Thess.2.3",
+   "label": "2 Thessalonians 2:3",
+   "ref": "2Thess.2.1-12",
+   "where": "key_texts"
+  },
+  {
+   "tag": "verse:2Thess.2.3",
+   "label": "2 Thessalonians 2:3",
+   "ref": "Dan.11.36",
+   "where": "key_texts"
+  },
+  {
+   "tag": "verse:1Tim.2.12",
+   "label": "1 Timothy 2:12",
+   "ref": "Gal.3.28",
+   "where": "key_texts"
+  },
+  {
+   "tag": "verse:1Tim.3.2",
+   "label": "1 Timothy 3:2",
+   "ref": "1Cor.7.32",
+   "where": "reading:Catholic"
+  },
+  {
+   "tag": "verse:Heb.6.4",
+   "label": "Hebrews 6:4",
+   "ref": "Heb.6.9",
+   "where": "reading:Reformed"
+  },
+  {
+   "tag": "verse:Heb.6.4",
+   "label": "Hebrews 6:4",
+   "ref": "Heb.6.4",
+   "where": "reading:Patristic"
+  },
+  {
+   "tag": "verse:Heb.6.6",
+   "label": "Hebrews 6:6",
+   "ref": "Heb.6.9",
+   "where": "reading:Reformed"
+  },
+  {
+   "tag": "verse:Heb.6.6",
+   "label": "Hebrews 6:6",
+   "ref": "Heb.6.4",
+   "where": "reading:Patristic"
+  },
+  {
+   "tag": "verse:1Pet.3.19",
+   "label": "1 Peter 3:19",
+   "ref": "Gen.6.2",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "verse:Jude.1.9",
+   "label": "Jude 1:9",
+   "ref": "Jude.1.14",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "verse:Rev.12.1",
+   "label": "Revelation 12:1",
+   "ref": "Gen.37.9",
+   "where": "reading:Protestant (general)"
+  },
+  {
+   "tag": "verse:Rev.12.1",
+   "label": "Revelation 12:1",
+   "ref": "Gen.37.9",
+   "where": "key_texts"
+  },
+  {
+   "tag": "verse:Rev.20.2",
+   "label": "Revelation 20:2",
+   "ref": "Matt.12.29",
+   "where": "reading:Amillennial (Catholic, Orthodox, many Reformed and Lutheran)"
+  },
+  {
+   "tag": "verse:Rev.20.2",
+   "label": "Revelation 20:2",
+   "ref": "Matt.13.33",
+   "where": "reading:Postmillennial"
+  },
+  {
+   "tag": "verse:Rev.20.4",
+   "label": "Revelation 20:4",
+   "ref": "Matt.12.29",
+   "where": "reading:Amillennial (Catholic, Orthodox, many Reformed and Lutheran)"
+  },
+  {
+   "tag": "verse:Rev.20.4",
+   "label": "Revelation 20:4",
+   "ref": "Matt.13.33",
+   "where": "reading:Postmillennial"
+  },
+  {
+   "tag": "verse:Rev.20.6",
+   "label": "Revelation 20:6",
+   "ref": "Matt.12.29",
+   "where": "reading:Amillennial (Catholic, Orthodox, many Reformed and Lutheran)"
+  },
+  {
+   "tag": "verse:Rev.20.6",
+   "label": "Revelation 20:6",
+   "ref": "Matt.13.33",
+   "where": "reading:Postmillennial"
+  },
+  {
+   "tag": "verse:Rev.1.10",
+   "label": "Revelation 1:10",
+   "ref": "Acts.20.7",
+   "where": "reading:Most Christian"
+  },
+  {
+   "tag": "verse:Rev.1.10",
+   "label": "Revelation 1:10",
+   "ref": "Acts.20.7",
+   "where": "key_texts"
+  },
+  {
+   "tag": "verse:Rev.1.10",
+   "label": "Revelation 1:10",
+   "ref": "1Cor.16.2",
+   "where": "key_texts"
+  },
+  {
+   "tag": "e:44308dc7c60fbc",
+   "label": "Isaac prefigures Jesus Christ (Heb 11:17-19)",
+   "ref": "Rom.8.32",
+   "where": "reading:Christian"
+  },
+  {
+   "tag": "e:6c9a5d44884b2a",
+   "label": "Adam prefigures Jesus Christ (Rom 5:14)",
+   "ref": "Gen.2.7",
+   "where": "reading:Evangelical (archetypal view)"
+  },
+  {
+   "tag": "e:6d5051aa657002",
+   "label": "Elijah prefigures John the Baptist",
+   "ref": "John.3.30",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "e:2239a7c4ebfe6f",
+   "label": "Jesus Christ occurs_in 1Chr.17.13",
+   "ref": "Ps.132.12",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "e:2239a7c4ebfe6f",
+   "label": "Jesus Christ occurs_in 1Chr.17.13",
+   "ref": "1Chr.17.13",
+   "where": "key_texts"
+  },
+  {
+   "tag": "e:e47ceef3bd49e4",
+   "label": "Jesus Christ occurs_in Isa.8.8",
+   "ref": "Isa.8.8",
+   "where": "key_texts"
+  },
+  {
+   "tag": "e:77b287e7fa66a0",
+   "label": "Jesus Christ occurs_in Ps.2.12",
+   "ref": "Ps.2.7",
+   "where": "reading:Patristic"
+  },
+  {
+   "tag": "e:77b287e7fa66a0",
+   "label": "Jesus Christ occurs_in Ps.2.12",
+   "ref": "Ps.2.8",
+   "where": "reading:Rabbinic Jewish"
+  },
+  {
+   "tag": "e:77b287e7fa66a0",
+   "label": "Jesus Christ occurs_in Ps.2.12",
+   "ref": "Ps.2.12",
+   "where": "key_texts"
+  },
+  {
+   "tag": "e:273f2c23ae5a60",
+   "label": "Jesus Christ occurs_in Ps.2.7",
+   "ref": "Ps.2.7",
+   "where": "reading:Patristic"
+  },
+  {
+   "tag": "e:273f2c23ae5a60",
+   "label": "Jesus Christ occurs_in Ps.2.7",
+   "ref": "Ps.2.8",
+   "where": "reading:Rabbinic Jewish"
+  },
+  {
+   "tag": "e:273f2c23ae5a60",
+   "label": "Jesus Christ occurs_in Ps.2.7",
+   "ref": "Ps.2.7",
+   "where": "key_texts"
+  },
+  {
+   "tag": "e:bbd6be406fef9c",
+   "label": "person:samuel author_of book:1Sam",
+   "ref": "2Kgs.25.27",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "e:bbd6be406fef9c",
+   "label": "person:samuel author_of book:1Sam",
+   "ref": "2Kgs.25.27",
+   "where": "key_texts"
+  },
+  {
+   "tag": "e:841b0e6cab61b9",
+   "label": "person:solomon author_of book:Prov",
+   "ref": "Prov.22.17",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "e:841b0e6cab61b9",
+   "label": "person:solomon author_of book:Prov",
+   "ref": "Prov.30.1",
+   "where": "key_texts"
+  },
+  {
+   "tag": "e:841b0e6cab61b9",
+   "label": "person:solomon author_of book:Prov",
+   "ref": "Prov.31.1",
+   "where": "key_texts"
+  },
+  {
+   "tag": "e:ad1a9a12d3f34b",
+   "label": "person:solomon author_of book:Eccl",
+   "ref": "Eccl.1.1",
+   "where": "reading:Traditional Christian"
+  },
+  {
+   "tag": "e:ad1a9a12d3f34b",
+   "label": "person:solomon author_of book:Eccl",
+   "ref": "Eccl.1.12",
+   "where": "reading:Traditional Christian"
+  },
+  {
+   "tag": "e:ad1a9a12d3f34b",
+   "label": "person:solomon author_of book:Eccl",
+   "ref": "Eccl.1.12",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "e:ad1a9a12d3f34b",
+   "label": "person:solomon author_of book:Eccl",
+   "ref": "Eccl.1.1",
+   "where": "key_texts"
+  },
+  {
+   "tag": "e:ad1a9a12d3f34b",
+   "label": "person:solomon author_of book:Eccl",
+   "ref": "Eccl.1.12",
+   "where": "key_texts"
+  },
+  {
+   "tag": "e:ad1a9a12d3f34b",
+   "label": "person:solomon author_of book:Eccl",
+   "ref": "Eccl.12.9-14",
+   "where": "key_texts"
+  },
+  {
+   "tag": "e:b75e416f71cc89",
+   "label": "person:isaiah author_of book:Isa",
+   "ref": "Isa.40.1",
+   "where": "key_texts"
+  },
+  {
+   "tag": "e:f8c057dd52a75d",
+   "label": "person:jeremiah-853 author_of book:Lam",
+   "ref": "Lam.1.1",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "e:f8c057dd52a75d",
+   "label": "person:jeremiah-853 author_of book:Lam",
+   "ref": "Lam.1.1",
+   "where": "key_texts"
+  },
+  {
+   "tag": "e:586435f415d444",
+   "label": "person:zechariah-3016 author_of book:Zech",
+   "ref": "Zech.9.1",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "e:586435f415d444",
+   "label": "person:zechariah-3016 author_of book:Zech",
+   "ref": "Zech.12.1",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "e:586435f415d444",
+   "label": "person:zechariah-3016 author_of book:Zech",
+   "ref": "Zech.9.1",
+   "where": "key_texts"
+  },
+  {
+   "tag": "e:586435f415d444",
+   "label": "person:zechariah-3016 author_of book:Zech",
+   "ref": "Matt.27.9",
+   "where": "key_texts"
+  },
+  {
+   "tag": "e:cf347826bda80b",
+   "label": "person:matthew author_of book:Matt",
+   "ref": "Luke.1.1-4",
+   "where": "key_texts"
+  },
+  {
+   "tag": "e:c9f57f852a80d2",
+   "label": "person:john-mark author_of book:Mark",
+   "ref": "Luke.1.1-4",
+   "where": "key_texts"
+  },
+  {
+   "tag": "e:22df320a07a6f0",
+   "label": "person:luke author_of book:Luke",
+   "ref": "Luke.1.1-4",
+   "where": "key_texts"
+  },
+  {
+   "tag": "e:0f01ec5978fb2b",
+   "label": "person:simon-peter author_of book:1Pet",
+   "ref": "1Pet.5.12",
+   "where": "reading:Patristic"
+  },
+  {
+   "tag": "e:0f01ec5978fb2b",
+   "label": "person:simon-peter author_of book:1Pet",
+   "ref": "1Pet.5.13",
+   "where": "reading:Critical scholarship"
+  },
+  {
+   "tag": "e:0f01ec5978fb2b",
+   "label": "person:simon-peter author_of book:1Pet",
+   "ref": "1Pet.5.12-13",
+   "where": "key_texts"
+  },
+  {
+   "tag": "e:d65e72988121dc",
+   "label": "person:luke author_of book:Acts",
+   "ref": "Acts.16.10",
+   "where": "reading:Patristic"
+  },
+  {
+   "tag": "e:d65e72988121dc",
+   "label": "person:luke author_of book:Acts",
+   "ref": "Acts.16.10",
+   "where": "key_texts"
+  }
+ ],
+ "related_missing": [],
+ "edges_rekeyed": [],
+ "edges_unresolved": [],
+ "edges_unresolved_n": 0,
+ "tagged_total": 827,
+ "indexed_by_status": {
+  "multiple_traditional_readings": 195,
+  "contested": 171,
+  "ambiguous": 342,
+  "historicity_debated": 27,
+  "textual_variant": 80,
+  "canon_dispute": 12
+ }
+}

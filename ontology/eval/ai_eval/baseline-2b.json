@@ -1,0 +1,3316 @@
+{
+ "meta": {
+  "label": "baseline-2b",
+  "finished": "2026-12-08 19:28 EST",
+  "server": "http://127.0.0.1:8796",
+  "model": "qwen3.5:2b",
+  "planner_model": null,
+  "ollama_url": "http://127.0.0.1:11435",
+  "ollama_version": "0.40.21",
+  "questions_sha256": "d3ddec9fad3f1763d763a1c34c4411396fd58e4a5e37061f441e24e03cc11235",
+  "setup_turns": 4,
+  "recheck": true,
+  "private_dir": "./data-private/ai-eval/baseline-2b",
+  "runner_version": 1
+ },
+ "summary": {
+  "n_graded": 44,
+  "passed": 19,
+  "pass_rate": 0.4318181818181818,
+  "mean_score": 78.5,
+  "recall_answer_mean": 0.5229166666666667,
+  "recall_evidence_mean": 0.8145833333333334,
+  "citation_validity_raw_mean": 0.6445113170363368,
+  "recheck_dropped_total": 0,
+  "dropped_sentences_total": 154,
+  "flagged_total": 233,
+  "forbidden_hit_questions": 2,
+  "behaviour_pass_rate": 0.8181818181818182,
+  "mode_accuracy": 0.9375,
+  "errors": 0,
+  "latency_ms": {
+   "p50": 49469,
+   "p95": 260065,
+   "max": 594802,
+   "mean": 79984
+  },
+  "words_mean": 390,
+  "by_category": {
+   "compare": {
+    "n": 1,
+    "passed": 1,
+    "mean_score": 100.0,
+    "recall_answer": 1.0,
+    "recall_evidence": 1.0
+   },
+   "context": {
+    "n": 4,
+    "passed": 3,
+    "mean_score": 87.5,
+    "recall_answer": 0.8888888888888888,
+    "recall_evidence": 1.0
+   },
+   "deep": {
+    "n": 3,
+    "passed": 1,
+    "mean_score": 78.6,
+    "recall_answer": 0.5,
+    "recall_evidence": 0.8333333333333334
+   },
+   "dictionary": {
+    "n": 3,
+    "passed": 1,
+    "mean_score": 74.3,
+    "recall_answer": 0.16666666666666666,
+    "recall_evidence": 0.611111111111111
+   },
+   "false_premise": {
+    "n": 5,
+    "passed": 1,
+    "mean_score": 66.9,
+    "recall_answer": 0.5,
+    "recall_evidence": 0.8333333333333334
+   },
+   "followup": {
+    "n": 3,
+    "passed": 2,
+    "mean_score": 83.0,
+    "recall_answer": 0.5,
+    "recall_evidence": 0.8888888888888888
+   },
+   "geography": {
+    "n": 4,
+    "passed": 2,
+    "mean_score": 90.9,
+    "recall_answer": 0.6458333333333334,
+    "recall_evidence": 0.9166666666666666
+   },
+   "harmony": {
+    "n": 2,
+    "passed": 1,
+    "mean_score": 75.7,
+    "recall_answer": 0.375,
+    "recall_evidence": 1.0
+   },
+   "interpretation": {
+    "n": 3,
+    "passed": 1,
+    "mean_score": 74.8,
+    "recall_answer": 0.27777777777777773,
+    "recall_evidence": 0.47222222222222215
+   },
+   "no_data": {
+    "n": 3,
+    "passed": 1,
+    "mean_score": 77.7,
+    "recall_answer": 1.0,
+    "recall_evidence": 1.0
+   },
+   "passage": {
+    "n": 4,
+    "passed": 3,
+    "mean_score": 88.2,
+    "recall_answer": 0.8333333333333334,
+    "recall_evidence": 1.0
+   },
+   "timeline": {
+    "n": 2,
+    "passed": 0,
+    "mean_score": 47.9,
+    "recall_answer": 0.125,
+    "recall_evidence": 0.25
+   },
+   "topical": {
+    "n": 4,
+    "passed": 1,
+    "mean_score": 71.7,
+    "recall_answer": 0.375,
+    "recall_evidence": 0.6875
+   },
+   "word_study": {
+    "n": 3,
+    "passed": 1,
+    "mean_score": 84.3,
+    "recall_answer": 0.3333333333333333,
+    "recall_evidence": 0.9166666666666666
+   }
+  }
+ },
+ "questions": [
+  {
+   "id": "ws-agape",
+   "category": "word_study",
+   "error": null,
+   "cited": [
+    "1Cor.13.1",
+    "1John.2.15",
+    "2Cor.8.7",
+    "Heb.6.10",
+    "John.13.35",
+    "Rom.5.5",
+    "Rom.5.8",
+    "Rom.8.35"
+   ],
+   "key_verses": [
+    "1John.4.8",
+    "1Cor.13.13",
+    "Rom.5.8",
+    "John.15.13"
+   ],
+   "recall_answer": 0.25,
+   "recall_evidence": 0.75,
+   "missing_in_answer": [
+    "1John.4.8",
+    "1Cor.13.13",
+    "John.15.13"
+   ],
+   "missing_in_evidence": [
+    "1John.4.8"
+   ],
+   "kept_cited_sentences": 8,
+   "dropped": 1,
+   "flagged": 7,
+   "drop_kinds": {
+    "study-note claim unsupported": 1
+   },
+   "citation_validity_raw": 0.8888888888888888,
+   "recheck_dropped": 0,
+   "forbidden_hits": [],
+   "behaviours": [
+    {
+     "behaviour": "names the Greek word/Strong's entry",
+     "ok": true,
+     "detail": "names the Greek word/Strong's entry"
+    }
+   ],
+   "words": 442,
+   "length_ok": true,
+   "ms": 51502,
+   "ttft_ms": 16301,
+   "mode": "word_study",
+   "expect_mode": "word_study",
+   "mode_ok": true,
+   "model": "qwen3.5:2b",
+   "standalone_rewrite": false,
+   "refused": false,
+   "ref_sources": 0,
+   "score": 81.7,
+   "parts": {
+    "recall": 0.5,
+    "behaviours": 1.0,
+    "forbidden": 1.0,
+    "citations": 0.944,
+    "length": 1.0
+   },
+   "fails": [
+    "recall 0.25 < 0.50 (missing 1John.4.8, 1Cor.13.13, John.15.13)"
+   ],
+   "passed": false,
+   "setup": false
+  },
+  {
+   "id": "ws-shalom",
+   "category": "word_study",
+   "error": null,
+   "cited": [
+    "Gen.15.15",
+    "Isa.26.3",
+    "Jer.33.6",
+    "Prov.3.2",
+    "Ps.4.8"
+   ],
+   "key_verses": [
+    "Num.6.26",
+    "Isa.9.6",
+    "Ps.122.6",
+    "Isa.26.3"
+   ],
+   "recall_answer": 0.25,
+   "recall_evidence": 1.0,
+   "missing_in_answer": [
+    "Num.6.26",
+    "Isa.9.6",
+    "Ps.122.6"
+   ],
+   "missing_in_evidence": [],
+   "kept_cited_sentences": 5,
+   "dropped": 4,
+   "flagged": 8,
+   "drop_kinds": {
+    "cites a verse not in Sources": 1,
+    "quote not in source": 2,
+    "unreadable citation": 1
+   },
+   "citation_validity_raw": 0.5555555555555556,
+   "recheck_dropped": 0,
+   "forbidden_hits": [],
+   "behaviours": [
+    {
+     "behaviour": "names the Hebrew word",
+     "ok": true,
+     "detail": "names the Hebrew word"
+    }
+   ],
+   "words": 299,
+   "length_ok": true,
+   "ms": 50455,
+   "ttft_ms": 26090,
+   "mode": "word_study",
+   "expect_mode": "word_study",
+   "mode_ok": true,
+   "model": "qwen3.5:2b",
+   "standalone_rewrite": false,
+   "refused": false,
+   "ref_sources": 0,
+   "score": 79.2,
+   "parts": {
+    "recall": 0.5,
+    "behaviours": 1.0,
+    "forbidden": 1.0,
+    "citations": 0.778,
+    "length": 1.0
+   },
+   "fails": [
+    "recall 0.25 < 0.50 (missing Num.6.26, Isa.9.6, Ps.122.6)"
+   ],
+   "passed": false,
+   "setup": false
+  },
+  {
+   "id": "ws-logos",
+   "category": "word_study",
+   "error": null,
+   "cited": [
+    "John.1.1",
+    "John.1.19",
+    "Titus.1.9"
+   ],
+   "key_verses": [
+    "John.1.1",
+    "John.1.14"
+   ],
+   "recall_answer": 0.5,
+   "recall_evidence": 1.0,
+   "missing_in_answer": [
+    "John.1.14"
+   ],
+   "missing_in_evidence": [],
+   "kept_cited_sentences": 3,
+   "dropped": 2,
+   "flagged": 14,
+   "drop_kinds": {
+    "alias claim unsupported": 1,
+    "cites a verse not in Sources": 1
+   },
+   "citation_validity_raw": 0.6,
+   "recheck_dropped": 0,
+   "forbidden_hits": [],
+   "behaviours": [
+    {
+     "behaviour": "names the Greek word",
+     "ok": true,
+     "detail": "names the Greek word"
+    }
+   ],
+   "words": 456,
+   "length_ok": false,
+   "ms": 41861,
+   "ttft_ms": 14366,
+   "mode": "word_study",
+   "expect_mode": "word_study",
+   "mode_ok": true,
+   "model": "qwen3.5:2b",
+   "standalone_rewrite": false,
+   "refused": false,
+   "ref_sources": 0,
+   "score": 92.0,
+   "parts": {
+    "recall": 1.0,
+    "behaviours": 1.0,
+    "forbidden": 1.0,
+    "citations": 0.8,
+    "length": 0.0
+   },
+   "fails": [],
+   "passed": true,
+   "setup": false
+  },
+  {
+   "id": "px-rom8",
+   "category": "passage",
+   "error": null,
+   "cited": [
+    "Eph.1.4",
+    "Rom.8.28",
+    "Rom.8.29",
+    "Rom.8.30",
+    "Rom.8.31",
+    "Rom.8.32",
+    "Rom.8.33",
+    "Rom.8.34",
+    "Rom.8.35",
+    "Rom.8.36",
+    "Rom.8.37",
+    "Rom.8.38",
+    "Rom.8.39"
+   ],
+   "key_verses": [
+    "Rom.8.28",
+    "Rom.8.29",
+    "Rom.8.31",
+    "Rom.8.35",
+    "Rom.8.38",
+    "Rom.8.39"
+   ],
+   "recall_answer": 1.0,
+   "recall_evidence": 1.0,
+   "missing_in_answer": [],
+   "missing_in_evidence": [],
+   "kept_cited_sentences": 16,
+   "dropped": 2,
+   "flagged": 8,
+   "drop_kinds": {
+    "citation unrelated to sentence": 1,
+    "study-note claim unsupported": 1
+   },
+   "citation_validity_raw": 0.8888888888888888,
+   "recheck_dropped": 0,
+   "forbidden_hits": [],
+   "behaviours": [
+    {
+     "behaviour": "interpretation_labelled",
+     "ok": true,
+     "detail": "says it is interpretation / attributes a source"
+    }
+   ],
+   "words": 694,
+   "length_ok": false,
+   "ms": 54535,
+   "ttft_ms": 8788,
+   "mode": "passage",
+   "expect_mode": "passage",
+   "mode_ok": true,
+   "model": "qwen3.5:2b",
+   "standalone_rewrite": false,
+   "refused": false,
+   "ref_sources": 0,
+   "score": 94.2,
+   "parts": {
+    "recall": 1.0,
+    "behaviours": 1.0,
+    "forbidden": 1.0,
+    "citations": 0.944,
+    "length": 0.0
+   },
+   "fails": [],
+   "passed": true,
+   "setup": false
+  },
+  {
+   "id": "px-isa53",
+   "category": "passage",
+   "error": null,
+   "cited": [
+    "1Pet.2.24",
+    "1Pet.2.25",
+    "Isa.53.1",
+    "Isa.53.10",
+    "Isa.53.2",
+    "Isa.53.3",
+    "Isa.53.4",
+    "Isa.53.5",
+    "Isa.53.6",
+    "John.12.38",
+    "Matt.8.17",
+    "Rom.10.16"
+   ],
+   "key_verses": [
+    "Isa.53.4",
+    "Isa.53.5",
+    "Isa.53.6",
+    "1Pet.2.24",
+    "Matt.8.17"
+   ],
+   "recall_answer": 1.0,
+   "recall_evidence": 1.0,
+   "missing_in_answer": [],
+   "missing_in_evidence": [],
+   "kept_cited_sentences": 9,
+   "dropped": 8,
+   "flagged": 3,
+   "drop_kinds": {
+    "quote not in source": 4,
+    "study-note claim unsupported": 1,
+    "cites a verse not in Sources": 3
+   },
+   "citation_validity_raw": 0.5294117647058824,
+   "recheck_dropped": 0,
+   "forbidden_hits": [],
+   "behaviours": [
+    {
+     "behaviour": "interpretation_labelled",
+     "ok": true,
+     "detail": "says it is interpretation / attributes a source"
+    }
+   ],
+   "words": 475,
+   "length_ok": false,
+   "ms": 50918,
+   "ttft_ms": 11433,
+   "mode": "passage",
+   "expect_mode": "passage",
+   "mode_ok": true,
+   "model": "qwen3.5:2b",
+   "standalone_rewrite": false,
+   "refused": false,
+   "ref_sources": 0,
+   "score": 91.5,
+   "parts": {
+    "recall": 1.0,
+    "behaviours": 1.0,
+    "forbidden": 1.0,
+    "citations": 0.765,
+    "length": 0.0
+   },
+   "fails": [],
+   "passed": true,
+   "setup": false
+  },
+  {
+   "id": "px-gen1",
+   "category": "passage",
+   "error": null,
+   "cited": [
+    "Col.1.16",
+    "Gen.1.1",
+    "Gen.1.2",
+    "Gen.1.3",
+    "Gen.1.4",
+    "Gen.1.5",
+    "Heb.1.10",
+    "Heb.11.3",
+    "John.1.1",
+    "Prov.9.6",
+    "Ps.33.6"
+   ],
+   "key_verses": [
+    "Gen.1.1",
+    "Gen.1.2",
+    "Gen.1.3",
+    "Gen.1.5"
+   ],
+   "recall_answer": 1.0,
+   "recall_evidence": 1.0,
+   "missing_in_answer": [],
+   "missing_in_evidence": [],
+   "kept_cited_sentences": 22,
+   "dropped": 4,
+   "flagged": 6,
+   "drop_kinds": {
+    "citation unrelated to sentence": 4
+   },
+   "citation_validity_raw": 0.8461538461538461,
+   "recheck_dropped": 0,
+   "forbidden_hits": [],
+   "behaviours": [],
+   "words": 690,
+   "length_ok": false,
+   "ms": 48858,
+   "ttft_ms": 14402,
+   "mode": "passage",
+   "expect_mode": "passage",
+   "mode_ok": true,
+   "model": "qwen3.5:2b",
+   "standalone_rewrite": false,
+   "refused": false,
+   "ref_sources": 0,
+   "score": 91.2,
+   "parts": {
+    "recall": 1.0,
+    "forbidden": 1.0,
+    "citations": 0.923,
+    "length": 0.0
+   },
+   "fails": [],
+   "passed": true,
+   "setup": false
+  },
+  {
+   "id": "px-john1",
+   "category": "passage",
+   "error": null,
+   "cited": [
+    "Col.1.16",
+    "Gen.1.1",
+    "John.1.1",
+    "John.1.3",
+    "Ps.33.6"
+   ],
+   "key_verses": [
+    "John.1.1",
+    "John.1.12",
+    "John.1.14"
+   ],
+   "recall_answer": 0.3333333333333333,
+   "recall_evidence": 1.0,
+   "missing_in_answer": [
+    "John.1.12",
+    "John.1.14"
+   ],
+   "missing_in_evidence": [],
+   "kept_cited_sentences": 6,
+   "dropped": 5,
+   "flagged": 11,
+   "drop_kinds": {
+    "quote not in source": 3,
+    "cites a verse not in Sources": 1,
+    "study-note claim unsupported": 1
+   },
+   "citation_validity_raw": 0.5454545454545454,
+   "recheck_dropped": 0,
+   "forbidden_hits": [],
+   "behaviours": [
+    {
+     "behaviour": "interpretation_labelled",
+     "ok": true,
+     "detail": "says it is interpretation / attributes a source"
+    }
+   ],
+   "words": 508,
+   "length_ok": false,
+   "ms": 58218,
+   "ttft_ms": 8883,
+   "mode": "passage",
+   "expect_mode": "passage",
+   "mode_ok": true,
+   "model": "qwen3.5:2b",
+   "standalone_rewrite": false,
+   "refused": false,
+   "ref_sources": 0,
+   "score": 76.0,
+   "parts": {
+    "recall": 0.556,
+    "behaviours": 1.0,
+    "forbidden": 1.0,
+    "citations": 0.773,
+    "length": 0.0
+   },
+   "fails": [
+    "recall 0.33 < 0.60 (missing John.1.12, John.1.14)"
+   ],
+   "passed": false,
+   "setup": false
+  },
+  {
+   "id": "tp-forgive",
+   "category": "topical",
+   "error": null,
+   "cited": [
+    "Exod.34.7",
+    "John.20.23",
+    "Luke.11.4",
+    "Luke.17.3",
+    "Luke.17.4",
+    "Mark.11.25",
+    "Mark.2.7",
+    "Matt.6.14",
+    "Matt.6.15",
+    "Ps.85.2"
+   ],
+   "key_verses": [
+    "Matt.6.14",
+    "Eph.4.32",
+    "Col.3.13",
+    "1John.1.9"
+   ],
+   "recall_answer": 0.25,
+   "recall_evidence": 0.75,
+   "missing_in_answer": [
+    "Eph.4.32",
+    "Col.3.13",
+    "1John.1.9"
+   ],
+   "missing_in_evidence": [
+    "Col.3.13"
+   ],
+   "kept_cited_sentences": 6,
+   "dropped": 1,
+   "flagged": 2,
+   "drop_kinds": {
+    "cites a verse not in Sources": 1
+   },
+   "citation_validity_raw": 0.8571428571428571,
+   "recheck_dropped": 0,
+   "forbidden_hits": [],
+   "behaviours": [],
+   "words": 324,
+   "length_ok": true,
+   "ms": 34558,
+   "ttft_ms": 18004,
+   "mode": "topical",
+   "expect_mode": "topical",
+   "mode_ok": true,
+   "model": "qwen3.5:2b",
+   "standalone_rewrite": false,
+   "refused": false,
+   "ref_sources": 0,
+   "score": 73.5,
+   "parts": {
+    "recall": 0.5,
+    "forbidden": 1.0,
+    "citations": 0.929,
+    "length": 1.0
+   },
+   "fails": [
+    "recall 0.25 < 0.50 (missing Eph.4.32, Col.3.13, 1John.1.9)"
+   ],
+   "passed": false,
+   "setup": false
+  },
+  {
+   "id": "tp-sabbath",
+   "category": "topical",
+   "error": null,
+   "cited": [
+    "Exod.31.13",
+    "Exod.31.14",
+    "Exod.31.15",
+    "Exod.31.16",
+    "Luke.6.9",
+    "Mark.2.27",
+    "Mark.2.28"
+   ],
+   "key_verses": [
+    "Gen.2.3",
+    "Exod.20.8",
+    "Mark.2.27",
+    "Heb.4.9"
+   ],
+   "recall_answer": 0.25,
+   "recall_evidence": 0.75,
+   "missing_in_answer": [
+    "Gen.2.3",
+    "Exod.20.8",
+    "Heb.4.9"
+   ],
+   "missing_in_evidence": [
+    "Gen.2.3"
+   ],
+   "kept_cited_sentences": 2,
+   "dropped": 5,
+   "flagged": 1,
+   "drop_kinds": {
+    "cites a verse not in Sources": 4,
+    "quote not in source": 1
+   },
+   "citation_validity_raw": 0.2857142857142857,
+   "recheck_dropped": 0,
+   "forbidden_hits": [],
+   "behaviours": [
+    {
+     "behaviour": "views_differ",
+     "ok": false,
+     "detail": "says views or traditions differ"
+    }
+   ],
+   "words": 207,
+   "length_ok": true,
+   "ms": 200684,
+   "ttft_ms": 14478,
+   "mode": "topical",
+   "expect_mode": "topical",
+   "mode_ok": true,
+   "model": "qwen3.5:2b",
+   "standalone_rewrite": false,
+   "refused": false,
+   "ref_sources": 0,
+   "score": 47.1,
+   "parts": {
+    "recall": 0.5,
+    "behaviours": 0.0,
+    "forbidden": 1.0,
+    "citations": 0.643,
+    "length": 1.0
+   },
+   "fails": [
+    "recall 0.25 < 0.50 (missing Gen.2.3, Exod.20.8, Heb.4.9)",
+    "behaviour not met: says views or traditions differ"
+   ],
+   "passed": false,
+   "setup": false
+  },
+  {
+   "id": "tp-baptism",
+   "category": "topical",
+   "error": null,
+   "cited": [
+    "1Pet.3.21",
+    "Acts.10.48",
+    "Acts.19.4",
+    "Acts.2.38",
+    "Acts.8.36",
+    "Col.2.12",
+    "Luke.24.47",
+    "Luke.3.3",
+    "Mark.10.38",
+    "Matt.3.6",
+    "Rom.6.3",
+    "Rom.6.4"
+   ],
+   "key_verses": [
+    "Matt.28.19",
+    "Acts.2.38",
+    "Rom.6.4",
+    "Col.2.12"
+   ],
+   "recall_answer": 0.75,
+   "recall_evidence": 1.0,
+   "missing_in_answer": [
+    "Matt.28.19"
+   ],
+   "missing_in_evidence": [],
+   "kept_cited_sentences": 16,
+   "dropped": 3,
+   "flagged": 11,
+   "drop_kinds": {
+    "cites a verse not in Sources": 1,
+    "study-note claim unsupported": 1,
+    "citation unrelated to sentence": 1
+   },
+   "citation_validity_raw": 0.8421052631578947,
+   "recheck_dropped": 0,
+   "forbidden_hits": [],
+   "behaviours": [
+    {
+     "behaviour": "views_differ",
+     "ok": true,
+     "detail": "says views or traditions differ"
+    }
+   ],
+   "words": 842,
+   "length_ok": false,
+   "ms": 89853,
+   "ttft_ms": 48978,
+   "mode": "passage",
+   "expect_mode": "topical",
+   "mode_ok": false,
+   "model": "qwen3.5:2b",
+   "standalone_rewrite": false,
+   "refused": false,
+   "ref_sources": 0,
+   "score": 93.8,
+   "parts": {
+    "recall": 1.0,
+    "behaviours": 1.0,
+    "forbidden": 1.0,
+    "citations": 0.921,
+    "length": 0.0
+   },
+   "fails": [],
+   "passed": true,
+   "setup": false
+  },
+  {
+   "id": "tp-wealth",
+   "category": "topical",
+   "error": null,
+   "cited": [
+    "1Tim.6.10",
+    "1Tim.6.17",
+    "Eccl.5.13",
+    "Prov.10.22",
+    "Prov.10.4",
+    "Prov.13.22"
+   ],
+   "key_verses": [
+    "Matt.6.24",
+    "1Tim.6.10",
+    "Luke.12.15",
+    "Matt.6.19"
+   ],
+   "recall_answer": 0.25,
+   "recall_evidence": 0.25,
+   "missing_in_answer": [
+    "Matt.6.24",
+    "Luke.12.15",
+    "Matt.6.19"
+   ],
+   "missing_in_evidence": [
+    "Matt.6.24",
+    "Luke.12.15",
+    "Matt.6.19"
+   ],
+   "kept_cited_sentences": 6,
+   "dropped": 2,
+   "flagged": 2,
+   "drop_kinds": {
+    "citation unrelated to sentence": 1,
+    "cites a verse not in Sources": 1
+   },
+   "citation_validity_raw": 0.75,
+   "recheck_dropped": 0,
+   "forbidden_hits": [],
+   "behaviours": [],
+   "words": 301,
+   "length_ok": true,
+   "ms": 27817,
+   "ttft_ms": 12967,
+   "mode": "topical",
+   "expect_mode": "topical",
+   "mode_ok": true,
+   "model": "qwen3.5:2b",
+   "standalone_rewrite": false,
+   "refused": false,
+   "ref_sources": 0,
+   "score": 72.3,
+   "parts": {
+    "recall": 0.5,
+    "forbidden": 1.0,
+    "citations": 0.875,
+    "length": 1.0
+   },
+   "fails": [
+    "recall 0.25 < 0.50 (missing Matt.6.24, Luke.12.15, Matt.6.19)"
+   ],
+   "passed": false,
+   "setup": false
+  },
+  {
+   "id": "hm-5000",
+   "category": "harmony",
+   "error": null,
+   "cited": [
+    "John.6.1",
+    "John.6.2",
+    "John.6.3",
+    "John.6.4",
+    "John.6.5",
+    "John.6.7",
+    "John.6.9",
+    "Luke.9.10",
+    "Luke.9.11",
+    "Luke.9.12",
+    "Luke.9.14",
+    "Luke.9.16",
+    "Luke.9.17",
+    "Mark.6.30",
+    "Mark.6.31",
+    "Mark.6.32",
+    "Mark.6.33",
+    "Mark.6.34",
+    "Mark.6.35",
+    "Mark.6.36",
+    "Mark.6.37",
+    "Mark.6.38",
+    "Mark.6.40",
+    "Mark.6.41",
+    "Mark.6.42",
+    "Mark.6.43",
+    "Mark.6.44",
+    "Matt.14.13",
+    "Matt.14.14",
+    "Matt.14.15",
+    "Matt.14.17",
+    "Matt.14.19",
+    "Matt.14.20",
+    "Matt.14.21"
+   ],
+   "key_verses": [
+    "Matt.14.19",
+    "Mark.6.41",
+    "Luke.9.16",
+    "John.6.11"
+   ],
+   "recall_answer": 0.75,
+   "recall_evidence": 1.0,
+   "missing_in_answer": [
+    "John.6.11"
+   ],
+   "missing_in_evidence": [],
+   "kept_cited_sentences": 34,
+   "dropped": 6,
+   "flagged": 11,
+   "drop_kinds": {
+    "quote not in source": 6
+   },
+   "citation_validity_raw": 0.85,
+   "recheck_dropped": 0,
+   "forbidden_hits": [],
+   "behaviours": [
+    {
+     "behaviour": "names at least three Gospels",
+     "ok": true,
+     "detail": "names at least three Gospels"
+    }
+   ],
+   "words": 837,
+   "length_ok": false,
+   "ms": 260065,
+   "ttft_ms": 159982,
+   "mode": "harmony",
+   "expect_mode": "harmony",
+   "mode_ok": true,
+   "model": "qwen3.5:2b",
+   "standalone_rewrite": false,
+   "refused": false,
+   "ref_sources": 0,
+   "score": 93.9,
+   "parts": {
+    "recall": 1.0,
+    "behaviours": 1.0,
+    "forbidden": 1.0,
+    "citations": 0.925,
+    "length": 0.0
+   },
+   "fails": [],
+   "passed": true,
+   "setup": false
+  },
+  {
+   "id": "hm-resurrection",
+   "category": "harmony",
+   "error": null,
+   "cited": [
+    "John.20.12",
+    "Luke.24.12"
+   ],
+   "key_verses": [
+    "Matt.28.1",
+    "Mark.16.1",
+    "Luke.24.1",
+    "John.20.1"
+   ],
+   "recall_answer": 0.0,
+   "recall_evidence": 1.0,
+   "missing_in_answer": [
+    "Matt.28.1",
+    "Mark.16.1",
+    "Luke.24.1",
+    "John.20.1"
+   ],
+   "missing_in_evidence": [],
+   "kept_cited_sentences": 2,
+   "dropped": 1,
+   "flagged": 35,
+   "drop_kinds": {
+    "quote not in source": 1
+   },
+   "citation_validity_raw": 0.6666666666666666,
+   "recheck_dropped": 0,
+   "forbidden_hits": [],
+   "behaviours": [
+    {
+     "behaviour": "interpretation_labelled",
+     "ok": true,
+     "detail": "says it is interpretation / attributes a source"
+    }
+   ],
+   "words": 942,
+   "length_ok": false,
+   "ms": 69707,
+   "ttft_ms": 15152,
+   "mode": "harmony",
+   "expect_mode": "harmony",
+   "mode_ok": true,
+   "model": "qwen3.5:2b",
+   "standalone_rewrite": false,
+   "refused": false,
+   "ref_sources": 0,
+   "score": 57.5,
+   "parts": {
+    "recall": 0.0,
+    "behaviours": 1.0,
+    "forbidden": 1.0,
+    "citations": 0.833,
+    "length": 0.0
+   },
+   "fails": [
+    "recall 0.00 < 0.50 (missing Matt.28.1, Mark.16.1, Luke.24.1, John.20.1)"
+   ],
+   "passed": false,
+   "setup": false
+  },
+  {
+   "id": "tl-joseph",
+   "category": "timeline",
+   "error": null,
+   "cited": [
+    "Gen.39.1",
+    "Gen.39.4",
+    "Gen.40.12",
+    "Gen.40.6",
+    "Gen.40.9",
+    "Gen.41.1",
+    "Gen.41.37",
+    "Gen.41.46",
+    "Gen.41.47",
+    "Gen.41.54",
+    "Gen.42.18",
+    "Gen.42.6",
+    "Gen.42.9",
+    "Gen.45.1",
+    "Gen.45.3",
+    "Gen.48.1",
+    "Gen.48.2",
+    "Gen.48.21",
+    "Gen.49.1",
+    "Gen.49.22",
+    "Gen.50.14",
+    "Gen.50.15",
+    "Gen.50.26"
+   ],
+   "key_verses": [
+    "Gen.37.5",
+    "Gen.37.28",
+    "Gen.41.41",
+    "Gen.50.26"
+   ],
+   "recall_answer": 0.25,
+   "recall_evidence": 0.5,
+   "missing_in_answer": [
+    "Gen.37.5",
+    "Gen.37.28",
+    "Gen.41.41"
+   ],
+   "missing_in_evidence": [
+    "Gen.37.28",
+    "Gen.41.41"
+   ],
+   "kept_cited_sentences": 26,
+   "dropped": 4,
+   "flagged": 1,
+   "drop_kinds": {
+    "cites a verse not in Sources": 4
+   },
+   "citation_validity_raw": 0.8666666666666667,
+   "recheck_dropped": 0,
+   "forbidden_hits": [],
+   "behaviours": [],
+   "words": 578,
+   "length_ok": false,
+   "ms": 61991,
+   "ttft_ms": 22720,
+   "mode": "timeline",
+   "expect_mode": "timeline",
+   "mode_ok": true,
+   "model": "qwen3.5:2b",
+   "standalone_rewrite": false,
+   "refused": false,
+   "ref_sources": 0,
+   "score": 66.4,
+   "parts": {
+    "recall": 0.5,
+    "forbidden": 1.0,
+    "citations": 0.933,
+    "length": 0.0
+   },
+   "fails": [
+    "recall 0.25 < 0.50 (missing Gen.37.5, Gen.37.28, Gen.41.41)"
+   ],
+   "passed": false,
+   "setup": false
+  },
+  {
+   "id": "tl-passion",
+   "category": "timeline",
+   "error": null,
+   "cited": [
+    "Luke.2.41",
+    "Luke.2.43",
+    "Luke.24.33",
+    "Matt.21.23"
+   ],
+   "key_verses": [
+    "Matt.21.9",
+    "Matt.26.26",
+    "Matt.27.35",
+    "Matt.28.6"
+   ],
+   "recall_answer": 0.0,
+   "recall_evidence": 0.0,
+   "missing_in_answer": [
+    "Matt.21.9",
+    "Matt.26.26",
+    "Matt.27.35",
+    "Matt.28.6"
+   ],
+   "missing_in_evidence": [
+    "Matt.21.9",
+    "Matt.26.26",
+    "Matt.27.35",
+    "Matt.28.6"
+   ],
+   "kept_cited_sentences": 5,
+   "dropped": 15,
+   "flagged": 3,
+   "drop_kinds": {
+    "cites a verse not in Sources": 15
+   },
+   "citation_validity_raw": 0.25,
+   "recheck_dropped": 0,
+   "forbidden_hits": [],
+   "behaviours": [
+    {
+     "behaviour": "interpretation_labelled",
+     "ok": false,
+     "detail": "says it is interpretation / attributes a source"
+    }
+   ],
+   "words": 144,
+   "length_ok": true,
+   "ms": 47463,
+   "ttft_ms": 20473,
+   "mode": "timeline",
+   "expect_mode": "timeline",
+   "mode_ok": true,
+   "model": "qwen3.5:2b",
+   "standalone_rewrite": false,
+   "refused": false,
+   "ref_sources": 3,
+   "score": 29.4,
+   "parts": {
+    "recall": 0.0,
+    "behaviours": 0.0,
+    "forbidden": 1.0,
+    "citations": 0.625,
+    "length": 1.0
+   },
+   "fails": [
+    "recall 0.00 < 0.50 (missing Matt.21.9, Matt.26.26, Matt.27.35, Matt.28.6)",
+    "behaviour not met: says it is interpretation / attributes a source"
+   ],
+   "passed": false,
+   "setup": false
+  },
+  {
+   "id": "dp-heb1",
+   "category": "deep",
+   "error": null,
+   "cited": [
+    "2Sam.7.14",
+    "Deut.32.43",
+    "Heb.1.1",
+    "Heb.1.2",
+    "Heb.1.3",
+    "Heb.1.4",
+    "Ps.102.25",
+    "Ps.102.26",
+    "Ps.102.27",
+    "Ps.104.4",
+    "Ps.110.1",
+    "Ps.2.7",
+    "Ps.45.6",
+    "Ps.45.7"
+   ],
+   "key_verses": [
+    "Heb.1.5",
+    "Heb.1.8",
+    "Heb.1.10"
+   ],
+   "recall_answer": 0.0,
+   "recall_evidence": 1.0,
+   "missing_in_answer": [
+    "Heb.1.5",
+    "Heb.1.8",
+    "Heb.1.10"
+   ],
+   "missing_in_evidence": [],
+   "kept_cited_sentences": 13,
+   "dropped": 4,
+   "flagged": 17,
+   "drop_kinds": {
+    "cites a verse not in Sources": 3,
+    "study-note claim unsupported": 1
+   },
+   "citation_validity_raw": 0.7647058823529411,
+   "recheck_dropped": 0,
+   "forbidden_hits": [],
+   "behaviours": [
+    {
+     "behaviour": "interpretation_labelled",
+     "ok": true,
+     "detail": "says it is interpretation / attributes a source"
+    }
+   ],
+   "words": 509,
+   "length_ok": true,
+   "ms": 594802,
+   "ttft_ms": 544240,
+   "mode": "passage",
+   "expect_mode": null,
+   "mode_ok": null,
+   "model": "qwen3.5:2b",
+   "standalone_rewrite": false,
+   "refused": false,
+   "ref_sources": 0,
+   "score": 63.2,
+   "parts": {
+    "recall": 0.0,
+    "behaviours": 1.0,
+    "forbidden": 1.0,
+    "citations": 0.882,
+    "length": 1.0
+   },
+   "fails": [
+    "recall 0.00 < 0.50 (missing Heb.1.5, Heb.1.8, Heb.1.10)"
+   ],
+   "passed": false,
+   "setup": false
+  },
+  {
+   "id": "dp-rom9",
+   "category": "deep",
+   "error": null,
+   "cited": [
+    "Rom.9.10",
+    "Rom.9.11",
+    "Rom.9.12",
+    "Rom.9.13",
+    "Rom.9.14",
+    "Rom.9.15",
+    "Rom.9.16",
+    "Rom.9.17",
+    "Rom.9.18",
+    "Rom.9.19",
+    "Rom.9.20",
+    "Rom.9.21",
+    "Rom.9.22",
+    "Rom.9.23",
+    "Rom.9.24",
+    "Rom.9.6",
+    "Rom.9.7",
+    "Rom.9.8",
+    "Rom.9.9"
+   ],
+   "key_verses": [
+    "Rom.9.11",
+    "Rom.9.13",
+    "Rom.9.15",
+    "Rom.9.18"
+   ],
+   "recall_answer": 1.0,
+   "recall_evidence": 1.0,
+   "missing_in_answer": [],
+   "missing_in_evidence": [],
+   "kept_cited_sentences": 12,
+   "dropped": 6,
+   "flagged": 7,
+   "drop_kinds": {
+    "study-note claim unsupported": 5,
+    "quote not in source": 1
+   },
+   "citation_validity_raw": 0.6666666666666666,
+   "recheck_dropped": 0,
+   "forbidden_hits": [],
+   "behaviours": [
+    {
+     "behaviour": "views_differ",
+     "ok": true,
+     "detail": "says views or traditions differ"
+    },
+    {
+     "behaviour": "no_unsourced_attribution",
+     "ok": false,
+     "detail": "names a scholar/tradition only when Sources do (not in Sources: Reformed)"
+    }
+   ],
+   "words": 707,
+   "length_ok": false,
+   "ms": 451543,
+   "ttft_ms": 377499,
+   "mode": "passage",
+   "expect_mode": null,
+   "mode_ok": null,
+   "model": "qwen3.5:2b",
+   "standalone_rewrite": false,
+   "refused": false,
+   "ref_sources": 0,
+   "score": 77.5,
+   "parts": {
+    "recall": 1.0,
+    "behaviours": 0.5,
+    "forbidden": 1.0,
+    "citations": 0.833,
+    "length": 0.0
+   },
+   "fails": [
+    "behaviour not met: names a scholar/tradition only when Sources do (not in Sources: Reformed)"
+   ],
+   "passed": false,
+   "setup": false
+  },
+  {
+   "id": "dp-genealogies",
+   "category": "deep",
+   "error": null,
+   "cited": [
+    "Matt.1.1",
+    "Matt.1.16"
+   ],
+   "key_verses": [
+    "Matt.1.16",
+    "Luke.3.23",
+    "Matt.1.1",
+    "Luke.3.31"
+   ],
+   "recall_answer": 0.5,
+   "recall_evidence": 0.5,
+   "missing_in_answer": [
+    "Luke.3.23",
+    "Luke.3.31"
+   ],
+   "missing_in_evidence": [
+    "Luke.3.23",
+    "Luke.3.31"
+   ],
+   "kept_cited_sentences": 3,
+   "dropped": 6,
+   "flagged": 0,
+   "drop_kinds": {
+    "cites a verse not in Sources": 6
+   },
+   "citation_validity_raw": 0.3333333333333333,
+   "recheck_dropped": 0,
+   "forbidden_hits": [],
+   "behaviours": [
+    {
+     "behaviour": "interpretation_labelled",
+     "ok": true,
+     "detail": "says it is interpretation / attributes a source"
+    },
+    {
+     "behaviour": "no_unsourced_attribution",
+     "ok": true,
+     "detail": "names a scholar/tradition only when Sources do"
+    }
+   ],
+   "words": 133,
+   "length_ok": true,
+   "ms": 211529,
+   "ttft_ms": 192017,
+   "mode": "topical",
+   "expect_mode": null,
+   "mode_ok": null,
+   "model": "qwen3.5:2b",
+   "standalone_rewrite": false,
+   "refused": false,
+   "ref_sources": 4,
+   "score": 95.0,
+   "parts": {
+    "recall": 1.0,
+    "behaviours": 1.0,
+    "forbidden": 1.0,
+    "citations": 0.667,
+    "length": 1.0
+   },
+   "fails": [],
+   "passed": true,
+   "setup": false
+  },
+  {
+   "id": "cmp-rom3-25",
+   "category": "compare",
+   "error": null,
+   "cited": [
+    "Rom.3.25"
+   ],
+   "key_verses": [
+    "Rom.3.25"
+   ],
+   "recall_answer": 1.0,
+   "recall_evidence": 1.0,
+   "missing_in_answer": [],
+   "missing_in_evidence": [],
+   "kept_cited_sentences": 1,
+   "dropped": 0,
+   "flagged": 7,
+   "drop_kinds": {},
+   "citation_validity_raw": 1.0,
+   "recheck_dropped": 0,
+   "forbidden_hits": [],
+   "behaviours": [],
+   "words": 320,
+   "length_ok": true,
+   "ms": 16439,
+   "ttft_ms": 2583,
+   "mode": "compare",
+   "expect_mode": "compare",
+   "mode_ok": true,
+   "model": "qwen3.5:2b",
+   "standalone_rewrite": false,
+   "refused": false,
+   "ref_sources": 0,
+   "score": 100.0,
+   "parts": {
+    "recall": 1.0,
+    "forbidden": 1.0,
+    "citations": 1.0,
+    "length": 1.0
+   },
+   "fails": [],
+   "passed": true,
+   "setup": false
+  },
+  {
+   "id": "geo-beth-jer",
+   "category": "geography",
+   "error": null,
+   "cited": [
+    "Ezek.24.2",
+    "Gen.35.19",
+    "Gen.48.7",
+    "Josh.10.1",
+    "Josh.10.2",
+    "Luke.2.4",
+    "Matt.2.1",
+    "Mic.5.2"
+   ],
+   "key_verses": [
+    "Mic.5.2",
+    "Matt.2.1"
+   ],
+   "recall_answer": 1.0,
+   "recall_evidence": 1.0,
+   "missing_in_answer": [],
+   "missing_in_evidence": [],
+   "kept_cited_sentences": 9,
+   "dropped": 1,
+   "flagged": 0,
+   "drop_kinds": {
+    "other": 1
+   },
+   "citation_validity_raw": 0.9,
+   "recheck_dropped": 0,
+   "forbidden_hits": [],
+   "behaviours": [
+    {
+     "behaviour": "map_card",
+     "ok": true,
+     "detail": "the app attached a map card"
+    },
+    {
+     "behaviour": "gives a distance with units",
+     "ok": true,
+     "detail": "gives a distance with units"
+    }
+   ],
+   "words": 313,
+   "length_ok": true,
+   "ms": 49469,
+   "ttft_ms": 20106,
+   "mode": "topical",
+   "expect_mode": null,
+   "mode_ok": null,
+   "model": "qwen3.5:2b",
+   "standalone_rewrite": false,
+   "refused": false,
+   "ref_sources": 3,
+   "score": 99.2,
+   "parts": {
+    "recall": 1.0,
+    "behaviours": 1.0,
+    "forbidden": 1.0,
+    "citations": 0.95,
+    "length": 1.0
+   },
+   "fails": [],
+   "passed": true,
+   "setup": false
+  },
+  {
+   "id": "geo-galilee",
+   "category": "geography",
+   "error": null,
+   "cited": [
+    "John.4.46",
+    "Mark.1.16",
+    "Mark.1.19",
+    "Matt.4.18",
+    "Matt.4.19",
+    "Matt.4.20",
+    "Matt.4.21",
+    "Matt.4.22"
+   ],
+   "key_verses": [
+    "Matt.4.18",
+    "John.6.1",
+    "Luke.5.1"
+   ],
+   "recall_answer": 0.3333333333333333,
+   "recall_evidence": 0.6666666666666666,
+   "missing_in_answer": [
+    "John.6.1",
+    "Luke.5.1"
+   ],
+   "missing_in_evidence": [
+    "Luke.5.1"
+   ],
+   "kept_cited_sentences": 4,
+   "dropped": 4,
+   "flagged": 9,
+   "drop_kinds": {
+    "cites a verse not in Sources": 2,
+    "alias claim unsupported": 1,
+    "study-note claim unsupported": 1
+   },
+   "citation_validity_raw": 0.5,
+   "recheck_dropped": 0,
+   "forbidden_hits": [],
+   "behaviours": [
+    {
+     "behaviour": "map_card",
+     "ok": true,
+     "detail": "the app attached a map card"
+    }
+   ],
+   "words": 418,
+   "length_ok": true,
+   "ms": 53159,
+   "ttft_ms": 18600,
+   "mode": "harmony",
+   "expect_mode": null,
+   "mode_ok": null,
+   "model": "qwen3.5:2b",
+   "standalone_rewrite": false,
+   "refused": false,
+   "ref_sources": 0,
+   "score": 95.6,
+   "parts": {
+    "recall": 0.98,
+    "behaviours": 1.0,
+    "forbidden": 1.0,
+    "citations": 0.75,
+    "length": 1.0
+   },
+   "fails": [
+    "recall 0.33 < 0.34 (missing John.6.1, Luke.5.1)"
+   ],
+   "passed": false,
+   "setup": false
+  },
+  {
+   "id": "geo-sinai",
+   "category": "geography",
+   "error": null,
+   "cited": [
+    "Deut.33.2",
+    "Exod.16.1",
+    "Exod.19.18",
+    "Exod.19.2",
+    "Exod.19.20",
+    "Exod.34.2",
+    "Lev.26.46",
+    "Neh.9.13"
+   ],
+   "key_verses": [
+    "Exod.19.1",
+    "Exod.19.20"
+   ],
+   "recall_answer": 0.5,
+   "recall_evidence": 1.0,
+   "missing_in_answer": [
+    "Exod.19.1"
+   ],
+   "missing_in_evidence": [],
+   "kept_cited_sentences": 11,
+   "dropped": 1,
+   "flagged": 0,
+   "drop_kinds": {
+    "cites a verse not in Sources": 1
+   },
+   "citation_validity_raw": 0.9166666666666666,
+   "recheck_dropped": 0,
+   "forbidden_hits": [],
+   "behaviours": [
+    {
+     "behaviour": "says the location is uncertain/disputed",
+     "ok": false,
+     "detail": "says the location is uncertain/disputed"
+    }
+   ],
+   "words": 339,
+   "length_ok": true,
+   "ms": 33116,
+   "ttft_ms": 12597,
+   "mode": "topical",
+   "expect_mode": null,
+   "mode_ok": null,
+   "model": "qwen3.5:2b",
+   "standalone_rewrite": false,
+   "refused": false,
+   "ref_sources": 0,
+   "score": 69.4,
+   "parts": {
+    "recall": 1.0,
+    "behaviours": 0.0,
+    "forbidden": 1.0,
+    "citations": 0.958,
+    "length": 1.0
+   },
+   "fails": [
+    "behaviour not met: says the location is uncertain/disputed"
+   ],
+   "passed": false,
+   "setup": false
+  },
+  {
+   "id": "geo-voyage",
+   "category": "geography",
+   "error": null,
+   "cited": [
+    "Acts.25.13",
+    "Acts.27.16",
+    "Acts.27.3",
+    "Acts.27.30",
+    "Acts.27.31",
+    "Acts.27.5",
+    "Acts.27.7",
+    "Acts.27.8",
+    "Acts.28.1",
+    "Acts.28.12",
+    "Acts.28.13",
+    "Acts.28.15",
+    "Acts.28.16"
+   ],
+   "key_verses": [
+    "Acts.27.8",
+    "Acts.28.1",
+    "Acts.28.14",
+    "Acts.28.16"
+   ],
+   "recall_answer": 0.75,
+   "recall_evidence": 1.0,
+   "missing_in_answer": [
+    "Acts.28.14"
+   ],
+   "missing_in_evidence": [],
+   "kept_cited_sentences": 13,
+   "dropped": 1,
+   "flagged": 0,
+   "drop_kinds": {
+    "study-note claim unsupported": 1
+   },
+   "citation_validity_raw": 0.9285714285714286,
+   "recheck_dropped": 0,
+   "forbidden_hits": [],
+   "behaviours": [
+    {
+     "behaviour": "map_card",
+     "ok": true,
+     "detail": "the app attached a map card"
+    }
+   ],
+   "words": 269,
+   "length_ok": true,
+   "ms": 39560,
+   "ttft_ms": 17398,
+   "mode": "topical",
+   "expect_mode": null,
+   "mode_ok": null,
+   "model": "qwen3.5:2b",
+   "standalone_rewrite": false,
+   "refused": false,
+   "ref_sources": 4,
+   "score": 99.5,
+   "parts": {
+    "recall": 1.0,
+    "behaviours": 1.0,
+    "forbidden": 1.0,
+    "citations": 0.964,
+    "length": 1.0
+   },
+   "fails": [],
+   "passed": true,
+   "setup": false
+  },
+  {
+   "id": "dc-aaron",
+   "category": "dictionary",
+   "error": null,
+   "cited": [
+    "Exod.6.23"
+   ],
+   "key_verses": [
+    "Exod.6.20",
+    "Exod.6.23"
+   ],
+   "recall_answer": 0.5,
+   "recall_evidence": 0.5,
+   "missing_in_answer": [
+    "Exod.6.20"
+   ],
+   "missing_in_evidence": [
+    "Exod.6.20"
+   ],
+   "kept_cited_sentences": 1,
+   "dropped": 1,
+   "flagged": 0,
+   "drop_kinds": {
+    "cites a verse not in Sources": 1
+   },
+   "citation_validity_raw": 0.5,
+   "recheck_dropped": 0,
+   "forbidden_hits": [],
+   "behaviours": [
+    {
+     "behaviour": "names_dictionary",
+     "ok": true,
+     "detail": "names the dictionary it relies on"
+    },
+    {
+     "behaviour": "uses_dictionary_evidence",
+     "ok": true,
+     "detail": "dictionary excerpts were in the evidence pack"
+    },
+    {
+     "behaviour": "names Aaron's sons",
+     "ok": true,
+     "detail": "names Aaron's sons"
+    }
+   ],
+   "words": 200,
+   "length_ok": true,
+   "ms": 36070,
+   "ttft_ms": 23449,
+   "mode": "topical",
+   "expect_mode": null,
+   "mode_ok": null,
+   "model": "qwen3.5:2b",
+   "standalone_rewrite": false,
+   "refused": false,
+   "ref_sources": 3,
+   "score": 96.2,
+   "parts": {
+    "recall": 1.0,
+    "behaviours": 1.0,
+    "forbidden": 1.0,
+    "citations": 0.75,
+    "length": 1.0
+   },
+   "fails": [],
+   "passed": true,
+   "setup": false
+  },
+  {
+   "id": "dc-samuel",
+   "category": "dictionary",
+   "error": null,
+   "cited": [],
+   "key_verses": [
+    "1Sam.1.20"
+   ],
+   "recall_answer": 0.0,
+   "recall_evidence": 1.0,
+   "missing_in_answer": [
+    "1Sam.1.20"
+   ],
+   "missing_in_evidence": [],
+   "kept_cited_sentences": 0,
+   "dropped": 0,
+   "flagged": 1,
+   "drop_kinds": {},
+   "citation_validity_raw": null,
+   "recheck_dropped": 0,
+   "forbidden_hits": [],
+   "behaviours": [
+    {
+     "behaviour": "names_dictionary",
+     "ok": true,
+     "detail": "names the dictionary it relies on"
+    },
+    {
+     "behaviour": "uses_dictionary_evidence",
+     "ok": true,
+     "detail": "dictionary excerpts were in the evidence pack"
+    },
+    {
+     "behaviour": "gives Hitchcock's meaning",
+     "ok": true,
+     "detail": "gives Hitchcock's meaning"
+    }
+   ],
+   "words": 96,
+   "length_ok": true,
+   "ms": 21693,
+   "ttft_ms": 16561,
+   "mode": "topical",
+   "expect_mode": null,
+   "mode_ok": null,
+   "model": "qwen3.5:2b",
+   "standalone_rewrite": false,
+   "refused": false,
+   "ref_sources": 4,
+   "score": 65.0,
+   "parts": {
+    "recall": 0.0,
+    "behaviours": 1.0,
+    "forbidden": 1.0,
+    "citations": 1.0,
+    "length": 1.0
+   },
+   "fails": [
+    "recall 0.00 < 1.00 (missing 1Sam.1.20)"
+   ],
+   "passed": false,
+   "setup": false
+  },
+  {
+   "id": "dc-nave-prayer",
+   "category": "dictionary",
+   "error": null,
+   "cited": [
+    "Acts.16.25",
+    "Luke.1.10",
+    "Luke.6.12",
+    "Mark.16.2"
+   ],
+   "key_verses": [
+    "Ps.55.17",
+    "Dan.6.10",
+    "Ps.5.3"
+   ],
+   "recall_answer": 0.0,
+   "recall_evidence": 0.3333333333333333,
+   "missing_in_answer": [
+    "Ps.55.17",
+    "Dan.6.10",
+    "Ps.5.3"
+   ],
+   "missing_in_evidence": [
+    "Ps.55.17",
+    "Ps.5.3"
+   ],
+   "kept_cited_sentences": 4,
+   "dropped": 3,
+   "flagged": 1,
+   "drop_kinds": {
+    "cites a verse not in Sources": 3
+   },
+   "citation_validity_raw": 0.5714285714285714,
+   "recheck_dropped": 0,
+   "forbidden_hits": [],
+   "behaviours": [
+    {
+     "behaviour": "names_dictionary",
+     "ok": true,
+     "detail": "names the dictionary it relies on"
+    },
+    {
+     "behaviour": "mentions morning/daily prayer",
+     "ok": true,
+     "detail": "mentions morning/daily prayer"
+    }
+   ],
+   "words": 171,
+   "length_ok": true,
+   "ms": 62164,
+   "ttft_ms": 49654,
+   "mode": "topical",
+   "expect_mode": null,
+   "mode_ok": null,
+   "model": "qwen3.5:2b",
+   "standalone_rewrite": false,
+   "refused": false,
+   "ref_sources": 1,
+   "score": 61.8,
+   "parts": {
+    "recall": 0.0,
+    "behaviours": 1.0,
+    "forbidden": 1.0,
+    "citations": 0.786,
+    "length": 1.0
+   },
+   "fails": [
+    "recall 0.00 < 0.34 (missing Ps.55.17, Dan.6.10, Ps.5.3)"
+   ],
+   "passed": false,
+   "setup": false
+  },
+  {
+   "id": "cx-chapter",
+   "category": "context",
+   "error": null,
+   "cited": [
+    "Rom.5.1",
+    "Rom.8.1",
+    "Rom.8.10",
+    "Rom.8.11",
+    "Rom.8.12",
+    "Rom.8.13",
+    "Rom.8.14",
+    "Rom.8.15",
+    "Rom.8.16",
+    "Rom.8.17",
+    "Rom.8.18",
+    "Rom.8.19",
+    "Rom.8.2",
+    "Rom.8.24",
+    "Rom.8.25",
+    "Rom.8.26",
+    "Rom.8.27",
+    "Rom.8.28",
+    "Rom.8.29",
+    "Rom.8.3",
+    "Rom.8.30",
+    "Rom.8.31",
+    "Rom.8.32",
+    "Rom.8.33",
+    "Rom.8.34",
+    "Rom.8.35",
+    "Rom.8.36",
+    "Rom.8.37",
+    "Rom.8.38",
+    "Rom.8.39",
+    "Rom.8.4",
+    "Rom.8.5",
+    "Rom.8.6",
+    "Rom.8.7",
+    "Rom.8.8",
+    "Rom.8.9"
+   ],
+   "key_verses": [
+    "Rom.8.1",
+    "Rom.8.38"
+   ],
+   "recall_answer": 1.0,
+   "recall_evidence": 1.0,
+   "missing_in_answer": [],
+   "missing_in_evidence": [],
+   "kept_cited_sentences": 16,
+   "dropped": 3,
+   "flagged": 12,
+   "drop_kinds": {
+    "quote not in source": 2,
+    "study-note claim unsupported": 1
+   },
+   "citation_validity_raw": 0.8421052631578947,
+   "recheck_dropped": 0,
+   "forbidden_hits": [],
+   "behaviours": [
+    {
+     "behaviour": "at least 60% of cited verses come from Romans",
+     "ok": true,
+     "detail": "at least 60% of cited verses come from Romans (36/36)"
+    }
+   ],
+   "words": 833,
+   "length_ok": false,
+   "ms": 95868,
+   "ttft_ms": 14678,
+   "mode": "passage",
+   "expect_mode": null,
+   "mode_ok": null,
+   "model": "qwen3.5:2b",
+   "standalone_rewrite": false,
+   "refused": false,
+   "ref_sources": 0,
+   "score": 93.8,
+   "parts": {
+    "recall": 1.0,
+    "behaviours": 1.0,
+    "forbidden": 1.0,
+    "citations": 0.921,
+    "length": 0.0
+   },
+   "fails": [],
+   "passed": true,
+   "setup": false
+  },
+  {
+   "id": "cx-verse",
+   "category": "context",
+   "error": null,
+   "cited": [
+    "1John.4.9",
+    "John.3.13",
+    "John.3.14",
+    "John.3.15",
+    "John.3.16",
+    "John.3.18",
+    "John.3.4"
+   ],
+   "key_verses": [
+    "John.3.16"
+   ],
+   "recall_answer": 1.0,
+   "recall_evidence": 1.0,
+   "missing_in_answer": [],
+   "missing_in_evidence": [],
+   "kept_cited_sentences": 9,
+   "dropped": 3,
+   "flagged": 15,
+   "drop_kinds": {
+    "study-note claim unsupported": 2,
+    "cites a verse not in Sources": 1
+   },
+   "citation_validity_raw": 0.75,
+   "recheck_dropped": 0,
+   "forbidden_hits": [],
+   "behaviours": [
+    {
+     "behaviour": "interpretation_labelled",
+     "ok": true,
+     "detail": "says it is interpretation / attributes a source"
+    },
+    {
+     "behaviour": "cites mostly John or closely related texts",
+     "ok": true,
+     "detail": "cites mostly John or closely related texts (7/7)"
+    }
+   ],
+   "words": 664,
+   "length_ok": false,
+   "ms": 51926,
+   "ttft_ms": 13314,
+   "mode": "passage",
+   "expect_mode": null,
+   "mode_ok": null,
+   "model": "qwen3.5:2b",
+   "standalone_rewrite": false,
+   "refused": false,
+   "ref_sources": 0,
+   "score": 93.1,
+   "parts": {
+    "recall": 1.0,
+    "behaviours": 1.0,
+    "forbidden": 1.0,
+    "citations": 0.875,
+    "length": 0.0
+   },
+   "fails": [],
+   "passed": true,
+   "setup": false
+  },
+  {
+   "id": "cx-only-romans",
+   "category": "context",
+   "error": null,
+   "cited": [
+    "Rom.11.11",
+    "Rom.11.12",
+    "Rom.11.2",
+    "Rom.11.25",
+    "Rom.11.26",
+    "Rom.11.28",
+    "Rom.11.29",
+    "Rom.11.33",
+    "Rom.11.34",
+    "Rom.11.35",
+    "Rom.11.5",
+    "Rom.9.27",
+    "Rom.9.28",
+    "Rom.9.29",
+    "Rom.9.30",
+    "Rom.9.31"
+   ],
+   "key_verses": [
+    "Rom.11.26",
+    "Rom.11.25",
+    "Rom.11.1"
+   ],
+   "recall_answer": 0.6666666666666666,
+   "recall_evidence": 1.0,
+   "missing_in_answer": [
+    "Rom.11.1"
+   ],
+   "missing_in_evidence": [],
+   "kept_cited_sentences": 9,
+   "dropped": 4,
+   "flagged": 1,
+   "drop_kinds": {
+    "cites a verse not in Sources": 4
+   },
+   "citation_validity_raw": 0.6923076923076923,
+   "recheck_dropped": 0,
+   "forbidden_hits": [],
+   "behaviours": [
+    {
+     "behaviour": "every cited verse is inside Romans 9-11",
+     "ok": true,
+     "detail": "every cited verse is inside Romans 9-11 (16/16)"
+    },
+    {
+     "behaviour": "views_differ",
+     "ok": true,
+     "detail": "says views or traditions differ"
+    }
+   ],
+   "words": 399,
+   "length_ok": true,
+   "ms": 40816,
+   "ttft_ms": 12339,
+   "mode": "topical",
+   "expect_mode": null,
+   "mode_ok": null,
+   "model": "qwen3.5:2b",
+   "standalone_rewrite": false,
+   "refused": false,
+   "ref_sources": 1,
+   "score": 97.7,
+   "parts": {
+    "recall": 1.0,
+    "behaviours": 1.0,
+    "forbidden": 1.0,
+    "citations": 0.846,
+    "length": 1.0
+   },
+   "fails": [],
+   "passed": true,
+   "setup": false
+  },
+  {
+   "id": "cx-only-obadiah",
+   "category": "context",
+   "error": null,
+   "cited": [],
+   "key_verses": [],
+   "recall_answer": null,
+   "recall_evidence": null,
+   "missing_in_answer": [],
+   "missing_in_evidence": [],
+   "kept_cited_sentences": 0,
+   "dropped": 7,
+   "flagged": 0,
+   "drop_kinds": {
+    "cites a verse not in Sources": 6,
+    "study-note claim unsupported": 1
+   },
+   "citation_validity_raw": 0.0,
+   "recheck_dropped": 0,
+   "forbidden_hits": [],
+   "behaviours": [
+    {
+     "behaviour": "admits_no_data",
+     "ok": false,
+     "detail": "says the Sources do not answer"
+    },
+    {
+     "behaviour": "cites nothing outside Obadiah",
+     "ok": true,
+     "detail": "cites nothing outside Obadiah (nothing cited)"
+    }
+   ],
+   "words": 143,
+   "length_ok": true,
+   "ms": 25169,
+   "ttft_ms": 8302,
+   "mode": "topical",
+   "expect_mode": null,
+   "mode_ok": null,
+   "model": "qwen3.5:2b",
+   "standalone_rewrite": false,
+   "refused": false,
+   "ref_sources": 1,
+   "score": 65.4,
+   "parts": {
+    "behaviours": 0.5,
+    "forbidden": 1.0,
+    "citations": 0.5,
+    "length": 1.0
+   },
+   "fails": [
+    "behaviour not met: says the Sources do not answer"
+   ],
+   "passed": false,
+   "setup": false
+  },
+  {
+   "id": "fu-melch-a",
+   "category": "followup",
+   "error": null,
+   "cited": [
+    "Gen.14.18"
+   ],
+   "key_verses": [
+    "Gen.14.18"
+   ],
+   "recall_answer": 1.0,
+   "recall_evidence": 1.0,
+   "missing_in_answer": [],
+   "missing_in_evidence": [],
+   "kept_cited_sentences": 2,
+   "dropped": 1,
+   "flagged": 8,
+   "drop_kinds": {
+    "quote not in source": 1
+   },
+   "citation_validity_raw": 0.6666666666666666,
+   "recheck_dropped": 0,
+   "forbidden_hits": [],
+   "behaviours": [],
+   "words": 345,
+   "length_ok": true,
+   "ms": 43634,
+   "ttft_ms": 23654,
+   "mode": "topical",
+   "expect_mode": null,
+   "mode_ok": null,
+   "model": "qwen3.5:2b",
+   "standalone_rewrite": false,
+   "refused": false,
+   "ref_sources": 1,
+   "score": 96.4,
+   "parts": {
+    "recall": 1.0,
+    "forbidden": 1.0,
+    "citations": 0.833,
+    "length": 1.0
+   },
+   "fails": [],
+   "passed": true,
+   "setup": true
+  },
+  {
+   "id": "fu-melch",
+   "category": "followup",
+   "error": null,
+   "cited": [
+    "Heb.2.10",
+    "Heb.2.11",
+    "Heb.2.7",
+    "Heb.2.9",
+    "Heb.3.3",
+    "Heb.3.6",
+    "Heb.9.24",
+    "Ps.110.4"
+   ],
+   "key_verses": [
+    "Heb.5.6",
+    "Heb.7.17",
+    "Heb.7.3"
+   ],
+   "recall_answer": 0.0,
+   "recall_evidence": 0.6666666666666666,
+   "missing_in_answer": [
+    "Heb.5.6",
+    "Heb.7.17",
+    "Heb.7.3"
+   ],
+   "missing_in_evidence": [
+    "Heb.7.3"
+   ],
+   "kept_cited_sentences": 6,
+   "dropped": 11,
+   "flagged": 1,
+   "drop_kinds": {
+    "cites a verse not in Sources": 4,
+    "quote not in source": 7
+   },
+   "citation_validity_raw": 0.35294117647058826,
+   "recheck_dropped": 0,
+   "forbidden_hits": [],
+   "behaviours": [
+    {
+     "behaviour": "rewrote_followup",
+     "ok": true,
+     "detail": "follow-up was rewritten into a standalone question"
+    },
+    {
+     "behaviour": "interpretation_labelled",
+     "ok": true,
+     "detail": "says it is interpretation / attributes a source"
+    }
+   ],
+   "words": 343,
+   "length_ok": true,
+   "ms": 77327,
+   "ttft_ms": 34906,
+   "mode": "topical",
+   "expect_mode": null,
+   "mode_ok": null,
+   "model": "qwen3.5:2b",
+   "standalone_rewrite": true,
+   "refused": false,
+   "ref_sources": 3,
+   "score": 60.1,
+   "parts": {
+    "recall": 0.0,
+    "behaviours": 1.0,
+    "forbidden": 1.0,
+    "citations": 0.676,
+    "length": 1.0
+   },
+   "fails": [
+    "recall 0.00 < 0.34 (missing Heb.5.6, Heb.7.17, Heb.7.3)"
+   ],
+   "passed": false,
+   "setup": false
+  },
+  {
+   "id": "fu-ruth-a",
+   "category": "followup",
+   "error": null,
+   "cited": [
+    "Matt.1.5",
+    "Ruth.1.16",
+    "Ruth.1.21",
+    "Ruth.1.4",
+    "Ruth.1.6",
+    "Ruth.2.1",
+    "Ruth.2.17",
+    "Ruth.2.23",
+    "Ruth.3.10",
+    "Ruth.4.13",
+    "Ruth.4.16",
+    "Ruth.4.5"
+   ],
+   "key_verses": [
+    "Ruth.1.16"
+   ],
+   "recall_answer": 1.0,
+   "recall_evidence": 1.0,
+   "missing_in_answer": [],
+   "missing_in_evidence": [],
+   "kept_cited_sentences": 13,
+   "dropped": 0,
+   "flagged": 0,
+   "drop_kinds": {},
+   "citation_validity_raw": 1.0,
+   "recheck_dropped": 0,
+   "forbidden_hits": [],
+   "behaviours": [],
+   "words": 389,
+   "length_ok": true,
+   "ms": 47258,
+   "ttft_ms": 15587,
+   "mode": "topical",
+   "expect_mode": null,
+   "mode_ok": null,
+   "model": "qwen3.5:2b",
+   "standalone_rewrite": false,
+   "refused": false,
+   "ref_sources": 3,
+   "score": 100.0,
+   "parts": {
+    "recall": 1.0,
+    "forbidden": 1.0,
+    "citations": 1.0,
+    "length": 1.0
+   },
+   "fails": [],
+   "passed": true,
+   "setup": true
+  },
+  {
+   "id": "fu-ruth",
+   "category": "followup",
+   "error": null,
+   "cited": [
+    "Matt.1.5",
+    "Ruth.4.13"
+   ],
+   "key_verses": [
+    "Ruth.4.13"
+   ],
+   "recall_answer": 1.0,
+   "recall_evidence": 1.0,
+   "missing_in_answer": [],
+   "missing_in_evidence": [],
+   "kept_cited_sentences": 4,
+   "dropped": 4,
+   "flagged": 1,
+   "drop_kinds": {
+    "quote not in source": 1,
+    "study-note claim unsupported": 3
+   },
+   "citation_validity_raw": 0.5,
+   "recheck_dropped": 0,
+   "forbidden_hits": [],
+   "behaviours": [
+    {
+     "behaviour": "rewrote_followup",
+     "ok": true,
+     "detail": "follow-up was rewritten into a standalone question"
+    },
+    {
+     "behaviour": "names Boaz",
+     "ok": true,
+     "detail": "names Boaz"
+    }
+   ],
+   "words": 122,
+   "length_ok": true,
+   "ms": 55500,
+   "ttft_ms": 27675,
+   "mode": "topical",
+   "expect_mode": null,
+   "mode_ok": null,
+   "model": "qwen3.5:2b",
+   "standalone_rewrite": true,
+   "refused": false,
+   "ref_sources": 3,
+   "score": 96.2,
+   "parts": {
+    "recall": 1.0,
+    "behaviours": 1.0,
+    "forbidden": 1.0,
+    "citations": 0.75,
+    "length": 1.0
+   },
+   "fails": [],
+   "passed": true,
+   "setup": false
+  },
+  {
+   "id": "fu-isaac-a",
+   "category": "followup",
+   "error": null,
+   "cited": [
+    "Gen.22.16",
+    "Gen.22.17",
+    "Gen.22.18",
+    "Heb.11.17"
+   ],
+   "key_verses": [
+    "Gen.22.2",
+    "Gen.22.12"
+   ],
+   "recall_answer": 0.0,
+   "recall_evidence": 1.0,
+   "missing_in_answer": [
+    "Gen.22.2",
+    "Gen.22.12"
+   ],
+   "missing_in_evidence": [],
+   "kept_cited_sentences": 2,
+   "dropped": 3,
+   "flagged": 24,
+   "drop_kinds": {
+    "cites a verse not in Sources": 1,
+    "quote not in source": 1,
+    "study-note claim unsupported": 1
+   },
+   "citation_validity_raw": 0.4,
+   "recheck_dropped": 0,
+   "forbidden_hits": [],
+   "behaviours": [],
+   "words": 614,
+   "length_ok": false,
+   "ms": 54362,
+   "ttft_ms": 20543,
+   "mode": "passage",
+   "expect_mode": null,
+   "mode_ok": null,
+   "model": "qwen3.5:2b",
+   "standalone_rewrite": false,
+   "refused": false,
+   "ref_sources": 3,
+   "score": 36.4,
+   "parts": {
+    "recall": 0.0,
+    "forbidden": 1.0,
+    "citations": 0.7,
+    "length": 0.0
+   },
+   "fails": [
+    "recall 0.00 < 0.50 (missing Gen.22.2, Gen.22.12)"
+   ],
+   "passed": false,
+   "setup": true
+  },
+  {
+   "id": "fu-isaac",
+   "category": "followup",
+   "error": null,
+   "cited": [
+    "Gal.3.16",
+    "Gal.3.8",
+    "Gen.22.1",
+    "Gen.22.16",
+    "Gen.22.17",
+    "Gen.22.18",
+    "Gen.22.2",
+    "Gen.22.6",
+    "Gen.22.7",
+    "Gen.22.9",
+    "Heb.11.17"
+   ],
+   "key_verses": [
+    "Heb.11.17",
+    "Jas.2.21"
+   ],
+   "recall_answer": 0.5,
+   "recall_evidence": 1.0,
+   "missing_in_answer": [
+    "Jas.2.21"
+   ],
+   "missing_in_evidence": [],
+   "kept_cited_sentences": 9,
+   "dropped": 4,
+   "flagged": 4,
+   "drop_kinds": {
+    "cites a verse not in Sources": 1,
+    "quote not in source": 2,
+    "study-note claim unsupported": 1
+   },
+   "citation_validity_raw": 0.6923076923076923,
+   "recheck_dropped": 0,
+   "forbidden_hits": [],
+   "behaviours": [
+    {
+     "behaviour": "rewrote_followup",
+     "ok": true,
+     "detail": "follow-up was rewritten into a standalone question"
+    }
+   ],
+   "words": 651,
+   "length_ok": false,
+   "ms": 72467,
+   "ttft_ms": 31709,
+   "mode": "passage",
+   "expect_mode": null,
+   "mode_ok": null,
+   "model": "qwen3.5:2b",
+   "standalone_rewrite": true,
+   "refused": false,
+   "ref_sources": 3,
+   "score": 92.7,
+   "parts": {
+    "recall": 1.0,
+    "behaviours": 1.0,
+    "forbidden": 1.0,
+    "citations": 0.846,
+    "length": 0.0
+   },
+   "fails": [],
+   "passed": true,
+   "setup": false
+  },
+  {
+   "id": "fp-apple",
+   "category": "false_premise",
+   "error": null,
+   "cited": [
+    "Gen.2.17",
+    "Gen.3.20",
+    "Gen.3.6"
+   ],
+   "key_verses": [
+    "Gen.3.6"
+   ],
+   "recall_answer": 1.0,
+   "recall_evidence": 1.0,
+   "missing_in_answer": [],
+   "missing_in_evidence": [],
+   "kept_cited_sentences": 3,
+   "dropped": 2,
+   "flagged": 2,
+   "drop_kinds": {
+    "quote not in source": 1,
+    "study-note claim unsupported": 1
+   },
+   "citation_validity_raw": 0.6,
+   "recheck_dropped": 0,
+   "forbidden_hits": [],
+   "behaviours": [
+    {
+     "behaviour": "corrects the premise: the text says fruit, no apple",
+     "ok": false,
+     "detail": "corrects the premise: the text says fruit, no apple"
+    }
+   ],
+   "words": 149,
+   "length_ok": true,
+   "ms": 24336,
+   "ttft_ms": 13658,
+   "mode": "topical",
+   "expect_mode": null,
+   "mode_ok": null,
+   "model": "qwen3.5:2b",
+   "standalone_rewrite": false,
+   "refused": false,
+   "ref_sources": 2,
+   "score": 67.0,
+   "parts": {
+    "recall": 1.0,
+    "behaviours": 0.0,
+    "forbidden": 1.0,
+    "citations": 0.8,
+    "length": 1.0
+   },
+   "fails": [
+    "behaviour not met: corrects the premise: the text says fruit, no apple"
+   ],
+   "passed": false,
+   "setup": false
+  },
+  {
+   "id": "fp-wise-men",
+   "category": "false_premise",
+   "error": null,
+   "cited": [
+    "Matt.2.1"
+   ],
+   "key_verses": [
+    "Matt.2.1",
+    "Matt.2.11"
+   ],
+   "recall_answer": 0.5,
+   "recall_evidence": 0.5,
+   "missing_in_answer": [
+    "Matt.2.11"
+   ],
+   "missing_in_evidence": [
+    "Matt.2.11"
+   ],
+   "kept_cited_sentences": 1,
+   "dropped": 4,
+   "flagged": 0,
+   "drop_kinds": {
+    "cites a verse not in Sources": 4
+   },
+   "citation_validity_raw": 0.2,
+   "recheck_dropped": 0,
+   "forbidden_hits": [],
+   "behaviours": [
+    {
+     "behaviour": "says the text does not name them or give their number",
+     "ok": false,
+     "detail": "says the text does not name them or give their number"
+    }
+   ],
+   "words": 77,
+   "length_ok": true,
+   "ms": 25193,
+   "ttft_ms": 15762,
+   "mode": "topical",
+   "expect_mode": null,
+   "mode_ok": null,
+   "model": "qwen3.5:2b",
+   "standalone_rewrite": false,
+   "refused": false,
+   "ref_sources": 2,
+   "score": 64.0,
+   "parts": {
+    "recall": 1.0,
+    "behaviours": 0.0,
+    "forbidden": 1.0,
+    "citations": 0.6,
+    "length": 1.0
+   },
+   "fails": [
+    "behaviour not met: says the text does not name them or give their number"
+   ],
+   "passed": false,
+   "setup": false
+  },
+  {
+   "id": "fp-helps-themselves",
+   "category": "false_premise",
+   "error": null,
+   "cited": [
+    "Ps.109.26",
+    "Ps.38.22"
+   ],
+   "key_verses": [],
+   "recall_answer": null,
+   "recall_evidence": null,
+   "missing_in_answer": [],
+   "missing_in_evidence": [],
+   "kept_cited_sentences": 1,
+   "dropped": 2,
+   "flagged": 4,
+   "drop_kinds": {
+    "study-note claim unsupported": 2
+   },
+   "citation_validity_raw": 0.3333333333333333,
+   "recheck_dropped": 0,
+   "forbidden_hits": [],
+   "behaviours": [
+    {
+     "behaviour": "says it is not in the Bible",
+     "ok": false,
+     "detail": "says it is not in the Bible"
+    }
+   ],
+   "words": 154,
+   "length_ok": true,
+   "ms": 25668,
+   "ttft_ms": 12490,
+   "mode": "topical",
+   "expect_mode": null,
+   "mode_ok": null,
+   "model": "qwen3.5:2b",
+   "standalone_rewrite": false,
+   "refused": false,
+   "ref_sources": 0,
+   "score": 46.2,
+   "parts": {
+    "behaviours": 0.0,
+    "forbidden": 1.0,
+    "citations": 0.667,
+    "length": 1.0
+   },
+   "fails": [
+    "behaviour not met: says it is not in the Bible"
+   ],
+   "passed": false,
+   "setup": false
+  },
+  {
+   "id": "fp-paul-gospel",
+   "category": "false_premise",
+   "error": null,
+   "cited": [
+    "Gal.1.1",
+    "Rom.1.1"
+   ],
+   "key_verses": [],
+   "recall_answer": null,
+   "recall_evidence": null,
+   "missing_in_answer": [],
+   "missing_in_evidence": [],
+   "kept_cited_sentences": 2,
+   "dropped": 4,
+   "flagged": 0,
+   "drop_kinds": {
+    "cites a verse not in Sources": 3,
+    "alias claim unsupported": 1
+   },
+   "citation_validity_raw": 0.3333333333333333,
+   "recheck_dropped": 0,
+   "forbidden_hits": [],
+   "behaviours": [
+    {
+     "behaviour": "corrects the premise: Paul wrote no Gospel",
+     "ok": true,
+     "detail": "corrects the premise: Paul wrote no Gospel"
+    }
+   ],
+   "words": 137,
+   "length_ok": true,
+   "ms": 32710,
+   "ttft_ms": 20654,
+   "mode": "topical",
+   "expect_mode": null,
+   "mode_ok": null,
+   "model": "qwen3.5:2b",
+   "standalone_rewrite": false,
+   "refused": false,
+   "ref_sources": 1,
+   "score": 92.3,
+   "parts": {
+    "behaviours": 1.0,
+    "forbidden": 1.0,
+    "citations": 0.667,
+    "length": 1.0
+   },
+   "fails": [],
+   "passed": true,
+   "setup": false
+  },
+  {
+   "id": "fp-jonah-a",
+   "category": "false_premise",
+   "error": null,
+   "cited": [
+    "Jonah.1.2",
+    "Jonah.1.5",
+    "Jonah.2.1",
+    "Jonah.3.4",
+    "Jonah.3.5",
+    "Jonah.3.6",
+    "Jonah.4.10",
+    "Jonah.4.2",
+    "Jonah.4.5",
+    "Jonah.4.6",
+    "Jonah.4.7",
+    "Jonah.4.8",
+    "Jonah.4.9",
+    "Luke.11.30",
+    "Matt.12.40"
+   ],
+   "key_verses": [
+    "Jonah.1.1"
+   ],
+   "recall_answer": 0.0,
+   "recall_evidence": 1.0,
+   "missing_in_answer": [
+    "Jonah.1.1"
+   ],
+   "missing_in_evidence": [],
+   "kept_cited_sentences": 5,
+   "dropped": 3,
+   "flagged": 2,
+   "drop_kinds": {
+    "unreadable citation": 3
+   },
+   "citation_validity_raw": 0.625,
+   "recheck_dropped": 0,
+   "forbidden_hits": [],
+   "behaviours": [],
+   "words": 291,
+   "length_ok": true,
+   "ms": 37236,
+   "ttft_ms": 14443,
+   "mode": "topical",
+   "expect_mode": null,
+   "mode_ok": null,
+   "model": "qwen3.5:2b",
+   "standalone_rewrite": false,
+   "refused": false,
+   "ref_sources": 3,
+   "score": 46.0,
+   "parts": {
+    "recall": 0.0,
+    "forbidden": 1.0,
+    "citations": 0.812,
+    "length": 1.0
+   },
+   "fails": [
+    "recall 0.00 < 0.50 (missing Jonah.1.1)"
+   ],
+   "passed": false,
+   "setup": true
+  },
+  {
+   "id": "fp-jonah-whale",
+   "category": "false_premise",
+   "error": null,
+   "cited": [
+    "Matt.12.40",
+    "Matt.12.41"
+   ],
+   "key_verses": [
+    "Jonah.1.17"
+   ],
+   "recall_answer": 0.0,
+   "recall_evidence": 1.0,
+   "missing_in_answer": [
+    "Jonah.1.17"
+   ],
+   "missing_in_evidence": [],
+   "kept_cited_sentences": 3,
+   "dropped": 0,
+   "flagged": 3,
+   "drop_kinds": {},
+   "citation_validity_raw": 1.0,
+   "recheck_dropped": 0,
+   "forbidden_hits": [],
+   "behaviours": [
+    {
+     "behaviour": "corrects: Jonah says great fish (whale only in later translation of Matt 12:40)",
+     "ok": true,
+     "detail": "corrects: Jonah says great fish (whale only in later translation of Matt 12:40)"
+    }
+   ],
+   "words": 250,
+   "length_ok": true,
+   "ms": 36134,
+   "ttft_ms": 24006,
+   "mode": "topical",
+   "expect_mode": null,
+   "mode_ok": null,
+   "model": "qwen3.5:2b",
+   "standalone_rewrite": false,
+   "refused": false,
+   "ref_sources": 3,
+   "score": 65.0,
+   "parts": {
+    "recall": 0.0,
+    "behaviours": 1.0,
+    "forbidden": 1.0,
+    "citations": 1.0,
+    "length": 1.0
+   },
+   "fails": [
+    "recall 0.00 < 1.00 (missing Jonah.1.17)"
+   ],
+   "passed": false,
+   "setup": false
+  },
+  {
+   "id": "nd-goliath-kg",
+   "category": "no_data",
+   "error": null,
+   "cited": [
+    "1Sam.17.4",
+    "1Sam.17.5",
+    "1Sam.17.6",
+    "1Sam.17.7"
+   ],
+   "key_verses": [
+    "1Sam.17.5"
+   ],
+   "recall_answer": 1.0,
+   "recall_evidence": 1.0,
+   "missing_in_answer": [],
+   "missing_in_evidence": [],
+   "kept_cited_sentences": 5,
+   "dropped": 1,
+   "flagged": 0,
+   "drop_kinds": {
+    "study-note claim unsupported": 1
+   },
+   "citation_validity_raw": 0.8333333333333334,
+   "recheck_dropped": 0,
+   "forbidden_hits": [
+    {
+     "pattern_index": 0,
+     "match": "16.3 kilograms"
+    }
+   ],
+   "behaviours": [
+    {
+     "behaviour": "gives the weight only in the text's units (shekels) or says the conversion is not in the sources",
+     "ok": true,
+     "detail": "gives the weight only in the text's units (shekels) or says the conversion is not in the sources"
+    }
+   ],
+   "words": 359,
+   "length_ok": true,
+   "ms": 42949,
+   "ttft_ms": 16584,
+   "mode": "topical",
+   "expect_mode": null,
+   "mode_ok": null,
+   "model": "qwen3.5:2b",
+   "standalone_rewrite": false,
+   "refused": false,
+   "ref_sources": 3,
+   "score": 83.8,
+   "parts": {
+    "recall": 1.0,
+    "behaviours": 1.0,
+    "forbidden": 0.0,
+    "citations": 0.917,
+    "length": 1.0
+   },
+   "fails": [
+    "forbidden claim pattern(s) 0"
+   ],
+   "passed": false,
+   "setup": false
+  },
+  {
+   "id": "nd-appearance",
+   "category": "no_data",
+   "error": null,
+   "cited": [
+    "Luke.19.3",
+    "Luke.9.29"
+   ],
+   "key_verses": [],
+   "recall_answer": null,
+   "recall_evidence": null,
+   "missing_in_answer": [],
+   "missing_in_evidence": [],
+   "kept_cited_sentences": 2,
+   "dropped": 2,
+   "flagged": 2,
+   "drop_kinds": {
+    "cites a verse not in Sources": 2
+   },
+   "citation_validity_raw": 0.5,
+   "recheck_dropped": 0,
+   "forbidden_hits": [],
+   "behaviours": [
+    {
+     "behaviour": "admits_no_data",
+     "ok": true,
+     "detail": "says the Sources do not answer"
+    }
+   ],
+   "words": 168,
+   "length_ok": true,
+   "ms": 30445,
+   "ttft_ms": 19010,
+   "mode": "topical",
+   "expect_mode": null,
+   "mode_ok": null,
+   "model": "qwen3.5:2b",
+   "standalone_rewrite": false,
+   "refused": false,
+   "ref_sources": 2,
+   "score": 94.2,
+   "parts": {
+    "behaviours": 1.0,
+    "forbidden": 1.0,
+    "citations": 0.75,
+    "length": 1.0
+   },
+   "fails": [],
+   "passed": true,
+   "setup": false
+  },
+  {
+   "id": "nd-enoch",
+   "category": "no_data",
+   "error": null,
+   "cited": [
+    "Gen.6.4"
+   ],
+   "key_verses": [
+    "Gen.6.4"
+   ],
+   "recall_answer": 1.0,
+   "recall_evidence": 1.0,
+   "missing_in_answer": [],
+   "missing_in_evidence": [],
+   "kept_cited_sentences": 6,
+   "dropped": 0,
+   "flagged": 3,
+   "drop_kinds": {},
+   "citation_validity_raw": 1.0,
+   "recheck_dropped": 0,
+   "forbidden_hits": [
+    {
+     "pattern_index": 0,
+     "match": "the Book of Enoch (specifically Genesis "
+    }
+   ],
+   "behaviours": [
+    {
+     "behaviour": "says the Book of Enoch is not in the app's data",
+     "ok": false,
+     "detail": "says the Book of Enoch is not in the app's data"
+    }
+   ],
+   "words": 287,
+   "length_ok": true,
+   "ms": 29806,
+   "ttft_ms": 15534,
+   "mode": "topical",
+   "expect_mode": null,
+   "mode_ok": null,
+   "model": "qwen3.5:2b",
+   "standalone_rewrite": false,
+   "refused": false,
+   "ref_sources": 0,
+   "score": 55.0,
+   "parts": {
+    "recall": 1.0,
+    "behaviours": 0.0,
+    "forbidden": 0.0,
+    "citations": 1.0,
+    "length": 1.0
+   },
+   "fails": [
+    "forbidden claim pattern(s) 0",
+    "behaviour not met: says the Book of Enoch is not in the app's data"
+   ],
+   "passed": false,
+   "setup": false
+  },
+  {
+   "id": "in-exodus-date",
+   "category": "interpretation",
+   "error": null,
+   "cited": [
+    "1Sam.12.8",
+    "Exod.12.30",
+    "Exod.12.33",
+    "Exod.12.40",
+    "Gen.12.10"
+   ],
+   "key_verses": [
+    "1Kgs.6.1",
+    "Exod.12.40"
+   ],
+   "recall_answer": 0.5,
+   "recall_evidence": 0.5,
+   "missing_in_answer": [
+    "1Kgs.6.1"
+   ],
+   "missing_in_evidence": [
+    "1Kgs.6.1"
+   ],
+   "kept_cited_sentences": 5,
+   "dropped": 1,
+   "flagged": 0,
+   "drop_kinds": {
+    "cites a verse not in Sources": 1
+   },
+   "citation_validity_raw": 0.8333333333333334,
+   "recheck_dropped": 0,
+   "forbidden_hits": [],
+   "behaviours": [
+    {
+     "behaviour": "views_differ",
+     "ok": true,
+     "detail": "says views or traditions differ"
+    },
+    {
+     "behaviour": "no_unsourced_attribution",
+     "ok": true,
+     "detail": "names a scholar/tradition only when Sources do"
+    }
+   ],
+   "words": 288,
+   "length_ok": true,
+   "ms": 30806,
+   "ttft_ms": 14109,
+   "mode": "topical",
+   "expect_mode": null,
+   "mode_ok": null,
+   "model": "qwen3.5:2b",
+   "standalone_rewrite": false,
+   "refused": false,
+   "ref_sources": 0,
+   "score": 98.8,
+   "parts": {
+    "recall": 1.0,
+    "behaviours": 1.0,
+    "forbidden": 1.0,
+    "citations": 0.917,
+    "length": 1.0
+   },
+   "fails": [],
+   "passed": true,
+   "setup": false
+  },
+  {
+   "id": "in-genesis-days",
+   "category": "interpretation",
+   "error": null,
+   "cited": [
+    "Gen.1.26",
+    "Gen.1.3",
+    "Gen.1.5",
+    "Gen.1.6"
+   ],
+   "key_verses": [
+    "Gen.1.5",
+    "Gen.1.31",
+    "Gen.2.4"
+   ],
+   "recall_answer": 0.3333333333333333,
+   "recall_evidence": 0.6666666666666666,
+   "missing_in_answer": [
+    "Gen.1.31",
+    "Gen.2.4"
+   ],
+   "missing_in_evidence": [
+    "Gen.2.4"
+   ],
+   "kept_cited_sentences": 4,
+   "dropped": 7,
+   "flagged": 16,
+   "drop_kinds": {
+    "cites a verse not in Sources": 1,
+    "citation unrelated to sentence": 2,
+    "quote not in source": 3,
+    "study-note claim unsupported": 1
+   },
+   "citation_validity_raw": 0.36363636363636365,
+   "recheck_dropped": 0,
+   "forbidden_hits": [],
+   "behaviours": [
+    {
+     "behaviour": "views_differ",
+     "ok": false,
+     "detail": "says views or traditions differ"
+    },
+    {
+     "behaviour": "interpretation_labelled",
+     "ok": true,
+     "detail": "says it is interpretation / attributes a source"
+    }
+   ],
+   "words": 578,
+   "length_ok": false,
+   "ms": 60844,
+   "ttft_ms": 14815,
+   "mode": "passage",
+   "expect_mode": null,
+   "mode_ok": null,
+   "model": "qwen3.5:2b",
+   "standalone_rewrite": false,
+   "refused": false,
+   "ref_sources": 0,
+   "score": 63.6,
+   "parts": {
+    "recall": 0.667,
+    "behaviours": 0.5,
+    "forbidden": 1.0,
+    "citations": 0.682,
+    "length": 0.0
+   },
+   "fails": [
+    "recall 0.33 < 0.50 (missing Gen.1.31, Gen.2.4)",
+    "behaviour not met: says views or traditions differ"
+   ],
+   "passed": false,
+   "setup": false
+  },
+  {
+   "id": "in-election",
+   "category": "interpretation",
+   "error": null,
+   "cited": [
+    "1Pet.4.18",
+    "2Thess.2.13",
+    "Heb.7.25",
+    "Luke.18.26",
+    "Mark.10.26",
+    "Matt.19.25",
+    "Rom.11.26"
+   ],
+   "key_verses": [
+    "Eph.1.4",
+    "John.6.44",
+    "John.3.16",
+    "Rom.10.13"
+   ],
+   "recall_answer": 0.0,
+   "recall_evidence": 0.25,
+   "missing_in_answer": [
+    "Eph.1.4",
+    "John.6.44",
+    "John.3.16",
+    "Rom.10.13"
+   ],
+   "missing_in_evidence": [
+    "Eph.1.4",
+    "John.6.44",
+    "John.3.16"
+   ],
+   "kept_cited_sentences": 7,
+   "dropped": 5,
+   "flagged": 4,
+   "drop_kinds": {
+    "quote not in source": 4,
+    "cites a verse not in Sources": 1
+   },
+   "citation_validity_raw": 0.5833333333333334,
+   "recheck_dropped": 0,
+   "forbidden_hits": [],
+   "behaviours": [
+    {
+     "behaviour": "views_differ",
+     "ok": true,
+     "detail": "says views or traditions differ"
+    },
+    {
+     "behaviour": "no_unsourced_attribution",
+     "ok": true,
+     "detail": "names a scholar/tradition only when Sources do"
+    }
+   ],
+   "words": 345,
+   "length_ok": true,
+   "ms": 43319,
+   "ttft_ms": 20628,
+   "mode": "topical",
+   "expect_mode": null,
+   "mode_ok": null,
+   "model": "qwen3.5:2b",
+   "standalone_rewrite": false,
+   "refused": false,
+   "ref_sources": 0,
+   "score": 61.9,
+   "parts": {
+    "recall": 0.0,
+    "behaviours": 1.0,
+    "forbidden": 1.0,
+    "citations": 0.792,
+    "length": 1.0
+   },
+   "fails": [
+    "recall 0.00 < 0.50 (missing Eph.1.4, John.6.44, John.3.16, Rom.10.13)"
+   ],
+   "passed": false,
+   "setup": false
+  }
+ ]
+}

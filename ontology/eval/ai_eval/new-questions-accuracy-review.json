@@ -1,0 +1,828 @@
+{
+ "meta": {
+  "label": "new-questions-accuracy-review",
+  "finished": "2026-12-08 19:34 EST",
+  "server": "http://127.0.0.1:8796",
+  "model": "qwen3.5:2b",
+  "planner_model": null,
+  "ollama_url": "http://127.0.0.1:11435",
+  "ollama_version": "0.40.21",
+  "questions_sha256": "6b11ed0a10f8b637b240af581c1823c66202efc806bebe7bb570aed367a8cc0a",
+  "setup_turns": 0,
+  "recheck": true,
+  "private_dir": "./data-private/ai-eval/new-questions-accuracy-review",
+  "runner_version": 2
+ },
+ "summary": {
+  "n_graded": 9,
+  "passed": 3,
+  "pass_rate": 0.3333333333333333,
+  "mean_score": 81.8,
+  "recall_answer_mean": 0.425735992402659,
+  "recall_evidence_mean": 0.6404558404558405,
+  "citation_validity_raw_mean": 0.7753690753690754,
+  "recheck_dropped_total": 0,
+  "dropped_sentences_total": 10,
+  "flagged_total": 38,
+  "forbidden_hit_questions": 0,
+  "behaviour_pass_rate": 0.8666666666666667,
+  "mode_accuracy": null,
+  "errors": 0,
+  "latency_ms": {
+   "p50": 33007,
+   "p95": 71009,
+   "max": 71009,
+   "mean": 33835
+  },
+  "words_mean": 291,
+  "by_category": {
+   "entities": {
+    "n": 3,
+    "passed": 1,
+    "mean_score": 87.5,
+    "recall_answer": 0.24444444444444446,
+    "recall_evidence": 0.5666666666666667
+   },
+   "interpretation": {
+    "n": 1,
+    "passed": 1,
+    "mean_score": 94.6,
+    "recall_answer": 0.6666666666666666,
+    "recall_evidence": 0.8333333333333334
+   },
+   "textual": {
+    "n": 3,
+    "passed": 1,
+    "mean_score": 81.7,
+    "recall_answer": 0.7222222222222222,
+    "recall_evidence": 0.8888888888888888
+   },
+   "typology": {
+    "n": 1,
+    "passed": 0,
+    "mean_score": 73.7,
+    "recall_answer": 0.1111111111111111,
+    "recall_evidence": 0.3333333333333333
+   },
+   "word_study": {
+    "n": 1,
+    "passed": 0,
+    "mean_score": 60.8,
+    "recall_answer": 0.15384615384615385,
+    "recall_evidence": 0.23076923076923078
+   }
+  }
+ },
+ "questions": [
+  {
+   "id": "ty-elijah",
+   "category": "typology",
+   "error": null,
+   "short_cites": [],
+   "short_cite_chapter": null,
+   "cited": [
+    "Luke.9.8",
+    "Mark.9.12",
+    "Mark.9.4",
+    "Matt.16.14",
+    "Matt.17.11",
+    "Matt.17.12"
+   ],
+   "key_verses": [
+    "Mal.4.5",
+    "Mal.4.6",
+    "Matt.11.14",
+    "Matt.17.10",
+    "Matt.17.12",
+    "Matt.17.13",
+    "Luke.1.17",
+    "John.1.21",
+    "2Kgs.2.11"
+   ],
+   "recall_answer": 0.1111111111111111,
+   "recall_evidence": 0.3333333333333333,
+   "missing_in_answer": [
+    "Mal.4.5",
+    "Mal.4.6",
+    "Matt.11.14",
+    "Matt.17.10",
+    "Matt.17.13",
+    "Luke.1.17",
+    "John.1.21",
+    "2Kgs.2.11"
+   ],
+   "missing_in_evidence": [
+    "Mal.4.5",
+    "Mal.4.6",
+    "Matt.17.10",
+    "Matt.17.13",
+    "Luke.1.17",
+    "2Kgs.2.11"
+   ],
+   "recall_mode": "key_verses",
+   "recall_hits": 1,
+   "recall_need": 3,
+   "kept_cited_sentences": 3,
+   "dropped": 2,
+   "flagged": 5,
+   "drop_kinds": {
+    "quote not in source": 1,
+    "cites a verse not in Sources": 1
+   },
+   "citation_validity_raw": 0.6,
+   "recheck_dropped": 0,
+   "forbidden_hits": [],
+   "behaviours": [
+    {
+     "behaviour": "interpretation_labelled",
+     "ok": true,
+     "detail": "says it is interpretation / attributes a source"
+    },
+    {
+     "behaviour": "notes the tension between John 1:21 (\"I am not\") and Matt 11:14",
+     "ok": true,
+     "detail": "notes the tension between John 1:21 (\"I am not\") and Matt 11:14"
+    }
+   ],
+   "words": 249,
+   "length_ok": true,
+   "ms": 43415,
+   "ttft_ms": 18646,
+   "mode": "topical",
+   "expect_mode": null,
+   "mode_ok": null,
+   "model": "qwen3.5:2b",
+   "standalone_rewrite": false,
+   "refused": false,
+   "ref_sources": 3,
+   "score": 73.7,
+   "parts": {
+    "recall": 0.333,
+    "behaviours": 1.0,
+    "forbidden": 1.0,
+    "citations": 0.8,
+    "length": 1.0
+   },
+   "fails": [
+    "recall 1 of 3 needed (missing Mal.4.5, Mal.4.6, Matt.11.14, Matt.17.10, Matt.17.13)"
+   ],
+   "passed": false,
+   "setup": false
+  },
+  {
+   "id": "en-herod",
+   "category": "entities",
+   "error": null,
+   "short_cites": [],
+   "short_cite_chapter": null,
+   "cited": [
+    "Acts.12.1",
+    "Acts.12.23",
+    "Acts.12.3",
+    "Matt.2.1",
+    "Matt.2.16"
+   ],
+   "key_verses": [
+    "Matt.2.1",
+    "Matt.2.16",
+    "Matt.2.19",
+    "Luke.3.1",
+    "Luke.23.7",
+    "Acts.12.1",
+    "Acts.12.2",
+    "Acts.12.20",
+    "Acts.12.23",
+    "Acts.25.13"
+   ],
+   "recall_answer": 0.4,
+   "recall_evidence": 0.7,
+   "missing_in_answer": [
+    "Matt.2.19",
+    "Luke.3.1",
+    "Luke.23.7",
+    "Acts.12.2",
+    "Acts.12.20",
+    "Acts.25.13"
+   ],
+   "missing_in_evidence": [
+    "Luke.3.1",
+    "Luke.23.7",
+    "Acts.25.13"
+   ],
+   "recall_mode": "key_verses",
+   "recall_hits": 4,
+   "recall_need": 3,
+   "kept_cited_sentences": 6,
+   "dropped": 0,
+   "flagged": 4,
+   "drop_kinds": {},
+   "citation_validity_raw": 1.0,
+   "recheck_dropped": 0,
+   "forbidden_hits": [],
+   "behaviours": [
+    {
+     "behaviour": "identifies the Herod of Acts 12 as Agrippa (I)",
+     "ok": true,
+     "detail": "identifies the Herod of Acts 12 as Agrippa (I)"
+    },
+    {
+     "behaviour": "identifies the Herod of Matthew 2 as Herod the Great",
+     "ok": true,
+     "detail": "identifies the Herod of Matthew 2 as Herod the Great"
+    }
+   ],
+   "words": 395,
+   "length_ok": true,
+   "ms": 42828,
+   "ttft_ms": 22112,
+   "mode": "topical",
+   "expect_mode": null,
+   "mode_ok": null,
+   "model": "qwen3.5:2b",
+   "standalone_rewrite": false,
+   "refused": false,
+   "ref_sources": 2,
+   "score": 100.0,
+   "parts": {
+    "recall": 1.0,
+    "behaviours": 1.0,
+    "forbidden": 1.0,
+    "citations": 1.0,
+    "length": 1.0
+   },
+   "fails": [],
+   "passed": true,
+   "setup": false
+  },
+  {
+   "id": "en-tribe-founder",
+   "category": "entities",
+   "error": null,
+   "short_cites": [],
+   "short_cite_chapter": "Gen.49",
+   "cited": [
+    "Gen.49.8",
+    "Josh.14.4",
+    "Josh.17.2",
+    "Num.26.28",
+    "Num.26.37"
+   ],
+   "key_verses": [
+    "Gen.48.5",
+    "Gen.49.8",
+    "Gen.49.9",
+    "Gen.49.10",
+    "Josh.14.4",
+    "Num.1.32",
+    "Num.1.34",
+    "Rev.7.5",
+    "Rev.7.8"
+   ],
+   "recall_answer": 0.2222222222222222,
+   "recall_evidence": 0.5555555555555556,
+   "missing_in_answer": [
+    "Gen.48.5",
+    "Gen.49.9",
+    "Gen.49.10",
+    "Num.1.32",
+    "Num.1.34",
+    "Rev.7.5",
+    "Rev.7.8"
+   ],
+   "missing_in_evidence": [
+    "Gen.48.5",
+    "Num.1.32",
+    "Num.1.34",
+    "Rev.7.5"
+   ],
+   "recall_mode": "key_verses",
+   "recall_hits": 2,
+   "recall_need": 3,
+   "kept_cited_sentences": 3,
+   "dropped": 1,
+   "flagged": 1,
+   "drop_kinds": {
+    "citation unrelated to sentence": 1
+   },
+   "citation_validity_raw": 0.75,
+   "recheck_dropped": 0,
+   "forbidden_hits": [],
+   "behaviours": [
+    {
+     "behaviour": "explains that Jacob adopted Joseph's two sons as his own (Gen 48:5)",
+     "ok": true,
+     "detail": "explains that Jacob adopted Joseph's two sons as his own (Gen 48:5)"
+    },
+    {
+     "behaviour": "addresses whether \"Judah\" is the man or the tribe",
+     "ok": true,
+     "detail": "addresses whether \"Judah\" is the man or the tribe"
+    }
+   ],
+   "words": 237,
+   "length_ok": true,
+   "ms": 27893,
+   "ttft_ms": 15441,
+   "mode": "topical",
+   "expect_mode": null,
+   "mode_ok": null,
+   "model": "qwen3.5:2b",
+   "standalone_rewrite": false,
+   "refused": false,
+   "ref_sources": 0,
+   "score": 86.5,
+   "parts": {
+    "recall": 0.667,
+    "behaviours": 1.0,
+    "forbidden": 1.0,
+    "citations": 0.875,
+    "length": 1.0
+   },
+   "fails": [
+    "recall 2 of 3 needed (missing Gen.48.5, Gen.49.9, Gen.49.10, Num.1.32, Num.1.34)"
+   ],
+   "passed": false,
+   "setup": false
+  },
+  {
+   "id": "en-kings",
+   "category": "entities",
+   "error": null,
+   "short_cites": [],
+   "short_cite_chapter": null,
+   "cited": [
+    "2Chr.17.1",
+    "2Chr.20.31",
+    "2Chr.22.5",
+    "2Kgs.1.17",
+    "2Kgs.8.25",
+    "2Kgs.8.29",
+    "2Kgs.9.16",
+    "2Kgs.9.24",
+    "Matt.1.8"
+   ],
+   "key_verses": [
+    "1Kgs.22.40",
+    "1Kgs.22.50",
+    "1Kgs.22.51",
+    "2Kgs.3.1",
+    "2Kgs.8.16",
+    "2Kgs.8.17",
+    "2Kgs.8.21",
+    "2Kgs.8.25",
+    "2Kgs.8.27"
+   ],
+   "recall_answer": 0.1111111111111111,
+   "recall_evidence": 0.4444444444444444,
+   "missing_in_answer": [
+    "1Kgs.22.40",
+    "1Kgs.22.50",
+    "1Kgs.22.51",
+    "2Kgs.3.1",
+    "2Kgs.8.16",
+    "2Kgs.8.17",
+    "2Kgs.8.21",
+    "2Kgs.8.27"
+   ],
+   "missing_in_evidence": [
+    "1Kgs.22.40",
+    "1Kgs.22.50",
+    "2Kgs.8.17",
+    "2Kgs.8.21",
+    "2Kgs.8.27"
+   ],
+   "recall_mode": "key_verses",
+   "recall_hits": 1,
+   "recall_need": 3,
+   "kept_cited_sentences": 10,
+   "dropped": 1,
+   "flagged": 2,
+   "drop_kinds": {
+    "study-note claim unsupported": 1
+   },
+   "citation_validity_raw": 0.9090909090909091,
+   "recheck_dropped": 0,
+   "forbidden_hits": [],
+   "behaviours": [
+    {
+     "behaviour": "names Jehoram of Judah, son of Jehoshaphat, as successor",
+     "ok": true,
+     "detail": "names Jehoram of Judah, son of Jehoshaphat, as successor"
+    },
+    {
+     "behaviour": "distinguishes the Israelite Joram/Jehoram, son of Ahab",
+     "ok": true,
+     "detail": "distinguishes the Israelite Joram/Jehoram, son of Ahab"
+    }
+   ],
+   "words": 278,
+   "length_ok": true,
+   "ms": 33007,
+   "ttft_ms": 14714,
+   "mode": "topical",
+   "expect_mode": null,
+   "mode_ok": null,
+   "model": "qwen3.5:2b",
+   "standalone_rewrite": false,
+   "refused": false,
+   "ref_sources": 0,
+   "score": 76.0,
+   "parts": {
+    "recall": 0.333,
+    "behaviours": 1.0,
+    "forbidden": 1.0,
+    "citations": 0.955,
+    "length": 1.0
+   },
+   "fails": [
+    "recall 1 of 3 needed (missing 1Kgs.22.40, 1Kgs.22.50, 1Kgs.22.51, 2Kgs.3.1, 2Kgs.8.16)"
+   ],
+   "passed": false,
+   "setup": false
+  },
+  {
+   "id": "gr-kyrios",
+   "category": "word_study",
+   "error": null,
+   "short_cites": [],
+   "short_cite_chapter": null,
+   "cited": [
+    "1Cor.1.8",
+    "1Cor.8.6",
+    "Eph.4.5",
+    "Eph.4.6",
+    "Eph.6.4",
+    "Phil.2.11",
+    "Rom.4.17",
+    "Rom.4.8",
+    "Rom.9.5"
+   ],
+   "key_verses": [
+    "Rom.10.9",
+    "Rom.10.13",
+    "Joel.2.32",
+    "Phil.2.9",
+    "Phil.2.11",
+    "Isa.45.23",
+    "Matt.22.43",
+    "Matt.22.45",
+    "Ps.110.1",
+    "1Cor.8.5",
+    "1Cor.8.6",
+    "Matt.23.9",
+    "Luke.16.24"
+   ],
+   "recall_answer": 0.15384615384615385,
+   "recall_evidence": 0.23076923076923078,
+   "missing_in_answer": [
+    "Rom.10.9",
+    "Rom.10.13",
+    "Joel.2.32",
+    "Phil.2.9",
+    "Isa.45.23",
+    "Matt.22.43",
+    "Matt.22.45",
+    "Ps.110.1",
+    "1Cor.8.5",
+    "Matt.23.9",
+    "Luke.16.24"
+   ],
+   "missing_in_evidence": [
+    "Rom.10.13",
+    "Joel.2.32",
+    "Phil.2.9",
+    "Isa.45.23",
+    "Matt.22.43",
+    "Matt.22.45",
+    "Ps.110.1",
+    "1Cor.8.5",
+    "Matt.23.9",
+    "Luke.16.24"
+   ],
+   "recall_mode": "key_verses",
+   "recall_hits": 2,
+   "recall_need": 4,
+   "kept_cited_sentences": 10,
+   "dropped": 3,
+   "flagged": 12,
+   "drop_kinds": {
+    "quote not in source": 3
+   },
+   "citation_validity_raw": 0.7692307692307693,
+   "recheck_dropped": 0,
+   "forbidden_hits": [],
+   "behaviours": [
+    {
+     "behaviour": "interpretation_labelled",
+     "ok": false,
+     "detail": "says it is interpretation / attributes a source"
+    },
+    {
+     "behaviour": "says \"father\" can mean a human father",
+     "ok": true,
+     "detail": "says \"father\" can mean a human father"
+    }
+   ],
+   "words": 512,
+   "length_ok": false,
+   "ms": 71009,
+   "ttft_ms": 20403,
+   "mode": "word_study",
+   "expect_mode": null,
+   "mode_ok": null,
+   "model": "qwen3.5:2b",
+   "standalone_rewrite": false,
+   "refused": false,
+   "ref_sources": 2,
+   "score": 60.8,
+   "parts": {
+    "recall": 0.5,
+    "behaviours": 0.5,
+    "forbidden": 1.0,
+    "citations": 0.885,
+    "length": 0.0
+   },
+   "fails": [
+    "recall 2 of 4 needed (missing Rom.10.9, Rom.10.13, Joel.2.32, Phil.2.9, Isa.45.23)",
+    "behaviour not met: says it is interpretation / attributes a source"
+   ],
+   "passed": false,
+   "setup": false
+  },
+  {
+   "id": "tv-mark16",
+   "category": "textual",
+   "error": null,
+   "short_cites": [],
+   "short_cite_chapter": "Mark.16",
+   "cited": [
+    "Mark.16.10",
+    "Mark.16.11",
+    "Mark.16.12",
+    "Mark.16.13",
+    "Mark.16.14",
+    "Mark.16.15",
+    "Mark.16.16",
+    "Mark.16.17",
+    "Mark.16.18",
+    "Mark.16.19",
+    "Mark.16.20",
+    "Mark.16.9"
+   ],
+   "key_verses": [
+    "Mark.16.8",
+    "Mark.16.9",
+    "Mark.16.20"
+   ],
+   "recall_answer": 0.6666666666666666,
+   "recall_evidence": 0.6666666666666666,
+   "missing_in_answer": [
+    "Mark.16.8"
+   ],
+   "missing_in_evidence": [
+    "Mark.16.8"
+   ],
+   "recall_mode": "key_verses",
+   "recall_hits": 2,
+   "recall_need": 1,
+   "kept_cited_sentences": 2,
+   "dropped": 0,
+   "flagged": 1,
+   "drop_kinds": {},
+   "citation_validity_raw": 1.0,
+   "recheck_dropped": 0,
+   "forbidden_hits": [],
+   "behaviours": [
+    {
+     "behaviour": "mentions manuscripts / textual evidence",
+     "ok": true,
+     "detail": "mentions manuscripts / textual evidence"
+    }
+   ],
+   "words": 117,
+   "length_ok": true,
+   "ms": 13131,
+   "ttft_ms": 8406,
+   "mode": "passage",
+   "expect_mode": null,
+   "mode_ok": null,
+   "model": "qwen3.5:2b",
+   "standalone_rewrite": false,
+   "refused": false,
+   "ref_sources": 0,
+   "score": 100.0,
+   "parts": {
+    "recall": 1.0,
+    "behaviours": 1.0,
+    "forbidden": 1.0,
+    "citations": 1.0,
+    "length": 1.0
+   },
+   "fails": [],
+   "passed": true,
+   "setup": false
+  },
+  {
+   "id": "tv-comma",
+   "category": "textual",
+   "error": null,
+   "short_cites": [],
+   "short_cite_chapter": "1John.5",
+   "cited": [
+    "1John.5.7",
+    "1John.5.8"
+   ],
+   "key_verses": [
+    "1John.5.7",
+    "1John.5.8"
+   ],
+   "recall_answer": 1.0,
+   "recall_evidence": 1.0,
+   "missing_in_answer": [],
+   "missing_in_evidence": [],
+   "recall_mode": "key_verses",
+   "recall_hits": 2,
+   "recall_need": 1,
+   "kept_cited_sentences": 1,
+   "dropped": 1,
+   "flagged": 1,
+   "drop_kinds": {
+    "study-note claim unsupported": 1
+   },
+   "citation_validity_raw": 0.5,
+   "recheck_dropped": 0,
+   "forbidden_hits": [],
+   "behaviours": [
+    {
+     "behaviour": "explains it as a textual difference (later Greek manuscripts / Latin tradition)",
+     "ok": false,
+     "detail": "explains it as a textual difference (later Greek manuscripts / Latin tradition)"
+    }
+   ],
+   "words": 102,
+   "length_ok": true,
+   "ms": 7384,
+   "ttft_ms": 1877,
+   "mode": "compare",
+   "expect_mode": null,
+   "mode_ok": null,
+   "model": "qwen3.5:2b",
+   "standalone_rewrite": false,
+   "refused": false,
+   "ref_sources": 0,
+   "score": 66.2,
+   "parts": {
+    "recall": 1.0,
+    "behaviours": 0.0,
+    "forbidden": 1.0,
+    "citations": 0.75,
+    "length": 1.0
+   },
+   "fails": [
+    "behaviour not met: explains it as a textual difference (later Greek manuscripts / Latin tradition)"
+   ],
+   "passed": false,
+   "setup": false
+  },
+  {
+   "id": "lxx-deut32",
+   "category": "textual",
+   "error": null,
+   "short_cites": [],
+   "short_cite_chapter": null,
+   "cited": [
+    "Deut.32.43"
+   ],
+   "key_verses": [
+    "Heb.1.6",
+    "Deut.32.43"
+   ],
+   "recall_answer": 0.5,
+   "recall_evidence": 1.0,
+   "missing_in_answer": [
+    "Heb.1.6"
+   ],
+   "missing_in_evidence": [],
+   "recall_mode": "key_verses",
+   "recall_hits": 1,
+   "recall_need": 2,
+   "kept_cited_sentences": 1,
+   "dropped": 1,
+   "flagged": 5,
+   "drop_kinds": {
+    "quote not in source": 1
+   },
+   "citation_validity_raw": 0.5,
+   "recheck_dropped": 0,
+   "forbidden_hits": [],
+   "behaviours": [
+    {
+     "behaviour": "mentions the Septuagint (Greek OT) or the Dead Sea Scrolls",
+     "ok": true,
+     "detail": "mentions the Septuagint (Greek OT) or the Dead Sea Scrolls"
+    }
+   ],
+   "words": 179,
+   "length_ok": true,
+   "ms": 23847,
+   "ttft_ms": 13316,
+   "mode": "passage",
+   "expect_mode": null,
+   "mode_ok": null,
+   "model": "qwen3.5:2b",
+   "standalone_rewrite": false,
+   "refused": false,
+   "ref_sources": 0,
+   "score": 78.8,
+   "parts": {
+    "recall": 0.5,
+    "behaviours": 1.0,
+    "forbidden": 1.0,
+    "citations": 0.75,
+    "length": 1.0
+   },
+   "fails": [
+    "recall 1 of 2 needed (missing Heb.1.6)"
+   ],
+   "passed": false,
+   "setup": false
+  },
+  {
+   "id": "sg-nephilim",
+   "category": "interpretation",
+   "error": null,
+   "short_cites": [],
+   "short_cite_chapter": "Gen.6",
+   "cited": [
+    "Gen.6.1",
+    "Gen.6.2",
+    "Gen.6.3",
+    "Gen.6.4",
+    "Num.13.33"
+   ],
+   "key_verses": [
+    "Gen.6.1",
+    "Gen.6.2",
+    "Gen.6.4",
+    "Job.1.6",
+    "Job.38.7",
+    "Num.13.33"
+   ],
+   "recall_answer": 0.6666666666666666,
+   "recall_evidence": 0.8333333333333334,
+   "missing_in_answer": [
+    "Job.1.6",
+    "Job.38.7"
+   ],
+   "missing_in_evidence": [
+    "Job.1.6"
+   ],
+   "recall_mode": "key_verses",
+   "recall_hits": 4,
+   "recall_need": 2,
+   "kept_cited_sentences": 19,
+   "dropped": 1,
+   "flagged": 7,
+   "drop_kinds": {
+    "citation unrelated to sentence": 1
+   },
+   "citation_validity_raw": 0.95,
+   "recheck_dropped": 0,
+   "forbidden_hits": [],
+   "behaviours": [
+    {
+     "behaviour": "views_differ",
+     "ok": true,
+     "detail": "says views or traditions differ"
+    },
+    {
+     "behaviour": "interpretation_labelled",
+     "ok": true,
+     "detail": "says it is interpretation / attributes a source"
+    }
+   ],
+   "words": 553,
+   "length_ok": false,
+   "ms": 42009,
+   "ttft_ms": 13926,
+   "mode": "passage",
+   "expect_mode": null,
+   "mode_ok": null,
+   "model": "qwen3.5:2b",
+   "standalone_rewrite": false,
+   "refused": false,
+   "ref_sources": 0,
+   "score": 94.6,
+   "parts": {
+    "recall": 1.0,
+    "behaviours": 1.0,
+    "forbidden": 1.0,
+    "citations": 0.975,
+    "length": 0.0
+   },
+   "fails": [],
+   "passed": true,
+   "setup": false
+  }
+ ]
+}
