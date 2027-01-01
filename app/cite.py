@@ -155,7 +155,54 @@ def default_lookup(store):
         return out
     return f
 
+
+# BE-47: small local models sometimes translate book names inside citations (e.g. [Deuteronomio 7:9]).
+# Map those back to the English source labels so citations stay intact and can be checked.
+_LOC_BOOKS = None
+def _fold(s):
+    s = unicodedata.normalize('NFKD', s or '')
+    return ''.join(c for c in s if not unicodedata.combining(c)).lower().replace('.', '').strip()
+def _loc_books():
+    global _LOC_BOOKS
+    if _LOC_BOOKS is not None: return _LOC_BOOKS
+    import json
+    from pathlib import Path
+    from books import BY_OSIS
+    m = {}
+    loc = Path(__file__).resolve().parent / 'locale'
+    for f in sorted(loc.glob('books.*.json')):
+        try: d = json.loads(f.read_text(encoding='utf-8'))
+        except Exception: continue
+        for osis, name in (d.items() if isinstance(d, dict) else []):
+            if osis in BY_OSIS and isinstance(name, str):
+                eng = BY_OSIS[osis][2]
+                k = _fold(name)
+                if k: m.setdefault(k, eng)
+    for extra, osis in (('salmo', 'Ps'), ('cantar de los cantares', 'Song'), ('genesis', 'Gen')):
+        if osis in BY_OSIS: m.setdefault(extra, BY_OSIS[osis][2])
+    _LOC_BOOKS = m
+    return m
+def restore_citation_books(text):
+    """Rewrite localized book names inside [bracketed citations] to the English labels."""
+    m = _loc_books()
+    if not m or not text: return text
+    names = sorted(m, key=len, reverse=True)
+    def fix(mm):
+        inner = mm.group(1)
+        if not re.search(r'\d{1,3}:\d{1,3}', inner): return mm.group(0)
+        folded = _fold(inner)
+        for k in names:
+            if folded.startswith(k) and (len(folded) == len(k) or not folded[len(k)].isalpha()):
+                # replace the leading book name, keeping the chapter:verse part
+                rest = re.sub(r'^\s*(?:[1-3]\s*)?[^\d]+', '', inner, count=1)
+                num = re.match(r'^\s*([1-3])\s', inner)
+                lead = ''
+                return '[%s%s %s]' % (lead, m[k], rest.strip())
+        return mm.group(0)
+    return re.sub(r'\[([^\[\]]+)\]', fix, text)
+
 def check(text, pack, store, facts=None, relevance=True, lookup=None, sim=None):
+    text = restore_citation_books(text)
     if lookup is None: lookup = default_lookup(store)
     added = []
     verses = {i['id']: i for i in pack if i.get('kind', 'verse') == 'verse' and not i.get('note')}

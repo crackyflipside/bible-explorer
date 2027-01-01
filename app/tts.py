@@ -21,7 +21,7 @@ _voices = {}
 _cache = {}
 
 LANGS = {
-    'he': {'name': 'Hebrew', 'piper': 'he_IL-saspeech-medium', 'espeak': None},
+    'he': {'name': 'Hebrew', 'piper': 'he_IL-saspeech-medium', 'espeak': 'he'},   # BE-50: eSpeak NG Hebrew when the Hebrew Piper voice is not installed
     'grc': {'name': 'Greek', 'piper': 'el_GR-rapunzelina-medium', 'espeak': 'grc'},
     'la': {'name': 'Latin', 'piper': None, 'espeak': 'la'},
 }

@@ -4,7 +4,7 @@
 Type a reference in the box at the top left of the toolbar and press Go or Enter: "John 3:16-21", "Ps 23", "1 Cor 13", "Romans 8:28-9:2". Or click a book in the Books rail, then a chapter number.
 
 ## Choosing translations
-The reader opens with the ESV alone, and the Divine names column is on. Tick KJV, ASV or WEB in the toolbar to add them as comparison columns, or untick Divine names. Each ticked translation is a column. Your choices are remembered on this computer; a page address that names translations (tr=...) or names=0/1 overrides them.
+The reader opens with the ESV alone when your private ESV is on this computer, otherwise with the KJV, and the Divine names column is on. Tick KJV, ASV or WEB in the toolbar to add them as comparison columns, or untick Divine names. Each ticked translation is a column. Your choices are remembered on this computer; a page address that names translations (tr=...) or names=0/1 overrides them.
 
 ## Selecting a verse
 Click a verse row. It turns highlighted, the Cross references panel and the Alternate language panel load for it, and the Ask panel includes it automatically (see the context chip above the Ask input).
@@ -40,7 +40,7 @@ Select any text (a verse in any translation, the Alternate language panel, a stu
 A− and A+ in the reader header make the Bible text smaller or larger. "Layouts…" saves the current panel sizes and text size under a name, switches to a saved layout, or deletes one. Layouts are stored privately with your study data (data-private/study.json). The text size is also remembered with the last view.
 
 ## Passage guide
-"Passage guide" in the reader header opens one page for the open passage and the selected verse: the ESV Study Bible notes (interpretation), cross references with their vote counts, the people, places, events and themes linked to the passage, key Hebrew or Greek words (click a Strong's number for the concordance), textual notes and variants, and the maps and media for the passage. Commentaries are not in the data yet.
+"Passage guide" in the reader header opens one page for the open passage and the selected verse: the ESV Study Bible notes (interpretation, only when that private import is on this computer), cross references with their vote counts, the people, places, events and themes linked to the passage, key Hebrew or Greek words (click a Strong's number for the concordance), textual notes and variants, and the maps and media for the passage. Commentaries are not in the data yet.
 
 
 ## Who is speaking (Speakers button)

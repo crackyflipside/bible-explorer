@@ -81,14 +81,19 @@
     else if (!d || d.state === 'pending') s += 'running…';
     else if (d.finding_summary) {   // BE-36: count only findings still open; reviewed (expected/verified/fixed) rows shown separately
       const f = d.finding_summary;
-      s += f.open + ' open, ' + f.classified_errors + ' classified error' + (f.classified_errors === 1 ? '' : 's') + ', ' + f.classified_warnings + ' classified warning' + (f.classified_warnings === 1 ? '' : 's');
-      if (f.open) s += ' (' + f.open_errors + ' error' + (f.open_errors === 1 ? '' : 's') + ', ' + f.open_warnings + ' warning' + (f.open_warnings === 1 ? '' : 's') + ')';
+      // BE-50: say plainly whether anything still needs attention; reviewed source differences are shown as reviewed, not as open problems
+      const reviewed = (f.classified_findings || 0);
+      if (!f.open) s += 'OK' + (reviewed ? ' · ' + reviewed + ' reviewed source difference' + (reviewed === 1 ? '' : 's') : '');
+      else {
+        s += f.open_findings + ' open finding' + (f.open_findings === 1 ? '' : 's') + ' (' + f.open_errors + ' error row' + (f.open_errors === 1 ? '' : 's') + ', ' + f.open_warnings + ' warning row' + (f.open_warnings === 1 ? '' : 's') + ')';
+        if (reviewed) s += ' · ' + reviewed + ' reviewed';
+      }
       if (f.runtime_open) s += ', ' + f.runtime_open + ' panel mismatch' + (f.runtime_open === 1 ? '' : 'es') + ' open';
     }
     else if (d.state === 'ok') s += 'OK';
     else s += (d.errors ? d.errors + ' data error' + (d.errors === 1 ? '' : 's') : '') + (d.errors && d.warnings ? ', ' : '') + (d.warnings ? d.warnings + ' data warning' + (d.warnings === 1 ? '' : 's') : '') + (d.runtime_total ? (d.errors || d.warnings ? ', ' : '') + d.runtime_total + ' panel mismatches logged' : '');
     el.textContent = s;
-    el.className = n || (d && d.state === 'error') ? 'chk bad' : (d && d.state === 'warn') ? 'chk warn' : 'chk ok';
+    el.className = n || (d && d.finding_summary ? d.finding_summary.open_errors > 0 : d && d.state === 'error') ? 'chk bad' : (d && d.finding_summary ? d.finding_summary.open_warnings > 0 : d && d.state === 'warn') ? 'chk warn' : 'chk ok';   // BE-50: colour by open findings, not by reviewed rows
     const lines = [];
     if (n) lines.push('Panels that do not match the open passage:', ...C.issues.map(i => '  ' + i.panel + ' shows ' + i.shows + ', expected ' + i.expected));
     if (d && d.finding_summary) { const f = d.finding_summary; lines.push('Findings by status: ' + f.open_errors + ' open error rows, ' + f.open_warnings + ' open warning rows; classified: ' + f.classified_errors + ' error rows, ' + f.classified_warnings + ' warning rows, ' + f.classified_info + ' info rows' + (f.runtime_classified ? '; ' + f.runtime_classified + ' classified panel-mismatch reports' : '')); }

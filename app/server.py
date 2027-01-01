@@ -8,8 +8,11 @@ from pathlib import Path
 import collections, hmac, json, re, mimetypes, os, secrets, sys, threading, time
 APP = Path(__file__).resolve().parent; sys.path.insert(0, str(APP))
 import tts as TTSMOD   # BE-32
+import voicepacks as VPMOD   # BE-50: optional downloadable voice pack
+VPMOD.PACKS = VPMOD.VoicePacks()
 import store as STOREMOD, esv as ESVMOD, ai as AIMOD, conv as CONVMOD, grok_bridge as GROKMOD, grok_cli as CLIMOD   # BE-43
 import consistency as CONSISTMOD   # BE-36: background consistency checker
+import i18n as I18NMOD, ait as AITMOD, lang_api as LANGAPI, langpacks as PACKMOD   # BE-47: UI languages, AIT Bible, commentary translation
 import library_api as LIBAPI   # GitHub copy: Content Library, document ingest, user relationships (separable modules)
 
 def load_cfg():
@@ -53,6 +56,11 @@ try:
     import interp as INTERPMOD
     AI.interp = INTERPMOD.Interp(STORE)
 except Exception as _ex: print('interpretations off:', repr(_ex), flush=True)
+I18N = I18NMOD.I18N(CFG['private_dir'], ONTO_DB)
+AIT = AITMOD.AIT(CFG['private_dir'], CFG['data_db'], Path(CFG['data_db']).parent / 'commentary.sqlite', Path(CFG['data_db']).parent / 'commentary_i18n.sqlite', AI, I18N)
+PACKS = PACKMOD.Packs(CFG['private_dir'], Path(CFG['data_db']).parent, Path(CFG['data_db']).parent / 'commentary.sqlite')
+LANGAPI.setup(I18N, AIT, ONTO_DB, PACKS)
+AI.i18n = I18N
 AI_LOCK = threading.Lock()                    # one local-AI request at a time (10 GB GPU)
 LIBAPI.setup(CFG['private_dir'], CFG['data_db'], ONTO_DB)
 PASSWORD = os.environ.get('BIBLE_PASSWORD') or ''
@@ -113,6 +121,10 @@ class H(BaseHTTPRequestHandler):
             if GEO and (p.startswith('/api/geo/') or p.startswith('/geo/')): return GEO.handle(self, p, g)   # map (app/geo.py)
             if REF and (p.startswith('/api/ref/') or p.startswith('/api/wiki/')): return REF.handle(self, p, g)   # reference reader (app/ref.py)
             if (p.startswith('/api/library') or p.startswith('/api/relations')) and LIBAPI.handle(self, 'GET', p, g): return
+            if p.startswith('/api/') and LANGAPI.handle(self, 'GET', p, g): return   # BE-47
+            if p == '/api/launcher/browser':
+                import launcher_api
+                return launcher_api.handle(self, 'GET')
             if p.startswith('/api/'): return self.api(p, g)
             if p.startswith('/media/'): return self.media(p[len('/media/'):])
             if p.startswith('/media-hd/') and MEDIAHD.handle(self, p, g): return   # BE-33
@@ -141,7 +153,7 @@ class H(BaseHTTPRequestHandler):
             ids = STORE.resolve(g('ref', ''))
             if not ids: raise ValueError('No verses found for "%s".' % g('ref', ''))
             cap = int(CFG.get('max_verses_per_page', 200)); trunc = len(ids) > cap; ids = ids[:cap]
-            trs = [t for t in (g('tr') or ('ESV' if STORE.esv_content_loaded() else 'KJV')).split(',') if t in ('KJV', 'ASV', 'WEB', 'ESV')][:4]   # BE-8: ESV default
+            trs = [t for t in (g('tr') or ('ESV' if STORE.esv_content_loaded() else 'KJV')).split(',') if t in ('KJV', 'ASV', 'WEB', 'ESV', 'AIT')][:5]   # BE-8: ESV default
             vs = STORE.verses(ids, [t for t in trs if t != 'ESV']); esv = {'requested': 'ESV' in trs}
             titles = {}
             if 'ESV' in trs and STORE.esv_content_loaded():                     # primary: the owner's own ESV Study Bible import (local, private)
@@ -156,9 +168,20 @@ class H(BaseHTTPRequestHandler):
                 except ValueError as ex: esv['error'] = str(ex)
             if not esv.get('local'): esv.update({k: ESV.status()[k] for k in ('enabled', 'notice', 'link', 'why_off', 'cached_verses', 'cache_cap')})
             else: esv.update({'enabled': True, 'link': ESVMOD.LINK})
+            ait = None
+            if 'AIT' in trs:                                     # BE-47: AI Translation, cached per (language = interface language, verse)
+                try:
+                    lang_ = I18NMOD.norm_code(g('ait_lang') or I18N.settings()['ui_language'])
+                    b_, c_ = ids[0].split('.')[0], int(ids[0].split('.')[1])
+                    chd = AIT.chapter(lang_, b_, c_)
+                    by = {x['osis']: x for x in chd['verses']}
+                    for v in vs: v['text']['AIT'] = (by.get(v['osis']) or {}).get('text')
+                    ait = {'lang': lang_, 'missing': chd['missing'], 'complete': chd['complete'], 'headings': chd['headings'], 'label': chd['label'], 'book': b_, 'chapter': c_}
+                except Exception as ex:
+                    ait = {'error': str(ex)}
             names = STORE.divine_names(ids) if g('names') == '1' else None
             b = ids[0].split('.')[0]
-            return self.out(200, {'ref': g('ref'), 'book': BOOKS[b], 'verses': vs, 'translations': trs, 'truncated': trunc, 'esv': esv, 'names': names, 'names_source': 'src:stepbible-tahot' if names is not None else None, 'titles': titles,
+            return self.out(200, {'ref': g('ref'), 'book': BOOKS[b], 'verses': vs, 'translations': trs, 'truncated': trunc, 'esv': esv, 'names': names, 'names_source': 'src:stepbible-tahot' if names is not None else None, 'titles': titles, 'ait': ait,
                     'names_eq_sources': (lambda e: {'sources': e.get('sources', {}), 'psalm_numbering_note': e.get('psalm_numbering_note', '')})(STORE.divine_equivalents()) if names is not None else None})   # BE-13
         if p == '/api/notes': return self.out(200, {'osis': g('osis', ''), 'notes': STORE.notes_for(g('osis', '')), 'label': "ESV Study Bible note: Crossway's interpretation", 'available': STORE.esv_content_loaded()})
         if p == '/api/media':
@@ -234,6 +257,9 @@ class H(BaseHTTPRequestHandler):
         if p == '/api/variants': return self.out(200, STORE.variants(g('osis', '')))   # BE-24
         if p == '/api/variants/chapter': return self.out(200, STORE.variants_chapter(g('book', ''), int(g('chapter', '1') or 1)))   # BE-24
         if p == '/api/tts/status': return self.out(200, TTSMOD.engines())   # BE-32: optional bundled voices
+        if p == '/api/tts/pack':   # BE-50: optional downloadable voice pack
+            import voicepacks as VPMOD
+            return self.out(200, VPMOD.PACKS.status())
         if p == '/api/tts/speak':                    # BE-32: alternate-language text -> wav (local only)
             lang = g('lang', ''); text = g('text', '')
             try: speed = float(g('speed', '0.85'))
@@ -300,6 +326,26 @@ class H(BaseHTTPRequestHandler):
             except ValueError: return self.out(400, {'error': 'bad json'})
             if not isinstance(d, dict): return self.out(400, {'error': 'bad study data'})
             return self.out(200, {'ok': study_write(d)})
+        if p.startswith('/api/tts/pack/'):           # BE-50: voice pack download (on click) / local zip install / remove
+            import voicepacks as VPMOD
+            try:
+                if p == '/api/tts/pack/install':
+                    d = json.loads(self.body() or b'{}')
+                    return self.out(200, VPMOD.PACKS.install(d.get('id') if isinstance(d, dict) else None))
+                if p == '/api/tts/pack/install-file':
+                    return self.out(200, VPMOD.PACKS.install_bytes(self.body(max_n=VPMOD.MAX_PACK_BYTES)))
+                if p == '/api/tts/pack/remove':
+                    return self.out(200, VPMOD.PACKS.remove())
+                return self.out(404, {'error': 'unknown voice pack route'})
+            except ValueError as ex:
+                return self.out(400, {'error': str(ex)})
+            except Exception as ex:
+                return self.out(500, {'error': 'voice pack failed (%s)' % type(ex).__name__})
+        if p == '/api/launcher/browser':             # browser choice of the Windows launcher
+            import launcher_api
+            return launcher_api.handle(self, 'POST')
+        if p.startswith('/api/i18n') or p.startswith('/api/ait') or p.startswith('/api/commentary/i18n') or p.startswith('/api/langpacks'):   # BE-47
+            return LANGAPI.handle(self, 'POST', p, lambda k, d=None: d)
         if p == '/api/consistency/runtime':          # BE-36: the page reports panel/passage disagreements
             try: d = json.loads(self.body(max_n=16 * 1024) or b'{}')
             except ValueError: return self.out(400, {'error': 'bad json'})

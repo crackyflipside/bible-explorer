@@ -354,6 +354,12 @@
       mediaBtn.title = 'Browse maps, charts, and media for ' + bookObj.name;
       mediaBtn.hidden = false;
     }
+    // br-follow-book: a book card in the Reference panel follows the book being read (it stayed on the start-up book, John, after moving to Genesis).
+    try {
+      const rp = document.getElementById('ref-panel'); const st = window.BERef && BERef.state && BERef.state();
+      const cid = st && st.card && st.card.id;
+      if (rp && !rp.hidden && !rp.classList.contains('hosted') && cid && /^book:/.test(cid) && cid !== 'book:' + bookObj.osis) BERef.open({ id: 'book:' + bookObj.osis, name: bookObj.name });
+    } catch (e) { console.error(e); }
   }
 
   async function openBookIntro(bookOsis, bookName) {
@@ -484,7 +490,7 @@
       };
     }
     const introBtn = $('#br-book-intro-btn');
-    if (introBtn) introBtn.onclick = () => openBookIntro(introBtn.dataset.book || ST.commBook, introBtn.dataset.name || '');
+    if (introBtn) introBtn.onclick = () => { const pb = window.BEApp && BEApp.state && BEApp.state.passage && BEApp.state.passage.book; openBookIntro((pb && pb.osis) || introBtn.dataset.book || ST.commBook, (pb && pb.name) || introBtn.dataset.name || ''); };
     const mediaBtn = $('#br-book-media-btn');
     if (mediaBtn) mediaBtn.onclick = () => openBookMedia(mediaBtn.dataset.name || ST.commBook);
     const verseMediaPill = $('#br-verse-media-pill');

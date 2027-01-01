@@ -39,3 +39,17 @@ Share-alike sources (MorphGNT CC BY-SA 3.0, Theographic CC BY-SA 4.0) must keep 
 ## User imports
 
 Documents you import are recorded with the license you declare, or "personal use" if you declare none. They are stored only in `data-private/library.sqlite`.
+
+## Optional voice pack (not in the repository)
+
+The Hear button uses a voice from the browser or Windows first. If none exists for Hebrew, Greek or Latin, it can use an optional voice pack in `tts-voices/`. The pack is not committed. `voice-packs.json` lists it with its SHA256; the app downloads it over HTTPS only when you press Download, or installs a zip you choose, and checks the checksum before extracting.
+
+| Component | Use | License |
+|---|---|---|
+| Piper voice `el_GR-rapunzelina-medium` | Greek read-aloud | CC0. The model card (rhasspy/piper-voices) gives the dataset license as CC0. |
+| eSpeak NG 1.52.0 | Hebrew read-aloud, Greek and Latin fallback | GPL-3.0-or-later |
+| piper-tts 1.9.2 | Runs the Piper voice | GPL-3.0-or-later |
+| LatinLingo Paradee-8M | Latin read-aloud | MIT |
+| ONNX Runtime, NumPy, protobuf, flatbuffers, packaging, pathvalidate | Libraries used by Piper | MIT, BSD, Apache-2.0 |
+
+Not included: Piper voice `he_IL-saspeech-medium` (Hebrew). Its model card points to the SASPEECH dataset (OpenSLR SLR134), which is under a custom non-commercial license held by the Israeli Public Broadcast Corporation. It is left out of the public voice pack; Hebrew uses eSpeak NG instead.

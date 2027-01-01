@@ -79,11 +79,15 @@ CLASSIFY = {
  'N15': ('info', 'verse', 'ESV Study Bible (private)', 'verses with no study note'),
  'N16': ('versification difference', 'esv_xref', 'ESV (private)', '3 John 1:15'),
  'M2':  ('info', 'media', 'ESV Study Bible (private)', 'media without an anchor verse'),
+ 'W4r': ('lemma link mismatch', 'word -> lemma', 'STEPBible TAHOT/TAGNT + TBESH/TBESG', 'resolved by the word lookup through the base or lettered lexicon form'),
+ 'O14r': ('lemma link mismatch', 'ontology lemma_verse -> Lemma', 'STEPBible', 'lemma id is a base or lettered form of an existing Lemma object'),
  'PO2': ('schema declaration mismatch', 'private ontology object_type/relation', 'private ontology build', 'vocabulary tables exist but were not filled in the private layer'),
  'PO7': ('versification difference', 'private ontology edge', 'ESV Study Bible (private)', '3 John 1:15'),
  'PO8': ('missing target', 'private ontology Passage', 'ESV Study Bible (private)', ''),
 }
-EXPECTED = {'W1t', 'O14t', 'X1', 'X3', 'O9', 'O12', 'N1', 'N2', 'N16', 'PO7', 'E1', 'E2', 'A3', 'W6', 'O16', 'N5', 'N15', 'M2'}
+EXPECTED = {'W1t', 'O14t', 'X1', 'X3', 'O9', 'O12', 'N1', 'N2', 'N16', 'PO7', 'E1', 'E2', 'A3', 'W6', 'O16', 'N5', 'N15', 'M2',
+            'W4r', 'O14r',   # BE-50: lemma variants resolved by the word lookup
+            'R1', 'O18'}     # BE-50: source reference typos in public-domain dictionaries; one symmetric link stored from two sources
 
 def now(): return time.strftime('%Y-%m-%d %H:%M:%S')
 
@@ -121,6 +125,9 @@ class Findings:
                 if row:
                     st = row['status']
                     if st == 'fixed': st = 'open'
+                    if st == 'open' and cid in EXPECTED: st = 'expected'   # BE-50: reviewed source differences
+                    if st == 'expected':
+                        c.execute("update ticket set status='verified', updated=? where finding_id=? and status='open'", (t, cid))
                     c.execute('update finding set count=?, last_seen=?, examples=?, severity=?, status=?, error_class=?, object_type=?, source=? where id=?',
                               (n, t, ex, sev, st, cls, obj, src, cid))
                 else:
@@ -151,7 +158,7 @@ class Findings:
         n = c.execute('select count(*) from ticket').fetchone()[0] + 1
         tid = 'BE36-T%02d' % n
         pr = 0 if fid.startswith('RT:') else {'error': 10, 'warn': 20, 'info': 30}.get(f['severity'], 40)
-        status = 'open'
+        status = 'verified' if f['status'] == 'expected' else 'open'   # BE-50: expected findings need no fix
         c.execute('insert into ticket(id, finding_id, title, class, severity, affected, proposed_fix, status, verification, priority, created, updated) values (?,?,?,?,?,?,?,?,?,?,?,?)',
                   (tid, fid, '%s: %s (%s rows)' % (fid, f['error_class'], f['count']), f['error_class'], f['severity'], f['object_type'], '', status, '', pr, now(), now()))
     def update_ticket(self, tid=None, finding_id=None, **kw):

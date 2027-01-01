@@ -352,3 +352,33 @@ focus("lib-tab-rels", "content-library", "My relationships tab button", "#lib-ta
 focus("relationship-link-dialog", "content-library", "New link dialog", "#lib-link-dialog", "Creates a user link from a chunk, verse or entity to a target with a built-in or user relation type and an optional note.", dynamic=True, shows=["Verse"])
 focus("entity-your-links", "drawer", "Your links on an entity card", "#drawer-body .lib-entity-links", "User links touching an entity, labelled 'your link' and kept separate from source data.", dynamic=True, shows=["Person", "Place", "Event"])
 focus("licensed-empty-state", "side-tabs", "Licensed data empty state", ".licensed-empty", "Shown on the Study notes, Maps & media and Articles tabs when no licensed data is loaded: 'No licensed data loaded. See docs/adding-licensed-translations.md'. 0 licensed rows shipped.", dynamic=True, shows=["StudyNote", "Article", "Media"])
+
+
+# ---------------- BE-47: languages, translations tool, language packs, command palette, AI Translation ----------------
+screen("translations-tool", "Translations tool drawer", "#drawer", "Add a language, edit or override any interface string, see untranslated keys and machine drafts, import or export a catalog, and localize data display names.",
+       parent="drawer", steps=[{"click": "settings-btn"}, {"click": "open-translations-btn"}], nav="open-translations-btn",
+       how="Click Settings, then Translations tool.", aliases=["ui-translations", "language-editor"], dynamic=True, title="Translations tool")
+screen("language-packs", "Language packs drawer", "#drawer", "Optional downloadable commentary translation packs: manifest URL, check for packs, download with SHA-256 check, installed size, uninstall per language.",
+       parent="drawer", steps=[{"click": "settings-btn"}, {"click": "open-packs-btn"}], nav="open-packs-btn",
+       how="Click Settings, then Language packs.", aliases=["packs", "language-pack"], dynamic=True, title="Language packs")
+screen("command-palette", "Command palette", "#cmd-palette", "Go to any screen or control by its name in the interface language or in English (Ctrl+K).",
+       parent="app", steps=[{"click": "cmd-palette-btn"}], nav="cmd-palette-btn", how="Click Go to... in the title bar, or press Ctrl+K.", aliases=["palette", "go-to"], dynamic=True)
+screen("ait-profile", "AI Translation profile drawer", "#drawer", "Style guide and glossary (Strong's number to term, lockable) used for the AI Translation Bible in the interface language.",
+       parent="drawer", aliases=["ait-glossary", "translation-profile"], dynamic=True, title="AI Translation profile")
+screen("ait-verse-detail", "AI Translation verse detail drawer", "#drawer", "One verse of the AI Translation (machine) next to the KJV and the original-language words with Strong's numbers and morphology.",
+       parent="drawer", aliases=["ait-detail"], dynamic=True, title="AI Translation verse detail")
+screen("ait-batch", "AI Translation batch drawer", "#drawer", "Background translation of chapters with progress, pause, resume and stop.",
+       parent="drawer", aliases=["ait-batch-jobs"], dynamic=True, title="AI Translation batch")
+focus("language-settings", "ai-backend-settings", "Language settings section", "#lang-settings", "Interface language, custom language code, AI output language, and buttons for the translations tool, language packs and AI Translation profile.",
+      steps=[{"click": "settings-btn"}], dynamic=True)
+focus("ui-language-select", "ai-backend-settings", "Interface language dropdown", "#ui-lang-sel", "Chooses the interface language (about 30 languages, shown by native name).", steps=[{"click": "settings-btn"}], dynamic=True)
+focus("ui-language-custom", "ai-backend-settings", "Custom language code box", "#ui-lang-custom", "Any BCP-47 language code.", steps=[{"click": "settings-btn"}], dynamic=True)
+focus("output-language-select", "ai-backend-settings", "AI output language dropdown", "#out-lang-sel", "Language of AI answers: same as the interface, or a chosen language.", steps=[{"click": "settings-btn"}], dynamic=True)
+focus("open-translations-btn", "ai-backend-settings", "Translations tool button", "#open-translations", "Opens the Translations tool.", steps=[{"click": "settings-btn"}], dynamic=True)
+focus("open-packs-btn", "ai-backend-settings", "Language packs button", "#open-packs", "Opens Language packs.", steps=[{"click": "settings-btn"}], dynamic=True)
+focus("cmd-palette-btn", "title-bar", "Go to button (command palette)", "#cmd-btn", "Opens the command palette (Ctrl+K).", aliases=["go-to-btn"])
+focus("ait-checkbox", "toolbar", "AI Translation checkbox (AIT)", "#tr-boxes input[value=AIT]", "Shows the AI Translation (machine, from Hebrew/Greek + KJV) column in the interface language.")
+focus("ait-bar", "reader", "AI Translation bar", "#ait-bar", "Translate this chapter, Regenerate chapter, Profile & glossary, Batch.", dynamic=True)
+focus("ait-column", "reader", "AI Translation column", "#reader-body td.ait-col", "Machine translation of each verse in the interface language, labelled as machine translation.", dynamic=True, shows=["Verse"])
+focus("ait-heading", "reader", "AI section heading", "#reader-body tr.ait-heading", "Section heading written by the AI Translation in the interface language, in its own words.", dynamic=True)
+focus("commentary-translation-bar", "tab-commentary", "Commentary translation bar", "#comm-body .ct-bar", "Machine translation (AI) label and Show original / Translate with local AI.", dynamic=True)

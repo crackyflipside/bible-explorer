@@ -53,3 +53,21 @@ exe-release/
 # derived from sources left out of this copy
 ontology/be9/links_tyndale.json
 ontology/be9/spot_tyndale.txt
+
+# BE-47: per-language generated caches and installed language packs (user data)
+data/i18n/*.sqlite
+data/i18n/*.sqlite-*
+data/i18n/installed.json
+data/commentary_i18n.sqlite
+data-private/i18n/
+
+# launcher build toolchain and test downloads (never committed)
+launcher/.toolchain/
+config/launcher.json
+browser/
+browser-profile-chromium/
+browser-profile-firefox/
+ollama/
+ollama-home/
+python/
+run/

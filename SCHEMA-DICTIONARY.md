@@ -654,6 +654,26 @@ Added for the 8 approved Distant Kinship bridges (all read-only, loopback `127.0
 - `GET /api/commentary?osis=<OSIS>&source=<source_id>&book=<OSIS>&chapter=<n>` — enhanced read-only commentary endpoint supporting optional `source` filtering, chapter-level lookup, and a `sources` metadata list for the Commentary side tab (Bridge 1).
 - `GET /api/xrefs?osis=<OSIS>&min_votes=<n>&limit=<n>&tr=<tr?>` — enhanced to also return curated ontology edges (`quotes`, `fulfills`, `parallel_to`, `alludes_to`) with `source_id` and `method` for method/source filter chips (Bridge 2).
 - **UI index updated** (`tools/ui_index_def.py` → `data/ontology.sqlite`): **186 nodes** (46 screens, 140 focus controls), 187 selectors checked, 118 aliases, 378 links, 0 audit issues. Added screen `tab-commentary` and 11 controls (`side-tab-commentary`, `comm-scope-select`, `comm-source-chips`, `xref-method-chips`, `book-intro-btn`, `book-media-btn`, `verse-media-pill`, `reader-entities-bar`, `entity-summary-popover`, `verse-timeline-pill`, `journey-commentary-btn`).
+## 7d. Languages, UI strings, AI Translation and language packs (BE-47, box copy, Jan 1, 2027)
+
+New tables in data/ontology.sqlite (Bible data tables unchanged):
+
+| Table | Object type / record | Properties (columns) | Instances |
+|---|---|---|---|
+| i18n_locale | Locale | code, name, native_name, dir, ui_catalog, commentary_file, ait_file | 33 curated languages |
+| i18n_ui_string | UI string | key, english, kind (ui_string / ui_index_label), ui_id | English source strings plus one "ui:<id>" key per UI index entry |
+| i18n_ui_translation | UI translation | lang, key, text, status (translated / machine draft / accepted), origin (shipped / user / draft) | shipped Spanish; user rows live in the private folder |
+| i18n_book_name | Book display name (UI labels only) | lang, osis, name | 66 Spanish book names |
+| i18n_data_label | Localized display name for an ontology object | lang, object_id, text, status | display-name layer; English fallback |
+| i18n_setting | Language setting | name, value, meaning | ui_language, output_language |
+| ui_label_i18n | Localized UI index name | ui_id, lang, label | filled from the catalogs so screens can be found by name in any language |
+
+User data (private folder, not in the ontology): i18n/settings.json, i18n/overrides/<lang>.json, i18n/custom/<lang>.json, i18n/drafts/<lang>.json, i18n/labels/<lang>.json.
+
+Per-language files in data/i18n/: commentary_<lang>.sqlite (translation, translation_fts, meta) and ait_<lang>.sqlite (ait_verse, ait_heading, ait_profile, ait_glossary, ait_run, meta). See data/i18n/README.md.
+
+UI index: added screens translations-tool, language-packs, command-palette, ait-profile, ait-verse-detail, ait-batch and related controls.
+
 ## 8. Changelog
 
 - 2026-12-24 11:35 AM ET: first schema dictionary for installed build 2026.12.24.0336 (revised universal rule 2): object types with properties, instances per store, relationship types, context tags, file sizes, measured performance, and the new UI index.
@@ -713,3 +733,4 @@ Tags are stored as `library_tag` plus `library_doc_tag` links. The store follows
 1 screen (`content-library`) and 24 focus areas for the library, import, coverage, relationships, Reader marker toggle, markers, roll-up, entity "your links", and the licensed-data empty state. Rebuilt index: 211 nodes (47 screens, 164 focus areas), audit 0 issues.
 
 - 2026-12-31: GitHub copy: private-layer instance counts set to 0 (not shipped); added section 9 for the Content Library, document ingest agent, user relationships and anchoring rule (0 shipped instances); UI index rebuilt with the Content Library screen and controls.
+- 2027-01-01 BE-47: interface languages, translations tool, AI output language, AI Translation (AIT), commentary translation, language packs (section 7d).

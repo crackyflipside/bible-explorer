@@ -60,6 +60,27 @@
     } catch (e) { msg(e.message, true); }
   }
 
+  // BE-50: i18n helper and first-run welcome for an empty library
+  function T(key, vars) { try { if (window.BEI18N && BEI18N.t) return BEI18N.t(key, vars); } catch (e) {} let s = key; if (vars) for (const k in vars) s = s.split('{' + k + '}').join(String(vars[k])); return s; }
+  function welcome() {
+    return '<section class="lib-welcome" id="lib-empty">' +
+      '<h3>' + E(T('Your Content Library')) + '</h3>' +
+      '<p>' + E(T('Keep your own study material here: PDFs you own, such as a study Bible, commentary, articles or a book. Everything stays on this computer, in your private layer, and is never shared.')) + '</p>' +
+      '<p><button type="button" class="lib-primary" id="lib-welcome-add">' + E(T('Add document')) + '</button> ' +
+      '<button type="button" id="lib-welcome-sample">' + E(T('Add a public-domain sample')) + '</button></p>' +
+      '<h4>' + E(T('How anchoring to verses works')) + '</h4>' +
+      '<ol><li>' + E(T('Each document is split into short passages (chunks).')) + '</li>' +
+      '<li>' + E(T('A passage that names a verse, such as "John 3:16", is anchored to that verse, and the next passages without a reference follow it.')) + '</li>' +
+      '<li>' + E(T('Anchored passages appear beside that verse when "My material" is on, and in the This verse tab.')) + '</li>' +
+      '<li>' + E(T('Passages with no verse are marked unanchored. Open the document to anchor one by picking a verse or range, or to confirm a suggestion from the local AI.')) + '</li></ol>' +
+      '<p class="dim">' + E(T('The sample is a short excerpt from the Easton Bible Dictionary (1897, public domain) about Bethlehem. Remove it at any time from its document page.')) + '</p>' +
+      '</section>';
+  }
+  function wireWelcome() {
+    const a = $('#lib-welcome-add'); if (a) a.onclick = () => show('import');
+    const b = $('#lib-welcome-sample'); if (b) b.onclick = async () => { try { const r = await J('api/library/sample', {}); await viewDocs(); if (r.document) await openDoc(r.document.id); } catch (e) { msg(e.message, true); } };
+  }
+
   // ---------- documents ----------
   async function viewDocs(filters) {
     const f = filters || {};
@@ -78,7 +99,8 @@
     h += '<div class="row lib-row"><input id="lib-new-coll" placeholder="New collection or folder" size="22"><button id="lib-add-coll">Create collection</button>' +
       d.collections.map(c => ' <span class="lib-chip">' + E(c.name) + ' <button type="button" class="lib-del-coll" data-id="' + E(c.id) + '" title="Delete collection">✕</button></span>').join('') + '</div>';
     if (!d.documents.length) {
-      h += '<p class="dim lib-empty" id="lib-empty">Your Content Library is empty. Import a PDF you own from the Import PDF tab, or run <code>python3 tools/ingest_pdf.py ingest FILE.pdf</code>. Only import documents you own or may use, for personal use.</p>';
+      const filtered = !!(f.q || f.type || f.tag || f.collection);
+      h += filtered ? '<p class="dim lib-empty" id="lib-empty">' + E(T('No documents match these filters.')) + '</p>' : welcome();   // BE-50: first-run welcome
     } else {
       h += '<table class="lib-table" id="lib-docs"><thead><tr><th>Title</th><th>Type</th><th>License</th><th>Pages</th><th>Ingested</th><th>Chunks</th><th>Anchored</th><th>Status</th><th>Tags</th></tr></thead><tbody>' +
         d.documents.map(x => '<tr data-id="' + E(x.id) + '"><td><a href="#" class="lib-open" data-id="' + E(x.id) + '">' + E(x.title) + '</a></td><td>' + E(x.doc_type) + '</td><td>' + E(x.license) + '</td><td>' + E(x.page_count) + '</td><td>' + E((x.created || '').slice(0, 16).replace('T', ' ')) + '</td><td>' + E(x.chunk_count) + '</td><td>' + E(x.anchor_count) + ' (' + E(x.anchored_pct) + '%)' + (x.unanchored ? ' <span class="lib-unanchored">' + x.unanchored + ' unanchored</span>' : '') + '</td><td>' + E(x.status) + '</td><td>' + x.tags.map(t => '<span class="lib-chip">' + E(t) + '</span>').join(' ') + '</td></tr>').join('') +
@@ -90,6 +112,7 @@
     $('#lib-add-coll').onclick = async () => { try { await J('api/library/collection', { action: 'create', name: $('#lib-new-coll').value }); await viewDocs(f); } catch (e) { msg(e.message, true); } };
     v.querySelectorAll('.lib-del-coll').forEach(b => b.onclick = async () => { if (!confirm('Delete this collection? Documents stay in the library.')) return; try { await J('api/library/collection', { action: 'delete', id: b.dataset.id, confirm: true }); await viewDocs(f); } catch (e) { msg(e.message, true); } });
     v.querySelectorAll('.lib-open').forEach(a => a.onclick = ev => { ev.preventDefault(); openDoc(a.dataset.id).catch(e => msg(e.message, true)); });
+    wireWelcome();
   }
 
   async function openDoc(id, page) {

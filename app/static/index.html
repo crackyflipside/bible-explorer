@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="en" data-theme="light"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Bible Explorer</title>
-<link rel="stylesheet" href="theme.css"><link rel="stylesheet" href="app.css"><link rel="stylesheet" href="vendor/leaflet/leaflet.css"><link rel="stylesheet" href="map.css"><link rel="stylesheet" href="ref.css"><link rel="stylesheet" href="viz.css"><link rel="stylesheet" href="tts.css"></head>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Ctext y=%2726%27 font-size=%2728%27%3E%E2%9C%A0%3C/text%3E%3C/svg%3E">   <!-- BE-50: inline icon, no favicon.ico request (was a 404 on every load) -->
+<link rel="stylesheet" href="theme.css"><link rel="stylesheet" href="app.css"><link rel="stylesheet" href="vendor/leaflet/leaflet.css"><link rel="stylesheet" href="map.css"><link rel="stylesheet" href="ref.css"><link rel="stylesheet" href="viz.css"><link rel="stylesheet" href="tts.css"><link rel="stylesheet" href="i18n.css"></head>
 <body>
 <div id="titlebar"><span class="brand">✠ Bible Explorer</span><span id="crumb"></span><span class="sp"></span>
   <button type="button" id="grok-chip" class="chip grok-chip" title="AI backend settings (Local or xAI Grok CLI)">AI backend: …</button><span id="ai-chip" class="chip" title="Local AI health check">AI: …</span><span id="esv-chip" class="chip">ESV: …</span>
@@ -58,7 +59,8 @@
 </div>
 <div id="status"><span id="st-data"></span><span class="sp"></span><a href="#" id="sources-link">Sources &amp; licenses</a></div>
 <div id="drawer" hidden><div class="ph"><span id="drawer-title">Help</span><span class="sp"></span><button id="drawer-close">✕</button></div><div id="drawer-body" class="pb"></div></div>
-<script src="resize.js"></script><script src="progress.js"></script><script src="viewstate.js"></script><script src="grok-mcp.js"></script><script src="app.js"></script><script src="study.js"></script><script src="study2.js"></script><script src="guide.js"></script><script src="be25b.js"></script><script src="be26cde.js"></script><script src="layout.js"></script><script src="panels.js"></script>
+<script src="i18n.js"></script><script src="resize.js"></script><script src="progress.js"></script><script src="viewstate.js"></script><script src="grok-mcp.js"></script><script src="app.js"></script><script src="study.js"></script><script src="study2.js"></script><script src="guide.js"></script><script src="be25b.js"></script><script src="be26cde.js"></script><script src="layout.js"></script><script src="panels.js"></script>
 <script src="vendor/leaflet/leaflet.js"></script><script src="map.js"></script><script src="map-filter.js"></script>
 <script src="map-drawer.js"></script><script src="ref.js"></script><script src="viz.js"></script><script src="viz-extra.js"></script><script src="tts.js"></script><script src="consistency.js"></script><link rel="stylesheet" href="library.css"><script src="bridges.js"></script><script src="licensed-empty.js"></script><script src="library.js"></script>
+<script src="lang-ui.js"></script><script src="launcher-settings.js"></script><script src="ait.js"></script>
 </body></html>

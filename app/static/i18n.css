@@ -1,0 +1,55 @@
+/* BE-47: language UI, translations tool, packs, command palette, AIT. Uses theme tokens; 13/12px fonts. */
+:root { --be-font-ui: "Segoe UI", system-ui, -apple-system, Arial, "Noto Sans", "Noto Sans CJK SC", "Noto Sans CJK JP", "Noto Sans CJK KR", "Noto Sans Devanagari", "Nirmala UI", "Noto Sans Arabic", "Noto Nastaliq Urdu", "Noto Sans Hebrew", "Leelawadee UI", "Noto Sans Thai", sans-serif; }
+html[data-ui-lang]:not([data-ui-lang="en"]) body { font-family: var(--be-font-ui); }
+html[lang="ja"] body, html[lang="zh-Hans"] body, html[lang="zh-Hant"] body, html[lang="ko"] body { line-break: strict; word-break: normal; }
+html[lang="th"] body { word-break: normal; line-break: auto; }
+html[data-ui-lang]:not([data-ui-lang="en"]) button, html[data-ui-lang]:not([data-ui-lang="en"]) .tabs button, html[data-ui-lang]:not([data-ui-lang="en"]) label,
+html[data-ui-lang]:not([data-ui-lang="en"]) .ph, html[data-ui-lang]:not([data-ui-lang="en"]) th, html[data-ui-lang]:not([data-ui-lang="en"]) .chip {
+  white-space: normal; overflow-wrap: anywhere; text-overflow: clip; max-width: 100%;
+}
+.lang-settings { border-top: 1px solid var(--border, #ccc); margin-top: 12px; padding-top: 8px; }
+.lang-h { margin: 4px 0; font-size: 13px; }
+.lang-row { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 6px 0; font-size: 13px; }
+.lang-row select, .lang-row input { font-size: 13px; max-width: 100%; }
+.btn-like { border: 1px solid var(--border, #aaa); padding: 2px 8px; border-radius: 3px; cursor: pointer; font-size: 13px; }
+.tr-table-wrap { max-height: 70vh; overflow: auto; }
+.tr-table { border-collapse: collapse; width: 100%; font-size: 12px; }
+.tr-table th, .tr-table td { border-bottom: 1px solid var(--border, #ddd); padding: 3px 5px; text-align: start; vertical-align: top; }
+.tr-table input.tr-val, .tr-table input.lb-val { width: 100%; box-sizing: border-box; font-size: 13px; }
+.tr-key { max-width: 38ch; overflow-wrap: anywhere; }
+.tr-draft { background: #fff3cd; color: #5c4400; border-radius: 3px; padding: 0 4px; }
+.tr-missing { color: #a33; }
+:focus-visible { outline: 2px solid var(--focus, #2a6fdb); outline-offset: 1px; }
+#cmd-palette { position: fixed; inset: 0; background: rgba(0,0,0,.25); z-index: 9999; display: flex; justify-content: center; align-items: flex-start; }
+#cmd-palette[hidden] { display: none; }
+.cmd-box { margin-top: 8vh; width: min(640px, 94vw); background: var(--panel, #fff); color: var(--text, #222); border: 1px solid var(--border, #aaa); border-radius: 6px; box-shadow: 0 6px 24px rgba(0,0,0,.25); padding: 8px; }
+#cmd-input { width: 100%; box-sizing: border-box; font-size: 13px; padding: 5px; }
+#cmd-list { list-style: none; margin: 6px 0 0; padding: 0; max-height: 60vh; overflow: auto; font-size: 13px; }
+#cmd-list li { padding: 4px 6px; cursor: pointer; overflow-wrap: anywhere; }
+#cmd-list li.on { background: var(--sel, #dce8fb); }
+.cmd-kind { font-size: 12px; color: var(--dim, #666); margin-inline-end: 6px; }
+.cmd-flash { outline: 3px solid #e0a800 !important; outline-offset: 1px; }
+.ait-badge { font-size: 12px; background: #f3e8ff; color: #4a2070; border: 1px solid #d8c2f0; border-radius: 3px; padding: 0 4px; white-space: normal; }
+[data-theme="dark"] .ait-badge { background: #3a2a4a; color: #ecd9ff; border-color: #5a4070; }
+.ait-bar { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; padding: 4px 8px; font-size: 12px; border-bottom: 1px solid var(--border, #ddd); }
+td.ait-col { background: rgba(150, 100, 220, .05); }
+tr.ait-heading td { padding: 6px 4px 2px; }
+.ait-detail { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.ait-detail-btn { font-size: 12px; padding: 0 3px; }
+.ct-bar { margin-top: 4px; font-size: 12px; display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+/* RTL: mirror layout direction; keep references, codes and original-language snippets isolated LTR */
+html[dir="rtl"] body { direction: rtl; }
+html[dir="rtl"] #main { direction: rtl; }
+html[dir="rtl"] .cite, html[dir="rtl"] .vref, html[dir="rtl"] .bref, html[dir="rtl"] td.vn, html[dir="rtl"] .mono, html[dir="rtl"] code,
+html[dir="rtl"] #ref-input, html[dir="rtl"] .ait-badge, html[dir="rtl"] .heb, html[dir="rtl"] .grk { unicode-bidi: isolate; }
+html[dir="rtl"] .cite, html[dir="rtl"] .vref, html[dir="rtl"] .bref, html[dir="rtl"] td.vn, html[dir="rtl"] .mono, html[dir="rtl"] code, html[dir="rtl"] #ref-input { direction: ltr; }
+html[dir="rtl"] #reader-body td.esv, html[dir="rtl"] #reader-body td:not(.vn):not(.dn):not(.ait-col) { direction: ltr; unicode-bidi: isolate; text-align: left; }
+html[dir="rtl"] .sp { margin-inline-start: auto; }
+html[lang="ur"] body { font-family: "Segoe UI", "Noto Nastaliq Urdu", "Jameel Noori Nastaleeq", "Noto Sans Arabic", Tahoma, sans-serif; line-height: 1.9; }
+html[lang="ar"] body, html[lang="fa"] body { font-family: "Segoe UI", Tahoma, "Noto Sans Arabic", "Noto Naskh Arabic", Arial, sans-serif; }
+html[lang="he"] body { font-family: "Segoe UI", Arial, "Noto Sans Hebrew", "David", sans-serif; }
+
+/* BE-47: ESV section headings are copyrighted and never translated; hidden when the interface is not English (AIT headings shown instead). */
+html:not([lang="en"]) #reader-body tr.ehead, html:not([lang="en"]) #reader-body tr.ptitle { display: none !important; }
+html:not([lang="en"]) #ents-body .esv-outline { display: none !important; }
+html:not([lang="en"]) #ents-body h4:has(+ div.esv-outline) { display: none !important; }

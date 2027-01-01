@@ -1,0 +1,16 @@
+{
+  "packs": [
+    {
+      "id": "windows-x64",
+      "platform": "windows-x64",
+      "version": "2027.01.01",
+      "file": "bible-explorer-voice-pack-windows-x64.zip",
+      "url": "https://github.com/crackyflipside/bible-explorer/releases/download/voice-pack-2027.01.01/bible-explorer-voice-pack-windows-x64.zip",
+      "sha256": "b3a218066d05f38dc7ecff9c317605bd3e4394281612c9991b3d48a52b89f1ad",
+      "size": 340174780,
+      "python": "CPython 3.11, 3.12, 3.13 or 3.14 (64-bit)",
+      "contents": "Greek: Piper el_GR-rapunzelina-medium (CC0). Hebrew and Latin fallback: eSpeak NG 1.52.0 (GPL-3.0-or-later). Latin: LatinLingo (MIT). The Hebrew Piper voice is not included (non-commercial licence).",
+      "license_notes": "See DATA-LICENSES.md and tts-voices/licenses/LICENCES.txt inside the pack."
+    }
+  ]
+}

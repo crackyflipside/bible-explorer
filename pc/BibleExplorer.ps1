@@ -1,5 +1,5 @@
-# Bible Explorer launcher for Windows (the owner's PC). Personal, local-only: binds 127.0.0.1:8796, no service, task, firewall rule or startup entry.
-#   powershell -ExecutionPolicy Bypass -File BibleExplorer.ps1 start [-NoBrowser]   install a waiting signed update (if any), start the server, open the browser in app mode (portable Chromium on the drive first; Edge only as the last resort)
+# Bible Explorer launcher for Windows. Local-only: binds 127.0.0.1:8796, no service, task, firewall rule or startup entry.
+#   powershell -ExecutionPolicy Bypass -File BibleExplorer.ps1 start [-NoBrowser]   install a waiting signed update (if any), start the server, open the browser chosen in config\launcher.json (default browser, or an open-source browser: ungoogled-chromium or Firefox)
 #   powershell -ExecutionPolicy Bypass -File BibleExplorer.ps1 stop                  stop the server: ONLY the pid in run\server.pid, and only if that
 #                                                                                    pid is still this app's python running BibleExplorer\app\server.py
 #   powershell -ExecutionPolicy Bypass -File BibleExplorer.ps1 status
@@ -19,9 +19,9 @@
 #   -Python PATH   use this python.exe (checked: must be 3.11 or newer); also read from the environment variable BIBLE_PYTHON. Used by Bible Explorer.exe
 #                  (portable launcher) to pass in the bundled or same-drive Python. Takes priority over the search in Find-Python.
 #   -WaitPid N     wait (up to 60 s) for process N to exit before doing anything: Bible Explorer.exe uses it so the updater can replace the exe.
-#   -Browser X     BE-19: browser chosen by Bible Explorer.exe: a path to chrome.exe/msedge.exe, or 'default'. Without it this script searches itself (Find-Browser).
+#   -Browser X     BE-19: browser chosen by Bible Explorer.exe: a path to chrome.exe/firefox.exe, or 'default'. Without it this script searches itself (Find-Browser).
 #   Portable: the app folder can be on any drive (<install drive>\Bible Explorer). Everything this script writes is under that folder: run\, logs\, updates\,
-#   backups\, tmp\ (TEMP of the server process) and browser-profile-chromium\ (browser profile of Chromium/Chrome) or browser-profile\ (Edge, last resort).
+#   backups\, tmp\ (TEMP of the server process) and browser-profile-chromium\ (Chromium profile) and browser-profile-firefox\ (Firefox profile).
 param([ValidateSet('start','stop','status','update')][string]$Cmd = 'start', [switch]$NoBrowser, [string]$Root = '', [switch]$NoServer, [string]$Python = '', [int]$WaitPid = 0, [string]$Browser = '')
 $ErrorActionPreference = 'Stop'
 if (-not $Root) { $Root = Split-Path -Parent $PSScriptRoot }          # ...\BibleExplorer  (this file lives in ...\BibleExplorer\pc)
@@ -31,7 +31,10 @@ $Python = $null   # BE-17: found at run time by Find-Python (only when the serve
 $Server = Join-Path $Root (N 'app/server.py')
 $Run    = Join-Path $Root 'run'; $PidFile = Join-Path $Run 'server.pid'
 $Logs   = Join-Path $Root 'logs'
-$Url    = 'http://127.0.0.1:8796'
+# Port from app\config.json (default 8796), the same file the app server reads.
+$Port = 8796
+try { $cfgPort = [int]((Get-Content -LiteralPath (Join-Path $Root (N 'app/config.json')) -Raw | ConvertFrom-Json).port); if ($cfgPort -ge 1 -and $cfgPort -le 65535) { $Port = $cfgPort } } catch { }
+$Url    = "http://127.0.0.1:$Port"
 
 # ---- pinned update-signing public key (RSA-3072). Changing it requires a manual reinstall of this launcher, never an update.
 $PinnedKeyModulus  = 'qztPIsOQR3MHwUo9DutOUXJwvw778Th20f45WWOlkr+4PcidvNcmyo4ZIF8iUFwFrQ5MGwVUO3lfT3Mo97I3i04YfDI5CBKL8uwvCa/IhIDP9Ao6t9gJ6s2Swm9pOKi7iZB023ogIe8+Xti2pIS5Z4GuVee5GZ0bVwfvjJtC9LXSGzC167T5pHQ7u5oecxSV6RYCWwGlSGZw9IW3juA2o2mbBC3HoLT4k6QXFMstZy9ueVME6mtFqkqVAwUlRRR7esNw9eo0Du1W1/0umOZtvmNqMg8Uo0ctaoVlF8nTTXdxQJQq70xh6BywZHlZ1qVWgLQIo4sr3bRcQz2trz2/0nb8SwdoKZqvcdHGmEddYNyR4EuYVjDQQorEwJK/Fz7wdyMDQCEV0zbZsLhTzd4HrOLPDP+k+4F+5/oKGSaPJm0y1EF8EBUbEqeOPs+mBACapsJ8zvC+ZyiLjIydoUwrfvT78AZyBwhsqO7QTD8tmtbc5zOsFoc/+hRpIWlf2akF'
@@ -44,7 +47,7 @@ $Protected = @('data-private/conversations.sqlite', 'data-private/conversations.
 #   1. py -3.11            (the py launcher; the real python.exe is resolved with: py -3.11 -c "import sys;print(sys.executable)")
 #   2. python on PATH      (the Microsoft Store stub in ...\Microsoft\WindowsApps\ is skipped)
 #   3. %LOCALAPPDATA%\Programs\Python\Python311\python.exe   (the per-user install, any user name)
-#   4. <appRoot>\python\python.exe   (a Python bundled next to the app, e.g. by the portable drive kit), then <driveRoot>\Applications\Python311\python.exe
+#   4. <appRoot>\python\python.exe   (a Python bundled next to the app, e.g. by the portable drive kit), then the standard install folders
 # Each candidate is run once to confirm it is Python 3.11 or newer. Returns the full path of python.exe, or $null.
 function Invoke-Probe([string]$exe, [string[]]$argv) {     # runs a program, returns its trimmed stdout, or $null on any failure
   try {
@@ -86,15 +89,12 @@ function Find-Python {
     $b = Join-Path $Root (N $rel)
     if (Test-Python311 $b) { return $b }
   }
-  # 5. a Python on the same drive as the app: <driveRoot>\Applications\Python311\python.exe (suggested spot for the portable drive kit)
-  $dr = [IO.Path]::GetPathRoot($Root)
-  if ($dr) { $d = Join-Path $dr (N 'Applications/Python311/python.exe'); if (Test-Python311 $d) { return $d } }
   return $null
 }
 function Write-NoPython {
   Write-Host 'Python 3.11 or newer was not found on this computer.' -ForegroundColor Red
   Write-Host 'Looked for: the py launcher (py -3.11), python on PATH, the per-user install in %LOCALAPPDATA%\Programs\Python\Python311, and a bundled python folder next to the app.'
-  Write-Host 'Install Python 3.11 with the installer in the Bible Explorer portable drive kit, then start Bible Explorer again.'
+  Write-Host 'Install Python 3.11 or newer from https://www.python.org/downloads/, then start Bible Explorer again.'
 }
 
 # The pid file run\server.pid is written at start. A pid is ours only if it is still a python process whose command line runs THIS app's app\server.py
@@ -276,70 +276,80 @@ function Install-PendingUpdate {
   }
 }
 
-# BE-19: the app window opens in a Chromium-family browser in app mode. Order (Find-Browser), Edge only as the last resort:
-#   1. <driveRoot>\Applications\Chromium\chrome.exe   (portable ungoogled-chromium), also <driveRoot>\Applications\Chromium\<one subfolder>\chrome.exe
-#   2. <appRoot>\browser\chrome.exe
-#   3. Google Chrome: %ProgramFiles%\Google\Chrome\Application, %ProgramFiles(x86)%\..., %LOCALAPPDATA%\...
-#   4. the default browser, opened plainly (its own profile)
-#   5. Microsoft Edge, only when Windows has no default browser for http links
-# Profile: Chromium/Chrome use <app>\browser-profile-chromium (a separate folder, so the profile Edge made in browser-profile\ is never reused by another browser).
-function Find-Browser {
-  $drive = if ($script:DriveRootOverride) { $script:DriveRootOverride } else { [IO.Path]::GetPathRoot($Root) }   # override only used by the box tests (Linux has no drive letters)
+# The app window opens in the browser chosen by the user (Bible Explorer.exe asks on the first start and saves the answer
+# in config\launcher.json; Settings and "Bible Explorer.exe" --choose-browser can change it):
+#   "default"             the system default browser, opened plainly (any browser, including Chrome or Edge if it is the default)
+#   "ungoogled-chromium"  the private open-source browser, searched in this order (Find-OpenBrowser):
+#       1. <appRoot>\browser\ungoogled-chromium\chrome.exe, <appRoot>\browser\chrome.exe, <appRoot>\browser\<one subfolder>\chrome.exe
+#       2. Chromium on PATH, then Chromium in %ProgramFiles%, %ProgramFiles(x86)%, %LOCALAPPDATA% (Chromium\Application)
+#       3. Mozilla Firefox on PATH, then in %ProgramFiles%, %ProgramFiles(x86)%, %LOCALAPPDATA% (Mozilla Firefox)
+#       4. the system default browser
+#   "firefox"             Mozilla Firefox if installed, otherwise the same search as above
+#   "<path>"              that browser program
+# Google Chrome and Microsoft Edge are never searched for by name.
+# Profiles: Chromium uses <app>\browser-profile-chromium, Firefox uses <app>\browser-profile-firefox, both inside the app folder.
+function Get-LauncherChoice {
+  $f = Join-Path $Root (N 'config/launcher.json')
+  if (Test-Path -LiteralPath $f -PathType Leaf) {
+    try { $c = Get-Content -LiteralPath $f -Raw | ConvertFrom-Json; if ($c.browser) { return [string]$c.browser } } catch { }
+  }
+  return 'default'
+}
+function Find-FirefoxList {
+  $cands = @()
+  foreach ($n in 'firefox', 'firefox.exe') { $c = Get-Command $n -CommandType Application -ErrorAction SilentlyContinue | Select-Object -First 1; if ($c -and $c.Source) { $cands += $c.Source } }
+  foreach ($b in @($env:ProgramFiles, ${env:ProgramFiles(x86)}, $env:LOCALAPPDATA)) { if ($b) { $cands += (Join-Path $b (N 'Mozilla Firefox/firefox.exe')) } }
+  return $cands
+}
+function Find-OpenBrowser {
   $list = @()
-  if ($drive) {
-    $cb = Join-Path $drive (N 'Applications/Chromium')
-    $list += ,@((Join-Path $cb 'chrome.exe'), 'drive-chromium')
-    if (Test-Path -LiteralPath $cb -PathType Container) {
-      foreach ($d in (Get-ChildItem -LiteralPath $cb -Directory -ErrorAction SilentlyContinue | Sort-Object Name)) { $list += ,@((Join-Path $d.FullName 'chrome.exe'), 'drive-chromium-nested') }
+  $bb = Join-Path $Root (N 'browser')
+  $list += ,@((Join-Path $bb (N 'ungoogled-chromium/chrome.exe')), 'app-chromium')
+  $list += ,@((Join-Path $bb 'chrome.exe'), 'app-chromium')
+  if (Test-Path -LiteralPath $bb -PathType Container) {
+    foreach ($d in (Get-ChildItem -LiteralPath $bb -Directory -ErrorAction SilentlyContinue | Sort-Object Name)) {
+      if ($d.Name -ine 'ungoogled-chromium') { $list += ,@((Join-Path $d.FullName 'chrome.exe'), 'app-chromium-nested') }
     }
   }
-  $list += ,@((Join-Path $Root (N 'browser/chrome.exe')), 'app-chromium')
-  foreach ($b in @($env:ProgramFiles, ${env:ProgramFiles(x86)}, $env:LOCALAPPDATA)) { if ($b) { $list += ,@((Join-Path $b (N 'Google/Chrome/Application/chrome.exe')), 'chrome') } }
-  foreach ($c in $list) { if (Test-Path -LiteralPath $c[0] -PathType Leaf) { return [pscustomobject]@{ Exe = $c[0]; Kind = $c[1] } } }
+  foreach ($n in 'chromium', 'chromium.exe') { $c = Get-Command $n -CommandType Application -ErrorAction SilentlyContinue | Select-Object -First 1; if ($c -and $c.Source) { $list += ,@($c.Source, 'path-chromium') } }
+  foreach ($b in @($env:ProgramFiles, ${env:ProgramFiles(x86)}, $env:LOCALAPPDATA)) { if ($b) { $list += ,@((Join-Path $b (N 'Chromium/Application/chrome.exe')), 'installed-chromium') } }
+  foreach ($c in (Find-FirefoxList)) { $list += ,@($c, 'firefox') }
+  foreach ($c in $list) { if ($c[0] -and (Test-Path -LiteralPath $c[0] -PathType Leaf)) { return [pscustomobject]@{ Exe = $c[0]; Kind = $c[1] } } }
   return [pscustomobject]@{ Exe = ''; Kind = 'default' }
 }
-function Find-Edge {
-  $cands = @()
-  $c = Get-Command msedge -CommandType Application -ErrorAction SilentlyContinue | Select-Object -First 1
-  if ($c -and $c.Source) { $cands += $c.Source }
-  foreach ($b in @(${env:ProgramFiles(x86)}, $env:ProgramFiles, $env:LOCALAPPDATA)) { if ($b) { $cands += (Join-Path $b (N 'Microsoft/Edge/Application/msedge.exe')) } }
-  foreach ($e in $cands) { if (Test-Path -LiteralPath $e -PathType Leaf) { return $e } }
-  return ''
-}
-function Test-DefaultBrowser {
-  # true when Windows has a program registered for http links (the default browser). Only read, never changed.
-  try {
-    $k = Get-Item 'Registry::HKEY_CURRENT_USER\Software\Microsoft\Windows\Shell\Associations\UrlAssociations\http\UserChoice' -ErrorAction SilentlyContinue
-    if ($k -and $k.GetValue('ProgId')) { return $true }
-    $c = Get-Item 'Registry::HKEY_CLASSES_ROOT\http\shell\open\command' -ErrorAction SilentlyContinue
-    if ($c -and $c.GetValue('')) { return $true }
-  } catch { }
-  return $false
+function Resolve-Choice([string]$pref) {
+  $p = $pref.Trim()
+  if (-not $p -or $p -ieq 'default') { return [pscustomobject]@{ Exe = ''; Kind = 'default' } }
+  if ($p -ieq 'firefox') {
+    foreach ($c in (Find-FirefoxList)) { if (Test-Path -LiteralPath $c -PathType Leaf) { return [pscustomobject]@{ Exe = $c; Kind = 'firefox' } } }
+  } elseif ($p -notmatch '^(?i)(ungoogled-chromium|private|opensource|open-source)$') {
+    $full = if ([IO.Path]::IsPathRooted($p)) { $p } else { Join-Path $Root $p }
+    if (Test-Path -LiteralPath $full -PathType Leaf) { return [pscustomobject]@{ Exe = $full; Kind = 'custom' } }
+  }
+  return Find-OpenBrowser
 }
 function Open-AppWindow([string]$exe, [string]$profileDir) {
   $bp = Join-Path $Root $profileDir; New-Item -ItemType Directory -Force $bp | Out-Null
-  Start-Process -FilePath $exe -ArgumentList "--app=$Url --user-data-dir=`"$bp`" --no-first-run --no-default-browser-check"
+  if ([IO.Path]::GetFileName($exe) -imatch '^firefox(\.exe)?$') {
+    Start-Process -FilePath $exe -ArgumentList "-no-remote -profile `"$bp`" -new-window $Url"
+  } else {
+    Start-Process -FilePath $exe -ArgumentList "--app=$Url --user-data-dir=`"$bp`" --no-first-run --no-default-browser-check"
+  }
 }
 function Open-Browser {
   $choice = $null
   if ($Browser -and $Browser -ne 'default') {
     if (Test-Path -LiteralPath $Browser -PathType Leaf) { $choice = [pscustomobject]@{ Exe = $Browser; Kind = 'given' } }
-    else { Write-Host "The browser given with -Browser was not found: $Browser; searching instead." -ForegroundColor Yellow }
+    else { Write-Host "The browser given with -Browser was not found: $Browser; using the saved choice instead." -ForegroundColor Yellow }
   } elseif ($Browser -eq 'default') { $choice = [pscustomobject]@{ Exe = ''; Kind = 'default' } }
-  if (-not $choice) { $choice = Find-Browser }
+  if (-not $choice) { $choice = Resolve-Choice (Get-LauncherChoice) }
   if ($choice.Exe) {
-    $prof = if ([IO.Path]::GetFileName($choice.Exe) -ieq 'msedge.exe') { 'browser-profile' } else { 'browser-profile-chromium' }
+    $prof = if ([IO.Path]::GetFileName($choice.Exe) -imatch '^firefox(\.exe)?$') { 'browser-profile-firefox' } else { 'browser-profile-chromium' }
     Write-Host "Opening $($choice.Exe) ($($choice.Kind))"
     Open-AppWindow $choice.Exe $prof; return
   }
-  # no Chromium/Chrome on the drive or installed: the default browser, opened plainly
-  if ((Test-DefaultBrowser) -or -not (Find-Edge)) {
-    Write-Host 'No Chromium or Chrome found; opening the default browser (its own profile, outside the app folder).'
-    try { Start-Process $Url; return } catch { Write-Host "The default browser could not be opened: $($_.Exception.Message)" }
-  }
-  $edge = Find-Edge
-  if ($edge) { Write-Host 'No default browser; opening Microsoft Edge.'; Open-AppWindow $edge 'browser-profile'; return }
-  Write-Host "No browser could be opened. Open $Url yourself." -ForegroundColor Yellow
+  Write-Host 'Opening the default browser.'
+  try { Start-Process $Url } catch { Write-Host "The default browser could not be opened: $($_.Exception.Message). Open $Url yourself." -ForegroundColor Yellow }
 }
 
 if ($WaitPid -gt 0) { try { Wait-Process -Id $WaitPid -Timeout 60 -ErrorAction SilentlyContinue } catch { } }   # BE-18: let Bible Explorer.exe exit first (it cannot be replaced while running)
@@ -354,7 +364,7 @@ switch ($Cmd) {
       New-Item -ItemType Directory -Force $Run, $Logs | Out-Null
       $env:BIBLE_OLLAMA_HOST = 'http://127.0.0.1:11436'            # Dory bridge (forwards Ollama + serves dory2.0:4b)
       $env:BIBLE_OLLAMA_FALLBACK_HOST = 'http://127.0.0.1:11434'   # direct Ollama fallback when the bridge is down
-      $env:BIBLE_HOST = '127.0.0.1'; $env:BIBLE_PORT = '8796'
+      $env:BIBLE_HOST = '127.0.0.1'; $env:BIBLE_PORT = [string]$Port
       Remove-Item Env:BIBLE_AI_MODEL -ErrorAction SilentlyContinue   # use config: qwen3.5:9b answers, qwen3.5:4b planning + help
       # BE-18: the server's temporary files (SQLite temp files, etc.) go to <app>\tmp, not to C:\...\Temp. Only this one child sees the changed TEMP; it is restored right after.
       $Tmp = Join-Path $Root 'tmp'; New-Item -ItemType Directory -Force $Tmp | Out-Null

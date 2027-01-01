@@ -132,6 +132,8 @@ def _route(h, method, path, g):
         if path == '/api/library/ingest':
             return _ingest(h)
         d = _json_body(h)
+        if path == '/api/library/sample':            # BE-50: add the removable public-domain sample
+            h.out(200, L.add_sample()); return True
         if path == '/api/library/import-inbox':
             p = _server_side_pdf(d.get('file'))
             caller, backend, model = _model_caller(d.get('classifier'))

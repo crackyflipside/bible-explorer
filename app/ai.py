@@ -269,7 +269,13 @@ class AI:
         low = (msg + ' ' + typ + ' ' + body).lower()
         code = getattr(ex, 'code', None)
         if code == 404 or 'not found' in low and 'model' in low or 'model not found' in low or 'no such model' in low:
-            return 'Model %s was not found (HTTP %s)%s. If the model is missing run: ollama pull %s' % (model, code, (': ' + msg[:300]) if msg else '', model)
+            text = 'Model %s was not found (HTTP %s)%s. If the model is missing run: ollama pull %s' % (model, code, (': ' + msg[:300]) if msg else '', model)
+            try:   # BE-50: name the chat models that are installed, so a new user can pick one
+                names = [m['name'] for m in self.chat_models()[0] if m.get('name') and m['name'] != model]
+            except Exception:
+                names = []
+            if names: text += '. Or choose an installed model in the model list: ' + ', '.join(names[:6])
+            return text
         if 'exceed_context_size' in low or 'context size' in low or 'context length' in low or 'exceeds the available context' in low or 'maximum context' in low:
             return 'The prompt was too long for %s: it exceeded the model\'s context window%s. Try a shorter question, turn off Deep, or choose a model with a larger context. (HTTP %s%s)' % (
                 model, (' of %s tokens' % self.context_window(model)) if model else '', code, (': ' + msg[:300]) if msg else '')
@@ -323,7 +329,26 @@ class AI:
             root = Path(__file__).resolve().parent.parent
             h = self._hist = PROGRESS.History(os.environ.get('BIBLE_AI_HISTORY') or (root / 'logs' / 'ai-model-history.json'))
         return h
+    def _with_output_language(self, messages):
+        """BE-47: append the output-language instruction to the system message of user-facing answers (Ask, Help, entity Ask).
+        Verse references and quoted scripture stay exactly as the source translation gives them."""
+        i18n = getattr(self, 'i18n', None)
+        if not i18n: return messages
+        try: ins = i18n.output_instruction()
+        except Exception: return messages
+        if not ins: return messages
+        out = [dict(m) for m in messages]
+        # small local models follow a trailing instruction better, so repeat it at the end of the last user message
+        for m in reversed(out):
+            if m.get('role') == 'user':
+                m['content'] = (m.get('content') or '') + chr(10) + chr(10) + ins; break
+        for m in out:
+            if m.get('role') == 'system':
+                m['content'] = (m.get('content') or '') + chr(10) + ins; return out
+        return [{'role': 'system', 'content': ins}] + out
+
     def chat_tracked(self, messages, emit, cancel, max_tokens, model, think=False, num_ctx=None, sources=None, prompt_tokens=None, kind=None):
+        messages = self._with_output_language(messages)   # BE-47: AI output language setting
         # BE-43: optional Grok Build CLI backend (only when chosen in Settings). One CLI process per user turn;
         # if it is missing, signed out, errors, returns bad JSON, or times out, answer with the local model and say so.
         cli = self.cli_backend()

@@ -65,7 +65,9 @@
       if (status) chromeObserver.observe(status);
     }
     window.addEventListener('resize', syncChrome);
-    ['#drawer', '#ref-panel'].forEach(q => { const e = $(q); if (e) new MutationObserver(drawerSync).observe(e, { attributes: true, attributeFilter: ['hidden', 'class'] }); });
+    // Re-sync on the next frame too: when one panel closes, the other re-lays out after the attribute change, so its width read at that moment is stale (left a gap after closing Settings).
+    const resync = () => { drawerSync(); requestAnimationFrame(drawerSync); };
+    ['#drawer', '#ref-panel'].forEach(q => { const e = $(q); if (e) { new MutationObserver(resync).observe(e, { attributes: true, attributeFilter: ['hidden', 'class', 'style'] }); if (window.ResizeObserver) new ResizeObserver(() => drawerSync()).observe(e); } });
     window.addEventListener('resize', drawerSync); drawerSync();
     const watchRef = () => { const e = $('#ref-panel'); if (e && !e.dataset.watched) { e.dataset.watched = '1'; new MutationObserver(drawerSync).observe(e, { attributes: true, attributeFilter: ['hidden', 'class'] }); drawerSync(); } };
     new MutationObserver(watchRef).observe(document.body, { childList: true }); watchRef();

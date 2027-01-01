@@ -95,7 +95,47 @@
     const L = currentLang(S0.wordsOsis);
     b.title = 'Read the current verse (or the verses selected in the reader) aloud in ' + L.label + '. ' + LANGS[L.lang].pron;
   }
-  function msg(t, warn) { const m = $('#tts-msg'); if (m) { m.textContent = t || ''; m.classList.toggle('tts-warn', !!warn); } }
+  // BE-50: i18n helper (English source text is the key; falls back to the English text)
+  function t(key, vars) { try { return window.BEI18N && BEI18N.t ? BEI18N.t(key, vars) : fillT(key, vars); } catch { return fillT(key, vars); } }
+  function fillT(key, vars) { let s = key; if (vars) for (const k in vars) s = s.split('{' + k + '}').join(String(vars[k])); return s; }
+  function mb(n) { return n ? Math.round(n / 1048576) + ' MB' : ''; }
+  async function showPackOffer(lang) {
+    const bar = $('#tts-bar'); if (!bar) return;
+    let box = $('#tts-pack');
+    if (!box) { box = document.createElement('div'); box.id = 'tts-pack'; box.className = 'tts-pack'; box.setAttribute('role', 'region'); bar.after(box); }
+    let st = {};
+    try { st = await (await fetch('api/tts/pack')).json(); } catch {}
+    const p = st.pack || {};
+    const name = t(LANGS[lang] ? LANGS[lang].name : 'this language');
+    let h = '<p>' + t('The Hear button first uses a {lang} voice installed in your browser or in Windows.', { lang: name }) +
+      ' ' + t('To add one in Windows, open Settings > Time & language > Speech (or Accessibility > Narrator voices) and add a {lang} voice; in other browsers, install a {lang} system voice.', { lang: name }) +
+      ' ' + (st.installed ? t('The installed voice pack has no {lang} voice that works with this Python version.', { lang: name }) : t('The optional voice pack is not installed.')) + '</p>';
+    if (p.contents) h += '<p class="dim small">' + t('Voice pack: {contents}', { contents: p.contents }) + (p.size ? ' (' + mb(p.size) + ')' : '') + '</p>';
+    h += '<p class="tts-pack-actions">';
+    if (st.download_available) h += '<button type="button" id="tts-pack-dl">' + t('Download voice pack') + '</button> ';
+    h += '<label class="tts-pack-file">' + t('Install a voice pack zip') + ' <input type="file" id="tts-pack-file" accept=".zip,application/zip"></label> ';
+    h += '<button type="button" id="tts-pack-close">' + t('Close') + '</button></p>';
+    if (!st.download_available) h += '<p class="dim small">' + t('The voice pack download is not published yet. If you have the voice pack zip, install it with the file chooser; its checksum is verified first.') + '</p>';
+    h += '<p id="tts-pack-msg" class="dim small" role="status"></p>';
+    box.innerHTML = h; box.hidden = false;
+    const pm = m => { const e = $('#tts-pack-msg'); if (e) e.textContent = m; };
+    const done = r => { T.status = null; pm(t('Voice pack installed.') + ' ' + t('Press Hear again.')); };
+    const dl = $('#tts-pack-dl');
+    if (dl) dl.onclick = async () => {
+      dl.disabled = true; pm(t('Downloading and checking the voice pack…'));
+      try { const r = await fetch('api/tts/pack/install', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ id: p.id }) }); const j = await r.json(); if (!r.ok) throw new Error(j.error || ('HTTP ' + r.status)); done(j); }
+      catch (e) { pm(e.message); dl.disabled = false; }
+    };
+    $('#tts-pack-file').onchange = async ev => {
+      const f = ev.target.files && ev.target.files[0]; if (!f) return;
+      pm(t('Checking and installing the voice pack…'));
+      try { const r = await fetch('api/tts/pack/install-file', { method: 'POST', headers: { 'Content-Type': 'application/zip' }, body: f }); const j = await r.json(); if (!r.ok) throw new Error(j.error || ('HTTP ' + r.status)); done(j); }
+      catch (e) { pm(e.message); }
+    };
+    $('#tts-pack-close').onclick = () => { box.hidden = true; };
+  }
+
+  function msg(text, warn) { const m = $('#tts-msg'); if (m) { m.textContent = text || ''; m.classList.toggle('tts-warn', !!warn); } }
   function setBtn() { const b = $('#tts-play'); if (b) { b.textContent = T.playing ? '⏹ Stop' : '🔊 Hear'; b.classList.toggle('on', T.playing); b.setAttribute('aria-pressed', T.playing ? 'true' : 'false'); } }
   function highlight(osis) {
     $$('.tts-reading').forEach(e => e.classList.remove('tts-reading'));
@@ -166,7 +206,8 @@
       } catch {}
     }
     T.engine = 'none';
-    msg('No voice for ' + LANGS[L.lang].name + ' is available: Windows has no ' + LANGS[L.lang].name + ' voice installed, and the optional bundled voice pack is not installed. Add a ' + LANGS[L.lang].name + ' voice in Windows Settings > Time & language > Speech, or install the optional voice pack.', true);
+    msg(t('No voice for {lang} is available.', { lang: t(LANGS[L.lang].name) }), true);
+    showPackOffer(L.lang);   // BE-50: explain the fallbacks and offer the optional voice pack
     return false;
   }
 

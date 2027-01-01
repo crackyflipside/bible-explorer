@@ -100,6 +100,34 @@ Success check: I report what http://127.0.0.1:8796/api/ai/models shows.
 
 Where a screen would show licensed data and none is loaded, it shows: "No licensed data loaded. See docs/adding-licensed-translations.md".
 
+## Start on Windows
+
+`Bible Explorer.exe` in this folder starts Bible Explorer on Windows (64-bit). Double-click it. It finds Python, starts the app server through `pc\BibleExplorer.ps1`, and opens the app in a browser.
+
+- **First run and SmartScreen.** The exe is not code-signed, so Windows SmartScreen may say "Windows protected your PC". Check that the file's SHA256 matches the value below, then click **More info** and **Run anyway**. If the file's Properties show "This file came from another computer", you can also tick **Unblock**.
+- **Requirements.** Python 3.11 or newer. The launcher looks in `python\` inside this folder first, then the `py` launcher, then `python` on PATH, then the standard per-user install. For local AI, start Ollama (it is used if it answers on 127.0.0.1:11434), or put a portable Ollama at `ollama\ollama.exe`. The port comes from `app\config.json` (default 8796).
+- **Browser choice.** On the first start a dialog asks:
+  1. **Use my default browser**: any browser, including Chrome or Edge if you made it your default.
+  2. **Use a private open-source browser**: ungoogled-chromium kept in `browser\ungoogled-chromium\` inside this folder, with its own profile in this folder. If it is not there, the launcher offers to download the pinned release (about 196 MB). The download shows a progress window with Cancel, is checked against its pinned SHA256 (a mismatch is refused and explained), and is extracted into `browser\`. If the download is declined or fails, Firefox is used if it is installed, otherwise your default browser. Nothing is downloaded unless you agree.
+
+  The choice is saved in `config\launcher.json` (`"browser"` is `default`, `ungoogled-chromium`, `firefox`, or a path to a browser program). Change it later with `"Bible Explorer.exe" --choose-browser`, or in the app's **Settings** screen under **Browser**.
+- **Other options.** `--install-browser` downloads and installs the open-source browser. `--stop` stops the server and any Ollama this launcher started. `--no-browser` starts without opening a window. `--quiet` hides the message box after `--stop`. Exit codes: 0 ok, 2 no Python 3.11+, 3 `pc\BibleExplorer.ps1` missing, 4 start failed, 5 browser install failed, 6 browser install cancelled.
+- **Where it writes.** Only inside this folder: `logs\`, `run\`, `config\`, `browser\`, the browser profiles, `tmp\`, and `ollama-home\` if it starts Ollama. It needs no admin rights and changes no system settings.
+
+The launcher source, build script and notes are in `launcher/` (see `launcher/README.md`).
+
+| File | Size | SHA256 |
+|---|---:|---|
+| `Bible Explorer.exe` | 7,385,600 bytes | `917a8391934480e66a3ff42c9e4448b49e28e31469856e3bc5952fe438297f68` |
+
+Built with Go 1.27.5 and go-winres v0.3.3. The build is reproducible: the same source and tools give the same SHA256.
+
+    GOWINRES=/path/to/go-winres launcher/build.sh
+
+Pinned browser download: ungoogled-chromium 158.0.8127.107-1.1, Windows x64 portable zip
+`https://github.com/ungoogled-software/ungoogled-chromium-windows/releases/download/158.0.8127.107-1.1/ungoogled-chromium_158.0.8127.107-1.1_windows_x64.zip`
+SHA256 `962185d5444fd0fa852b0d4ccbf1773a55c1797394621c087c85464cfc7b3cb4`.
+
 ## Requirements
 
 - Python 3.11 or newer (standard library only for the server).

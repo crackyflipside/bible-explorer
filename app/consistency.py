@@ -138,7 +138,7 @@ def run_audit(ROOT):
         chk('AR2', 'article links to a missing section or verse', "select count(*) from pv.article_link l left join pv.article_section s on s.id=l.section_id left join verse v on v.osis=l.to_start where s.id is null or v.osis is null", 'warn')
         chk('AR3', 'articles whose book column is not a book id', "select count(*) from pv.article a left join book b on b.osis=a.book where a.book is not null and a.book<>'' and b.osis is null", 'warn', "select a.id, a.kind, a.book from pv.article a left join book b on b.osis=a.book where a.book is not null and a.book<>'' and b.osis is null limit 6")
         chk('PO1', 'private ontology objects with an empty type or type not in the vocabulary', "select count(*) from pv.object where type not in ('Book','Chapter','Verse','Passage','Person','Place','Event','Group','Theme','Lemma','DivineName','Covenant','Prophecy','CrossReference','StudyNote','Media','Article','Source')")
-        chk('PO2', 'private ontology object_type / relation tables empty (vocabulary not copied to the private layer)', "select case when (select count(*) from pv.object_type)=0 then 1 else 0 end + case when (select count(*) from pv.relation)=0 then 1 else 0 end", 'warn', "select 'object_type rows', count(*) from pv.object_type")
+        chk('PO2', 'private ontology object_type / relation tables empty while the private layer holds objects (vocabulary not copied to the private layer)', "select case when (select count(*) from pv.object)=0 and (select count(*) from pv.edge)=0 then 0 else (case when (select count(*) from pv.object_type)=0 then 1 else 0 end + case when (select count(*) from pv.relation)=0 then 1 else 0 end) end", 'warn', "select 'object_type rows', count(*) from pv.object_type")   # BE-50: an empty private layer (public copy) has nothing to declare
         chk('PO3', 'private ontology edges with a relation outside the closed vocabulary', "select count(*) from pv.edge e left join onto.relation r on r.rel=e.rel where r.rel is null")
         chk('PO4', 'private ontology edges without provenance', "select count(*) from pv.edge where source_id is null or source_id='' or method is null or method=''")
         chk('PO5', 'private ontology edges whose src is missing in both layers', "select count(*) from pv.edge e left join pv.object o on o.id=e.src left join onto.object p on p.id=e.src where o.id is null and p.id is null", 'warn', "select e.rel, e.src, count(*) from pv.edge e left join pv.object o on o.id=e.src left join onto.object p on p.id=e.src where o.id is null and p.id is null group by 1,2 limit 6")
@@ -151,6 +151,33 @@ def run_audit(ROOT):
             if len(parts) != 2 or parts[0] not in VS or parts[1] not in VS: badp.append(pid)
         R.append({'id': 'PO8', 'check': 'Passage ids (passage:<start>-<end>) whose start or end verse is missing or malformed', 'count': len(badp), 'severity': 'warn' if badp else 'ok', 'examples': badp[:6]})
         chk('PO9', 'private ids that collide with open-layer ids but have a different type', "select count(*) from pv.object a join onto.object b on a.id=b.id where a.type<>b.type")
+    # BE-50: W4 / O14 rows whose Strong number is a base or another lettered form of a lexicon entry are resolved by the
+    # word lookup (BE-36 lemma_variant), so they are recorded as info; only rows with no usable lexicon entry stay warnings/errors.
+    try:
+        lem = {r[0] for r in c.execute('select strong from lemma') if r[0]}
+        def _resolves(st):
+            st = str(st or '')
+            if not st: return False
+            if any(x.startswith(st) and len(x) > len(st) for x in lem): return True
+            if st[-1].isalpha():
+                b = st[:-1]
+                return b in lem or any(x.startswith(b) and len(x) > len(b) for x in lem)
+            return False
+        byid = {r['id']: r for r in R}
+        if 'W4' in byid and byid['W4']['count'] > 0:
+            rows = c.execute("select w.strong, count(*) from word w left join lemma l on l.strong=w.strong where w.strong is not null and w.strong<>'' and l.strong is null group by 1").fetchall()
+            res = sum(n for st, n in rows if _resolves(st)); unres = [(st, n) for st, n in rows if not _resolves(st)]
+            byid['W4']['count'] = sum(n for _, n in unres); byid['W4']['examples'] = [list(x) for x in unres[:6]]
+            byid['W4']['check'] = 'word Strong number with no lemma row and no base or lettered form the word lookup could use'
+            R.append({'id': 'W4r', 'check': 'word Strong number with no lemma row, but a base or lettered form that the word lookup uses (BE-36 fallback)', 'count': res, 'severity': 'info', 'examples': []})
+        if 'O14' in byid and byid['O14']['count'] > 0:
+            rows = c.execute("select lv.lemma_id, count(*) from onto.lemma_verse lv left join onto.object o on o.id=lv.lemma_id where o.id is null group by 1").fetchall()
+            res = sum(n for lid, n in rows if lid != 'lemma:' and _resolves(str(lid)[6:])); unres = [(lid, n) for lid, n in rows if not (lid != 'lemma:' and _resolves(str(lid)[6:]))]
+            byid['O14']['count'] = sum(n for _, n in unres); byid['O14']['examples'] = [list(x) for x in unres[:6]]
+            byid['O14']['check'] = 'lemma_verse rows whose lemma has no Lemma object and no base or lettered form (including empty lemma ids)'
+            R.append({'id': 'O14r', 'check': 'lemma_verse rows whose lemma id is a base or lettered Strong form of a Lemma object (same word, different disambiguation letter)', 'count': res, 'severity': 'info', 'examples': []})
+    except Exception as e:
+        print('lemma fallback split failed', type(e).__name__, flush=True)
     elapsed = time.time() - t0
     try: c.close()
     except Exception: pass

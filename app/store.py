@@ -693,10 +693,10 @@ class Store:
         if osis:
             try: b, ch, v = osis.split('.'); ch, v = int(ch), int(v)
             except ValueError: c.close(); return {'available': True, 'items': [], 'sources': srcs}
-            sql = 'select c.source_id, c.start_osis, c.end_osis, c.v1, c.v2, c.text, s.name, s.author, s.license, s.attribution from comment c join source s on s.id=c.source_id where c.book=? and c.chapter=? and c.v1<=? and c.v2>=?'
+            sql = 'select c.id, c.source_id, c.start_osis, c.end_osis, c.v1, c.v2, c.text, s.name, s.author, s.license, s.attribution from comment c join source s on s.id=c.source_id where c.book=? and c.chapter=? and c.v1<=? and c.v2>=?'
             params = [b, ch, v, v]
         elif book and int(chapter or 0) > 0:
-            sql = 'select c.source_id, c.start_osis, c.end_osis, c.v1, c.v2, c.text, s.name, s.author, s.license, s.attribution from comment c join source s on s.id=c.source_id where c.book=? and c.chapter=?'
+            sql = 'select c.id, c.source_id, c.start_osis, c.end_osis, c.v1, c.v2, c.text, s.name, s.author, s.license, s.attribution from comment c join source s on s.id=c.source_id where c.book=? and c.chapter=?'
             params = [book, int(chapter)]
         else:
             c.close(); return {'available': True, 'items': [], 'sources': srcs}

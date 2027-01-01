@@ -3,14 +3,15 @@
 const $ = s => document.querySelector(s), esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const api = async (p) => { const r = await fetch('api/' + p, {credentials: 'same-origin'}); const j = await r.json(); if (!r.ok) throw new Error(j.error || r.status); return j; };
 const S = { names: true, meta: null, books: [], ref: 'John 3', sel: null, tr: ['ESV'], passage: null, abort: null, loadSeq: 0 };   // BE-8: ESV alone and divine names on by default
-let TR_ALL = ['KJV', 'ASV', 'WEB', 'ESV'];
+let TR_ALL = ['KJV', 'ASV', 'WEB', 'ESV', 'AIT'];   // BE-47: AIT = AI Translation (machine, from Hebrew/Greek + KJV)
 function readHash() { const h = new URLSearchParams(location.hash.slice(1)); if (h.get('ref')) S.ref = h.get('ref'); if (h.get('sel')) S.sel = h.get('sel'); if (h.get('tr')) S.tr = h.get('tr').split(',').filter(t => TR_ALL.includes(t)); if (h.has('names')) S.names = h.get('names') === '1'; return h; }
 // BE-8: remembered choices (localStorage). Precedence: explicit URL hash (tr=, names=) > saved choice > default (ESV alone, divine names on).
 function lsGet(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
 function lsSet(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
 function applySavedChoices(h) {
   const esv = !!(S.meta && S.meta.esv_local), def = esv ? ['ESV'] : ['KJV'];
-  if (esv) TR_ALL = ['ESV', 'KJV', 'ASV', 'WEB'];
+  if (esv) TR_ALL = ['ESV', 'KJV', 'ASV', 'WEB', 'AIT'];
+  else TR_ALL = TR_ALL.filter(t => t !== 'ESV');   // BE-50: no ESV on this computer (public copy): do not offer an ESV column that only says "ESV slot: off
   if (!h.get('tr')) { const saved = (lsGet('bible_tr') || '').split(',').filter(t => TR_ALL.includes(t)); S.tr = saved.length ? saved : def; }
   else S.tr = TR_ALL.filter(t => S.tr.includes(t));
   if (!S.tr.length) S.tr = def;
@@ -36,6 +37,7 @@ async function init() {
   $('#st-data').textContent = `Data schema ${S.meta.schema_version} · built ${S.meta.built_at} · ${S.meta.counts.verses.toLocaleString()} KJV verses · ${S.meta.counts.words.toLocaleString()} Hebrew/Greek words · ${S.meta.counts.xrefs.toLocaleString()} cross references`;
   if (S.meta.ontology) $('#st-data').textContent += ` · ontology db: ${Object.keys(S.meta.ontology.tables).length} tables`;
   if (S.meta.esv_local) $('#st-data').textContent += ` · ESV Study Bible (private): ${S.meta.esv_local.verses.toLocaleString()} verses, ${S.meta.esv_local.notes.toLocaleString()} notes, ${S.meta.esv_local.media} images`;
+  if (!S.meta.esv_local && $('#search-input')) { $('#search-input').placeholder = (window.BEI18N && BEI18N.t) ? BEI18N.t('Search words (KJV)') : 'Search words (KJV)'; $('#search-input').dataset.i18nPlaceholder = 'Search words (KJV)'; }   // BE-50
   $('#gallery-btn').hidden = !S.meta.esv_local; $('#gallery-btn').onclick = () => openGallery(''); $('#gallery-btn2').onclick = () => openGallery('');
   document.addEventListener('click', ev => { const a = ev.target.closest('a.art-open'); if (a) { ev.preventDefault(); openArticle(a.dataset.id); } });
   $('#art-form').onsubmit = async ev => { ev.preventDefault(); const q = $('#art-q').value.trim(); if (!q) { $('#art-body').dataset.loaded = ''; S.artBook = null; return articles(S.passage.book.osis); }
@@ -253,7 +255,7 @@ const ENT_LABEL = {person: 'People', place: 'Places', event: 'Events', group: 'G
 async function entities() {
   if (!S.meta.ontology) return; const ref = S.ref; const r = await api('ontology/passage?ref=' + encodeURIComponent(ref)); if (ref !== S.ref) return; $('#ents-title').textContent = ref;
   let h = `<div class="lbl interp">${esc(r.label)}</div>`;
-  if (r.passages.length) h += '<h4>Study-Bible outline (Crossway)</h4>' + r.passages.map(p => `<div class="note"><span class="nk dim">${esc(p.subtype)}</span> ${esc(p.label)} <span class="dim">${esc(p.s)}–${esc(p.e)}</span></div>`).join('');
+  if (r.passages.length) h += '<h4>Study-Bible outline (Crossway)</h4>' + r.passages.map(p => `<div class="note esv-outline"><span class="nk dim">${esc(p.subtype)}</span> ${esc(p.label)} <span class="dim">${esc(p.s)}–${esc(p.e)}</span></div>`).join('');
   for (const t of Object.keys(ENT_LABEL)) { const L = (r.entities[t] || []); if (!L.length) continue;
     h += `<h4>${ENT_LABEL[t]}</h4><div class="chips">` + L.map(e => `<a class="chip ent${e.interp ? ' idiff' : ''}" data-id="${esc(e.id)}" title="${esc(e.source_id + ' · ' + e.method)}${e.interp ? ' · interpretations differ' : ''}">${e.interp ? '<span class="ib">⚖</span> ' : ''}${esc(e.label)} <span class="dim">${e.n}</span></a>`).join('') + '</div>'; }
   if (r.tables.length) h += '<h4>Charts and tables (text, Crossway)</h4>' + r.tables.map(t => `<details><summary>${esc(t.title)} <span class="dim">${esc(t.kind)}</span></summary><pre class="tbl">${esc(t.table_text)}</pre></details>`).join('');

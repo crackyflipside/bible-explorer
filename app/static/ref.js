@@ -67,7 +67,11 @@ function buttons(o, cls) {
 function setTabs(card, active, extra) {
   const bar = $('#ref-tabs'); if (!card) { bar.innerHTML = extra || ''; return; }
   const lead = R.host && R.details && R.details.id === card.id ? [['details', 'Details']] : [];   // BE-8: in-map drawer: place details (verses, sites, journeys)
-  bar.innerHTML = [SUMMARY].concat(lead, TABS, R.study && R.study.id === card.id ? [STUDY] : []).map(([id, nm]) => { const n = id === 'details' || id === 'summary' ? 1 : id === 'studybible' ? ((R.study.notes || []).length + (R.study.articles || []).length + (R.study.media || []).length) : card.entries.filter(e => e.source_id === id).length;
+  // BE-50: hide sources that have no entries at all in this copy (e.g. Tyndale, left out of the public version), and the Study Bible tab when no study data is loaded
+  const present = id => { const ss = (R.src && R.src.sources) || []; const s = ss.find(x => x.id === id); return !!s && (s.n_entries == null || s.n_entries > 0); };
+  const shownTabs = TABS.filter(t => present(t[0]) || (card.entries || []).some(e => e.source_id === t[0]));
+  const studyHas = R.study && R.study.id === card.id && ((R.study.notes || []).length + (R.study.articles || []).length + (R.study.media || []).length) > 0;
+  bar.innerHTML = [SUMMARY].concat(lead, shownTabs, studyHas ? [STUDY] : []).map(([id, nm]) => { const n = id === 'details' || id === 'summary' ? 1 : id === 'studybible' ? ((R.study.notes || []).length + (R.study.articles || []).length + (R.study.media || []).length) : card.entries.filter(e => e.source_id === id).length;
     return `<button data-rtab="${id}" class="${id === active ? 'on' : ''}" ${n ? '' : 'data-none="1"'} title="${n ? '' : (id === 'wikipedia' ? 'No Wikipedia article is linked (we link only when sure). You can search it.' : 'No linked entry in this work')}">${nm}${id !== 'wikipedia' && id !== 'summary' && n ? ' <i>' + n + '</i>' : ''}</button>`; }).join('');
 }
 async function show() {
@@ -122,7 +126,7 @@ async function showSummary(c, st) {
   const prev = R.asks[c.id || c.label];
   body.innerHTML = `${d.note ? `<div class="lbl interp sm-note">${E(d.note)}</div>` : ''}<h3 class="rt sm-h">${E(c.label)} <span class="dim">${E(c.type || '')}</span></h3>${meaning}${main}${d.caveat ? `<div class="dim sm-cav">${E(d.caveat)}</div>` : ''}${verses}${used}${study}
     <div class="sm-ask"><h4>Ask local AI about ${E(c.label)}</h4>
-    <div class="dim">It reads every dictionary entry linked to this ${E((c.type || 'entry').toLowerCase())}, its key verses and the data about it${R.study && R.study.id === c.id ? ', and the ESV Study Bible notes on this computer' : ''}, and cites what it uses.</div>
+    <div class="dim">It reads every dictionary entry linked to this ${E((c.type || 'entry').toLowerCase())}, its key verses and the data about it${R.study && R.study.id === c.id && ((R.study.notes || []).length + (R.study.articles || []).length + (R.study.media || []).length) ? ', and the ESV Study Bible notes on this computer' : ''}, and cites what it uses.</div>
     <form id="sm-form" class="sm-form"><textarea id="sm-q" rows="2" maxlength="500" placeholder="e.g. What do the sources say about ${E(c.label)}'s family? Where do they disagree?">${prev ? E(prev.q) : ''}</textarea>
     <div class="row"><button id="sm-go">Ask local AI</button> <button type="button" id="sm-stop" hidden>Stop</button> <select id="sm-model-sel" class="model-sel" title="AI model for asking about this entry. Your choice is remembered."></select> <span class="dim" id="sm-state"></span></div></form>
     <div id="sm-out">${prev ? prev.html : ''}</div></div>`;
@@ -288,5 +292,5 @@ function hostIn(container, opts) {
 }
 function currentCard() { const st = R.hist[R.i]; return st && st.card || null; }
 window.BERef = { open, openWiki, openEntry, search, buttons, close, hostIn, currentCard, openVerse, setDetails, state: () => R.hist[R.i] };
-document.addEventListener('DOMContentLoaded', () => { const b = $('#ref-btn'); if (b) b.onclick = () => { build(); $('#ref-panel').hidden = false; if (!R.hist.length) push({ kind: 'msg', title: 'Reference', msg: 'Search the public-domain dictionaries above, or open a person, place or group to read the dictionaries (ISBE, Easton, Smith, Nave, Hitchcock, Torrey) and the ESV Study Bible; Wikipedia has its own button.' }); else show(); }; });
+document.addEventListener('DOMContentLoaded', () => { const b = $('#ref-btn'); if (b) b.onclick = () => { build(); $('#ref-panel').hidden = false; if (!R.hist.length) push({ kind: 'msg', title: 'Reference', msg: 'Search the public-domain dictionaries above, or open a person, place or group to read the dictionaries (ISBE, Easton, Smith, Nave, Hitchcock, Torrey) ' + (window.S && S.meta && S.meta.esv_local ? 'and the ESV Study Bible' : '') + '; Wikipedia has its own button.' }); else show(); }; });
 })();

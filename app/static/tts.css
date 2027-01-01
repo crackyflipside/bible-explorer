@@ -13,3 +13,7 @@ button.tts-word:hover, button.tts-word:focus-visible { opacity: 1; filter: none;
 button.tts-word::before { content: "\1F50A"; }
 
 .tts-bar button.on { color: var(--fg); }
+/* BE-50: voice pack offer shown when no voice is available */
+.tts-pack { flex-basis: 100%; margin: var(--space-1) 0; padding: var(--space-2); border: 1px solid var(--border); border-radius: var(--radius-sm); font-size: var(--fs-small); max-width: 60ch; }
+.tts-pack p { margin: 0 0 var(--space-1); }
+.tts-pack-actions { display: flex; flex-wrap: wrap; gap: var(--space-1); align-items: center; }

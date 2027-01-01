@@ -191,6 +191,41 @@ class Library:
                 d.close()
         self.refresh_counts(did)
 
+    # ---------- BE-50: optional public-domain sample ----------
+    SAMPLE_KEY = 'sample:easton-bethlehem'
+    SAMPLE_TITLE = "Sample: Easton's Bible Dictionary, 'Bethlehem' (1897, public domain)"
+    SAMPLE_CHUNKS = [
+        ('Bethlehem. House of bread. (1.) A city in the "hill country" of Judah. It was originally called Ephrath (Gen. 35:16, 19; 48:7; Ruth 4:11). It was also called Beth-lehem Ephratah (Micah 5:2), Beth-lehem-judah (1 Sam. 17:12), and "the city of David" (Luke 2:4).',
+         'Gen.35.16', 'Gen.35.19'),
+        ('It is first noticed in Scripture as the place where Rachel died and was buried "by the wayside," directly to the north of the city (Gen. 48:7). The valley to the east was the scene of the story of Ruth the Moabitess. There are the fields in which she gleaned, and the path by which she and Naomi returned to the town.',
+         'Gen.48.7', 'Gen.48.7'),
+        ("Here was David's birth-place, and here also, in after years, he was anointed as king by Samuel (1 Sam. 16:4-13); and it was from the well of Bethlehem that three of his heroes brought water for him at the risk of their lives when he was in the cave of Adullam (2 Sam. 23:13-17).",
+         '1Sam.16.4', '1Sam.16.13'),
+        ('But it was distinguished above every other city as the birth-place of "Him whose goings forth have been of old" (Matt. 2:6; comp. Micah 5:2).',
+         'Matt.2.6', 'Matt.2.6'),
+        ("Source note: excerpt from Easton's Bible Dictionary (M. G. Easton, 1897), public domain. This paragraph has no verse reference, so it stays unanchored until you anchor it.",
+         None, None),
+    ]
+
+    def sample_document(self):
+        r = self.q('select id from library_document where file_name=?', self.SAMPLE_KEY)
+        return r[0]['id'] if r else None
+
+    def add_sample(self):
+        """Add the small public-domain sample (idempotent). The user can remove it like any document."""
+        did = self.sample_document()
+        if did: return {'document': self.document(did), 'added': False}
+        did = self.add_document(self.SAMPLE_TITLE, 'article', 'Public domain (Easton, 1897)', self.SAMPLE_KEY, None, None, 1, 'sample', None)
+        chunks = []
+        for i, (text, a, b) in enumerate(self.SAMPLE_CHUNKS, 1):
+            chunks.append({'seq': i, 'page': 1, 'text': text, 'kind': 'note', 'start_osis': a, 'end_osis': b,
+                           'anchor_method': 'reference in text' if a else None,
+                           'provenance': {'source': "Easton's Bible Dictionary (1897)", 'license': 'Public domain', 'sample': True}})
+        self.add_chunks(did, chunks)
+        self.set_status(did, 'ready')
+        self.tag_document(did, 'sample', True)
+        return {'document': self.document(did), 'added': True}
+
     def refresh_counts(self, did):
         r = self.q('select count(*) n, sum(case when anchor_status=\'anchored\' then 1 else 0 end) a from library_chunk where doc_id=?', did)[0]
         self.x('update library_document set chunk_count=?, anchor_count=?, updated=? where id=?', r['n'] or 0, r['a'] or 0, now(), did)
