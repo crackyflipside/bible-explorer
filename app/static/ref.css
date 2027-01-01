@@ -1,0 +1,40 @@
+/* Bible Explorer reference reader (static/ref.js). Follows theme.css variables. */
+#ref-panel{position:fixed;right:0;top:var(--overlay-top);bottom:var(--overlay-bottom);width:min(620px,52vw);z-index:12;display:flex;flex-direction:column;background:var(--panel);border-left:1px solid var(--border);box-shadow:-3px 0 10px var(--ref-panel-shadow)}
+#ref-panel[hidden]{display:none} #ref-panel.wide{width:min(980px,80vw)}
+#ref-panel .ph{gap:var(--space-1);flex-wrap:wrap;align-items:center} #ref-title{font-weight:bold;max-width:34ch;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#ref-panel .ph form{display:flex;gap:var(--space-1)} #ref-panel .ph input{font:inherit;border:1px solid var(--border);background:var(--panel);color:var(--fg);padding:var(--space-05) var(--space-1)}
+#ref-panel .pb{flex:1;overflow:auto;padding:var(--space-2) var(--space-3);min-height:0} #ref-panel .src{border-top:1px solid var(--border-soft);padding:var(--space-1) var(--space-2);font-size:var(--fs-small);color:var(--fg-dim);max-height:84px;overflow:auto}
+.reftabs{display:flex;flex-wrap:wrap;gap:var(--space-05);padding:var(--space-1) var(--space-1) var(--space-0);background:var(--toolbar-grad);border-bottom:1px solid var(--border)}
+.reftabs button{border-bottom:none;border-radius:var(--radius) var(--radius) 0 0;margin-bottom:calc(-1 * var(--space-05));padding:var(--space-05) var(--space-2)} .reftabs button.on{background:var(--panel);border-color:var(--border);font-weight:bold} .reftabs button[data-none]{opacity:1;color:var(--fg-muted)} .reftabs button i{font-style:normal;color:var(--fg-dim);font-size:var(--fs-small)}
+#ref-body h3.rt{margin:var(--space-1) var(--space-0) var(--space-1);font-size:15px} #ref-body h4{margin:var(--space-3) var(--space-0) var(--space-1);font-size:var(--fs-small)}
+.wikibody,.refbody{font-family:var(--reader-font);font-size:13.5px;line-height:1.5;overflow-wrap:anywhere}
+.wikibody p,.refbody p{margin:var(--space-0) var(--space-0) var(--space-2)} .wikibody h2{font-size:15px;border-bottom:1px solid var(--border-soft);margin:var(--space-3) var(--space-0) var(--space-1)} .wikibody h3,.wikibody h4{font-size:13.5px;margin:var(--space-2) var(--space-0) var(--space-1)}
+.wikibody table{border-collapse:collapse;font-size:var(--fs-small);margin:var(--space-1) var(--space-0);max-width:100%;display:block;overflow-x:auto} .wikibody td,.wikibody th{border:1px solid var(--border-soft);padding:var(--space-05) var(--space-1);vertical-align:top} .wikibody table.infobox{float:none;display:table;width:100%;margin:var(--space-0) var(--space-0) var(--space-2);background:var(--panel-alt);table-layout:auto} .wikibody table.infobox th{width:28%;text-align:left;font-weight:600;white-space:normal;min-width:70px}
+.wikibody a.wlink,.refbody a.bref,.refbody a.xref{color:var(--link);cursor:pointer;text-decoration:underline dotted} .wikibody a.wlink:hover,.refbody a:hover{text-decoration:underline}
+.refbody a.bref{white-space:nowrap} .refbody a.xref{font-variant:small-caps}
+#ref-body .chips{display:flex;flex-wrap:wrap;gap:var(--space-1);margin:var(--space-1) var(--space-0)} #ref-body .chip.on{background:var(--sel-bg);border-color:var(--sel-border)}
+details.why{margin:var(--space-05) var(--space-0) var(--space-2);font-size:var(--fs-small)} details.why summary{cursor:pointer;color:var(--fg-dim)}
+.lo{margin:var(--space-05) var(--space-0)} .sr{margin:var(--space-1) var(--space-0);padding-bottom:var(--space-1);border-bottom:1px solid var(--border-soft)} .sr .srt{font-weight:bold;cursor:pointer;color:var(--link)} .sr .sn{font-size:var(--fs-small);color:var(--fg-dim)}
+.refbtns{display:inline-flex;gap:var(--space-1);vertical-align:middle} .refbtn{font-size:var(--fs-small);padding:var(--space-0) var(--space-1)}
+@media (max-width:900px){#ref-panel{width:100vw}}
+#ref-foot{font-size:var(--fs-small);padding:var(--space-05) var(--space-2);max-height:none}
+/* BE-8: dictionaries first; Wikipedia as a separate button */
+.wikibtn{margin-left:var(--space-2);border-style:dashed}
+.refbtns .refsep{display:inline-block;width:1px;height:14px;background:var(--border);margin:var(--space-0) var(--space-1);vertical-align:middle}
+.refbtn.refmain{font-weight:bold}
+#ref-panel .sbtext{white-space:pre-wrap;font-family:var(--reader-font);line-height:1.45;margin:var(--space-05) var(--space-0) var(--space-1)}
+#ref-panel .md-note{border-bottom:1px solid var(--border-soft);padding:var(--space-1) var(--space-0)}
+#ref-panel .mgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:var(--space-1)}
+#ref-panel .mcard img{width:100%;height:110px;object-fit:contain;background:var(--image-backdrop);cursor:zoom-in}
+#ref-panel .sbview img{max-width:100%}
+#ref-panel.hosted{position:static;flex:1;width:auto;min-height:0;box-shadow:none;border-left:none;z-index:auto}
+#ref-panel.hosted #ref-wide{display:none}
+#ref-mapback{display:none}
+#ref-panel.hosted #ref-mapback{display:inline-block;margin-right:var(--space-1)}
+
+/* BE-10: Summary tab */
+.sm-note{font-size:var(--fs-small)} .sm-h{margin-top:var(--space-1)} .sm-text{line-height:1.5;margin:var(--space-1) var(--space-0)} .sm-meaning{margin:var(--space-1) var(--space-0)} .sm-verses,.sm-used,.sm-study,.sm-cav{margin:var(--space-1) var(--space-0)}
+.stag{cursor:pointer;font-weight:bold;text-decoration:none;color:var(--link)} .stag:hover{text-decoration:underline}
+.sm-ask{margin-top:var(--space-3);padding-top:var(--space-2);border-top:1px solid var(--border)} .sm-ask h4{margin:var(--space-0) var(--space-0) var(--space-1)}
+.sm-form textarea{width:100%;box-sizing:border-box;resize:vertical;font:inherit} .sm-ask .ans{white-space:normal;line-height:1.5;margin:var(--space-1) var(--space-0)}
+#sm-out .err{color:var(--summary-error-fg)}

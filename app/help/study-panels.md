@@ -1,0 +1,82 @@
+# Cross references and alternate language
+
+## Cross references
+For the selected verse, the panel lists OpenBible.info cross references (CC BY), ranked by votes: how many people found the link helpful. Set "min votes" to hide weak ones; negative votes mean people disagreed with the link. Click a reference to open it. The text shown is the ESV (the KJV only for the few verses the ESV does not have, such as John 5:4). Hold the pointer over a cross-reference link, a verse link in a dictionary entry, or a citation in an AI answer to see the verse text (ESV) in a small preview.
+
+## Alternate language (was "Original language")
+The panel shows the selected verse in another language. The buttons at the top switch it. Old Testament: Hebrew (Masoretic) (the original, STEPBible TAHOT, Leningrad Codex), Greek (LXX) (the Septuagint), Latin (Vulgate) (the Clementine Vulgate). New Testament: Greek (TAGNT) (the original, STEPBible TAGNT, an amalgamated text of the Nestle-Aland, SBL, Westcott-Hort, TR and Byzantine editions; not the SBL Greek NT alone), Hebrew (Delitzsch) (Delitzsch's translation), Latin (Vulgate) (the Clementine Vulgate). The line at the bottom of the panel names the source of the view shown. Your choice is remembered, also after a restart.
+- **Hebrew / Greek originals:** word by word, the transliteration in bold before the word, its English gloss, Strong's number, dictionary form and grammar code (for example V-AAI-3S = verb, aorist active indicative, 3rd person singular).
+- **Greek (Septuagint):** Swete's Septuagint (1887-1894) as transcribed by the Greek Source Bible project (openlxx.org, CC0). Word by word: bold transliteration, the Greek, an English gloss from the project's concordance (a draft), the dictionary form, Strong's number and grammar code. Under the words is the project's literal English of the verse (draft). About 85% of words have a lemma and Strong's number. Words still printed in Swete's capitals (for example at Genesis 1:1) are transliterated from their accented form.
+- **Hebrew (Delitzsch):** Franz Delitzsch's Hebrew New Testament in the public-domain text from eBible.org (its wording follows his early editions). That text has no vowel points, so the transliteration gives only the consonants (for example brʾšyt). A meaning is shown only where the same consonant spelling has one clear meaning in the Hebrew Old Testament; it is marked "possible" because unpointed spellings can be read more than one way (at John 1:1, for example, את is "with" there, not the object marker).
+- **Latin:** the Clementine Vulgate (1592/1598, not the Nova Vulgata), with the divine names highlighted, and under it the English of the Douay-Rheims Bible (Challoner revision), which was translated from the Vulgate. There is no transliteration for Latin.
+Hover over a word, or click it, to see its dictionary form, Strong's number, grammar and where the gloss comes from. Divine names (God, Lord and the like) are highlighted.
+
+**Verse numbering.** The Septuagint and the Vulgate number many Psalms one lower than English Bibles (Psalm 23 is Psalm 22 there), and some chapters elsewhere differ. The panel always shows the verse that matches the verse open in the reader and adds a small note, for example "Swete numbers this 22:1" or "Vulgate numbers this Psalm 22:1". Greek additions that English Bibles do not have (Esther's additions, the Song of the Three in Daniel 3, extra verses in 1 Kings) are shown with the verse before them, with a note. The deuterocanonical books (Tobit, Judith, Maccabees and so on) were imported but the reader does not list those books, so they are not shown.
+
+**Textual notes.** Where the Clementine Vulgate differs from the older manuscripts or the critical text, a "TN" mark sits by the verse number and the panel shows a textual note, for example the Comma Johanneum at 1 John 5:7-8, the added words in Acts 9:5-6, and 1 Timothy 3:16. Each note says what differs in plain words and names public-domain sources (Scrivener 1894, Westcott & Hort 1881, Wordsworth & White); no copyrighted apparatus text is copied.
+
+These are translations, not the original text. The AI may quote them as alternate-language witnesses when you ask about the Septuagint, the Vulgate or Delitzsch, and labels them as translations.
+
+## Sources and licenses
+The "Sources & licenses" link in the status bar lists every dataset with its license, pinned version and attribution.
+
+## Study notes tab
+Shown when your private ESV Study Bible import is on this PC. Click a verse; the Study notes tab lists every ESV Study Bible note whose range covers that verse, most specific first (a verse note before a section overview, then outline headings). All 17,764 notes are included, with the outline and History of Salvation notes. Notes are Crossway's interpretation, not Scripture. Click the range to jump there.
+
+## Articles tab
+Lists the ESV Study Bible's 98 articles and book introductions; the ones for the book you are reading come first. Click one to read it in the drawer. The search box searches all article text. Articles are Crossway's interpretation, private on this PC. The Ask panel also uses them for topical questions.
+
+## Maps and media tab, and the Gallery
+The Maps & media tab shows the study Bible's maps, charts, timelines and illustrations tied to the passage on screen (the number in the tab is how many). Click a picture to see it large with its caption, era, passage and the place names found in the caption. The Gallery button in the toolbar searches all images by caption words (for example Jerusalem, tabernacle, Paul) and can filter by kind. Images stay on this PC in data-private\esvsb-media.
+
+## Ontology database
+If data\ontology.sqlite is present, the app loads it read-only; the status bar shows how many tables it has, and Sources & licenses lists them.
+
+## People · places · events tab
+Lists the people, places, events, groups, themes, names of God, covenants and prophecies tied to the passage you are reading, with how many verses of the passage mention each. Click one to see its details as a readable list of properties (for example gender, birth and death years shown as BC/AD, location, kind of place, the OpenBible.info identification) and its links (family, places, events) with the source and method of each fact. Verse references in that list can be clicked to open the passage. Dates from the chronology data are one scholarly reconstruction. Study-Bible outline headings and text charts are Crossway's and private on this PC. Everything here is extracted or interpreted data, not Scripture; the chip tooltip shows the source.
+
+## Interpretations differ (the ⚖ badge)
+Some points are read differently by different traditions or scholars, or the text itself varies between manuscripts. The app marks them with a small ⚖ badge: on the verse number in the reader (for example "differ" or "text varies"), on a chip in the People · places · events tab, and at the top of an entry's card. Click a badge to open the readings: each one names the tradition or scholars (for example Catholic, Reformed, rabbinic Jewish, critical scholarship), says what they hold, lists the verses it rests on as clickable links, and shows the source behind it. A source marked "checked" was confirmed against a fetched page or the Bible text in this app (the level is stated: the passage itself, only that the work or section exists, or an app dataset); "unchecked" means it was cited from the reviewer's memory and has not been confirmed yet. Source flags (BE-30, from the accuracy reviewer's source check of 2026-12-13): a red marker "Source could not be verified" or "Wrong attribution" means the source check could not confirm that source, or found that it does not say what the reading claims; the reason and evidence are shown under it. A yellow marker "Partly supported" means the source is real and supports the main point, but part of the wording attributed to it is not in that source. Flagged sources stay visible so you can judge them yourself. A verse whose readings include a red-flagged source shows a small red dot on its ⚖ badge. When a source reference was corrected, the drawer shows "locator corrected; was: ...". These readings are interpretations, not established fact, and no reading is chosen for you. They come from the accuracy reviewer's review of 2026-12-08, not from the Bible text. Links from a person to Old Testament verses that exist only by interpretation (for example some readers find the Holy Spirit or Jesus in Old Testament passages that do not name them) are labelled "interpretive" and carry lower confidence.
+
+## Textual variants (Greek New Testament)
+With Greek (TAGNT) chosen in the Alternate language panel, a "Textual variants" box under the words lists the words that not all eight printed Greek editions in the data share: which editions include them, which leave them out, and where the word order differs. Editions: Nestle-Aland 28 and 27, Tyndale House GNT, SBL Greek NT, Westcott-Hort 1881, Tregelles, Textus Receptus and the Byzantine text (Robinson-Pierpont). A "TV" mark by a verse number in the reader means the editions differ there. The data is STEPBible TAGNT (CC BY 4.0). It lists what each edition prints; it does not judge which reading is original. Example: 1 John 5:7, where the words "in heaven: the Father, the Word and the Holy Spirit..." are in the Textus Receptus only.
+
+## Word details, parsing and concordance
+Hover over a Hebrew or Greek word for its dictionary form, transliteration, gloss and parsing. Grammar codes are spelled out under the code in plain English (for example V-AAI-3S = verb, aorist active indicative, 3rd person singular). Click a Strong's number to list every verse where it occurs, with the total count and counts by book; click a reference to open it; "Back to the verse" returns.
+
+
+## Grammar colours (original-language pane)
+In the Hebrew/Greek pane each word is coloured by part of speech from the STEPBible morphology codes: verb red, noun blue, adjective green, pronoun purple, preposition orange, conjunction teal, article grey, adverb brown, particle olive. It is off by default: tick **Grammar colours** above the word list to turn it on (your choice is remembered).
+
+
+## Search all
+**Tools ▾ > Search all** searches the Bible text, ESV Study Bible notes (interpretation), ESV articles, dictionaries (Easton, Smith, Hitchcock, Tyndale, American Tract Society), encyclopedias (ISBE, Schaff, Catholic Encyclopedia) and topical indexes (Nave, Torrey) at once. Results are grouped by type; tick or untick the type boxes to filter. Your last search and filters are remembered. Commentaries are not in the data yet.
+
+## Timeline
+**Tools ▾ > Timeline** draws about 500 dated events on one screen, using the graphics card. Scroll to zoom (smoothly), drag to pan, or use + and −. Events are packed into rows; when an area is too crowded, the extra events are counted in the density strip at the bottom; zoom in to see them. Filter by period (the view glides to that period), book or person. Hover an event for its date; click it for its passage, details and people. Dates are Theographic's chronology (one reconstruction, not a consensus). Openly debated dates (the Exodus, the birth of Jesus, the crucifixion) show as a gold range bar; click it to see each view with who holds it and the key verses. **Classic view** opens the earlier list-style timeline. Zoom and filters are remembered and are shared with the map filter.
+
+## Family
+**Tools ▾ > Family** draws a family tree: parents above, children below, spouses beside each person (gold line = married). Choose how many generations up and down to show. Type a name in **line to** to see the line of descent between two people (for example Abraham to David, 14 generations). Click a name to centre on that person, shift-click for details; scroll to zoom, drag to pan. A dashed line or "?" marks a link or identification the source gives as uncertain. **List view** opens the simple parents / spouses / siblings / children list. Data: Theographic Bible Metadata (CC BY-SA 4.0).
+
+## Graphs (Tools ▾ > Graphs)
+These views use the graphics card while they are open and give it back the moment you close them, so the local AI keeps its memory. If the graphics card is not available they draw the same picture in plain 2D (the small badge says GPU or 2D).
+- **Cross-reference arcs**: all 344,799 OpenBible.info cross references as arcs above the 66 books (blue within the OT, orange within the NT, purple between them). Raise **min votes** to see only the most-voted links. Click a book on the bar (or pick it in Book) to see its verse-level arcs; click an arc to open both passages.
+- **Quotations & fulfilments**: the curated links in the app's data: New Testament quotations of the Old (231), fulfilments (140, interpretations, shown with their attribution), parallels (96) and allusions (46). Hover or click an arc for its source, method and confidence.
+- **Passage network**: the selected verse in the middle, its cross references around it and theirs further out (1 to 3 steps). Thicker lines = more votes; colour = book. Click a verse to centre on it, shift-click to open it in the reader.
+- **People & places**: a person, place or event with the events, places and people linked to it (Theographic and app ontology links; dashed = confidence below 1).
+- **Heatmaps**: a grid of every chapter of the Bible shaded by how often a Hebrew/Greek word occurs (Strong's number, lemma or English gloss; add a second word to compare), how many verses carry a theme tag, or how many verses a Nave's or Torrey's topic lists. Click a cell to open that chapter. Counts show where something appears, not what it means; topic lists are their compilers' choices. In the concordance, the **Heatmap** button opens the heatmap for that word.
+
+## Commentaries
+The **Passage guide** now shows public-domain commentary on the selected verse: Matthew Henry's Complete Commentary (1706-1721), John Gill's Exposition (1746-1763) and Jamieson-Fausset-Brown (1871). Each is shown as that commentator's interpretation, with the verse range it covers. **Search all** has a Commentaries group. Gill's text is public domain (he died in 1771), but the module we use (a MySword file, since CrossWire no longer carries Gill) states no license of its own. The AI can also be given short commentary excerpts for the main verses; it must attribute them ("Matthew Henry says").
+
+
+## Passage guide next to the map
+Open the map, then **Tools ▾ > Passage guide** (or Timeline, Family, Search all): the map moves to the left half and the guide opens on the right, so both are visible. See Reader help, "Map, passage guide and Reference side by side".
+
+## Timeline and the map (BE-29)
+While the Timeline is open beside the map and you narrow it by Period, Book, Person, or by zooming or panning to a year range, the map shows only the places named in the verses of the events shown on the timeline. The chip on the map names the period and offers "show all". Closing the timeline, or resetting it to All with the full year range, returns the map to its own "Show" setting. Timeline dates are reconstructions (see above), so the places follow those dated events.
+
+## Hear the verse in the alternate language (BE-32)
+The Alternate language pane has a "🔊 Hear" button and a Speed setting (remembered; the default is a slightly slower, steady pace). It reads the current verse aloud in the language selected in that pane: Hebrew (Masoretic) or Greek (LXX) or Latin in the Old Testament, Greek (TAGNT) or Hebrew (Delitzsch) or Latin in the New Testament. If you selected several verses in the reader, it reads that range. The verse being read is highlighted. Press Stop, or move to another verse or chapter or switch the language, and it stops. The selection menu in the reader also offers "Hear in alternate language".
+
+The page first uses a voice installed in Windows (a male voice when one exists). If Windows has no voice for that language, it uses the optional bundled voice pack (tts-voices folder) if installed: Hebrew with the male Piper voice, Greek with the bundled Piper voice (female; no male Greek voice is bundled), Latin with eSpeak NG (synthetic male voice). If neither is available, a message says so instead of silence. Hebrew and Greek are read with modern pronunciation by these voices; the ancient pronunciation is a scholarly reconstruction. Hover over the button for this note.

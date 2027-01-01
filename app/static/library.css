@@ -1,0 +1,18 @@
+
+/* Content Library (GitHub copy) */
+.lib-tabs { display: flex; flex-wrap: wrap; gap: var(--space-1); margin-bottom: var(--space-2); }
+.lib-tabs button.on { font-weight: bold; text-decoration: underline; }
+.lib-row { display: flex; flex-wrap: wrap; gap: var(--space-1); align-items: center; margin: var(--space-1) 0; }
+.lib-table { border-collapse: collapse; width: 100%; font-size: var(--fs-small); }
+.lib-table th, .lib-table td { border-bottom: 1px solid var(--border-soft); padding: var(--space-1); text-align: left; vertical-align: top; }
+.lib-chip { display: inline-block; border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 0 var(--space-1); font-size: var(--fs-small); }
+.lib-chunk { border: 1px solid var(--border-soft); border-radius: var(--radius-sm); padding: var(--space-2); margin: var(--space-1) 0; }
+.lib-chunk.is-unanchored { border-style: dashed; }
+.lib-unanchored { color: var(--warn, var(--fg-dim)); font-size: var(--fs-small); font-weight: bold; }
+.lib-your-link { border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 0 var(--space-1); font-size: var(--fs-small); }
+.lib-links { padding-left: var(--space-4); }
+.lib-danger { font-weight: bold; }
+.lib-dialog { border: 1px solid var(--border); border-radius: var(--radius-sm); padding: var(--space-2); margin-bottom: var(--space-2); background: var(--panel-alt, var(--panel)); }
+.lib-marker { border: 0; background: none; color: var(--fg-dim); font-size: var(--fs-small); padding: 0 var(--space-05, 2px); cursor: pointer; opacity: 0.8; }
+.lib-toggle { font-size: var(--fs-small); margin: var(--space-1); }
+.lib-rollup { font-size: var(--fs-small); padding: var(--space-1); }

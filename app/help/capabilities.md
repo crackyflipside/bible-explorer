@@ -1,0 +1,8 @@
+# What the Bible Explorer can do
+
+## Summary
+A private, single-user Bible study app that runs only on this PC (127.0.0.1; no public site, no sharing). Panels: Books (left), Reader (center), Ask (local AI, below the reader), side tabs (Cross references, Study notes, Maps & media, People · places · events, Articles), Alternate language (OT: Hebrew (Masoretic), Greek (LXX), Latin (Vulgate); NT: Greek (TAGNT), Hebrew (Delitzsch), Latin (Vulgate)) (right), status bar (data counts, Sources & licenses). Help opens with the Help button or F1.
+Translations: ESV comes from your own ESV Study Bible ePub, imported once into a private database on this PC (no API key needed). KJV, ASV and WEB are public domain. Hebrew and Greek words with Strong's numbers come from STEPBible; cross references from OpenBible.info.
+The Ask panel uses a local AI model through Ollama on this PC. It gathers evidence first (verses, Hebrew/Greek word occurrences, people/places/events data, study notes and articles), answers in one of six modes, and cites verses like [John 3:16]. Its answers are drafts and interpretations, not authorities. A model dropdown in the Ask panel, the Help chat and the Summary tab's Ask local AI chooses which installed Ollama model answers (for example qwen3.5:9b or the faster qwen3.5:4b).
+A reference reader shows Wikipedia articles (fetched when you open them) and six public-domain Bible dictionaries (Easton, Smith, ISBE, Hitchcock, Nave, Torrey) for people, places, groups, events and themes; the Ask panel can use the dictionaries as attributed evidence. Map place names no longer overlap.
+Updates arrive as one signed file and install themselves the next time you start the app.

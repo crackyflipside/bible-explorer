@@ -1,0 +1,16 @@
+body{font:var(--fs) var(--font);background:var(--bg);display:flex;align-items:center;justify-content:center;height:100vh;margin:var(--space-0)}
+.box{background:var(--panel);border:1px solid var(--border);box-shadow:var(--shadow);width:300px;padding:var(--space-0) var(--space-0) var(--space-2)}
+.tb{background:var(--title-grad);padding:var(--space-1) var(--space-2);font-weight:bold;border-bottom:1px solid var(--border);margin-bottom:var(--space-2)}
+label{display:block;margin:var(--space-1) var(--space-2)}input{width:100%;box-sizing:border-box}button{margin:var(--space-1) var(--space-2);background:var(--btn-grad);border:1px solid var(--btn-border);padding:var(--space-1) var(--space-3)}.dim{color:var(--fg-dim);margin:var(--space-1) var(--space-2)}
+
+/* BE-41 sign-in controls */
+body { color: var(--fg); }
+input, button { font: inherit; min-height: var(--control-height); border-radius: var(--radius-sm); }
+input { background: var(--panel); color: var(--fg); border: 1px solid var(--border); padding: var(--space-05) var(--space-1); }
+button { color: var(--fg); min-width: var(--control-min); cursor: pointer; }
+:focus-visible, :is(button, input, select, textarea, a, [tabindex]):focus-visible {
+  outline: 2px solid var(--focus) !important; outline-offset: 2px;
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}

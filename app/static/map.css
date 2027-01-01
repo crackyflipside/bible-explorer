@@ -1,0 +1,115 @@
+/* Bible Explorer map panel (static/map.js). Styling follows theme.css variables; layout pattern borrowed from the UAP explorer's map view. */
+#map-panel{position:fixed;left:0;right:0;top:var(--overlay-top);bottom:var(--overlay-bottom);z-index:9;display:flex;flex-direction:column;background:var(--panel);border-top:1px solid var(--border)}
+#map-panel .ph{gap:var(--space-1);flex-wrap:wrap} #map-panel .ph .sep{width:1px;height:16px;background:var(--border-soft);margin:var(--space-0) var(--space-05)}
+.maptb{display:flex;align-items:center;gap:var(--space-1);flex-wrap:wrap;background:var(--toolbar-grad);border-bottom:1px solid var(--border);padding:var(--space-1) var(--space-1)}
+.maptb select,.maptb input{font:inherit;border:1px solid var(--border);background:var(--panel);color:var(--fg);padding:var(--space-05) var(--space-1)} .maptb label{white-space:nowrap}
+.seg{display:inline-flex} .seg button{border-radius:0;margin-left:calc(-1 * var(--space-05))} .seg button:first-child{border-radius:var(--radius) 0 0 var(--radius)} .seg button:last-child{border-radius:0 var(--radius) var(--radius) 0}
+.seg button.on,.maptb button.on{background:var(--btn-grad-press);border-color:var(--btn-border-hover)}
+.mapbody{flex:1;display:flex;min-height:0} .maphost{flex:1;position:relative;min-width:0} #map-leaflet{position:absolute;inset:0;background:var(--map-water-bg)}
+.mapside{width:360px;border-left:1px solid var(--border);display:flex;flex-direction:column;min-height:0;background:var(--panel)}
+.mapside .pb{padding:var(--space-1)} .mapside h4{margin:var(--space-2) var(--space-0) var(--space-1);font-size:var(--fs-small)} .mapside .row{display:flex;gap:var(--space-1);align-items:center;flex-wrap:wrap}
+.profhost:empty{display:none} .profhost{border-top:1px solid var(--border);background:var(--panel);padding:var(--space-1) var(--space-1)}
+.profile svg{width:100%;height:150px;display:block} .pf-fill{fill:var(--pf-fill-fill)} .pf-line{fill:none;stroke:var(--profile-line);stroke-width:1.5} .pf-cur{stroke:var(--profile-cursor);stroke-dasharray:2 2}
+.profile text{font-size:var(--fs-small);fill:var(--fg-dim)}
+.tier{display:inline-block;border-radius:var(--radius-md);padding:var(--space-0) var(--space-1);color:var(--confidence-fg);font-size:var(--fs-small);font-weight:bold;text-transform:uppercase}
+.tier.certain{background:var(--confidence-certain-bg)} .tier.probable{background:var(--confidence-probable-bg)} .tier.possible{background:var(--confidence-possible-bg)} .tier.unknown{background:var(--confidence-unknown-bg)}
+.disp{color:var(--bad);font-weight:bold;font-size:var(--fs-small)} .cand{border:1px solid var(--border-soft);border-radius:var(--radius-sm);padding:var(--space-1) var(--space-1);margin:var(--space-1) var(--space-0);background:var(--panel-alt);cursor:pointer}
+.cand.best{border-color:var(--sel-border);background:var(--sel-bg)} .cand .att{font-size:var(--fs-small);color:var(--fg-dim)}
+.plist .pi{display:flex;gap:var(--space-1);align-items:center;padding:var(--space-05) var(--space-05);cursor:pointer;border-bottom:1px solid var(--border-soft)} .plist .pi:hover{background:var(--hover-bg)}
+.plist .dot{width:9px;height:9px;border-radius:50%;flex:none;border:1px solid var(--marker-outline);box-shadow:0 0 0 1px var(--plist-dot-shadow)}
+.legend span{margin-right:var(--space-2);white-space:nowrap} .legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:var(--space-1);vertical-align:-1px;border:1px solid var(--marker-outline);box-shadow:0 0 0 1px var(--legend-i-shadow)}
+.legend i.ghost{background:transparent!important;border:2px dashed var(--legend-ghost-border);box-shadow:none}
+.vref{display:block;padding:var(--space-05) var(--space-0);border-bottom:1px solid var(--border-soft)} .vref b{color:var(--link);cursor:pointer} .vref .t{font-family:var(--reader-font);font-size:var(--fs-small)}
+.linkout{margin-right:var(--space-2);font-size:var(--fs-small)} .readout{font-size:var(--fs-small);color:var(--fg-dim)}
+.stopno{background:var(--map-stop-bg);border:2px solid var(--map-stop-border);border-radius:var(--radius-lg);font:bold var(--fs-small) var(--font);text-align:center;line-height:16px;min-width:24px;height:24px;padding:var(--space-0) var(--space-1);color:var(--map-label-fg)}
+.leaflet-container{font:var(--fs) var(--font)} .leaflet-popup-content{margin:var(--space-2) var(--space-2);font:var(--fs) var(--font)}
+.leaflet-control-attribution{font-size:var(--fs-small);max-width:70%;white-space:normal}
+/* map card inside Ask answers */
+.mapcard{border:1px solid var(--border);border-radius:var(--radius-sm);margin:var(--space-1) var(--space-0);background:var(--panel-alt);overflow:hidden}
+.mapcard .mc-map{height:200px;background:var(--map-water-bg)} .mapcard .mc-b{padding:var(--space-1) var(--space-1);font-size:var(--fs-small)} .mapcard .mc-h{display:flex;align-items:center;gap:var(--space-1);padding:var(--space-05) var(--space-1);background:var(--header-grad);border-bottom:1px solid var(--border-soft);font-weight:bold}
+
+/* docked: the map sits beside the reader so the open chapter stays visible (reader sync) */
+#map-panel.docked{left:max(46%,560px);box-shadow:-3px 0 8px var(--map-panel-docked-shadow);border-left:1px solid var(--border)}
+#map-panel.docked .mapside{width:280px}
+#map-dock.on{background:var(--accent);color:var(--accent-fg)}
+
+/* map labels: placed by the collision engine (map.js layout()); a text outline keeps them readable on imagery */
+.maplbl,.nelbl{background:none;border:none;width:0;height:0}
+.maplbl span,.nelbl span{position:absolute;white-space:nowrap;pointer-events:none;line-height:1.15}
+.maplbl span{font:bold var(--fs-small) var(--font);color:var(--map-label-fg);-webkit-text-stroke:3px var(--maplbl-span-stroke);paint-order:stroke fill;
+  text-shadow:1px 0 0 var(--map-label-halo),-1px 0 0 var(--map-label-halo),0 1px 0 var(--map-label-halo),0 -1px 0 var(--map-label-halo),0 0 3px var(--map-label-halo)}
+.maplbl.lp-r span{left:var(--space-2);top:0;transform:translateY(-50%)} .maplbl.lp-l span{right:var(--space-2);top:0;transform:translateY(-50%)}
+.maplbl.lp-t span{left:0;bottom:var(--space-2);transform:translateX(-50%)} .maplbl.lp-b span{left:0;top:var(--space-2);transform:translateX(-50%)}
+.maplbl.here span{font-size:12.5px} .maplbl.sel span{color:var(--map-label-selected-fg)}
+.maplbl.region span{font:italic bold var(--fs-small) var(--font);letter-spacing:1px;color:var(--map-label-region-fg)}
+.maplbl.sat span{color:var(--map-satellite-label-fg);-webkit-text-stroke:3.5px var(--maplbl-sat-span-stroke);paint-order:stroke fill;
+  text-shadow:1px 0 0 var(--map-satellite-label-halo),-1px 0 0 var(--map-satellite-label-halo),0 1px 0 var(--map-satellite-label-halo),0 -1px 0 var(--map-satellite-label-halo),0 0 4px var(--map-satellite-label-halo),0 0 6px var(--maplbl-sat-span-shadow)}
+.maplbl.sat.sel span{color:var(--map-satellite-selected-fg)} .maplbl.sat.region span{color:var(--map-satellite-region-fg)}
+.nelbl span{font:italic var(--fs-small) Georgia,serif;color:var(--map-geographic-label-fg);transform:translate(-50%,-50%);-webkit-text-stroke:3px var(--nelbl-span-stroke);paint-order:stroke fill;text-shadow:0 0 2px var(--map-geographic-label-halo)}
+.nelbl.desert span{color:var(--map-desert-label-fg);-webkit-text-stroke-color:var(--nelbl-desert-span-stroke);text-shadow:0 0 2px var(--map-desert-label-halo)}
+/* cluster bubbles */
+.mclust{background:none;border:none} .mclust div{box-sizing:border-box;border-radius:50%;background:var(--mclust-div-fill);color:var(--map-cluster-fg);border:3px solid var(--map-cluster-border);text-align:center;font:bold var(--fs-small) var(--font);cursor:pointer;box-shadow:0 0 0 1.5px var(--mclust-div-shadow),0 1px 4px var(--mclust-div-shadow-2)}
+.mclust.here div{background:var(--mclust-here-div-fill)} .mclust.sat div{box-shadow:0 0 0 1.5px var(--map-cluster-satellite-ring),0 0 6px var(--mclust-sat-div-shadow)}
+
+/* BE-8: drag-resizable map panel. The left edge is the handle (the panel is anchored to the right). --map-w = chosen width in px. */
+#map-panel.sized{left:auto;width:var(--map-w)}
+.map-resize{position:absolute;left:-4px;top:0;bottom:0;width:9px;cursor:col-resize;z-index:1200;touch-action:none}
+.map-resize::after{content:"";position:absolute;top:50%;left:3px;width:3px;height:48px;margin-top:calc(-1 * var(--space-5));border-radius:var(--radius-sm);background:var(--border)}
+.map-resize:hover::after,.map-resize:focus-visible::after,body.be-resizing .map-resize::after{background:var(--accent)}
+body.be-resizing{user-select:none}
+
+/* BE-8: in-map drawer (place details, verse text, Wikipedia, dictionaries, Study Bible) - slides in over the map's right side, beside the map side panel */
+.mapbody{position:relative}
+#map-drawer{position:absolute;top:0;bottom:0;right:var(--mapside-eff, 360px);width:min(520px,60%);z-index:1100;display:flex;flex-direction:column;background:var(--panel);border-left:1px solid var(--border);box-shadow:-3px 0 10px var(--map-drawer-shadow)}
+#map-panel{--mapside-eff:360px} #map-panel.docked{--mapside-eff:280px} #map-panel.side-sized{--mapside-eff:var(--mapside-w, 360px)}   /* BE-11: drawer sits left of the side list at its current width */
+#map-drawer[hidden]{display:none}
+#map-drawer .md-tabs{display:flex;gap:var(--space-05);flex-wrap:wrap;padding:var(--space-1) var(--space-1) var(--space-0);border-bottom:1px solid var(--border-soft);background:var(--panel-alt)}
+#map-drawer .md-tabs button{border-bottom:none;border-radius:var(--radius-sm) var(--radius-sm) 0 0;background:var(--panel-alt)}
+#map-drawer .md-tabs button.on{background:var(--panel);font-weight:bold}
+#map-drawer .md-tabs button[data-none="1"]{opacity:1;color:var(--fg-muted)}
+#map-drawer #md-body{overflow:auto}
+#map-drawer .md-verse{font-family:var(--reader-font);line-height:1.45;margin:var(--space-1) var(--space-0)}
+#map-drawer .md-note{border-bottom:1px solid var(--border-soft);padding:var(--space-1) var(--space-0)}
+#map-drawer .mgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:var(--space-1)}
+#map-drawer .mcard img{width:100%;height:110px;object-fit:contain;background:var(--image-backdrop)}
+.stoprow.open{background:var(--sel-bg)}
+.stopexp{margin:var(--space-05) var(--space-0) var(--space-1) var(--space-4);padding:var(--space-1) var(--space-2);border-left:3px solid var(--accent);background:var(--panel-alt)}
+.stopexp .sx-t{font-family:var(--reader-font);line-height:1.45}
+.stopexp .row{gap:var(--space-2);margin-top:var(--space-1)}
+b.stopname,a.stopref,.stopexp a{cursor:pointer}
+/* BE-8: in-map drawer hosts the reference reader */
+#map-drawer .md-h{gap:var(--space-1);align-items:center}
+#map-drawer #ref-panel.hosted #ref-close{display:none}
+#map-drawer #md-title{font-weight:bold}
+#map-drawer #md-tabs[hidden], #map-drawer #md-body[hidden]{display:none}
+
+/* BE-11: drag handle between the map and the places / journey stop list (width). Width is saved per mode (docked / full). */
+#map-panel.side-sized .mapside, #map-panel.docked.side-sized .mapside{width:var(--mapside-w, 360px);flex:0 0 var(--mapside-w, 360px)}
+.mapside-resize{position:relative;flex:0 0 0;width:0;align-self:stretch;z-index:1200}
+.mapside-resize::before{content:"";position:absolute;top:0;bottom:0;left:-5px;width:10px}
+.mapside-resize::after{top:50%;left:-2px}
+#map-resize::before{content:"";position:absolute;top:0;bottom:0;left:0;width:9px}
+.mapside .pb{overflow:auto;min-height:0}
+#map-side,.mapside .src{min-height:0} #map-side{overflow:auto}
+#map-drawer #md-body{overflow:auto;min-height:0}
+
+/* BE-41: overrides loaded after the bundled Leaflet stylesheet */
+#map-panel .leaflet-container .leaflet-control-attribution,
+.mapcard .leaflet-container .leaflet-control-attribution,
+.leaflet-container .leaflet-control-attribution {
+  background: var(--panel); color: var(--fg); font-size: var(--fs-small);
+  padding: var(--space-0) var(--space-1);
+}
+.leaflet-container .leaflet-control-attribution a,
+.leaflet-container .leaflet-control-attribution a:hover { color: var(--link); }
+.leaflet-container a { color: var(--link); }
+.leaflet-container .leaflet-bar a:hover { background-color: var(--hover-bg); color: var(--fg); }
+.leaflet-container .leaflet-bar a.leaflet-disabled { background-color: var(--panel-alt); color: var(--fg-muted); }
+.leaflet-container .leaflet-popup-content-wrapper, .leaflet-container .leaflet-popup-tip { background: var(--map-popup-bg); color: var(--fg); }
+.leaflet-container .leaflet-popup-content, .leaflet-container .leaflet-popup-close-button { color: var(--fg); }
+.leaflet-container .leaflet-bar a, .leaflet-container .leaflet-control-layers { background-color: var(--map-control-bg); color: var(--fg); }
+input[type=range] { min-height: var(--control-min); min-width: var(--control-min); }
+.maplbl span { -webkit-text-stroke-color: var(--map-label-halo); }
+.maplbl.sat span { -webkit-text-stroke-color: var(--map-satellite-label-halo); }
+.nelbl span { -webkit-text-stroke-color: var(--map-geographic-label-halo); }
+.nelbl.desert span { -webkit-text-stroke-color: var(--map-desert-label-halo); }

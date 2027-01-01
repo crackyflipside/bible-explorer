@@ -1,0 +1,15 @@
+
+/* BE-32 hear alternate language */
+.tts-bar { display: inline-flex; align-items: center; gap: var(--space-1); margin-left: var(--space-2); flex-wrap: wrap; }
+.tts-bar button.on { background: var(--audio-active-bg); }
+.tts-speed { font-size: var(--fs-small); }
+#tts-msg.tts-warn { color: var(--audio-warning-fg); }
+tr.tts-reading td, tr.tts-reading th { background: var(--audio-reading-bg) !important; }
+#words-body.tts-reading { outline: 2px solid var(--audio-reading-border); outline-offset: -2px; }
+/* single-word speaker icon next to the word number: subtle until hovered or focused */
+button.tts-word { border: 0; background: transparent; padding: var(--space-0) var(--space-05); margin-left: var(--space-1); font-size: var(--fs-small); line-height: 1; cursor: pointer; opacity: 1; color: var(--fg-muted); filter: grayscale(1); vertical-align: baseline; }
+button.tts-word:hover, button.tts-word:focus-visible { opacity: 1; filter: none; outline: 2px solid var(--focus); outline-offset: 1px; border-radius: var(--radius-sm); }
+.altlat .lat button.tts-word { font-size: var(--fs-small); margin-left: var(--space-0); margin-right: var(--space-05); }
+button.tts-word::before { content: "\1F50A"; }
+
+.tts-bar button.on { color: var(--fg); }

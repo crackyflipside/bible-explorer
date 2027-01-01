@@ -1,0 +1,36 @@
+{
+  "title": "Bible Explorer",
+  "host": "127.0.0.1",
+  "port": 8796,
+  "data_db": "../data/bible.sqlite",
+  "private_dir": "../data-private",
+  "default_translations": [
+    "KJV"
+  ],
+  "max_verses_per_page": 200,
+  "login_per_ip_per_min": 5,
+  "login_global_per_min": 30,
+  "ai": {
+    "ollama_url": "http://127.0.0.1:11435",
+    "allow_remote": false,
+    "answer_model": "qwen3.5:9b",
+    "help_model": "qwen3.5:4b",
+    "num_ctx": 16384,
+    "temperature": 0.2,
+    "first_token_timeout_s": 180,
+    "help": {
+      "context_tokens": 2500,
+      "chunk_max_tokens": 400,
+      "top_k": 6
+    },
+    "evidence_tokens": 7000,
+    "keep_alive": "30m",
+    "planner_model": "qwen3.5:4b",
+    "planner_llm": true,
+    "semantic": true,
+    "embed_model": "nomic-embed-text:v1.5",
+    "deep_extra_tokens": 2500,
+    "note_chars": 1100,
+    "article_chars": 1400
+  }
+}
