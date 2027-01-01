@@ -1,0 +1,63 @@
+# Job
+E|job-tested|Satan's challenge and Job's losses|Job.1.1-2.13|Job,Satan|Uz|suffering
+E|job-and-friends-debate|Job and his three friends debate|Job.3.1-31.40|Job,Eliphaz,Bildad,Zophar||suffering,wisdom
+E|elihu-speaks|Elihu's speeches|Job.32.1-37.24|Elihu,Job||wisdom
+E|lord-answers-from-whirlwind|The LORD answers Job from the whirlwind|Job.38.1-42.6|Job||creation,wisdom
+E|job-restored|Job restored|Job.42.7-17|Job,Eliphaz||blessing
+# Psalms tied to David's life (superscriptions) -> alludes_to narrative
+A|Ps.3.1|2Sam.15.13-14|superscription: when he fled from Absalom
+A|Ps.18.1|2Sam.22.1|superscription: delivered from Saul
+A|Ps.34.1|1Sam.21.10-15|superscription: feigned madness before Abimelech (Achish)
+A|Ps.51.1|2Sam.12.1-13|superscription: after Nathan came to him
+A|Ps.52.1|1Sam.22.9-10|superscription: Doeg the Edomite
+A|Ps.54.1|1Sam.23.19|superscription: the Ziphites
+A|Ps.56.1|1Sam.21.10|superscription: Philistines seized him in Gath
+A|Ps.57.1|1Sam.22.1|superscription: fled from Saul in the cave
+A|Ps.59.1|1Sam.19.11|superscription: Saul sent men to watch the house
+A|Ps.60.1|2Sam.8.13|superscription: strove with Aram and Edom
+A|Ps.63.1|1Sam.23.14|superscription: in the wilderness of Judah
+A|Ps.142.1|1Sam.24.3|superscription: in the cave
+A|Ps.106.19|Exod.32.4|retelling: the calf at Horeb
+A|Ps.78.13|Exod.14.21|retelling: the sea divided
+A|Ps.105.26|Exod.3.10|retelling: Moses and Aaron sent
+A|Ps.95.8|Exod.17.7|Massah and Meribah
+A|Ps.110.4|Gen.14.18|Melchizedek
+A|Ps.8.3|Gen.1.16|creation of moon and stars
+A|Ps.104.5|Gen.1.9|creation of land and sea
+A|Ps.132.11|2Sam.7.12|the LORD's oath to David
+A|Ps.89.3|2Sam.7.12|covenant with David
+A|Prov.3.19|Gen.1.1|wisdom and creation
+A|Eccl.12.7|Gen.3.19|dust returns to the earth
+A|Eccl.3.20|Gen.3.19|all are of dust
+# Messianic / applied readings (attributed)
+P|ps2-son-begotten|Psalm 2, the Son addressed by the LORD|Ps.2.7|Acts.13.33;Heb.1.5;Heb.5.5|applied|Acts.13.33
+P|ps16-not-abandoned-to-sheol|Psalm 16, not left to Sheol|Ps.16.10|Acts.2.27-31;Acts.13.35|applied|Acts.2.31
+P|ps22-forsaken|My God, my God, why have you forsaken me|Ps.22.1|Matt.27.46;Mark.15.34|applied|Matt.27.46
+P|ps22-garments-divided|They divide my garments and cast lots|Ps.22.18|John.19.24;Matt.27.35|explicit|John.19.24
+P|ps22-mocked|All who see me mock me; let him deliver him|Ps.22.7-8|Matt.27.39-43|traditional|
+P|ps34-no-bone-broken|He keeps all his bones; not one is broken|Ps.34.20|John.19.36|explicit|John.19.36
+P|ps41-friend-lifted-heel|My close friend has lifted his heel against me|Ps.41.9|John.13.18|explicit|John.13.18
+P|ps69-zeal-for-house|Zeal for your house has consumed me|Ps.69.9|John.2.17|applied|John.2.17
+P|ps69-sour-wine|Psalm 69, sour wine given for thirst|Ps.69.21|Matt.27.34;John.19.28-29|traditional|
+P|ps69-109-judas-office|Let his habitation be desolate; let another take his office|Ps.69.25|Acts.1.20|applied|Acts.1.20
+P|ps78-parables|I will open my mouth in a parable|Ps.78.2|Matt.13.35|explicit|Matt.13.35
+P|ps110-lord-at-right-hand|Psalm 110, the Lord seated at the right hand|Ps.110.1|Matt.22.44;Acts.2.34-35;Heb.1.13|applied|Acts.2.34
+P|ps110-priest-forever|A priest forever after the order of Melchizedek|Ps.110.4|Heb.5.6;Heb.7.17|applied|Heb.7.17
+P|ps118-rejected-stone|The stone the builders rejected has become the cornerstone|Ps.118.22|Matt.21.42;Acts.4.11;1Pet.2.7|applied|Acts.4.11
+P|ps118-blessed-is-he|Blessed is he who comes in the name of the LORD|Ps.118.26|Matt.21.9;John.12.13|applied|Matt.21.9
+P|ps45-throne-forever|Your throne, O God, is forever and ever|Ps.45.6-7|Heb.1.8-9|applied|Heb.1.8
+P|ps40-body-prepared|Sacrifice and offering you have not desired|Ps.40.6-8|Heb.10.5-7|applied|Heb.10.5
+P|ps8-son-of-man-crowned|What is man... crowned with glory|Ps.8.4-6|Heb.2.6-9;1Cor.15.27|applied|Heb.2.9
+P|ps35-hated-without-cause|They hated me without a cause|Ps.35.19|John.15.25|explicit|John.15.25
+P|ps68-ascended-on-high|You ascended on high, leading captives|Ps.68.18|Eph.4.8|applied|Eph.4.8
+P|ps102-heavens-perish|They will perish but you remain|Ps.102.25-27|Heb.1.10-12|applied|Heb.1.10
+P|ps91-angels-guard|He will command his angels concerning you|Ps.91.11-12|Matt.4.6;Luke.4.10-11|applied|Matt.4.6
+# Authorship (traditional, per superscription or 1 Kings)
+R|David|author_of|chapter:Ps.23|Ps.23.1|superscription: A Psalm of David
+R|David|author_of|chapter:Ps.51|Ps.51.1|superscription
+R|Moses|author_of|chapter:Ps.90|Ps.90.1|superscription: A Prayer of Moses
+R|Solomon|author_of|book:Prov|Prov.1.1|traditional attribution per Prov 1:1 (with other collections, Prov 30:1; 31:1)
+R|Solomon|author_of|book:Song|Song.1.1|traditional attribution per Song 1:1
+R|Solomon|author_of|book:Eccl|Eccl.1.1|traditional attribution of "the Preacher, son of David"; disputed by many scholars
+R|Asaph|author_of|chapter:Ps.73|Ps.73.1|superscription
+R|Solomon|author_of|chapter:Ps.72|Ps.72.1|superscription (Of Solomon)

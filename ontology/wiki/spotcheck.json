@@ -1,0 +1,296 @@
+[
+ {
+  "id": "place:mareshah",
+  "label": "Mareshah",
+  "title": "Maresha",
+  "method": "source_openbible_wikidata",
+  "article": "Archaeological site in southern Israel :: Maresha was an Iron Age city mentioned in the Hebrew Bible, whose remains have been excavated at Tell Sandahan"
+ },
+ {
+  "id": "place:bethlehem-218",
+  "label": "Bethlehem",
+  "title": "Bethlehem",
+  "method": "source_openbible_wikidata",
+  "article": "City in the West Bank, Palestine :: Bethlehem is a city in the West Bank, Palestine, located about ten kilometres south of Jerusalem, and the capi"
+ },
+ {
+  "id": "place:rehob-987",
+  "label": "Rehob",
+  "title": "Aram Rehob",
+  "method": "source_openbible_wikipedia",
+  "article": " :: Aram Rehob was a kingdom mentioned in the Hebrew Bible, of which the chief city was Rehob or Beth-Rehob, assoc"
+ },
+ {
+  "id": "place:ai-36",
+  "label": "Ai",
+  "title": "Ai (Canaan)",
+  "method": "source_openbible_wikidata",
+  "article": "Canaanite city :: The Ai was a city in Canaan, mentioned in the Hebrew Bible. According to the Book of Joshua, it was conquered "
+ },
+ {
+  "id": "place:migdol-3",
+  "label": "Migdol 3",
+  "title": "Migdol",
+  "method": "source_openbible_wikipedia",
+  "article": "Hebrew word :: Migdol, or migdal, is a Hebrew word which means either a tower, an elevated stage, or a raised bed. Physically"
+ },
+ {
+  "id": "place:valley-of-zeboim",
+  "label": "Valley of Zeboim",
+  "title": "Zeboim (Hebrew Bible)",
+  "method": "source_openbible_wikipedia",
+  "article": "One of a cluster of five biblical cities :: Zeboim is the name in English of two or three places in the Hebrew Bible:Zeboim, Zeboiim or Tzvoyim was one of"
+ },
+ {
+  "id": "place:rehoboth-990",
+  "label": "Rehoboth",
+  "title": "Rehoboth (Bible)",
+  "method": "source_openbible_wikipedia",
+  "article": "Biblical place name :: Rehoboth is the name of three biblical places."
+ },
+ {
+  "id": "place:harosheth-hagoyim",
+  "label": "Harosheth-hagoyim",
+  "title": "Harosheth Haggoyim",
+  "method": "source_openbible_wikidata",
+  "article": "Fortress described in the Book of Judges :: Harosheth Haggoyim is a fortress described in the Book of Judges as the fortress or cavalry base of Sisera, co"
+ },
+ {
+  "id": "place:gethsemane",
+  "label": "Gethsemane",
+  "title": "Gethsemane",
+  "method": "source_openbible_wikidata",
+  "article": "Garden by Jerusalem's Mount of Olives :: Gethsemane is a garden as well as a courtyard at the foot of the Mount of Olives in East Jerusalem, where, acc"
+ },
+ {
+  "id": "place:babylonia",
+  "label": "Babylonia",
+  "title": "Babylonia",
+  "method": "source_openbible_wikidata",
+  "article": "Ancient Amorite-Akkadian state in Mesopotamia :: Babylonia was an ancient Akkadian-speaking state and cultural area based on the city of Babylon in central-sou"
+ },
+ {
+  "id": "place:paphos",
+  "label": "Paphos",
+  "title": "Paphos",
+  "method": "source_openbible_wikidata",
+  "article": "City and municipality in Paphos District, Cyprus :: Paphos, also spelled Pafos, is a coastal city in southwest Cyprus and the capital of the Paphos District. In c"
+ },
+ {
+  "id": "place:karnaim",
+  "label": "Karnaim",
+  "title": "Ashteroth Karnaim",
+  "method": "source_openbible_wikidata",
+  "article": "Ancient city in the land of Bashan mentioned in the Hebrew Bible :: Ashteroth Karnaim was a city east of the Jordan River in Bashan in the northern part of the Transjordan."
+ },
+ {
+  "id": "place:dannah",
+  "label": "Dannah",
+  "title": "Cities in the Book of Joshua",
+  "method": "source_openbible_wikipedia",
+  "article": " :: \nThe Book of Joshua lists almost 400 ancient Levantine city names which refer to over 300 distinct locations i"
+ },
+ {
+  "id": "place:nineveh",
+  "label": "Nineveh",
+  "title": "Nineveh",
+  "method": "source_openbible_wikidata",
+  "article": "Ancient Assyrian city :: Nineveh was an ancient Near Eastern city of Upper Mesopotamia, located in the modern-day city of Mosul in nort"
+ },
+ {
+  "id": "place:memphis",
+  "label": "Memphis",
+  "title": "Memphis, Egypt",
+  "method": "source_openbible_wikidata",
+  "article": "Ancient capital of Inebu-hedj, Egypt :: Memphis, or Men-nefer, was the ancient capital of Inebu-hedj, the first nome of Lower Egypt that was known as "
+ },
+ {
+  "id": "place:mesopotamia",
+  "label": "Mesopotamia",
+  "title": "Mesopotamia",
+  "method": "source_openbible_wikidata",
+  "article": "Historical region of West Asia :: Mesopotamia is a historical region of West Asia situated within the Tigris\u2013Euphrates river system, in the nort"
+ },
+ {
+  "id": "place:valley-of-achor",
+  "label": "Valley of Achor",
+  "title": "Achor",
+  "method": "grok_match",
+  "article": "Valley near Jericho :: Achor is the name of a valley in the vicinity of Jericho."
+ },
+ {
+  "id": "place:valley-of-decision",
+  "label": "Valley of Decision",
+  "title": "Valley of Decision",
+  "method": "grok_match",
+  "article": " :: The Valley of Decision is a biblical name given to the Valley of Jehoshaphat by the prophet Joel. It is the lo"
+ },
+ {
+  "id": "place:horse-gate",
+  "label": "Horse Gate",
+  "title": "Horse Gate",
+  "method": "grok_match",
+  "article": "Ancient biblical gate of Jerusalem :: The Horse Gate was one of the ancient, biblical city gates in the defensive walls of ancient Jerusalem. It fun"
+ },
+ {
+  "id": "person:manoah",
+  "label": "Manoah",
+  "title": "Manoah",
+  "method": "grok_match",
+  "article": "Biblical character :: Manoah is a figure from the Book of Judges 13:1-23 and 14:2-4 of the Hebrew Bible. His name means \"rest\". He i"
+ },
+ {
+  "id": "person:solomon",
+  "label": "Solomon",
+  "title": "Solomon",
+  "method": "grok_match",
+  "article": "Biblical monarch of ancient Israel :: Solomon, also called Jedidiah, was a king of the Kingdom of Israel. The successor of his father David, he is d"
+ },
+ {
+  "id": "person:jael",
+  "label": "Jael",
+  "title": "Jael",
+  "method": "grok_match",
+  "article": "Biblical figure :: Jael or Yael is a heroine of the Bible who aids the Israelites in their war with King Jabin of the city of Haz"
+ },
+ {
+  "id": "person:thomas",
+  "label": "Thomas",
+  "title": "Thomas the Apostle",
+  "method": "grok_match",
+  "article": "Apostle of Jesus :: Thomas the Apostle also known as Didymus, was one of the Twelve Apostles of Jesus according to the New Testame"
+ },
+ {
+  "id": "person:melchisedec",
+  "label": "Melchisedec",
+  "title": "Melchizedek",
+  "method": "grok_match",
+  "article": "Biblical figure :: In the Hebrew Bible, Melchizedek was the king of Salem and priest of El Elyon. He is mentioned in Chapter 14 o"
+ },
+ {
+  "id": "person:tubal",
+  "label": "Tubal",
+  "title": "Tubal",
+  "method": "grok_match",
+  "article": "Biblical character, son of Japheth :: Tubal, in Genesis 10, was a son of Japheth, son of Noah. Modern scholarship has identified him with Tabal. Tra"
+ },
+ {
+  "id": "person:michal",
+  "label": "Michal",
+  "title": "Michal",
+  "method": "grok_match",
+  "article": "Hebrew Bible character :: Michal was, according to the Books of Samuel, a princess of the United Kingdom of Israel. The younger daughter"
+ },
+ {
+  "id": "person:hul",
+  "label": "Hul",
+  "title": "Hul (biblical figure)",
+  "method": "grok_match",
+  "article": "Minor biblical figure :: In the Book of Genesis, Hul is the son of Aram, son of Shem, who is mentioned twice in the Tanakh, both times "
+ },
+ {
+  "id": "person:herod",
+  "label": "Herod",
+  "title": "Herod the Great",
+  "method": "grok_match",
+  "article": "1st-century BCE king of Judea :: Herod I or Herod the Great was a Roman Jewish client king of the Herodian kingdom of Judea. He is known for hi"
+ },
+ {
+  "id": "person:ahithophel",
+  "label": "Ahithophel",
+  "title": "Ahitophel",
+  "method": "grok_match",
+  "article": "Biblical counselor of King David :: Ahitophel, Achitofel, or Ahithophel, according to the Hebrew Bible, was a counselor of King David and a man gr"
+ },
+ {
+  "id": "person:ahasuerus",
+  "label": "Ahasuerus",
+  "title": "Ahasuerus",
+  "method": "grok_match",
+  "article": "Name of various rulers in the Hebrew Bible :: Ahasuerus is a name applied in the Hebrew Bible to three rulers of Ancient Persia and to a Babylonian official"
+ },
+ {
+  "id": "person:judas-barsabas",
+  "label": "Judas Barsabas",
+  "title": "Judas Barsabbas",
+  "method": "grok_match",
+  "article": "Early Christian prophet and leader based in Jerusalem :: Judas Barsabbas was a New Testament prophet and one of the 'leading men' in the early Christian community in J"
+ },
+ {
+  "id": "person:caleb-537",
+  "label": "Caleb",
+  "title": "Caleb",
+  "method": "grok_match",
+  "article": "Biblical character :: Caleb is a figure who appears in the Hebrew Bible as a representative of the Tribe of Judah during the Israeli"
+ },
+ {
+  "id": "person:joab-1617",
+  "label": "Joab",
+  "title": "Joab",
+  "method": "grok_match",
+  "article": "Nephew of King David of Israel and commander of his army :: Joab, the son of Zeruiah, was the nephew of King David and the commander of his army according to the Hebrew B"
+ },
+ {
+  "id": "person:amos-238",
+  "label": "Amos",
+  "title": "Amos (prophet)",
+  "method": "grok_match",
+  "article": "Hebrew prophet :: Amos was one of the Twelve Minor Prophets of the Hebrew Bible and Christian Old Testament. According to the Bi"
+ },
+ {
+  "id": "event:riot-in-ephesus",
+  "label": "Riot in Ephesus",
+  "title": "Riot in Ephesus",
+  "method": "grok_match",
+  "article": "Event in the New Testament :: The riot of the Ephesian silversmiths is a civic disturbance described in the Acts of the Apostles (19:23-41)."
+ },
+ {
+  "id": "event:gadarene-demoniacs",
+  "label": "Gadarene Demoniacs",
+  "title": "Exorcism of the Gerasene demoniac",
+  "method": "grok_match",
+  "article": "Miracle performed by Jesus :: The exorcism of the Gerasene demoniac, frequently known as the miracle of the (Gadarene) swine and the exorcis"
+ },
+ {
+  "id": "event:bread-of-life-sermon",
+  "label": "Bread of Life Sermon",
+  "title": "Bread of Life Discourse",
+  "method": "grok_match",
+  "article": "Parable in the Gospel according to John :: The Bread of Life Discourse is a portion of the teaching of Jesus which appears in chapter 6 of John's Gospel "
+ },
+ {
+  "id": "event:the-transfiguration",
+  "label": "The Transfiguration",
+  "title": "Transfiguration of Jesus",
+  "method": "grok_match",
+  "article": "Episode in the life of Jesus :: The Transfiguration of Jesus is an event described in the New Testament where Jesus is transfigured and become"
+ },
+ {
+  "id": "theme:wisdom",
+  "label": "Wisdom",
+  "title": "Wisdom literature",
+  "method": "grok_match",
+  "article": "Genre of literature common in the ancient Near East :: Wisdom literature is a genre of literature common in the ancient Near East. It consists of statements by sages"
+ },
+ {
+  "id": "group:genealogy-of-jesus",
+  "label": "Genealogy of Jesus",
+  "title": "Genealogy of Jesus",
+  "method": "grok_match",
+  "article": " :: The New Testament provides two accounts of the genealogy of Jesus, one in the Gospel of Matthew and another in"
+ },
+ {
+  "id": "theme:exile",
+  "label": "Exile and return",
+  "title": "Babylonian captivity",
+  "method": "grok_match",
+  "article": "Period in Jewish history during the 6th century BCE :: The Babylonian captivity or Babylonian exile was the period in Jewish history during which a large number of J"
+ },
+ {
+  "id": "group:tribe-of-levi",
+  "label": "Tribe of Levi",
+  "title": "Tribe of Levi",
+  "method": "grok_match",
+  "article": "One of the twelve Tribes of Israel :: In the Bible, the Tribe of Levi is one of the tribes of Israel, traditionally descended from Levi, son of Jaco"
+ }
+]

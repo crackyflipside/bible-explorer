@@ -1,0 +1,1964 @@
+{
+ "person:jacob-israel": {
+  "title": "Jacob",
+  "qid": "Q289957",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Jacob\" (Biblical patriarch, son of Isaac) matches this ontology entry"
+ },
+ "person:joshua-1727": {
+  "title": "Joshua",
+  "qid": "Q7734",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Joshua\" (Central figure in the Hebrew Bible's Book of Joshua) matches this ontology entry; several ontology entries share this name: the most-mentioned one (dates and relations checked) gets the link, others stay unlinked"
+ },
+ "person:joseph-son-of-jacob": {
+  "title": "Joseph (Genesis)",
+  "qid": "Q145746",
+  "confidence": 0.7,
+  "why": "Hand-checked: article \"Joseph (Genesis)\" (Biblical figure, son of Jacob and Rachel) matches this ontology entry; article covers this person together with others or a broader subject"
+ },
+ "person:esau-edom": {
+  "title": "Esau",
+  "qid": "Q220822",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Esau\" (Older son of Isaac in the Hebrew Bible) matches this ontology entry"
+ },
+ "person:pharaoh-of-the-exodus": {
+  "title": "Pharaohs in the Bible",
+  "qid": "Q659203",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Pharaohs in the Bible\" (Pharaohs mentioned in the Bible) matches this ontology entry"
+ },
+ "person:jeremiah-853": {
+  "title": "Jeremiah",
+  "qid": "Q158825",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Jeremiah\" (Biblical prophet) matches this ontology entry; several ontology entries share this name: the most-mentioned one (dates and relations checked) gets the link, others stay unlinked"
+ },
+ "person:joab-1617": {
+  "title": "Joab",
+  "qid": "Q1141064",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Joab\" (Nephew of King David of Israel and commander of his army) matches this ontology entry; several ontology entries share this name: the most-mentioned one (dates and relations checked) gets the link, others stay unlinked"
+ },
+ "person:hezekiah-1512": {
+  "title": "Hezekiah",
+  "qid": "Q244912",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Hezekiah\" (King of Judah) matches this ontology entry; several ontology entries share this name: the most-mentioned one (dates and relations checked) gets the link, others stay unlinked"
+ },
+ "person:elijah-1131": {
+  "title": "Elijah",
+  "qid": "Q133507",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Elijah\" (Biblical prophet) matches this ontology entry; several ontology entries share this name: the most-mentioned one (dates and relations checked) gets the link, others stay unlinked"
+ },
+ "person:jonathan-1692": {
+  "title": "Jonathan (1 Samuel)",
+  "qid": "Q74891",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Jonathan (1 Samuel)\" (Biblical figure; eldest son of the Israelite king Saul) matches this ontology entry; several ontology entries share this name: the most-mentioned one (dates and relations checked) gets the link, others stay unlinked"
+ },
+ "person:jeroboam-872": {
+  "title": "Jeroboam",
+  "qid": "Q313219",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Jeroboam\" (Biblical figure and monarch) matches this ontology entry; several ontology entries share this name: the most-mentioned one (dates and relations checked) gets the link, others stay unlinked"
+ },
+ "person:ahab-113": {
+  "title": "Ahab",
+  "qid": "Q235901",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Ahab\" (Biblical King of Israel (c. 874 – c. 853 BC)) matches this ontology entry; several ontology entries share this name: the most-mentioned one (dates and relations checked) gets the link, others stay unlinked"
+ },
+ "person:daniel-975": {
+  "title": "Daniel (biblical figure)",
+  "qid": "Q171724",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Daniel (biblical figure)\" (Protagonist of the Book of Daniel of the Hebrew Bible) matches this ontology entry; several ontology entries share this name: the most-mentioned one (dates and relations checked) gets the link, others stay unlinked"
+ },
+ "person:jehoshaphat-808": {
+  "title": "Jehoshaphat",
+  "qid": "Q126689",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Jehoshaphat\" (Fourth king of the Kingdom of Judah) matches this ontology entry; several ontology entries share this name: the most-mentioned one (dates and relations checked) gets the link, others stay unlinked"
+ },
+ "person:eleazar-1062": {
+  "title": "Eleazar",
+  "qid": "Q159443",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Eleazar\" (High Priest of Israel and son of Aaron) matches this ontology entry; several ontology entries share this name: the most-mentioned one (dates and relations checked) gets the link, others stay unlinked"
+ },
+ "person:asa-318": {
+  "title": "Asa of Judah",
+  "qid": "Q313415",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Asa of Judah\" (King of Judah) matches this ontology entry; several ontology entries share this name: the most-mentioned one (dates and relations checked) gets the link, others stay unlinked"
+ },
+ "person:baal-573": {
+  "title": "Baal",
+  "qid": "Q590467",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Baal\" (Semitic title often used in reference to deities) matches this ontology entry; several ontology entries share this name: the most-mentioned one (dates and relations checked) gets the link, others stay unlinked"
+ },
+ "person:zedekiah-1950": {
+  "title": "Zedekiah",
+  "qid": "Q184273",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Zedekiah\" (Biblical figure; last monarch of the Kingdom of Judah) matches this ontology entry; several ontology entries share this name: the most-mentioned one (dates and relations checked) gets the link, others stay unlinked"
+ },
+ "person:mordecai-2107": {
+  "title": "Mordecai",
+  "qid": "Q1136380",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Mordecai\" (Biblical figure) matches this ontology entry; several ontology entries share this name: the most-mentioned one (dates and relations checked) gets the link, others stay unlinked"
+ },
+ "person:josiah-1730": {
+  "title": "Josiah",
+  "qid": "Q313228",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Josiah\" (Biblical King of Judah) matches this ontology entry; several ontology entries share this name: the most-mentioned one (dates and relations checked) gets the link, others stay unlinked"
+ },
+ "person:jehu-817": {
+  "title": "Jehu",
+  "qid": "Q313225",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Jehu\" (Tenth king of Israel) matches this ontology entry; several ontology entries share this name: the most-mentioned one (dates and relations checked) gets the link, others stay unlinked"
+ },
+ "person:noah": {
+  "title": "Noah",
+  "qid": "Q81422",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Noah\" (Biblical prophet known for building an ark) matches this ontology entry"
+ },
+ "person:zadok-2973": {
+  "title": "Zadok",
+  "qid": "Q140100",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Zadok\" (Biblical character) matches this ontology entry; several ontology entries share this name: the most-mentioned one (dates and relations checked) gets the link, others stay unlinked"
+ },
+ "person:ahaz-118": {
+  "title": "Ahaz",
+  "qid": "Q30914",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Ahaz\" (12th king of Judah) matches this ontology entry; several ontology entries share this name: the most-mentioned one (dates and relations checked) gets the link, others stay unlinked"
+ },
+ "person:abimelech-41": {
+  "title": "Abimelech (Judges)",
+  "qid": "Q480279",
+  "confidence": 0.7,
+  "why": "Hand-checked: article \"Abimelech (Judges)\" (King of Shechem) matches this ontology entry; article covers this person together with others or a broader subject"
+ },
+ "person:amaziah-214": {
+  "title": "Amaziah of Judah",
+  "qid": "Q313237",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Amaziah of Judah\" (Ninth king of Judah) matches this ontology entry; several ontology entries share this name: the most-mentioned one (dates and relations checked) gets the link, others stay unlinked"
+ },
+ "person:uzziah-375": {
+  "title": "Uzziah",
+  "qid": "Q313216",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Uzziah\" (10th king of Judah) matches this ontology entry; several ontology entries share this name: the most-mentioned one (dates and relations checked) gets the link, others stay unlinked"
+ },
+ "person:asaph-levite": {
+  "title": "Asaph (biblical figure)",
+  "qid": "Q4206741",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Asaph (biblical figure)\" (Multiple men from the Hebrew Bible) matches this ontology entry"
+ },
+ "person:judah-patriarch": {
+  "title": "Judah (son of Jacob)",
+  "qid": "Q282220",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Judah (son of Jacob)\" (Biblical figure and son of Jacob and Leah) matches this ontology entry"
+ },
+ "person:nathan-2153": {
+  "title": "Nathan (prophet)",
+  "qid": "Q319116",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Nathan (prophet)\" (Prophet in the Hebrew Bible) matches this ontology entry; several ontology entries share this name: the most-mentioned one (dates and relations checked) gets the link, others stay unlinked"
+ },
+ "person:caleb-537": {
+  "title": "Caleb",
+  "qid": "Q922184",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Caleb\" (Biblical character) matches this ontology entry; several ontology entries share this name: the most-mentioned one (dates and relations checked) gets the link, others stay unlinked"
+ },
+ "person:ahaziah-121": {
+  "title": "Ahaziah of Israel",
+  "qid": "Q313213",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Ahaziah of Israel\" (Biblical King of Israel) matches this ontology entry; several ontology entries share this name: the most-mentioned one (dates and relations checked) gets the link, others stay unlinked"
+ },
+ "person:gedaliah-1287": {
+  "title": "Gedaliah",
+  "qid": "Q1497453",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Gedaliah\" (Biblical character) matches this ontology entry; several ontology entries share this name: the most-mentioned one (dates and relations checked) gets the link, others stay unlinked"
+ },
+ "person:jehoiada-793": {
+  "title": "Jehoiada",
+  "qid": "Q2194240",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Jehoiada\" (Priest in Judah in the Bible) matches this ontology entry; several ontology entries share this name: the most-mentioned one (dates and relations checked) gets the link, others stay unlinked"
+ },
+ "person:korah-levite": {
+  "title": "Korah",
+  "qid": "Q1337316",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Korah\" (Biblical personage) matches this ontology entry"
+ },
+ "person:adonijah-97": {
+  "title": "Adonijah",
+  "qid": "Q360378",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Adonijah\" (Fourth son of the Israelite king David) matches this ontology entry; several ontology entries share this name: the most-mentioned one (dates and relations checked) gets the link, others stay unlinked"
+ },
+ "person:manasseh-son-of-hezekiah": {
+  "title": "Manasseh of Judah",
+  "qid": "Q156328",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Manasseh of Judah\" (Fourteenth king of the Kingdom of Judah) matches this ontology entry"
+ },
+ "person:abimelech-king-of-gerar": {
+  "title": "Abimelech",
+  "qid": "Q1343803",
+  "confidence": 0.7,
+  "why": "Hand-checked: article \"Abimelech\" (Name given to Philistine kings in the Hebrew Bible) matches this ontology entry; article covers this person together with others or a broader subject"
+ },
+ "person:hiram-1532": {
+  "title": "Hiram I",
+  "qid": "Q467115",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Hiram I\" (King of Tyre) matches this ontology entry; several ontology entries share this name: the most-mentioned one (dates and relations checked) gets the link, others stay unlinked"
+ },
+ "person:joash-1633": {
+  "title": "Jehoash of Judah",
+  "qid": "Q313229",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Jehoash of Judah\" (Eighth king of Judah (836-796 BCE)) matches this ontology entry; several ontology entries share this name: the most-mentioned one (dates and relations checked) gets the link, others stay unlinked"
+ },
+ "person:nehemiah-2172": {
+  "title": "Nehemiah",
+  "qid": "Q1025598",
+  "confidence": 0.7,
+  "why": "Hand-checked: article \"Nehemiah\" (Central figure of the biblical Book of Nehemiah) matches this ontology entry; article covers this person together with others or a broader subject"
+ },
+ "person:ezra-1245": {
+  "title": "Ezra",
+  "qid": "Q191787",
+  "confidence": 0.7,
+  "why": "Hand-checked: article \"Ezra\" (Figure in early Jewish history) matches this ontology entry; article covers this person together with others or a broader subject"
+ },
+ "person:amnon-232": {
+  "title": "Amnon",
+  "qid": "Q361636",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Amnon\" (Prince of Israel) matches this ontology entry; several ontology entries share this name: the most-mentioned one (dates and relations checked) gets the link, others stay unlinked"
+ },
+ "person:baruch-410": {
+  "title": "Baruch ben Neriah",
+  "qid": "Q599907",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Baruch ben Neriah\" (Biblical character, friend of prophet Jeremiah) matches this ontology entry; several ontology entries share this name: the most-mentioned one (dates and relations checked) gets the link, others stay unlinked"
+ },
+ "person:ishmael-631": {
+  "title": "Ishmael",
+  "qid": "Q183403",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Ishmael\" (Figure in the Abrahamic religions) matches this ontology entry; several ontology entries share this name: the most-mentioned one (dates and relations checked) gets the link, others stay unlinked"
+ },
+ "person:ishmael-son-of-hagar": {
+  "title": "Ishmael",
+  "qid": "Q183403",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Ishmael\" (Figure in the Abrahamic religions) matches this ontology entry"
+ },
+ "person:mary-mother-of-jesus": {
+  "title": "Mary, mother of Jesus",
+  "qid": "Q345",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Mary, mother of Jesus\" () matches this ontology entry"
+ },
+ "person:athaliah-359": {
+  "title": "Athaliah",
+  "qid": "Q463934",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Athaliah\" (Queen regnant of Judah) matches this ontology entry; several ontology entries share this name: the most-mentioned one (dates and relations checked) gets the link, others stay unlinked"
+ },
+ "person:benjamin-patriarch": {
+  "title": "Benjamin",
+  "qid": "Q460763",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Benjamin\" (Biblical figure and son of Jacob and Rachel) matches this ontology entry"
+ },
+ "person:james-son-of-zebedee": {
+  "title": "James the Great",
+  "qid": "Q43999",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"James the Great\" (Apostle of Jesus (died 44)) matches this ontology entry"
+ },
+ "person:sisera-army-captain": {
+  "title": "Sisera",
+  "qid": "Q976765",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Sisera\" (Biblical army commander) matches this ontology entry"
+ },
+ "person:joseph-marys-husband": {
+  "title": "Saint Joseph",
+  "qid": "Q128267",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Saint Joseph\" (Husband of Mary and legal father of Jesus) matches this ontology entry"
+ },
+ "person:phinehas-levite": {
+  "title": "Phinehas",
+  "qid": "Q128063",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Phinehas\" (Biblical priest and prophet who opposed the heresy of Peor) matches this ontology entry"
+ },
+ "person:darius-978": {
+  "title": "Darius the Mede",
+  "qid": "Q603176",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Darius the Mede\" (Biblical character) matches this ontology entry; several ontology entries share this name: the most-mentioned one (dates and relations checked) gets the link, others stay unlinked"
+ },
+ "person:levi-patriarch": {
+  "title": "Levi",
+  "qid": "Q215512",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Levi\" (Biblical figure and son of Jacob and Leah) matches this ontology entry"
+ },
+ "person:miriam-2087": {
+  "title": "Miriam",
+  "qid": "Q1938388",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Miriam\" (Sister of Moses and Aaron) matches this ontology entry; several ontology entries share this name: the most-mentioned one (dates and relations checked) gets the link, others stay unlinked"
+ },
+ "person:omri-2243": {
+  "title": "Omri",
+  "qid": "Q313221",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Omri\" (Biblical King of Israel) matches this ontology entry; several ontology entries share this name: the most-mentioned one (dates and relations checked) gets the link, others stay unlinked"
+ },
+ "person:tamar-2822": {
+  "title": "Tamar (Genesis)",
+  "qid": "Q1030008",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Tamar (Genesis)\" (Biblical figure and daughter-in-law of Judah) matches this ontology entry; several ontology entries share this name: the most-mentioned one (dates and relations checked) gets the link, others stay unlinked"
+ },
+ "person:mephibosheth-1999": {
+  "title": "Mephibosheth",
+  "qid": "Q851686",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Mephibosheth\" (Biblical character) matches this ontology entry; several ontology entries share this name: the most-mentioned one (dates and relations checked) gets the link, others stay unlinked"
+ },
+ "person:deborah-997": {
+  "title": "Deborah",
+  "qid": "Q213633",
+  "confidence": 0.7,
+  "why": "Hand-checked: article \"Deborah\" (Prophetess in the Bible) matches this ontology entry; article covers this person together with others or a broader subject"
+ },
+ "person:naaman-2122": {
+  "title": "Naaman",
+  "qid": "Q126778",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Naaman\" (Biblical character) matches this ontology entry; several ontology entries share this name: the most-mentioned one (dates and relations checked) gets the link, others stay unlinked"
+ },
+ "person:lazarus-1812": {
+  "title": "Lazarus of Bethany",
+  "qid": "Q539890",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Lazarus of Bethany\" (Person resurrected by Jesus in the Gospel of John) matches this ontology entry; several ontology entries share this name: the most-mentioned one (dates and relations checked) gets the link, others stay unlinked"
+ },
+ "person:mary-sister-of-lazarus": {
+  "title": "Mary of Bethany",
+  "qid": "Q239058",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Mary of Bethany\" (Disciple of Jesus) matches this ontology entry"
+ },
+ "person:james-brother-of-jesus": {
+  "title": "James, brother of Jesus",
+  "qid": "Q26925",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"James, brother of Jesus\" (First leader of the Church of Jerusalem) matches this ontology entry"
+ },
+ "person:enoch-father-of-methuselah": {
+  "title": "Enoch",
+  "qid": "Q213027",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Enoch\" (Biblical figure prior to Noah's flood) matches this ontology entry"
+ },
+ "person:nahor-brother-of-abraham": {
+  "title": "Nahor, son of Terah",
+  "qid": "Q6323112",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Nahor, son of Terah\" (Biblical character, son of Terah) matches this ontology entry"
+ },
+ "person:manasseh-son-of-joseph": {
+  "title": "Tribe of Manasseh",
+  "qid": "Q1735753",
+  "confidence": 0.7,
+  "why": "Hand-checked: article \"Tribe of Manasseh\" (One of the two Half-Tribes of Joseph) matches this ontology entry; article covers this person together with others or a broader subject"
+ },
+ "person:abigail-26": {
+  "title": "Abigail",
+  "qid": "Q4416778",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Abigail\" (Wife of King David in the Bible) matches this ontology entry; several ontology entries share this name: the most-mentioned one (dates and relations checked) gets the link, others stay unlinked"
+ },
+ "person:jehoahaz-784": {
+  "title": "Jehoahaz of Israel",
+  "qid": "Q334729",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Jehoahaz of Israel\" (King of Israel (Northern Kingdom)) matches this ontology entry; several ontology entries share this name: the most-mentioned one (dates and relations checked) gets the link, others stay unlinked"
+ },
+ "person:jeroboam-873": {
+  "title": "Jeroboam II",
+  "qid": "Q313232",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Jeroboam II\" (Israeli monarch) matches this ontology entry; several ontology entries share this name: the most-mentioned one (dates and relations checked) gets the link, others stay unlinked"
+ },
+ "person:ahimaaz-144": {
+  "title": "Ahimaaz",
+  "qid": "Q2904547",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Ahimaaz\" (Son of the high priest Zadok) matches this ontology entry; several ontology entries share this name: the most-mentioned one (dates and relations checked) gets the link, others stay unlinked"
+ },
+ "person:kish-1784": {
+  "title": "Kish (Bible)",
+  "qid": "Q2915270",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Kish (Bible)\" (Biblical figure) matches this ontology entry; several ontology entries share this name: the most-mentioned one (dates and relations checked) gets the link, others stay unlinked"
+ },
+ "person:amos-238": {
+  "title": "Amos (prophet)",
+  "qid": "Q213850",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Amos (prophet)\" (Hebrew prophet) matches this ontology entry; several ontology entries share this name: the most-mentioned one (dates and relations checked) gets the link, others stay unlinked"
+ },
+ "person:obadiah-2215": {
+  "title": "Obadiah",
+  "qid": "Q479645",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Obadiah\" (Biblical prophet) matches this ontology entry; several ontology entries share this name: the most-mentioned one (dates and relations checked) gets the link, others stay unlinked"
+ },
+ "person:zephaniah-3039": {
+  "title": "Zephaniah",
+  "qid": "Q1761359",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Zephaniah\" (Biblical figure) matches this ontology entry; several ontology entries share this name: the most-mentioned one (dates and relations checked) gets the link, others stay unlinked"
+ },
+ "person:gamaliel-1276": {
+  "title": "Gamaliel",
+  "qid": "Q310584",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Gamaliel\" (First century leading authority on Jewish law in the Sanhedrin) matches this ontology entry; several ontology entries share this name: the most-mentioned one (dates and relations checked) gets the link, others stay unlinked"
+ },
+ "person:michael-2068": {
+  "title": "Michael (archangel)",
+  "qid": "Q45581",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Michael (archangel)\" (Angel in Abrahamic religions) matches this ontology entry; several ontology entries share this name: the most-mentioned one (dates and relations checked) gets the link, others stay unlinked"
+ },
+ "person:joseph-of-arimathea": {
+  "title": "Joseph of Arimathea",
+  "qid": "Q271474",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Joseph of Arimathea\" (Biblical figure responsible for Jesus's burial) matches this ontology entry"
+ },
+ "person:ananias-disciple-at-damascus": {
+  "title": "Ananias of Damascus",
+  "qid": "Q382898",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Ananias of Damascus\" (One of the Seventy Disciples of Jesus) matches this ontology entry"
+ },
+ "person:aquila": {
+  "title": "Priscilla and Aquila",
+  "qid": "Q11085604",
+  "confidence": 0.7,
+  "why": "Hand-checked: article \"Priscilla and Aquila\" (1st century Christian missionary married couple) matches this ontology entry; article covers this person together with others or a broader subject"
+ },
+ "person:priscilla": {
+  "title": "Priscilla and Aquila",
+  "qid": "Q11085604",
+  "confidence": 0.7,
+  "why": "Hand-checked: article \"Priscilla and Aquila\" (1st century Christian missionary married couple) matches this ontology entry; article covers this person together with others or a broader subject"
+ },
+ "person:herod-agrippa-i": {
+  "title": "Herod Agrippa",
+  "qid": "Q298636",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Herod Agrippa\" (King of Judaea (11 BCE–CE 44) (r. 41–44)) matches this ontology entry"
+ },
+ "person:tilgath-pilneser": {
+  "title": "Tiglath-Pileser III",
+  "qid": "Q210074",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Tiglath-Pileser III\" (8th-Century BCE Assyrian king, Neo-Assyrian Empire) matches this ontology entry"
+ },
+ "person:bashemath": {
+  "reject": true
+ },
+ "person:mary-magdalene": {
+  "title": "Mary Magdalene",
+  "qid": "Q63070",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Mary Magdalene\" (Saint and follower of Jesus) matches this ontology entry"
+ },
+ "person:herod-antipas": {
+  "title": "Herod Antipas",
+  "qid": "Q192950",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Herod Antipas\" (1st-century AD tetrarch of Galilee and Perea (r. 1–39)) matches this ontology entry"
+ },
+ "person:herodias": {
+  "title": "Herodias",
+  "qid": "Q230091",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Herodias\" (1st century AD Herodian Dynasty princess) matches this ontology entry"
+ },
+ "person:herod": {
+  "title": "Herod the Great",
+  "qid": "Q51672",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Herod the Great\" (1st-century BCE king of Judea) matches this ontology entry"
+ },
+ "person:james-son-of-alphaeus": {
+  "title": "James, son of Alphaeus",
+  "qid": "Q44047",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"James, son of Alphaeus\" (Apostle of Jesus) matches this ontology entry"
+ },
+ "person:philip-the-apostle": {
+  "title": "Philip the Apostle",
+  "qid": "Q43675",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Philip the Apostle\" (Apostle of Jesus) matches this ontology entry"
+ },
+ "person:simon-zelotes": {
+  "title": "Simon the Zealot",
+  "qid": "Q12871",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Simon the Zealot\" (Apostle of Jesus) matches this ontology entry"
+ },
+ "person:simon-the-sorcerer": {
+  "title": "Simon Magus",
+  "qid": "Q294795",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Simon Magus\" (Religious figure who confronted Peter) matches this ontology entry"
+ },
+ "person:judas-barsabas": {
+  "title": "Judas Barsabbas",
+  "qid": "Q1710870",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Judas Barsabbas\" (Early Christian prophet and leader based in Jerusalem) matches this ontology entry"
+ },
+ "person:stephen": {
+  "title": "Saint Stephen",
+  "qid": "Q161775",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Saint Stephen\" (1st-century Christian martyr and saint) matches this ontology entry"
+ },
+ "person:john-mark": {
+  "title": "John Mark",
+  "qid": "Q1992340",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"John Mark\" (Biblical saint) matches this ontology entry"
+ },
+ "person:judas-of-galilee": {
+  "title": "Judas of Galilee",
+  "qid": "Q371624",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Judas of Galilee\" (1st-century Jewish revolutionary) matches this ontology entry"
+ },
+ "person:god": {
+  "title": "God",
+  "qid": "Q190",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"God\" (Supreme deity in theistic belief systems) matches this ontology entry"
+ },
+ "person:jesus-christ": {
+  "title": "Jesus",
+  "qid": "Q302",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Jesus\" (1st-century Jewish preacher and religious leader) matches this ontology entry"
+ },
+ "person:paul": {
+  "title": "Paul the Apostle",
+  "qid": "Q9200",
+  "confidence": 0.7,
+  "why": "Hand-checked: article \"Paul the Apostle\" (Christian apostle and missionary (c. 5 – c. 64/65)) matches this ontology entry; article covers this person together with others or a broader subject"
+ },
+ "person:simon-peter": {
+  "title": "Saint Peter",
+  "qid": "Q33923",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Saint Peter\" (Apostle of Jesus) matches this ontology entry"
+ },
+ "person:moab": {
+  "reject": true
+ },
+ "person:nebuchadnezzar": {
+  "title": "Nebuchadnezzar II",
+  "qid": "Q12591",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Nebuchadnezzar II\" (King of Babylon from 605 to 562 BC) matches this ontology entry"
+ },
+ "person:rebekah": {
+  "title": "Rebecca (biblical figure)",
+  "qid": "Q40520",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Rebecca (biblical figure)\" (Biblical character) matches this ontology entry"
+ },
+ "person:kohath": {
+  "title": "Kehath",
+  "qid": "Q2914557",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Kehath\" (Biblical character) matches this ontology entry"
+ },
+ "person:baasha": {
+  "title": "Baasha of Israel",
+  "qid": "Q313224",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Baasha of Israel\" (Third king of Israel) matches this ontology entry"
+ },
+ "person:nebat": {
+  "reject": true
+ },
+ "person:timotheus": {
+  "title": "Saint Timothy",
+  "qid": "Q212647",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Saint Timothy\" (1st-century Christian evangelist, philosopher and bishop) matches this ontology entry"
+ },
+ "person:uriah": {
+  "title": "Uriah the Hittite",
+  "qid": "Q71267",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Uriah the Hittite\" (Character in the Hebrew Bible) matches this ontology entry"
+ },
+ "person:jehoiachin": {
+  "title": "Jeconiah",
+  "qid": "Q319049",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Jeconiah\" (Biblical figure; 19th monarch of the Kingdom of Judah) matches this ontology entry"
+ },
+ "person:cyrus": {
+  "title": "Cyrus the Great",
+  "qid": "Q8423",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Cyrus the Great\" (Founder of the Achaemenid Empire) matches this ontology entry"
+ },
+ "person:hadarezer": {
+  "title": "Hadadezer",
+  "qid": "Q717814",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Hadadezer\" (King of Aram-Damascus) matches this ontology entry"
+ },
+ "person:meshach": {
+  "title": "Shadrach, Meshach, and Abednego",
+  "qid": "Q1429777",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Shadrach, Meshach, and Abednego\" (Characters in the Book of Daniel) matches this ontology entry"
+ },
+ "person:ahithophel": {
+  "title": "Ahitophel",
+  "qid": "Q400294",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Ahitophel\" (Biblical counselor of King David) matches this ontology entry"
+ },
+ "person:ornan": {
+  "title": "Araunah",
+  "qid": "Q2910439",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Araunah\" (Biblical character) matches this ontology entry"
+ },
+ "person:cain": {
+  "title": "Cain and Abel",
+  "qid": "Q717996",
+  "confidence": 0.7,
+  "why": "Hand-checked: article \"Cain and Abel\" (First two sons of Adam and Eve) matches this ontology entry; article covers this person together with others or a broader subject"
+ },
+ "person:abel": {
+  "title": "Cain and Abel",
+  "qid": "Q717996",
+  "confidence": 0.7,
+  "why": "Hand-checked: article \"Cain and Abel\" (First two sons of Adam and Eve) matches this ontology entry; article covers this person together with others or a broader subject"
+ },
+ "person:rabshakeh": {
+  "title": "Rabshakeh",
+  "qid": "Q2920137",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Rabshakeh\" (Assyrian officer) matches this ontology entry"
+ },
+ "person:pharez": {
+  "title": "Perez (son of Judah)",
+  "qid": "Q1814684",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Perez (son of Judah)\" (Biblical figure; son of Judah and twin brother of Zerah) matches this ontology entry"
+ },
+ "person:hamor": {
+  "reject": true
+ },
+ "person:abihu": {
+  "title": "Nadab and Abihu",
+  "qid": "Q3869818",
+  "confidence": 0.7,
+  "why": "Hand-checked: article \"Nadab and Abihu\" (Sons of Aaron) matches this ontology entry; article covers this person together with others or a broader subject"
+ },
+ "person:agrippa": {
+  "title": "Herod Agrippa II",
+  "qid": "Q313419",
+  "confidence": 0.7,
+  "why": "Hand-checked: article \"Herod Agrippa II\" (1st-century Judean ruler) matches this ontology entry; article covers this person together with others or a broader subject"
+ },
+ "person:andrew": {
+  "title": "Andrew the Apostle",
+  "qid": "Q43399",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Andrew the Apostle\" (Apostle of Jesus) matches this ontology entry"
+ },
+ "person:portius-festus": {
+  "title": "Porcius Festus",
+  "qid": "Q464307",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Porcius Festus\" (Roman procurator of Judea, c. 59 to 62) matches this ontology entry"
+ },
+ "person:thomas": {
+  "title": "Thomas the Apostle",
+  "qid": "Q43669",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Thomas the Apostle\" (Apostle of Jesus) matches this ontology entry"
+ },
+ "person:titus": {
+  "title": "Saint Titus",
+  "qid": "Q320136",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Saint Titus\" (Greek saint) matches this ontology entry"
+ },
+ "person:hannah": {
+  "title": "Hannah (biblical figure)",
+  "qid": "Q2346367",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Hannah (biblical figure)\" (Biblical prophetess, traditional author of the Song of Hannah, mother of Samuel) matches this ontology entry"
+ },
+ "person:melchisedec": {
+  "title": "Melchizedek",
+  "qid": "Q219395",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Melchizedek\" (Biblical figure) matches this ontology entry"
+ },
+ "person:arphaxad": {
+  "title": "Arpachshad",
+  "qid": "Q457520",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Arpachshad\" (In the Bible, son of Shem, the son of Noah) matches this ontology entry"
+ },
+ "person:belshazzar": {
+  "title": "Belshazzar",
+  "qid": "Q225198",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Belshazzar\" (Crown prince of Babylon) matches this ontology entry"
+ },
+ "person:elisabeth": {
+  "title": "Elizabeth, mother of John the Baptist",
+  "qid": "Q235849",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Elizabeth, mother of John the Baptist\" (Mother of John the Baptist) matches this ontology entry"
+ },
+ "person:felix": {
+  "title": "Antonius Felix",
+  "qid": "Q316915",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Antonius Felix\" (Roman procurator of Judaea (r. 52–60 CE)) matches this ontology entry"
+ },
+ "person:matthew": {
+  "title": "Matthew the Apostle",
+  "qid": "Q43600",
+  "confidence": 0.7,
+  "why": "Hand-checked: article \"Matthew the Apostle\" (Apostle of Jesus) matches this ontology entry; article covers this person together with others or a broader subject"
+ },
+ "person:molech": {
+  "title": "Moloch",
+  "qid": "Q275010",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Moloch\" (Canaanite deity or form of human sacrifice) matches this ontology entry"
+ },
+ "person:zelophehad": {
+  "title": "Daughters of Zelophehad",
+  "qid": "Q27587063",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Daughters of Zelophehad\" (Figures mentioned in the Biblical Book of Numbers) matches this ontology entry"
+ },
+ "person:dagon": {
+  "title": "Dagon",
+  "qid": "Q623065",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Dagon\" (Bronze Age god in ancient Syria) matches this ontology entry"
+ },
+ "person:the-giant-in-gath": {
+  "title": "Goliath",
+  "qid": "Q192785",
+  "confidence": 0.7,
+  "why": "Hand-checked: article \"Goliath\" (Philistine giant in the Bible) matches this ontology entry; article covers this person together with others or a broader subject"
+ },
+ "person:pharaoh-nechoh": {
+  "title": "Necho II",
+  "qid": "Q125102",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Necho II\" (Egyptian pharaoh) matches this ontology entry"
+ },
+ "person:ephron": {
+  "reject": true
+ },
+ "person:kedar": {
+  "reject": true
+ },
+ "person:remaliah": {
+  "reject": true
+ },
+ "person:ahasuerus": {
+  "title": "Ahasuerus",
+  "qid": "Q1370497",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Ahasuerus\" (Name of various rulers in the Hebrew Bible) matches this ontology entry"
+ },
+ "person:rehoboam": {
+  "title": "Rehoboam",
+  "qid": "Q211663",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Rehoboam\" (Biblical figure; first monarch of the Kingdom of Judah) matches this ontology entry"
+ },
+ "person:sennacherib": {
+  "title": "Sennacherib",
+  "qid": "Q207140",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Sennacherib\" (King of the Neo-Assyrian Empire, 705–681 BC) matches this ontology entry"
+ },
+ "person:midian": {
+  "reject": true
+ },
+ "group:nation-of-israel": {
+  "title": "Israelites",
+  "qid": "Q51669",
+  "confidence": 0.8,
+  "why": "Hand-checked: article \"Israelites\" (Hebrew ethno-religious group in Canaan during the Iron Age) matches this ontology entry"
+ },
+ "group:magi": {
+  "title": "Biblical Magi",
+  "qid": "Q51671",
+  "confidence": 0.8,
+  "why": "Hand-checked: article \"Biblical Magi\" (Group of distinguished foreigners who visited the infant Jesus after his birth) matches this ontology entry"
+ },
+ "group:romans": {
+  "title": "Ancient Rome",
+  "qid": "Q1747689",
+  "confidence": 0.7,
+  "why": "Closest article (covers the people together with their land or the office): \"Ancient Rome\" - Roman civilisation from the 8th century BC to the 5th century AD"
+ },
+ "place:moab": {
+  "title": "Moab",
+  "qid": "Q326304",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Moab\" (Ancient kingdom East of the Dead Sea) matches this ontology entry"
+ },
+ "place:judah": {
+  "title": "Kingdom of Judah",
+  "qid": "Q48685",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Kingdom of Judah\" (Israelite kingdom in the Southern Levant) matches this ontology entry"
+ },
+ "place:gad": {
+  "title": "Tribe of Gad",
+  "qid": "Q548841",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Tribe of Gad\" (One of the twelve Tribes of Israel) matches this ontology entry"
+ },
+ "place:asher": {
+  "title": "Tribe of Asher",
+  "qid": "Q163106",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Tribe of Asher\" (One of the twelve Tribes of Israel) matches this ontology entry"
+ },
+ "place:naphtali": {
+  "title": "Tribe of Naphtali",
+  "qid": "Q1348367",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Tribe of Naphtali\" (One of the twelve tribes of Israel) matches this ontology entry"
+ },
+ "place:zebulun": {
+  "title": "Tribe of Zebulun",
+  "qid": "Q2534999",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Tribe of Zebulun\" (One of the twelve Tribes of Israel) matches this ontology entry"
+ },
+ "place:issachar": {
+  "title": "Tribe of Issachar",
+  "qid": "Q2005023",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Tribe of Issachar\" (One of the twelve Tribes of Israel) matches this ontology entry"
+ },
+ "place:reuben": {
+  "title": "Tribe of Reuben",
+  "qid": "Q783246",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Tribe of Reuben\" (One of the twelve Tribes of Israel) matches this ontology entry"
+ },
+ "place:antioch-syria": {
+  "title": "Antioch",
+  "qid": "Q200441",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Antioch\" (Hellenistic city, modern Antakya, Turkey) matches this ontology entry"
+ },
+ "place:antioch-pisidia": {
+  "title": "Antioch of Pisidia",
+  "qid": "Q579468",
+  "confidence": 0.7,
+  "why": "Hand-checked: article \"Antioch of Pisidia\" (Ancient town in Pisidia, Asia Minor, now Turkey) matches this ontology entry; article covers this person together with others or a broader subject"
+ },
+ "place:caesarea": {
+  "title": "Caesarea Maritima",
+  "qid": "Q319242",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Caesarea Maritima\" (Ancient Levantine city) matches this ontology entry"
+ },
+ "place:caesarea-philippi": {
+  "title": "Banias",
+  "qid": "Q606295",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Banias\" (Archaeological site in the Golan Heights) matches this ontology entry"
+ },
+ "place:jerusalem": {
+  "title": "Jerusalem",
+  "qid": "Q1218",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Jerusalem\" (City in the Southern Levant) matches this ontology entry"
+ },
+ "place:river-of-arnon": {
+  "title": "Wadi Mujib",
+  "qid": "Q2120208",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Wadi Mujib\" (River in Jordan, near the Dead Sea) matches this ontology entry"
+ },
+ "place:wilderness-of-sinai": {
+  "title": "Sinai Peninsula",
+  "qid": "Q36755",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Sinai Peninsula\" (Peninsula in Egypt) matches this ontology entry"
+ },
+ "place:valley-of-achor": {
+  "title": "Achor",
+  "qid": "Q4673880",
+  "confidence": 0.9,
+  "why": "Hand-checked: article \"Achor\" (Valley near Jericho) matches this ontology entry"
+ },
+ "place:east": {
+  "reject": true
+ },
+ "place:plain": {
+  "reject": true
+ },
+ "place:forest": {
+  "reject": true
+ },
+ "place:field": {
+  "reject": true
+ },
+ "place:angle": {
+  "reject": true
+ },
+ "place:tower-1177": {
+  "reject": true
+ },
+ "event:exodus-from-egypt": {
+  "title": "The Exodus",
+  "qid": "Q1290338",
+  "confidence": 0.85,
+  "why": "Hand-checked: article \"The Exodus\" (Founding myth of the Jewish people) matches this ontology entry"
+ },
+ "event:the-last-supper": {
+  "title": "Last Supper",
+  "qid": "Q51633",
+  "confidence": 0.85,
+  "why": "Hand-checked: article \"Last Supper\" (Meal that Jesus shared with apostles before crucifixion) matches this ontology entry"
+ },
+ "event:the-great-flood": {
+  "title": "Genesis flood narrative",
+  "qid": "Q5532837",
+  "confidence": 0.85,
+  "why": "Hand-checked: article \"Genesis flood narrative\" (Biblical flood myth) matches this ontology entry"
+ },
+ "event:sodom-destroyed": {
+  "title": "Sodom and Gomorrah",
+  "qid": "Q180141",
+  "confidence": 0.85,
+  "why": "Hand-checked: article \"Sodom and Gomorrah\" (Cities destroyed by God in the Book of Genesis) matches this ontology entry"
+ },
+ "event:ten-commandments-given": {
+  "title": "Ten Commandments",
+  "qid": "Q34623",
+  "confidence": 0.85,
+  "why": "Hand-checked: article \"Ten Commandments\" (Biblical principles relating to ethics and worship) matches this ontology entry"
+ },
+ "event:david-kills-goliath": {
+  "title": "Goliath",
+  "qid": "Q192785",
+  "confidence": 0.85,
+  "why": "Hand-checked: article \"Goliath\" (Philistine giant in the Bible) matches this ontology entry"
+ },
+ "event:the-transfiguration": {
+  "title": "Transfiguration of Jesus",
+  "qid": "Q201201",
+  "confidence": 0.85,
+  "why": "Hand-checked: article \"Transfiguration of Jesus\" (Episode in the life of Jesus) matches this ontology entry"
+ },
+ "event:jerusalem-council": {
+  "title": "Council of Jerusalem",
+  "qid": "Q619950",
+  "confidence": 0.85,
+  "why": "Hand-checked: article \"Council of Jerusalem\" (First Christian synod (c. 48–50 AD)) matches this ontology entry"
+ },
+ "event:feeding-of-five-thousand": {
+  "title": "Feeding the multitude",
+  "qid": "Q625231",
+  "confidence": 0.85,
+  "why": "Hand-checked: article \"Feeding the multitude\" (Miracles carried out by Jesus according to the Bible) matches this ontology entry"
+ },
+ "event:jesus-walks-on-water": {
+  "title": "Jesus walking on water",
+  "qid": "Q2331055",
+  "confidence": 0.85,
+  "why": "Hand-checked: article \"Jesus walking on water\" (Miracle by Jesus according to the New Testament) matches this ontology entry"
+ },
+ "event:temptations-of-jesus": {
+  "title": "Temptation of Christ",
+  "qid": "Q2158299",
+  "confidence": 0.85,
+  "why": "Hand-checked: article \"Temptation of Christ\" (Biblical narrative in the gospels) matches this ontology entry"
+ },
+ "event:the-fall": {
+  "title": "Fall of man",
+  "qid": "Q1135949",
+  "confidence": 0.85,
+  "why": "Hand-checked: article \"Fall of man\" (Adam and Eve's loss of innocence in the Abrahamic religions) matches this ontology entry"
+ },
+ "event:birth-of-jesus": {
+  "title": "Nativity of Jesus",
+  "qid": "Q51628",
+  "confidence": 0.85,
+  "why": "Hand-checked: article \"Nativity of Jesus\" (Birth of Jesus) matches this ontology entry"
+ },
+ "event:lazarus-raised-from-the-dead": {
+  "title": "Lazarus of Bethany",
+  "qid": "Q539890",
+  "confidence": 0.85,
+  "why": "Hand-checked: article \"Lazarus of Bethany\" (Person resurrected by Jesus in the Gospel of John) matches this ontology entry"
+ },
+ "event:feast-of-tabernacles": {
+  "title": "Sukkot",
+  "qid": "Q182242",
+  "confidence": 0.85,
+  "why": "Hand-checked: article \"Sukkot\" (Jewish harvest-related festival and holiday) matches this ontology entry"
+ },
+ "event:feast-of-dedication": {
+  "title": "Hanukkah",
+  "qid": "Q130881",
+  "confidence": 0.85,
+  "why": "Hand-checked: article \"Hanukkah\" (Jewish holiday) matches this ontology entry"
+ },
+ "event:fall-of-jerusalem": {
+  "title": "Siege of Jerusalem (587 BC)",
+  "qid": "Q1290590",
+  "confidence": 0.85,
+  "why": "Hand-checked: article \"Siege of Jerusalem (587 BC)\" (Babylonian siege of Jerusalem (587 BC)) matches this ontology entry"
+ },
+ "event:fall-of-babylon": {
+  "title": "Fall of Babylon",
+  "qid": "Q28169617",
+  "confidence": 0.85,
+  "why": "Hand-checked: article \"Fall of Babylon\" (Conquest of the Neo-Babylonian Empire by the Achaemenid Empire) matches this ontology entry"
+ },
+ "event:creation-of-all-things": {
+  "title": "Genesis creation narrative",
+  "qid": "Q137651",
+  "confidence": 0.85,
+  "why": "Hand-checked: article \"Genesis creation narrative\" (Creation myth of Judaism and Christianity) matches this ontology entry"
+ },
+ "event:the-samaritan-woman": {
+  "title": "Samaritan woman at the well",
+  "qid": "Q292242",
+  "confidence": 0.85,
+  "why": "Hand-checked: article \"Samaritan woman at the well\" (Figure in the Gospel of John) matches this ontology entry"
+ },
+ "event:peter-preaches-at-pentecost": {
+  "title": "Pentecost",
+  "qid": "Q39864",
+  "confidence": 0.85,
+  "why": "Hand-checked: article \"Pentecost\" (Christian feast celebrating the Holy Spirit's descent) matches this ontology entry"
+ },
+ "event:saul-is-converted": {
+  "title": "Conversion of Paul the Apostle",
+  "qid": "Q901397",
+  "confidence": 0.85,
+  "why": "Hand-checked: article \"Conversion of Paul the Apostle\" (Event recounted in the New Testament) matches this ontology entry"
+ },
+ "event:paul-preaches-in-athens": {
+  "title": "Areopagus sermon",
+  "qid": "Q4789055",
+  "confidence": 0.85,
+  "why": "Hand-checked: article \"Areopagus sermon\" (Sermon delivered by Paul the Apostle in Athens) matches this ontology entry"
+ },
+ "event:jesus-and-nicodemus": {
+  "title": "Nicodemus",
+  "qid": "Q295084",
+  "confidence": 0.6,
+  "why": "Related article (not the exact event): \"Nicodemus\" - Pharisee, biblical figure appearing in the Gospel of John"
+ },
+ "event:temple-cleansed": {
+  "title": "Cleansing of the Temple",
+  "qid": "Q1267621",
+  "confidence": 0.85,
+  "why": "Hand-checked: article \"Cleansing of the Temple\" (Event in the ministry of Jesus) matches this ontology entry"
+ },
+ "event:healing-blind-bartimaeus": {
+  "title": "Healing the blind near Jericho",
+  "qid": "Q809440",
+  "confidence": 0.85,
+  "why": "Hand-checked: article \"Healing the blind near Jericho\" (Miracle carried out by Jesus according to the Bible) matches this ontology entry"
+ },
+ "event:crucifixion-and-burial": {
+  "title": "Crucifixion of Jesus",
+  "qid": "Q51636",
+  "confidence": 0.85,
+  "why": "Hand-checked: article \"Crucifixion of Jesus\" (Jesus' death as described in the gospels) matches this ontology entry"
+ },
+ "event:resurrection-and-ascension": {
+  "title": "Resurrection of Jesus",
+  "qid": "Q51624",
+  "confidence": 0.85,
+  "why": "Hand-checked: article \"Resurrection of Jesus\" (Foundational Christian doctrine that states that Jesus rose from the dead) matches this ontology entry"
+ },
+ "event:daniel-interprets-nebuchadnezzars-dream": {
+  "title": "Daniel in the lions' den",
+  "qid": "Q5219183",
+  "confidence": 0.85,
+  "why": "Hand-checked: article \"Daniel in the lions' den\" (Story in the Book of Daniel in the Hebrew Bible) matches this ontology entry"
+ },
+ "event:prophecies-of-jeremiah": {
+  "title": "Book of Jeremiah",
+  "qid": "Q131590",
+  "confidence": 0.6,
+  "why": "Related article (not the exact event): \"Book of Jeremiah\" - Book of the Bible"
+ },
+ "event:prophecies-of-isaiah": {
+  "title": "Book of Isaiah",
+  "qid": "Q131458",
+  "confidence": 0.6,
+  "why": "Related article (not the exact event): \"Book of Isaiah\" - Book of the Bible"
+ },
+ "event:prophecies-of-ezekiel": {
+  "title": "Book of Ezekiel",
+  "qid": "Q178390",
+  "confidence": 0.6,
+  "why": "Related article (not the exact event): \"Book of Ezekiel\" - Book of the Bible"
+ },
+ "event:prophecies-of-daniel": {
+  "title": "Book of Daniel",
+  "qid": "Q80115",
+  "confidence": 0.6,
+  "why": "Related article (not the exact event): \"Book of Daniel\" - Book of the Bible"
+ },
+ "event:prophecies-of-zechariah": {
+  "title": "Book of Zechariah",
+  "qid": "Q179769",
+  "confidence": 0.6,
+  "why": "Related article (not the exact event): \"Book of Zechariah\" - Book of the Hebrew Bible"
+ },
+ "event:prophecies-of-hosea": {
+  "title": "Book of Hosea",
+  "qid": "Q184030",
+  "confidence": 0.6,
+  "why": "Related article (not the exact event): \"Book of Hosea\" - Book of the Hebrew Bible"
+ },
+ "event:prophecies-of-amos": {
+  "title": "Book of Amos",
+  "qid": "Q174677",
+  "confidence": 0.6,
+  "why": "Related article (not the exact event): \"Book of Amos\" - Book of the Bible"
+ },
+ "event:prophecies-of-micah": {
+  "title": "Book of Micah",
+  "qid": "Q178076",
+  "confidence": 0.6,
+  "why": "Related article (not the exact event): \"Book of Micah\" - Book in the Hebrew Bible"
+ },
+ "event:prophecies-of-joel": {
+  "title": "Book of Joel",
+  "qid": "Q131643",
+  "confidence": 0.6,
+  "why": "Related article (not the exact event): \"Book of Joel\" - Book of the Bible"
+ },
+ "event:prophecies-of-habakkuk": {
+  "title": "Book of Habakkuk",
+  "qid": "Q179760",
+  "confidence": 0.6,
+  "why": "Related article (not the exact event): \"Book of Habakkuk\" - Book of the Bible"
+ },
+ "event:prophecies-of-malachi": {
+  "title": "Book of Malachi",
+  "qid": "Q51675",
+  "confidence": 0.6,
+  "why": "Related article (not the exact event): \"Book of Malachi\" - Book of the Hebrew Bible"
+ },
+ "event:prophecies-of-zephaniah": {
+  "title": "Book of Zephaniah",
+  "qid": "Q188563",
+  "confidence": 0.6,
+  "why": "Related article (not the exact event): \"Book of Zephaniah\" - Book of the Bible"
+ },
+ "event:prophecies-of-jonah": {
+  "title": "Book of Jonah",
+  "qid": "Q178819",
+  "confidence": 0.6,
+  "why": "Related article (not the exact event): \"Book of Jonah\" - Book of the Bible"
+ },
+ "event:prophecies-of-nahum": {
+  "title": "Book of Nahum",
+  "qid": "Q179755",
+  "confidence": 0.6,
+  "why": "Related article (not the exact event): \"Book of Nahum\" - Book of the Bible"
+ },
+ "event:prophecies-of-haggai": {
+  "title": "Book of Haggai",
+  "qid": "Q178338",
+  "confidence": 0.6,
+  "why": "Related article (not the exact event): \"Book of Haggai\" - Book of the Bible"
+ },
+ "event:prophecies-of-obadiah": {
+  "title": "Book of Obadiah",
+  "qid": "Q174753",
+  "confidence": 0.6,
+  "why": "Related article (not the exact event): \"Book of Obadiah\" - Book of the Bible of the Assyrian Period"
+ },
+ "event:jobs-trial": {
+  "title": "Book of Job",
+  "qid": "Q4577",
+  "confidence": 0.6,
+  "why": "Related article (not the exact event): \"Book of Job\" - Book of the Bible"
+ },
+ "event:second-missionary-journey": {
+  "title": "Paul the Apostle",
+  "qid": "Q9200",
+  "confidence": 0.6,
+  "why": "Related article (not the exact event): \"Paul the Apostle\" - Christian apostle and missionary (c. 5 – c. 64/65)"
+ },
+ "event:first-missionary-journey": {
+  "title": "Paul the Apostle",
+  "qid": "Q9200",
+  "confidence": 0.6,
+  "why": "Related article (not the exact event): \"Paul the Apostle\" - Christian apostle and missionary (c. 5 – c. 64/65)"
+ },
+ "event:third-missionary-journey": {
+  "title": "Paul the Apostle",
+  "qid": "Q9200",
+  "confidence": 0.6,
+  "why": "Related article (not the exact event): \"Paul the Apostle\" - Christian apostle and missionary (c. 5 – c. 64/65)"
+ },
+ "event:upper-room-discourse": {
+  "title": "Farewell Discourse",
+  "qid": "Q5261541",
+  "confidence": 0.85,
+  "why": "Hand-checked: article \"Farewell Discourse\" (Discourse of Jesus described in the Gospel of John) matches this ontology entry"
+ },
+ "event:bread-of-life-sermon": {
+  "title": "Bread of Life Discourse",
+  "qid": "Q4207621",
+  "confidence": 0.85,
+  "why": "Hand-checked: article \"Bread of Life Discourse\" (Parable in the Gospel according to John) matches this ontology entry"
+ },
+ "event:the-good-shepherd-teaching": {
+  "title": "Good Shepherd",
+  "qid": "Q950667",
+  "confidence": 0.85,
+  "why": "Hand-checked: article \"Good Shepherd\" (Epithet of Jesus) matches this ontology entry"
+ },
+ "event:gadarene-demoniacs": {
+  "title": "Exorcism of the Gerasene demoniac",
+  "qid": "Q2961394",
+  "confidence": 0.85,
+  "why": "Hand-checked: article \"Exorcism of the Gerasene demoniac\" (Miracle performed by Jesus) matches this ontology entry"
+ },
+ "event:healing-centurions-servant": {
+  "title": "Healing of the centurion's servant",
+  "qid": "Q3729377",
+  "confidence": 0.85,
+  "why": "Hand-checked: article \"Healing of the centurion's servant\" (Miracle carried out by Jesus according to the Bible) matches this ontology entry"
+ },
+ "event:bethesda-pool-healing": {
+  "title": "Pool of Bethesda",
+  "qid": "Q831297",
+  "confidence": 0.85,
+  "why": "Hand-checked: article \"Pool of Bethesda\" (Pool in Jerusalem) matches this ontology entry"
+ },
+ "event:peter-meets-cornelius": {
+  "title": "Cornelius the Centurion",
+  "qid": "Q435987",
+  "confidence": 0.6,
+  "why": "Related article (not the exact event): \"Cornelius the Centurion\" - First Gentile to convert to Christianity"
+ },
+ "event:peters-confession-upon-this-rock": {
+  "title": "Confession of Peter",
+  "qid": "Q5159991",
+  "confidence": 0.85,
+  "why": "Hand-checked: article \"Confession of Peter\" (Episode in the New Testament in which the Apostle Peter proclaims Jesus to be the Christ) matches this ontology entry"
+ },
+ "event:conversion-of-ethiopian-eunuch": {
+  "title": "Ethiopian eunuch",
+  "qid": "Q1374017",
+  "confidence": 0.85,
+  "why": "Hand-checked: article \"Ethiopian eunuch\" (Figure in the New Testament's Acts chapter 8) matches this ontology entry"
+ },
+ "event:matthias-replaces-judas": {
+  "title": "Matthias the Apostle",
+  "qid": "Q44020",
+  "confidence": 0.85,
+  "why": "Hand-checked: article \"Matthias the Apostle\" (Apostle of Jesus (died circa AD 80)) matches this ontology entry"
+ },
+ "event:eutychus-revived": {
+  "title": "Eutychus",
+  "qid": "Q3438613",
+  "confidence": 0.85,
+  "why": "Hand-checked: article \"Eutychus\" (Youth tended to by St Paul in the Book of Acts) matches this ontology entry"
+ },
+ "event:stephen-is-stoned": {
+  "title": "Saint Stephen",
+  "qid": "Q161775",
+  "confidence": 0.85,
+  "why": "Hand-checked: article \"Saint Stephen\" (1st-century Christian martyr and saint) matches this ontology entry"
+ },
+ "event:fig-tree-cursed": {
+  "title": "Cursing of the fig tree",
+  "qid": "Q729211",
+  "confidence": 0.85,
+  "why": "Hand-checked: article \"Cursing of the fig tree\" (Incident reported in the Bible) matches this ontology entry"
+ },
+ "event:john-beheaded": {
+  "title": "Beheading of John the Baptist",
+  "qid": "Q2511873",
+  "confidence": 0.85,
+  "why": "Hand-checked: article \"Beheading of John the Baptist\" (Biblical event and Christian holy day) matches this ontology entry"
+ },
+ "event:mission-to-antioch-in-pisidia": {
+  "title": "Antioch of Pisidia",
+  "qid": "Q579468",
+  "confidence": 0.6,
+  "why": "Related article (not the exact event): \"Antioch of Pisidia\" - Ancient town in Pisidia, Asia Minor, now Turkey"
+ },
+ "event:7-years-of-famine": {
+  "title": "Joseph (Genesis)",
+  "qid": "Q145746",
+  "confidence": 0.6,
+  "why": "Related article (not the exact event): \"Joseph (Genesis)\" - Biblical figure, son of Jacob and Rachel"
+ },
+ "event:ezra-reads-the-law": {
+  "title": "Ezra",
+  "qid": "Q191787",
+  "confidence": 0.6,
+  "why": "Related article (not the exact event): \"Ezra\" - Figure in early Jewish history"
+ },
+ "event:nehemiah-rebuilds-the-wall-of-jerusalem": {
+  "title": "Nehemiah",
+  "qid": "Q1025598",
+  "confidence": 0.6,
+  "why": "Related article (not the exact event): \"Nehemiah\" - Central figure of the biblical Book of Nehemiah"
+ },
+ "event:construction-of-solomons-temple": {
+  "title": "Solomon's Temple",
+  "qid": "Q223644",
+  "confidence": 0.85,
+  "why": "Hand-checked: article \"Solomon's Temple\" (Temple in Jerusalem in Abrahamic religions) matches this ontology entry"
+ },
+ "event:construction-of-the-second-temple": {
+  "title": "Second Temple",
+  "qid": "Q728428",
+  "confidence": 0.85,
+  "why": "Hand-checked: article \"Second Temple\" (Temple in Jerusalem (c. 516 BCE–70 CE)) matches this ontology entry"
+ },
+ "event:tabernacle-built": {
+  "title": "Tabernacle",
+  "qid": "Q255481",
+  "confidence": 0.85,
+  "why": "Hand-checked: article \"Tabernacle\" (Temporary dwelling used by Israelites in the biblical Book of Exodus) matches this ontology entry"
+ },
+ "event:wilderness-wanderings": {
+  "title": "Book of Numbers",
+  "qid": "Q43099",
+  "confidence": 0.6,
+  "why": "Related article (not the exact event): \"Book of Numbers\" - Fourth book of the Torah, in the Hebrew Bible"
+ },
+ "event:war-with-canaanites": {
+  "title": "Book of Joshua",
+  "qid": "Q47680",
+  "confidence": 0.85,
+  "why": "Hand-checked: article \"Book of Joshua\" (Sixth book of the Bible) matches this ontology entry"
+ },
+ "event:haman-plots-to-destroy-the-jews": {
+  "title": "Book of Esther",
+  "qid": "Q131068",
+  "confidence": 0.6,
+  "why": "Related article (not the exact event): \"Book of Esther\" - Book of the Hebrew Bible and the Christian Old Testament"
+ },
+ "event:esther-is-made-queen": {
+  "title": "Esther",
+  "qid": "Q732413",
+  "confidence": 0.6,
+  "why": "Related article (not the exact event): \"Esther\" - Biblical Jewish queen of Persia and Medes"
+ },
+ "event:birth-of-john-the-baptist": {
+  "title": "John the Baptist",
+  "qid": "Q40662",
+  "confidence": 0.6,
+  "why": "Related article (not the exact event): \"John the Baptist\" - Prophet (6 BC – AD 30)"
+ },
+ "event:creation-of-adam-and-eve": {
+  "title": "Adam and Eve",
+  "qid": "Q58701",
+  "confidence": 0.6,
+  "why": "Related article (not the exact event): \"Adam and Eve\" - First man and woman in Abrahamic creation myth"
+ },
+ "event:god-instructs-noah-to-build-the-ark": {
+  "title": "Noah's Ark",
+  "qid": "Q126553",
+  "confidence": 0.6,
+  "why": "Related article (not the exact event): \"Noah's Ark\" - Vessel in the Genesis flood narrative"
+ },
+ "event:god-makes-a-covenant-with-noah": {
+  "title": "Seven Laws of Noah",
+  "qid": "Q847963",
+  "confidence": 0.6,
+  "why": "Related article (not the exact event): \"Seven Laws of Noah\" - Moral laws in Judaism"
+ },
+ "event:abraham-and-lot-separate": {
+  "title": "Lot (biblical person)",
+  "qid": "Q40574",
+  "confidence": 0.6,
+  "why": "Related article (not the exact event): \"Lot (biblical person)\" - Person mentioned in the Book of Genesis and the Quran"
+ },
+ "event:mary-visits-elizabeth": {
+  "title": "Visitation (Christianity)",
+  "qid": "Q691810",
+  "confidence": 0.85,
+  "why": "Hand-checked: article \"Visitation (Christianity)\" (Christian story and feast of Mary visiting Elizabeth) matches this ontology entry"
+ },
+ "event:temple-presentation-of-jesus": {
+  "title": "Presentation of Jesus",
+  "qid": "Q152771",
+  "confidence": 0.85,
+  "why": "Hand-checked: article \"Presentation of Jesus\" (Early episode in the life of Jesus) matches this ontology entry"
+ },
+ "event:the-remnant-flees-to-egypt": {
+  "reject": true
+ },
+ "event:paul-goes-before-agrippa": {
+  "title": "Herod Agrippa II",
+  "qid": "Q313419",
+  "confidence": 0.6,
+  "why": "Related article (not the exact event): \"Herod Agrippa II\" - 1st-century Judean ruler"
+ },
+ "event:deliverance-by-gideon": {
+  "title": "Gideon",
+  "qid": "Q176125",
+  "confidence": 0.6,
+  "why": "Related article (not the exact event): \"Gideon\" - Character in the biblical Book of Judges"
+ },
+ "event:deliverance-by-barak-and-deborah": {
+  "title": "Deborah",
+  "qid": "Q213633",
+  "confidence": 0.6,
+  "why": "Related article (not the exact event): \"Deborah\" - Prophetess in the Bible"
+ },
+ "event:deliverance-by-jephthah": {
+  "title": "Jephthah",
+  "qid": "Q1133523",
+  "confidence": 0.6,
+  "why": "Related article (not the exact event): \"Jephthah\" - Judge of ancient Israel"
+ },
+ "event:deliverance-by-ehud": {
+  "title": "Ehud",
+  "qid": "Q1300996",
+  "confidence": 0.6,
+  "why": "Related article (not the exact event): \"Ehud\" - Israelite described in the biblical Book of Judges"
+ },
+ "event:usurpation-by-abimelech": {
+  "title": "Abimelech (Judges)",
+  "qid": "Q480279",
+  "confidence": 0.6,
+  "why": "Related article (not the exact event): \"Abimelech (Judges)\" - King of Shechem"
+ },
+ "event:dividing-the-land": {
+  "title": "Twelve Tribes of Israel",
+  "qid": "Q2605404",
+  "confidence": 0.6,
+  "why": "Related article (not the exact event): \"Twelve Tribes of Israel\" - Descendants of Jacob in the Abrahamic religions"
+ },
+ "event:exiles-return-with-zerubbabel": {
+  "title": "Zerubbabel",
+  "qid": "Q320139",
+  "confidence": 0.6,
+  "why": "Related article (not the exact event): \"Zerubbabel\" - Biblical figure; governor of the Achaemenid province of Yehud"
+ },
+ "event:ahasuerus-feasts-and-vashti-is-deposed": {
+  "title": "Vashti",
+  "qid": "Q1889603",
+  "confidence": 0.6,
+  "why": "Related article (not the exact event): \"Vashti\" - Character in the Book of Esther; queen of Persia"
+ },
+ "event:john-the-baptist-begins-ministry": {
+  "title": "John the Baptist",
+  "qid": "Q40662",
+  "confidence": 0.6,
+  "why": "Related article (not the exact event): \"John the Baptist\" - Prophet (6 BC – AD 30)"
+ },
+ "event:blind-man-healed": {
+  "reject": true
+ },
+ "event:healing-the-man-with-palsy": {
+  "title": "Healing the paralytic at Capernaum",
+  "qid": "Q3075863",
+  "confidence": 0.85,
+  "why": "Hand-checked: article \"Healing the paralytic at Capernaum\" (Miracle carried out by Jesus according to the Bible) matches this ontology entry"
+ },
+ "event:healing-canaanite-daughter": {
+  "title": "Exorcism of the Syrophoenician woman's daughter",
+  "qid": "Q3080141",
+  "confidence": 0.85,
+  "why": "Hand-checked: article \"Exorcism of the Syrophoenician woman's daughter\" (Miracle of Jesus) matches this ontology entry"
+ },
+ "event:corn-on-the-sabbath": {
+  "reject": true
+ },
+ "event:feeding-of-four-thousand": {
+  "title": "Feeding the multitude",
+  "qid": "Q625231",
+  "confidence": 0.85,
+  "why": "Hand-checked: article \"Feeding the multitude\" (Miracles carried out by Jesus according to the Bible) matches this ontology entry"
+ },
+ "event:jesus-calls-matthew": {
+  "title": "Matthew the Apostle",
+  "qid": "Q43600",
+  "confidence": 0.6,
+  "why": "Related article (not the exact event): \"Matthew the Apostle\" - Apostle of Jesus"
+ },
+ "event:70-sent-out": {
+  "title": "Seventy disciples",
+  "qid": "Q40304",
+  "confidence": 0.85,
+  "why": "Hand-checked: article \"Seventy disciples\" (Early students of Jesus mentioned in the Gospel of Luke) matches this ontology entry"
+ },
+ "event:john-the-baptist-witnesses": {
+  "title": "John the Baptist",
+  "qid": "Q40662",
+  "confidence": 0.6,
+  "why": "Related article (not the exact event): \"John the Baptist\" - Prophet (6 BC – AD 30)"
+ },
+ "person:simon-the-tanner": {
+  "reject": true
+ },
+ "place:pai": {
+  "reject": true
+ },
+ "place:gozan": {
+  "reject": true
+ },
+ "place:ariel": {
+  "reject": true
+ },
+ "person:magdiel": {
+  "reject": true
+ },
+ "person:helek": {
+  "reject": true
+ },
+ "person:eshcol": {
+  "reject": true
+ },
+ "person:kittim": {
+  "reject": true
+ },
+ "person:ludim": {
+  "reject": true
+ },
+ "person:zuph": {
+  "reject": true
+ },
+ "person:maacah": {
+  "reject": true
+ },
+ "person:alemeth": {
+  "reject": true
+ },
+ "person:demetrius": {
+  "reject": true
+ },
+ "person:jaalam": {
+  "reject": true
+ },
+ "person:tirzah": {
+  "reject": true
+ },
+ "person:salome": {
+  "reject": true
+ },
+ "person:jude": {
+  "reject": true
+ },
+ "person:micah-2049": {
+  "reject": true
+ },
+ "person:nathanael": {
+  "reject": true
+ },
+ "person:mahlon": {
+  "reject": true
+ },
+ "person:eliphalet": {
+  "reject": true
+ },
+ "person:beno": {
+  "reject": true
+ },
+ "person:hillel": {
+  "reject": true
+ },
+ "theme:faith": {
+  "title": "Faith in Christianity",
+  "qid": "Q1577278",
+  "confidence": 0.6,
+  "why": "Related concept article (the theme is broader than one article): \"Faith in Christianity\" - "
+ },
+ "theme:kingdom-of-god": {
+  "title": "Kingship and kingdom of God",
+  "qid": "Q126363589",
+  "confidence": 0.6,
+  "why": "Related concept article (the theme is broader than one article): \"Kingship and kingdom of God\" - Concept in Abrahamic religions"
+ },
+ "theme:salvation": {
+  "title": "Salvation in Christianity",
+  "qid": "Q8451511",
+  "confidence": 0.6,
+  "why": "Related concept article (the theme is broader than one article): \"Salvation in Christianity\" - Saving of people from sin in Christianity"
+ },
+ "theme:grace": {
+  "title": "Grace in Christianity",
+  "qid": "Q205194",
+  "confidence": 0.6,
+  "why": "Related concept article (the theme is broader than one article): \"Grace in Christianity\" - Concept in Christianity"
+ },
+ "theme:steadfast-love": {
+  "title": "Chesed",
+  "qid": "Q3305411",
+  "confidence": 0.6,
+  "why": "Related concept article (the theme is broader than one article): \"Chesed\" - Hebrew word referring to love or kindness"
+ },
+ "theme:holiness": {
+  "title": "Sacredness",
+  "qid": "Q1151419",
+  "confidence": 0.6,
+  "why": "Related concept article (the theme is broader than one article): \"Sacredness\" - Dedicated or set apart for the service or worship of a deity"
+ },
+ "theme:sin": {
+  "title": "Sin",
+  "qid": "Q60227",
+  "confidence": 0.6,
+  "why": "Related concept article (the theme is broader than one article): \"Sin\" - Transgression against divine law"
+ },
+ "theme:atonement": {
+  "title": "Korban",
+  "qid": "Q928023",
+  "confidence": 0.6,
+  "why": "Related concept article (the theme is broader than one article): \"Korban\" - Sacrificial offering in Judaism"
+ },
+ "theme:righteousness": {
+  "title": "Righteousness",
+  "qid": "Q1144825",
+  "confidence": 0.6,
+  "why": "Related concept article (the theme is broader than one article): \"Righteousness\" - State of being morally correct and justifiable"
+ },
+ "theme:love": {
+  "title": "Love",
+  "qid": "Q316",
+  "confidence": 0.6,
+  "why": "Related concept article (the theme is broader than one article): \"Love\" - Strong, positive emotional/mental states"
+ },
+ "theme:peace": {
+  "title": "Shalom",
+  "qid": "Q240562",
+  "confidence": 0.6,
+  "why": "Related concept article (the theme is broader than one article): \"Shalom\" - Hebrew word and greeting"
+ },
+ "theme:law": {
+  "title": "Torah",
+  "qid": "Q34990",
+  "confidence": 0.6,
+  "why": "Related concept article (the theme is broader than one article): \"Torah\" - First five books of the Hebrew Bible"
+ },
+ "theme:repentance": {
+  "title": "Repentance",
+  "qid": "Q497263",
+  "confidence": 0.6,
+  "why": "Related concept article (the theme is broader than one article): \"Repentance\" - Reviewing one's actions and feeling contrition or regret"
+ },
+ "theme:resurrection": {
+  "title": "Resurrection",
+  "qid": "Q188681",
+  "confidence": 0.6,
+  "why": "Related concept article (the theme is broader than one article): \"Resurrection\" - Concept of coming back to life"
+ },
+ "theme:temple": {
+  "title": "Temple in Jerusalem",
+  "qid": "Q3906600",
+  "confidence": 0.6,
+  "why": "Related concept article (the theme is broader than one article): \"Temple in Jerusalem\" - Former places of Israelite and Jewish worship"
+ },
+ "theme:priesthood": {
+  "title": "Kohen",
+  "qid": "Q728973",
+  "confidence": 0.6,
+  "why": "Related concept article (the theme is broader than one article): \"Kohen\" - Hereditary priest in Judaism"
+ },
+ "theme:messiah": {
+  "title": "Messiah",
+  "qid": "Q51626",
+  "confidence": 0.6,
+  "why": "Related concept article (the theme is broader than one article): \"Messiah\" - Saviour or liberator of a group of people"
+ },
+ "theme:prophecy": {
+  "title": "Bible prophecy",
+  "qid": "Q2915341",
+  "confidence": 0.6,
+  "why": "Related concept article (the theme is broader than one article): \"Bible prophecy\" - "
+ },
+ "theme:blessing": {
+  "title": "Blessing",
+  "qid": "Q626510",
+  "confidence": 0.6,
+  "why": "Related concept article (the theme is broader than one article): \"Blessing\" - Rite that should bring persons or property share in divine power or grace"
+ },
+ "theme:wrath": {
+  "title": "Divine retribution",
+  "qid": "Q226765",
+  "confidence": 0.6,
+  "why": "Related concept article (the theme is broader than one article): \"Divine retribution\" - Supernatural punishment by a deity"
+ },
+ "theme:exile": {
+  "title": "Babylonian captivity",
+  "qid": "Q175447",
+  "confidence": 0.6,
+  "why": "Related concept article (the theme is broader than one article): \"Babylonian captivity\" - Period in Jewish history during the 6th century BCE"
+ },
+ "theme:creation": {
+  "title": "Genesis creation narrative",
+  "qid": "Q137651",
+  "confidence": 0.6,
+  "why": "Related concept article (the theme is broader than one article): \"Genesis creation narrative\" - Creation myth of Judaism and Christianity"
+ },
+ "theme:worship": {
+  "title": "Worship",
+  "qid": "Q2514663",
+  "confidence": 0.6,
+  "why": "Related concept article (the theme is broader than one article): \"Worship\" - Act of religious devotion"
+ },
+ "theme:prayer": {
+  "title": "Prayer",
+  "qid": "Q40953",
+  "confidence": 0.6,
+  "why": "Related concept article (the theme is broader than one article): \"Prayer\" - Invocation or act that seeks to activate a rapport with a deity"
+ },
+ "theme:wisdom": {
+  "title": "Wisdom literature",
+  "qid": "Q546729",
+  "confidence": 0.6,
+  "why": "Related concept article (the theme is broader than one article): \"Wisdom literature\" - Genre of literature common in the ancient Near East"
+ },
+ "theme:fear-of-the-lord": {
+  "title": "Fear of God",
+  "qid": "Q1539031",
+  "confidence": 0.6,
+  "why": "Related concept article (the theme is broader than one article): \"Fear of God\" - Fear or a specific sense of respect, awe, and submission to a deity"
+ },
+ "theme:hope": {
+  "title": "Hope",
+  "qid": "Q190507",
+  "confidence": 0.6,
+  "why": "Related concept article (the theme is broader than one article): \"Hope\" - Optimistic state of mind"
+ },
+ "theme:forgiveness": {
+  "title": "Forgiveness",
+  "qid": "Q537963",
+  "confidence": 0.6,
+  "why": "Related concept article (the theme is broader than one article): \"Forgiveness\" - Renunciation or cessation of resentment, indignation, or anger"
+ },
+ "theme:adoption": {
+  "title": "Adoption (theology)",
+  "qid": "Q4684563",
+  "confidence": 0.6,
+  "why": "Related concept article (the theme is broader than one article): \"Adoption (theology)\" - Christian doctrine"
+ },
+ "theme:church": {
+  "title": "Church (congregation)",
+  "qid": "Q2638480",
+  "confidence": 0.6,
+  "why": "Related concept article (the theme is broader than one article): \"Church (congregation)\" - Christian congregation that meets for worship"
+ },
+ "theme:idolatry": {
+  "title": "Idolatry",
+  "qid": "Q840665",
+  "confidence": 0.6,
+  "why": "Related concept article (the theme is broader than one article): \"Idolatry\" - Worship of an idol as though it were a god"
+ },
+ "theme:election": {
+  "title": "Election in Christianity",
+  "qid": "Q1363671",
+  "confidence": 0.6,
+  "why": "Related concept article (the theme is broader than one article): \"Election in Christianity\" - "
+ },
+ "theme:day-of-the-lord": {
+  "title": "The Day of the Lord",
+  "qid": "Q14057558",
+  "confidence": 0.6,
+  "why": "Related concept article (the theme is broader than one article): \"The Day of the Lord\" - Future apocalyptic time"
+ },
+ "theme:land": {
+  "title": "Promised Land",
+  "qid": "Q44536",
+  "confidence": 0.6,
+  "why": "Related concept article (the theme is broader than one article): \"Promised Land\" - Land given by God to Abraham's descendants in the Bible"
+ },
+ "theme:discipleship": {
+  "title": "Disciple (Christianity)",
+  "qid": "Q11241519",
+  "confidence": 0.6,
+  "why": "Related concept article (the theme is broader than one article): \"Disciple (Christianity)\" - Dedicated follower of Jesus"
+ },
+ "theme:judgment": {
+  "title": "Divine judgment",
+  "qid": "Q5284169",
+  "confidence": 0.6,
+  "why": "Related concept article (the theme is broader than one article): \"Divine judgment\" - Judgment of supreme beings within a religion"
+ },
+ "theme:spirit": {
+  "title": "Holy Spirit in Judaism",
+  "qid": "Q2604769",
+  "confidence": 0.6,
+  "why": "Related concept article (the theme is broader than one article): \"Holy Spirit in Judaism\" - "
+ },
+ "group:apostles": {
+  "title": "Apostles in the New Testament",
+  "qid": "Q43412",
+  "confidence": 0.7,
+  "why": "Closest article (covers the people together with their land or the office): \"Apostles in the New Testament\" - Primary disciples of Jesus"
+ },
+ "group:the-twelve-apostles": {
+  "title": "Apostles in the New Testament",
+  "qid": "Q43412",
+  "confidence": 0.7,
+  "why": "Closest article (covers the people together with their land or the office): \"Apostles in the New Testament\" - Primary disciples of Jesus"
+ },
+ "group:scribes": {
+  "title": "Scribe",
+  "qid": "Q916292",
+  "confidence": 0.8,
+  "why": "Hand-checked: article \"Scribe\" (Person who writes or copies manuscripts) matches this ontology entry"
+ },
+ "group:levites": {
+  "title": "Levite",
+  "qid": "Q6386590",
+  "confidence": 0.8,
+  "why": "Hand-checked: article \"Levite\" (Jewish men descended patrilineally from the Tribe of Levi) matches this ontology entry"
+ },
+ "group:priests-aaronic": {
+  "title": "Kohen",
+  "qid": "Q728973",
+  "confidence": 0.7,
+  "why": "Closest article (covers the people together with their land or the office): \"Kohen\" - Hereditary priest in Judaism"
+ },
+ "group:judges-of-israel": {
+  "title": "Hebrew Bible judges",
+  "qid": "Q621421",
+  "confidence": 0.7,
+  "why": "Closest article (covers the people together with their land or the office): \"Hebrew Bible judges\" - Authority in the early history of Israel"
+ },
+ "group:kings-of-israel-united": {
+  "title": "Kingdom of Israel (united monarchy)",
+  "qid": "Q3185305",
+  "confidence": 0.7,
+  "why": "Closest article (covers the people together with their land or the office): \"Kingdom of Israel (united monarchy)\" - United kingdom of Israel and Judah (10th c. BCE)"
+ },
+ "group:kings-of-israel-north": {
+  "title": "Kingdom of Israel (Samaria)",
+  "qid": "Q230407",
+  "confidence": 0.7,
+  "why": "Closest article (covers the people together with their land or the office): \"Kingdom of Israel (Samaria)\" - Israelite kingdom in the Southern Levant"
+ },
+ "group:egyptians": {
+  "title": "Ancient Egypt",
+  "qid": "Q11768",
+  "confidence": 0.7,
+  "why": "Closest article (covers the people together with their land or the office): \"Ancient Egypt\" - Cradle of civilization in North Africa"
+ },
+ "group:canaanites": {
+  "title": "Canaan",
+  "qid": "Q163329",
+  "confidence": 0.8,
+  "why": "Hand-checked: article \"Canaan\" (Region in the ancient Near East) matches this ontology entry"
+ },
+ "group:amalekites": {
+  "title": "Amalek",
+  "qid": "Q16010675",
+  "confidence": 0.7,
+  "why": "Closest article (covers the people together with their land or the office): \"Amalek\" - Nation described in the Bible"
+ },
+ "group:moabites": {
+  "title": "Moab",
+  "qid": "Q326304",
+  "confidence": 0.8,
+  "why": "Hand-checked: article \"Moab\" (Ancient kingdom East of the Dead Sea) matches this ontology entry"
+ },
+ "group:ammonites": {
+  "title": "Ammon",
+  "qid": "Q473353",
+  "confidence": 0.8,
+  "why": "Hand-checked: article \"Ammon\" (Ancient Semitic kingdom in the Levant) matches this ontology entry"
+ },
+ "group:edomites": {
+  "title": "Edom",
+  "qid": "Q208475",
+  "confidence": 0.7,
+  "why": "Closest article (covers the people together with their land or the office): \"Edom\" - Ancient kingdom in the southern Levant"
+ },
+ "group:babylonians": {
+  "title": "Babylonia",
+  "qid": "Q47690",
+  "confidence": 0.8,
+  "why": "Hand-checked: article \"Babylonia\" (Ancient Amorite-Akkadian state in Mesopotamia) matches this ontology entry"
+ },
+ "group:gentiles": {
+  "title": "Gentile",
+  "qid": "Q252837",
+  "confidence": 0.8,
+  "why": "Hand-checked: article \"Gentile\" (Term referring to a non-Jew) matches this ontology entry"
+ },
+ "group:seven-deacons": {
+  "title": "Seven Deacons",
+  "qid": "Q1491135",
+  "confidence": 0.8,
+  "why": "Hand-checked: article \"Seven Deacons\" (New Testament leaders of Christians in Jerusalem) matches this ontology entry"
+ },
+ "group:writing-prophets": {
+  "title": "Nevi'im",
+  "qid": "Q216383",
+  "confidence": 0.7,
+  "why": "Closest article (covers the people together with their land or the office): \"Nevi'im\" - Second major division of the Hebrew Bible"
+ }
+}

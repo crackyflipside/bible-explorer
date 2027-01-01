@@ -1,0 +1,62 @@
+{
+ "_doc": "Source ordering/tags/styles for the dictionary summaries. Sources not listed here are picked up automatically from data/reference.sqlite (source.kind dictionary|encyclopedia|topical|names) with a derived tag and order after the listed ones. style: body = narrative article (lead sentences), topical = Nave/Torrey-style verse lists, names = Hitchcock-style meanings. lead = lead sentences to take from this source when assembling extractive summaries.",
+ "sources": {
+  "isbe": {
+   "tag": "ISBE",
+   "order": 1,
+   "style": "body",
+   "lead": 1
+  },
+  "easton": {
+   "tag": "Easton",
+   "order": 2,
+   "style": "body",
+   "lead": 1
+  },
+  "smith": {
+   "tag": "Smith",
+   "order": 3,
+   "style": "body",
+   "lead": 1
+  },
+  "nave": {
+   "tag": "Nave",
+   "order": 8,
+   "style": "topical"
+  },
+  "hitchcock": {
+   "tag": "Hitchcock",
+   "order": 9,
+   "style": "names"
+  },
+  "torrey": {
+   "tag": "Torrey",
+   "order": 10,
+   "style": "topical"
+  },
+  "tyndale": {
+   "tag": "Tyndale",
+   "order": 4,
+   "style": "body",
+   "lead": 1
+  },
+  "cathen": {
+   "tag": "Catholic Encyclopedia",
+   "order": 5,
+   "style": "body",
+   "lead": 1
+  },
+  "schaffd": {
+   "tag": "Schaff",
+   "order": 6,
+   "style": "body",
+   "lead": 1
+  },
+  "amtract": {
+   "tag": "American Tract Society",
+   "order": 7,
+   "style": "body",
+   "lead": 1
+  }
+ }
+}

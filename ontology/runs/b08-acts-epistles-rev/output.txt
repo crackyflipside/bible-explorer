@@ -1,0 +1,226 @@
+# Quotations: Acts
+Q|Acts.1.20|Ps.69.25|it is written in the book of Psalms
+Q|Acts.2.17-21|Joel.2.28-32|this is that which was spoken by the prophet Joel
+Q|Acts.2.25-28|Ps.16.8-11|David speaketh concerning him
+Q|Acts.2.34-35|Ps.110.1|
+Q|Acts.3.22-23|Deut.18.15-19|Moses truly said
+Q|Acts.3.25|Gen.22.18|
+Q|Acts.4.11|Ps.118.22|
+Q|Acts.4.25-26|Ps.2.1-2|by the mouth of thy servant David
+Q|Acts.7.37|Deut.18.15|
+Q|Acts.7.49-50|Isa.66.1-2|as saith the prophet
+Q|Acts.8.32-33|Isa.53.7-8|the place of the scripture
+Q|Acts.13.33|Ps.2.7|as it is written in the second psalm
+Q|Acts.13.34|Isa.55.3|
+Q|Acts.13.35|Ps.16.10|
+Q|Acts.13.41|Hab.1.5|spoken of in the prophets
+Q|Acts.13.47|Isa.49.6|so hath the Lord commanded us
+Q|Acts.15.16-17|Amos.9.11-12|as it is written
+Q|Acts.23.5|Exod.22.28|for it is written
+Q|Acts.28.26-27|Isa.6.9-10|well spake the Holy Ghost by Esaias
+# Romans
+Q|Rom.1.17|Hab.2.4|as it is written
+Q|Rom.2.24|Isa.52.5|as it is written
+Q|Rom.3.10-12|Ps.14.1-3|as it is written
+Q|Rom.4.3|Gen.15.6|what saith the scripture
+Q|Rom.4.7-8|Ps.32.1-2|
+Q|Rom.4.17|Gen.17.5|as it is written
+Q|Rom.4.18|Gen.15.5|
+Q|Rom.8.36|Ps.44.22|as it is written
+Q|Rom.9.7|Gen.21.12|
+Q|Rom.9.9|Gen.18.10|
+Q|Rom.9.12|Gen.25.23|
+Q|Rom.9.13|Mal.1.2-3|as it is written
+Q|Rom.9.15|Exod.33.19|he saith to Moses
+Q|Rom.9.17|Exod.9.16|the scripture saith unto Pharaoh
+Q|Rom.9.25|Hos.2.23|as he saith also in Osee
+Q|Rom.9.26|Hos.1.10|
+Q|Rom.9.27|Isa.10.22|Esaias also crieth
+Q|Rom.9.33|Isa.28.16|as it is written
+Q|Rom.10.5|Lev.18.5|Moses describeth
+Q|Rom.10.11|Isa.28.16|the scripture saith
+Q|Rom.10.13|Joel.2.32|
+Q|Rom.10.15|Isa.52.7|as it is written
+Q|Rom.10.16|Isa.53.1|Esaias saith
+Q|Rom.10.18|Ps.19.4|
+Q|Rom.10.19|Deut.32.21|Moses saith
+Q|Rom.10.20|Isa.65.1|Esaias is very bold
+Q|Rom.11.3|1Kgs.19.10|
+Q|Rom.11.4|1Kgs.19.18|
+Q|Rom.11.8|Isa.29.10|according as it is written
+Q|Rom.11.9-10|Ps.69.22-23|David saith
+Q|Rom.11.26-27|Isa.59.20-21|as it is written
+Q|Rom.11.34|Isa.40.13|
+Q|Rom.12.19|Deut.32.35|it is written
+Q|Rom.12.20|Prov.25.21-22|
+Q|Rom.13.9|Lev.19.18|
+Q|Rom.14.11|Isa.45.23|it is written
+Q|Rom.15.3|Ps.69.9|as it is written
+Q|Rom.15.9|Ps.18.49|as it is written
+Q|Rom.15.12|Isa.11.10|Esaias saith
+Q|Rom.15.21|Isa.52.15|as it is written
+# 1-2 Corinthians, Galatians, Ephesians
+Q|1Cor.1.19|Isa.29.14|it is written
+Q|1Cor.1.31|Jer.9.24|as it is written
+Q|1Cor.2.9|Isa.64.4|as it is written
+Q|1Cor.3.19|Job.5.13|it is written
+Q|1Cor.3.20|Ps.94.11|
+Q|1Cor.6.16|Gen.2.24|for two, saith he
+Q|1Cor.9.9|Deut.25.4|it is written in the law of Moses
+Q|1Cor.10.7|Exod.32.6|as it is written
+Q|1Cor.10.26|Ps.24.1|
+Q|1Cor.14.21|Isa.28.11-12|in the law it is written
+Q|1Cor.15.27|Ps.8.6|
+Q|1Cor.15.32|Isa.22.13|
+Q|1Cor.15.45|Gen.2.7|so it is written
+Q|1Cor.15.54|Isa.25.8|the saying that is written
+Q|1Cor.15.55|Hos.13.14|
+Q|2Cor.4.13|Ps.116.10|according as it is written
+Q|2Cor.6.2|Isa.49.8|for he saith
+Q|2Cor.6.16|Lev.26.12|as God hath said
+Q|2Cor.8.15|Exod.16.18|as it is written
+Q|2Cor.9.9|Ps.112.9|as it is written
+Q|2Cor.13.1|Deut.19.15|
+Q|Gal.3.6|Gen.15.6|
+Q|Gal.3.8|Gen.12.3|the scripture, foreseeing
+Q|Gal.3.10|Deut.27.26|it is written
+Q|Gal.3.11|Hab.2.4|
+Q|Gal.3.12|Lev.18.5|
+Q|Gal.3.13|Deut.21.23|it is written
+Q|Gal.3.16|Gen.22.18|to thy seed
+Q|Gal.4.27|Isa.54.1|it is written
+Q|Gal.4.30|Gen.21.10|what saith the scripture
+Q|Gal.5.14|Lev.19.18|
+Q|Eph.4.8|Ps.68.18|wherefore he saith
+Q|Eph.4.26|Ps.4.4|
+Q|Eph.5.31|Gen.2.24|
+Q|Eph.6.2-3|Exod.20.12|
+# Hebrews
+Q|Heb.1.5|Ps.2.7|unto which of the angels said he
+Q|Heb.1.5|2Sam.7.14|
+Q|Heb.1.6|Deut.32.43|
+Q|Heb.1.7|Ps.104.4|
+Q|Heb.1.8-9|Ps.45.6-7|unto the Son he saith
+Q|Heb.1.10-12|Ps.102.25-27|
+Q|Heb.1.13|Ps.110.1|
+Q|Heb.2.6-8|Ps.8.4-6|one in a certain place testified
+Q|Heb.2.12|Ps.22.22|
+Q|Heb.2.13|Isa.8.17-18|
+Q|Heb.3.7-11|Ps.95.7-11|as the Holy Ghost saith
+Q|Heb.4.4|Gen.2.2|he spake in a certain place
+Q|Heb.5.5|Ps.2.7|
+Q|Heb.5.6|Ps.110.4|
+Q|Heb.6.14|Gen.22.17|
+Q|Heb.7.17|Ps.110.4|he testifieth
+Q|Heb.8.5|Exod.25.40|
+Q|Heb.8.8-12|Jer.31.31-34|he saith
+Q|Heb.9.20|Exod.24.8|
+Q|Heb.10.5-7|Ps.40.6-8|he saith
+Q|Heb.10.16-17|Jer.31.33-34|
+Q|Heb.10.30|Deut.32.35-36|
+Q|Heb.10.37-38|Hab.2.3-4|
+Q|Heb.11.18|Gen.21.12|
+Q|Heb.12.5-6|Prov.3.11-12|
+Q|Heb.12.26|Hag.2.6|
+Q|Heb.13.5|Deut.31.6|he hath said
+Q|Heb.13.6|Ps.118.6|
+# General epistles
+Q|Jas.2.8|Lev.19.18|according to the scripture
+Q|Jas.2.11|Exod.20.13-14|
+Q|Jas.2.23|Gen.15.6|the scripture was fulfilled
+Q|Jas.4.6|Prov.3.34|wherefore he saith
+Q|1Pet.1.16|Lev.11.44|it is written
+Q|1Pet.1.24-25|Isa.40.6-8|
+Q|1Pet.2.6|Isa.28.16|it is contained in the scripture
+Q|1Pet.2.7|Ps.118.22|
+Q|1Pet.2.8|Isa.8.14|
+Q|1Pet.2.9|Exod.19.6|
+Q|1Pet.2.22|Isa.53.9|
+Q|1Pet.3.10-12|Ps.34.12-16|
+Q|1Pet.5.5|Prov.3.34|
+Q|2Pet.2.22|Prov.26.11|according to the true proverb
+# Revelation allusions (Revelation alludes rather than quotes)
+A|Rev.1.7|Dan.7.13|coming with clouds
+A|Rev.1.7|Zech.12.10|they also which pierced him
+A|Rev.1.13-14|Dan.7.9-13|one like the Son of man; Ancient of days
+A|Rev.4.8|Isa.6.3|Holy, holy, holy
+A|Rev.5.5|Gen.49.9|Lion of the tribe of Juda
+A|Rev.11.4|Zech.4.3|two olive trees
+A|Rev.12.9|Gen.3.1|that old serpent
+A|Rev.13.1-2|Dan.7.3-7|beast from the sea
+A|Rev.18.2|Isa.21.9|Babylon is fallen
+A|Rev.19.15|Ps.2.9|rod of iron
+A|Rev.20.8|Ezek.38.2|Gog and Magog
+A|Rev.21.1|Isa.65.17|new heaven and new earth
+A|Rev.21.4|Isa.25.8|wipe away all tears
+A|Rev.22.2|Gen.2.9|tree of life
+A|Rev.22.2|Ezek.47.12|leaves for healing
+A|John.1.1|Gen.1.1|In the beginning
+A|John.1.29|Isa.53.7|the Lamb of God
+A|1Cor.5.7|Exod.12.21|Christ our passover
+A|1Cor.10.4|Exod.17.6|the spiritual Rock
+A|Heb.11.4|Gen.4.4|Abel's offering
+A|Heb.11.7|Gen.6.14|Noah prepared an ark
+A|Jude.1.11|Num.16.1-3|gainsaying of Core
+A|Jude.1.9|Deut.34.6|dispute about the body of Moses
+# Events: Acts
+E|ascension|Ascension of Jesus|Acts.1.6-11|person:jesus-christ|Mount of Olives|kingdom-of-god
+E|matthias-chosen|Matthias chosen to replace Judas|Acts.1.15-26|person:simon-peter,Matthias|Jerusalem|
+E|pentecost|Pentecost: the Spirit poured out|Acts.2.1-41|person:simon-peter|Jerusalem|spirit,church,repentance
+E|lame-man-healed-temple|Lame man healed at the Beautiful Gate|Acts.3.1-26|person:simon-peter,person:john-the-apostle|Jerusalem|
+E|ananias-and-sapphira|Ananias and Sapphira|Acts.5.1-11|person:simon-peter,Sapphira|Jerusalem|judgment,holiness
+E|stephen-martyred|Stephen's speech and martyrdom|Acts.6.8-7.60|Stephen,person:paul|Jerusalem|suffering
+E|philip-and-ethiopian|Philip and the Ethiopian eunuch|Acts.8.26-40|person:philip-the-evangelist|Gaza|gospel
+E|conversion-of-saul|Conversion of Saul on the Damascus road|Acts.9.1-19|person:paul,person:jesus-christ,Ananias|Damascus|grace
+E|cornelius-converted|Peter and Cornelius|Acts.10.1-48|person:simon-peter,Cornelius|Caesarea,Joppa|gospel,spirit
+E|peter-freed-from-prison|An angel frees Peter from prison|Acts.12.1-19|person:simon-peter,Herod|Jerusalem|prayer
+E|first-missionary-journey|Paul's first missionary journey|Acts.13.1-14.28|person:paul,Barnabas,person:john-mark|Antioch,Cyprus,Iconium,Lystra,Derbe|gospel
+E|jerusalem-council|The Jerusalem council|Acts.15.1-35|person:paul,Barnabas,person:simon-peter,person:james-brother-of-jesus|Jerusalem,Antioch|law,grace
+E|second-missionary-journey|Paul's second missionary journey|Acts.15.36-18.22|person:paul,Silas,Timotheus|Philippi,Thessalonica,Berea,Athens,Corinth|gospel
+E|philippian-jailer|The Philippian jailer believes|Acts.16.16-40|person:paul,Silas|Philippi|salvation,faith
+E|paul-at-areopagus|Paul at the Areopagus|Acts.17.16-34|person:paul|Athens|creation,repentance
+E|third-missionary-journey|Paul's third missionary journey|Acts.18.23-21.16|person:paul|Ephesus,Troas,Miletus|gospel
+E|riot-at-ephesus|Riot at Ephesus|Acts.19.23-41|person:paul,Demetrius|Ephesus|idolatry
+E|paul-arrested-jerusalem|Paul arrested in the temple|Acts.21.27-22.29|person:paul|Jerusalem|
+E|paul-before-felix-festus-agrippa|Paul before Felix, Festus and Agrippa|Acts.24.1-26.32|person:paul,Felix,Festus,Agrippa|Caesarea|
+E|shipwreck-voyage-to-rome|Voyage to Rome and shipwreck|Acts.27.1-28.16|person:paul|Malta,Rome|
+E|paul-in-rome|Paul preaches in Rome under guard|Acts.28.17-31|person:paul|Rome|kingdom-of-god
+# Events in the epistles and Revelation
+E|paul-opposes-peter-antioch|Paul opposes Peter at Antioch|Gal.2.11-14|person:paul,person:simon-peter,Barnabas|Antioch|gospel
+E|paul-caught-up-third-heaven|Paul caught up to the third heaven; thorn in the flesh|2Cor.12.1-10|person:paul||grace,suffering
+E|onesimus-returned|Paul sends Onesimus back to Philemon|Phlm.1.8-21|person:paul,Onesimus,Philemon||love
+E|john-on-patmos|John's vision on Patmos|Rev.1.9-20|person:john-the-apostle|Patmos|glory
+E|letters-to-seven-churches|Letters to the seven churches|Rev.2.1-3.22||Ephesus,Smyrna,Pergamos,Thyatira,Sardis,Philadelphia,Laodicea|church
+E|throne-room-and-lamb|The throne room and the Lamb with the scroll|Rev.4.1-5.14|||worship,glory
+E|new-jerusalem|New heaven, new earth, new Jerusalem|Rev.21.1-22.5|||new-creation,temple
+# Relations
+R|Timotheus|disciple_of|person:paul|Acts.16.1-3|
+R|Titus|disciple_of|person:paul|Titus.1.4|
+R|Silas|disciple_of|person:paul|Acts.15.40|co-worker (companion)
+R|person:paul|disciple_of|Gamaliel|Acts.22.3|
+R|person:paul|born_at|Tarsus|Acts.22.3|
+R|Aquila|spouse_of|Priscilla|Acts.18.2|
+R|person:paul|member_of|group:pharisees|Phil.3.5|
+R|person:james-brother-of-jesus|member_of|group:church-in-jerusalem|Acts.15.13|
+R|Adam|prefigures|person:jesus-christ|Rom.5.14|typology stated by Paul ("a figure of him that was to come")
+R|Melchizedek|prefigures|person:jesus-christ|Heb.7.15-17|
+R|person:paul|author_of|book:Rom|Rom.1.1|
+R|person:paul|author_of|book:1Cor|1Cor.1.1|
+R|person:paul|author_of|book:2Cor|2Cor.1.1|
+R|person:paul|author_of|book:Gal|Gal.1.1|
+R|person:paul|author_of|book:Eph|Eph.1.1|self-attribution; authorship debated by some scholars
+R|person:paul|author_of|book:Phil|Phil.1.1|
+R|person:paul|author_of|book:Col|Col.1.1|self-attribution; authorship debated by some scholars
+R|person:paul|author_of|book:1Thess|1Thess.1.1|
+R|person:paul|author_of|book:2Thess|2Thess.1.1|self-attribution; authorship debated by some scholars
+R|person:paul|author_of|book:1Tim|1Tim.1.1|self-attribution; authorship debated by many scholars
+R|person:paul|author_of|book:2Tim|2Tim.1.1|self-attribution; authorship debated by many scholars
+R|person:paul|author_of|book:Titus|Titus.1.1|self-attribution; authorship debated by many scholars
+R|person:paul|author_of|book:Phlm|Phlm.1.1|
+R|person:james-brother-of-jesus|author_of|book:Jas|Jas.1.1|traditional identification of "James"
+R|person:simon-peter|author_of|book:1Pet|1Pet.1.1|self-attribution
+R|person:simon-peter|author_of|book:2Pet|2Pet.1.1|self-attribution; authorship debated by many scholars
+R|person:john-the-apostle|author_of|book:1John|1John.1.1|traditional attribution (the letter is anonymous)
+R|person:john-the-apostle|author_of|book:Rev|Rev.1.1|traditional identification of "John"
+R|Luke|author_of|book:Acts|Acts.1.1|traditional attribution (same author as Luke; Acts 1:1)
+R|Jude|author_of|book:Jude|Jude.1.1|self-attribution

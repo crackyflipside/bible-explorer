@@ -1,0 +1,14 @@
+{
+ "rows": 4031,
+ "by_method": {
+  "grok_summary": 216,
+  "extractive_lead": 3815
+ },
+ "errors": [],
+ "warn_rows": 21,
+ "unattributed": 0,
+ "bad_verse": 0,
+ "bad_tag": 0,
+ "entities_linked": 4031,
+ "covered": 4031
+}

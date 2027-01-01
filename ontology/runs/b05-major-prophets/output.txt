@@ -1,0 +1,77 @@
+# Isaiah
+E|isaiahs-temple-vision|Isaiah's vision of the LORD in the temple|Isa.6.1-13|Isaiah,Uzziah|Jerusalem|holiness,glory,prophecy
+E|sign-of-immanuel|Sign of Immanuel given to Ahaz|Isa.7.1-25|Isaiah,person:ahaz-118,Rezin,Pekah|Jerusalem|messiah
+E|isaiah-walks-naked|Isaiah walks barefoot as a sign against Egypt and Cush|Isa.20.1-6|Isaiah|Ashdod|prophecy
+E|hezekiahs-prayer-isaiah|Hezekiah's prayer and Isaiah's answer|Isa.37.14-38|person:hezekiah-1512,Isaiah,Sennacherib|Jerusalem|prayer,salvation
+E|envoys-from-babylon|Envoys from Babylon; exile foretold|Isa.39.1-8|person:hezekiah-1512,Isaiah,Merodachbaladan|Babylon|exile
+# Jeremiah
+E|call-of-jeremiah|The call of Jeremiah|Jer.1.1-19|person:jeremiah-853|Anathoth|prophecy
+E|temple-sermon|Jeremiah's temple sermon|Jer.7.1-15|person:jeremiah-853|Jerusalem,Shiloh|temple,judgment
+E|potters-house|At the potter's house|Jer.18.1-17|person:jeremiah-853||prophecy
+E|jeremiah-in-stocks|Pashur puts Jeremiah in the stocks|Jer.20.1-6|person:jeremiah-853,Pashur|Jerusalem|suffering
+E|letter-to-exiles|Jeremiah's letter to the exiles|Jer.29.1-32|person:jeremiah-853|Babylon|exile,hope
+E|jeremiah-buys-field|Jeremiah buys a field at Anathoth|Jer.32.1-44|person:jeremiah-853,Hanameel,Baruch|Anathoth|hope,land
+E|king-burns-scroll|Jehoiakim burns Jeremiah's scroll|Jer.36.1-32|person:jeremiah-853,Baruch,Jehoiakim|Jerusalem|
+E|jeremiah-in-cistern|Jeremiah thrown into the cistern|Jer.38.1-13|person:jeremiah-853,Ebedmelech,person:zedekiah-1950|Jerusalem|suffering
+E|jerusalem-falls-jeremiah|Jerusalem falls; Jeremiah freed|Jer.39.1-18|person:zedekiah-1950,Nebuchadnezzar,person:jeremiah-853|Jerusalem,Riblah|judgment,exile
+E|flight-to-egypt-jeremiah|Remnant flees to Egypt taking Jeremiah|Jer.43.1-13|person:jeremiah-853,Johanan,Baruch|Tahpanhes,Egypt|remnant
+# Lamentations
+E|lament-over-jerusalem|Lament over desolate Jerusalem|Lam.1.1-5.22||Jerusalem|suffering,judgment,hope
+# Ezekiel
+E|ezekiels-throne-vision|Ezekiel's vision of the glory by the Chebar|Ezek.1.1-3.15|Ezekiel|Chebar|glory
+E|ezekiel-siege-sign|Ezekiel enacts the siege of Jerusalem|Ezek.4.1-5.17|Ezekiel|Jerusalem|judgment
+E|glory-departs-temple|The glory of the LORD departs from the temple|Ezek.10.1-11.25|Ezekiel|Jerusalem|glory,temple,judgment
+E|death-of-ezekiels-wife|Death of Ezekiel's wife as a sign|Ezek.24.15-27|Ezekiel||suffering
+E|valley-of-dry-bones|The valley of dry bones|Ezek.37.1-14|Ezekiel||resurrection,spirit,hope
+E|new-temple-vision|Vision of the new temple|Ezek.40.1-48.35|Ezekiel|Jerusalem|temple,glory
+# Daniel
+E|daniel-refuses-food|Daniel and friends refuse the king's food|Dan.1.1-21|person:daniel-975,Nebuchadnezzar,Ashpenaz|Babylon|holiness
+E|nebuchadnezzars-statue-dream|Nebuchadnezzar's dream of the statue|Dan.2.1-49|person:daniel-975,Nebuchadnezzar,Arioch|Babylon|kingdom-of-god
+E|fiery-furnace|The fiery furnace|Dan.3.1-30|Shadrach,Meshach,Abednego,Nebuchadnezzar|Babylon,Dura|faith,salvation
+E|nebuchadnezzar-humbled|Nebuchadnezzar humbled|Dan.4.1-37|Nebuchadnezzar,person:daniel-975|Babylon|kingship
+E|writing-on-the-wall|Belshazzar's feast and the writing on the wall|Dan.5.1-31|Belshazzar,person:daniel-975|Babylon|judgment
+E|lions-den|Daniel in the lions' den|Dan.6.1-28|person:daniel-975,person:darius-980|Babylon|faith,prayer
+E|four-beasts-son-of-man|Vision of four beasts and one like a son of man|Dan.7.1-28|person:daniel-975|Babylon|kingdom-of-god
+E|seventy-weeks|Daniel's prayer and the seventy weeks|Dan.9.1-27|person:daniel-975,Gabriel|Babylon|prayer,messiah
+# Promises and fulfilments
+P|virgin-conceives-immanuel|Isaiah's sign of Immanuel|Isa.7.14|Matt.1.22-23|explicit|Matt.1.22
+P|light-to-galilee|The people in darkness have seen a great light|Isa.9.1-2|Matt.4.14-16|explicit|Matt.4.14
+P|child-born-son-given|To us a child is born, a son is given|Isa.9.6-7|Luke.1.32-33|traditional|
+P|branch-from-jesse|A shoot from the stump of Jesse|Isa.11.1-10|Rom.15.12|applied|Rom.15.12
+P|voice-in-wilderness|A voice crying in the wilderness|Isa.40.3|Matt.3.3;Mark.1.2-3;John.1.23|explicit|Matt.3.3
+P|servant-justice-to-nations|My servant will bring justice to the nations|Isa.42.1-4|Matt.12.17-21|explicit|Matt.12.17
+P|light-to-the-gentiles|A light for the nations|Isa.49.6|Acts.13.47;Luke.2.32|applied|Acts.13.47
+P|feet-of-messenger|How beautiful the feet of him who brings good news|Isa.52.7|Rom.10.15|applied|Rom.10.15
+P|suffering-servant-pierced|He was pierced for our transgressions|Isa.53.5|1Pet.2.24|applied|1Pet.2.24
+P|lamb-to-slaughter|Like a lamb led to the slaughter|Isa.53.7-8|Acts.8.32-35|applied|Acts.8.35
+P|bore-our-sicknesses|He took our infirmities and bore our diseases|Isa.53.4|Matt.8.17|explicit|Matt.8.17
+P|numbered-with-transgressors|He was numbered with the transgressors|Isa.53.12|Luke.22.37;Mark.15.28|explicit|Luke.22.37
+P|who-has-believed|Who has believed our report|Isa.53.1|John.12.38;Rom.10.16|explicit|John.12.38
+P|spirit-of-the-lord-on-me|The Spirit of the Lord is upon me to proclaim good news|Isa.61.1-2|Luke.4.17-21|explicit|Luke.4.21
+P|seeing-not-perceiving|Hearing they will not understand|Isa.6.9-10|Matt.13.14-15;John.12.39-41;Acts.28.25-27|explicit|Matt.13.14
+P|stone-of-stumbling|A stone of stumbling and a precious cornerstone|Isa.28.16|Rom.9.33;1Pet.2.6|applied|1Pet.2.6
+P|cyrus-named|Cyrus named as the LORD's shepherd to rebuild Jerusalem|Isa.44.28-45.1|Ezra.1.1-2|ot-internal|Ezra.1.2
+P|babylon-to-take-treasures|All in your house will be carried to Babylon|Isa.39.6|2Kgs.24.13|ot-internal|2Kgs.24.13
+P|new-heavens-new-earth|New heavens and a new earth|Isa.65.17|2Pet.3.13;Rev.21.1|traditional|
+P|rachel-weeping|Rachel weeping for her children|Jer.31.15|Matt.2.17-18|explicit|Matt.2.17
+P|new-covenant-promise|I will make a new covenant|Jer.31.31-34|Heb.8.8-12;Luke.22.20|applied|Heb.8.8
+P|seventy-years-babylon|Seventy years for Babylon|Jer.29.10|Dan.9.2;Ezra.1.1|ot-internal|Dan.9.2
+P|righteous-branch-david|A righteous Branch for David|Jer.23.5-6|Luke.1.69|traditional|
+P|zedekiah-sees-king-of-babylon|Zedekiah brought before the king of Babylon|Jer.34.3|Jer.39.5-7|ot-internal|Jer.39.6
+P|hananiah-dies|Hananiah will die this year|Jer.28.16|Jer.28.17|ot-internal|Jer.28.17
+P|son-of-man-coming-on-clouds|One like a son of man coming with the clouds|Dan.7.13-14|Matt.26.64;Mark.14.62;Rev.1.7|applied|Matt.26.64
+P|abomination-of-desolation|The abomination that makes desolate|Dan.9.27|Matt.24.15;Mark.13.14|applied|Matt.24.15
+P|new-heart-new-spirit|A new heart and a new spirit|Ezek.36.26-27|John.3.5;2Cor.3.3|traditional|
+P|one-shepherd-david|One shepherd, my servant David|Ezek.34.23-24|John.10.11-16|traditional|
+P|stone-kingdom|A kingdom that shall never be destroyed|Dan.2.44|Luke.1.33|traditional|
+# Relations
+R|Isaiah|prophet_to|person:ahaz-118|Isa.7.3|
+R|person:jeremiah-853|prophet_to|person:zedekiah-1950|Jer.37.17|
+R|Ezekiel|prophet_to|group:israelites|Ezek.2.3|
+R|person:daniel-975|prophet_to|Nebuchadnezzar|Dan.2.36|
+R|Baruch|disciple_of|person:jeremiah-853|Jer.36.4|scribe of Jeremiah
+R|Isaiah|author_of|book:Isa|Isa.1.1|traditional attribution; authorship of chs. 40–66 debated among scholars
+R|person:jeremiah-853|author_of|book:Jer|Jer.1.1|traditional attribution (with Baruch, Jer 36)
+R|person:jeremiah-853|author_of|book:Lam|Jer.1.1|traditional attribution (the book itself is anonymous)
+R|Ezekiel|author_of|book:Ezek|Ezek.1.3|traditional attribution
+R|person:daniel-975|author_of|book:Dan|Dan.7.1|traditional attribution; date debated among scholars

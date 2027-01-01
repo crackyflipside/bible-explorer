@@ -1,0 +1,149 @@
+# Joshua
+E|rahab-and-the-spies|Rahab hides the spies|Josh.2.1-24|Rahab,Joshua|Jericho,Shittim|faith
+E|crossing-the-jordan|Israel crosses the Jordan on dry ground|Josh.3.1-4.24|Joshua|Jordan,Gilgal|
+E|circumcision-at-gilgal|Circumcision and Passover at Gilgal|Josh.5.1-12|Joshua|Gilgal|covenant
+E|commander-of-the-lords-army|The commander of the LORD's army|Josh.5.13-15|Joshua|Jericho|
+E|fall-of-jericho|Fall of Jericho|Josh.6.1-27|Joshua,Rahab|Jericho|faith
+E|achans-sin|Achan's sin and the defeat at Ai|Josh.7.1-26|Achan,Joshua|Ai,Achor|sin,judgment
+E|conquest-of-ai|Capture of Ai|Josh.8.1-29|Joshua|Ai|
+E|gibeonite-deception|The Gibeonite treaty|Josh.9.1-27|Joshua|Gibeon|
+E|sun-stands-still|The sun stands still at Gibeon|Josh.10.1-15|Joshua,Adonizedek|Gibeon,Aijalon|
+E|land-divided|The land divided among the tribes|Josh.13.1-19.51|Joshua,Eleazar,Caleb|Shiloh|land
+E|joshua-farewell|Joshua's farewell and covenant at Shechem|Josh.23.1-24.33|Joshua|Shechem|covenant
+# Judges
+E|othniel-delivers|Othniel delivers Israel|Judg.3.7-11|Othniel||
+E|ehud-kills-eglon|Ehud kills Eglon king of Moab|Judg.3.12-30|person:ehud-1039,Eglon|Moab,Jericho|
+E|deborah-and-barak|Deborah and Barak defeat Sisera|Judg.4.1-5.31|person:deborah-997,Barak,Sisera,Jael|Tabor,Kishon|
+E|gideon-called|Gideon called and his fleece|Judg.6.11-40|Gideon|Ophrah|faith
+E|gideons-300|Gideon's 300 defeat Midian|Judg.7.1-25|Gideon|Harod|
+E|jephthahs-vow|Jephthah's vow|Judg.11.1-40|Jephthah|Gilead,Mizpah|
+E|samsons-birth|Birth of Samson announced|Judg.13.1-25|Samson,Manoah|Zorah|
+E|samson-and-delilah|Samson and Delilah; Samson's death|Judg.16.1-31|Samson,Delilah|Gaza,Sorek|
+E|micahs-idol-and-dan|Micah's idol and the migration of Dan|Judg.17.1-18.31|person:micah-2049|Laish,Dan|idolatry
+E|levites-concubine-civil-war|The Levite's concubine and war against Benjamin|Judg.19.1-21.25||Gibeah,Mizpah|judgment
+# Ruth
+E|ruth-clings-to-naomi|Ruth goes with Naomi to Bethlehem|Ruth.1.1-22|Ruth,Naomi,Orpah|Moab,place:bethlehem-218|steadfast-love
+E|ruth-gleans-in-boaz-field|Ruth gleans in the field of Boaz|Ruth.2.1-23|Ruth,Boaz,Naomi|place:bethlehem-218|steadfast-love
+E|boaz-redeems|Boaz redeems and marries Ruth|Ruth.4.1-22|Boaz,Ruth,Naomi,person:obed-2228|place:bethlehem-218|redemption
+# 1 Samuel
+E|birth-of-samuel|Hannah's prayer and the birth of Samuel|1Sam.1.1-2.11|Hannah,Samuel,Eli|Shiloh,Ramah|prayer
+E|call-of-samuel|The LORD calls Samuel|1Sam.3.1-21|Samuel,Eli|Shiloh|prophecy
+E|ark-captured|The ark captured by the Philistines|1Sam.4.1-22|Eli,Hophni,phinehas-2350|Aphek,Ebenezer|judgment
+E|israel-asks-for-a-king|Israel asks for a king|1Sam.8.1-22|Samuel|Ramah|kingship
+E|saul-anointed|Saul anointed king|1Sam.9.1-10.27|Saul,Samuel|Mizpah|kingship
+E|saul-rejected|Saul rejected as king|1Sam.15.1-35|Saul,Samuel,Agag|Gilgal|judgment
+E|david-anointed|David anointed by Samuel|1Sam.16.1-13|David,Samuel,Jesse|place:bethlehem-218|kingship
+E|david-and-goliath|David and Goliath|1Sam.17.1-58|David,Goliath,Saul|Elah,Socoh|faith
+E|david-and-jonathan-covenant|Jonathan's covenant with David|1Sam.20.1-42|David,Jonathan||covenant
+E|david-spares-saul|David spares Saul in the cave|1Sam.24.1-22|David,Saul|Engedi|
+E|saul-and-medium-of-endor|Saul and the medium of Endor|1Sam.28.3-25|Saul,Samuel|Endor|
+E|death-of-saul|Death of Saul and his sons on Gilboa|1Sam.31.1-13|Saul,Jonathan|Gilboa|
+# 2 Samuel
+E|david-king-over-judah|David anointed king over Judah at Hebron|2Sam.2.1-7|David|Hebron|kingship
+E|david-takes-jerusalem|David captures Jerusalem|2Sam.5.6-12|David|Jerusalem,Zion|kingship
+E|ark-to-jerusalem|The ark brought to Jerusalem|2Sam.6.1-23|David,Uzzah,Michal|Jerusalem|worship
+E|davidic-covenant-given|The LORD's covenant with David|2Sam.7.1-29|David,Nathan|Jerusalem|covenant,kingship
+E|david-and-bathsheba|David, Bathsheba and Uriah|2Sam.11.1-27|David,Bathsheba,Uriah,Joab|Jerusalem,Rabbah|sin
+E|nathan-rebukes-david|Nathan rebukes David|2Sam.12.1-25|Nathan,David,Bathsheba,Solomon|Jerusalem|repentance
+E|absaloms-revolt|Absalom's rebellion and death|2Sam.15.1-18.33|Absalom,David,Joab,Ahithophel,Hushai|Jerusalem,Hebron|
+E|davids-census|David's census and the plague|2Sam.24.1-25|David,Gad,Araunah|Jerusalem|sin
+# 1 Kings
+E|solomon-made-king|Solomon anointed king|1Kgs.1.1-53|Solomon,David,Nathan,Zadok,Adonijah,Bathsheba|Gihon|kingship
+E|solomon-asks-wisdom|Solomon asks for wisdom|1Kgs.3.1-15|Solomon|Gibeon|wisdom
+E|solomons-judgment|Solomon's judgment between two mothers|1Kgs.3.16-28|Solomon||wisdom
+E|temple-built|Solomon builds the temple|1Kgs.6.1-38|Solomon|Jerusalem|temple
+E|temple-dedicated|Dedication of the temple|1Kgs.8.1-66|Solomon|Jerusalem|temple,prayer,glory
+E|queen-of-sheba|The queen of Sheba visits Solomon|1Kgs.10.1-13|Solomon|Sheba|wisdom
+E|kingdom-divided|The kingdom divides under Rehoboam|1Kgs.12.1-24|Rehoboam,Jeroboam|Shechem|judgment
+E|jeroboams-golden-calves|Jeroboam's golden calves at Bethel and Dan|1Kgs.12.25-33|Jeroboam|Bethel,Dan|idolatry
+E|elijah-fed-by-ravens|Elijah at the brook and the widow of Zarephath|1Kgs.17.1-24|Elijah|Cherith,Zarephath|
+E|elijah-on-carmel|Elijah and the prophets of Baal on Carmel|1Kgs.18.1-46|Elijah,Ahab,Obadiah|Carmel|idolatry,prayer
+E|elijah-at-horeb|Elijah at Horeb: the still small voice|1Kgs.19.1-21|Elijah,Elisha,Jezebel|Horeb,Beersheba|
+E|naboths-vineyard|Naboth's vineyard|1Kgs.21.1-29|Ahab,Jezebel,Naboth,Elijah|Jezreel|judgment
+E|death-of-ahab|Micaiah's prophecy and Ahab's death at Ramoth-gilead|1Kgs.22.1-40|Ahab,Micaiah,Jehoshaphat|Ramothgilead,Samaria|prophecy
+# 2 Kings
+E|elijah-taken-up|Elijah taken up to heaven|2Kgs.2.1-14|Elijah,Elisha|Jordan,Jericho|
+E|elisha-and-shunammite|Elisha and the Shunammite woman|2Kgs.4.8-37|Elisha,Gehazi|Shunem|resurrection
+E|naaman-healed|Naaman healed of leprosy|2Kgs.5.1-27|Naaman,Elisha,Gehazi|Jordan,Damascus|
+E|jehu-purge|Jehu anointed; the end of Ahab's house|2Kgs.9.1-10.36|Jehu,Jezebel,Joram|Jezreel,Ramothgilead|judgment
+E|fall-of-samaria|Fall of Samaria and exile of Israel|2Kgs.17.1-41|Hoshea,Shalmaneser|Samaria,Assyria|exile,judgment
+E|sennacherib-besieges-jerusalem|Sennacherib's siege and Jerusalem's deliverance|2Kgs.18.13-19.37|Hezekiah,Sennacherib,Isaiah,Rabshakeh|Jerusalem,Lachish|salvation,prayer
+E|hezekiahs-illness|Hezekiah's illness and recovery|2Kgs.20.1-11|Hezekiah,Isaiah|Jerusalem|prayer
+E|josiahs-reform|Book of the Law found; Josiah's reform|2Kgs.22.1-23.30|Josiah,Hilkiah,Huldah,Shaphan|Jerusalem,Bethel|covenant,law
+E|fall-of-jerusalem|Fall of Jerusalem and the temple burned|2Kgs.25.1-21|Zedekiah,Nebuchadnezzar,Nebuzaradan|Jerusalem,Riblah,Babylon|exile,judgment
+# Chronicles
+E|david-prepares-temple|David prepares for the temple|1Chr.22.1-19|David,Solomon|Jerusalem|temple
+E|jehoshaphats-victory|Jehoshaphat's victory through praise|2Chr.20.1-30|Jehoshaphat|Tekoa,Berachah|worship,faith
+E|manasseh-repents|Manasseh's captivity and repentance|2Chr.33.10-20|Manasseh|Babylon|repentance
+E|cyrus-decree-chronicles|Cyrus' decree ends Chronicles|2Chr.36.22-23|Cyrus||exile
+# Ezra, Nehemiah, Esther
+E|return-under-cyrus|Return from exile under Cyrus|Ezra.1.1-2.70|Cyrus,Zerubbabel|Babylon,Jerusalem|exile,remnant
+E|second-temple-begun|Altar rebuilt and temple foundation laid|Ezra.3.1-13|Zerubbabel,person:joshua-893|Jerusalem|temple,worship
+E|second-temple-completed|The temple completed and dedicated|Ezra.6.13-22|Darius,Haggai|Jerusalem|temple
+E|ezra-arrives|Ezra arrives in Jerusalem|Ezra.7.1-8.36|person:ezra-1245,Artaxerxes|Jerusalem,Ahava|law
+E|nehemiah-rebuilds-wall|Nehemiah rebuilds the wall|Neh.1.1-6.19|person:nehemiah-2172,Sanballat,Tobiah,Artaxerxes|Jerusalem,Shushan|
+E|ezra-reads-law|Ezra reads the Law; confession and covenant|Neh.8.1-10.39|person:ezra-1245,person:nehemiah-2172|Jerusalem|law,covenant,repentance
+E|esther-made-queen|Esther made queen|Esth.2.1-23|Esther,Mordecai,Ahasuerus|Shushan|
+E|hamans-plot|Haman's plot against the Jews|Esth.3.1-15|Haman,Mordecai,Ahasuerus|Shushan|
+E|esther-intercedes|Esther goes to the king; Haman hanged|Esth.5.1-7.10|Esther,Haman,Ahasuerus,Mordecai|Shushan|
+E|purim|The Jews' deliverance and the feast of Purim|Esth.9.1-32|Esther,Mordecai|Shushan|salvation
+# Succession and offices (evidence ref = accession notice)
+R|Saul|succeeded_by|David|2Sam.5.3|king of Israel
+R|David|succeeded_by|Solomon|1Kgs.2.12|king
+R|Solomon|succeeded_by|Rehoboam|1Kgs.11.43|king
+R|Rehoboam|succeeded_by|Abijah|1Kgs.14.31|king of Judah
+R|person:asa-318|succeeded_by|person:jehoshaphat-808|1Kgs.15.24|king of Judah
+R|person:jehoshaphat-808|succeeded_by|Jehoram|1Kgs.22.50|king of Judah
+R|person:uzziah-375|succeeded_by|Jotham|2Kgs.15.7|king of Judah (Azariah)
+R|Jotham|succeeded_by|person:ahaz-118|2Kgs.15.38|king of Judah
+R|person:ahaz-118|succeeded_by|person:hezekiah-1512|2Kgs.16.20|king of Judah
+R|person:hezekiah-1512|succeeded_by|person:manasseh-son-of-hezekiah|2Kgs.20.21|king of Judah
+R|person:manasseh-son-of-hezekiah|succeeded_by|person:amon-236|2Kgs.21.18|king of Judah
+R|person:amon-236|succeeded_by|person:josiah-1730|2Kgs.21.26|king of Judah
+R|person:josiah-1730|succeeded_by|person:jehoahaz-2516|2Kgs.23.30|king of Judah
+R|person:jeroboam-872|succeeded_by|Nadab|1Kgs.14.20|king of Israel
+R|person:omri-2243|succeeded_by|person:ahab-113|1Kgs.16.28|king of Israel
+R|person:ahab-113|succeeded_by|Ahaziah|1Kgs.22.40|king of Israel
+R|person:jehu-817|succeeded_by|Jehoahaz|2Kgs.10.35|king of Israel
+R|Elijah|succeeded_by|Elisha|2Kgs.2.15|prophetic succession
+R|Elisha|disciple_of|Elijah|1Kgs.19.19-21|
+R|Eli|succeeded_by|Samuel|1Sam.3.19-21|leader/judge of Israel
+R|David|rules_over|Jerusalem|2Sam.5.5|
+R|Solomon|rules_over|Jerusalem|1Kgs.11.42|
+R|Nebuchadnezzar|rules_over|Babylon|Dan.4.30|
+R|Cyrus|rules_over|Persia|Ezra.1.1|
+R|Ahasuerus|rules_over|Shushan|Esth.1.2|
+R|Elijah|prophet_to|person:ahab-113|1Kgs.18.1|
+R|Nathan|prophet_to|David|2Sam.12.1|
+R|Isaiah|prophet_to|person:hezekiah-1512|2Kgs.19.6|
+R|Huldah|prophet_to|person:josiah-1730|2Kgs.22.14-20|
+R|Samuel|author_of|book:1Sam|1Chr.29.29|traditional attribution (records of Samuel the seer)
+# Parallels
+X|2Sam.5.1-10|1Chr.11.1-9|David king; Jerusalem taken
+X|2Sam.6.1-11|1Chr.13.1-14|First attempt to bring the ark
+X|2Sam.7.1-29|1Chr.17.1-27|Davidic covenant
+X|2Sam.24.1-25|1Chr.21.1-30|David's census
+X|1Kgs.3.4-15|2Chr.1.3-13|Solomon asks for wisdom
+X|1Kgs.8.1-66|2Chr.5.2-7.10|Temple dedication
+X|1Kgs.10.1-13|2Chr.9.1-12|Queen of Sheba
+X|1Kgs.12.1-24|2Chr.10.1-11.4|Division of the kingdom
+X|1Kgs.22.1-35|2Chr.18.1-34|Micaiah and Ahab
+X|2Kgs.18.13-20.19|Isa.36.1-39.8|Sennacherib and Hezekiah
+X|2Kgs.22.1-23.3|2Chr.34.1-32|Josiah's reform
+X|2Kgs.24.18-25.30|Jer.52.1-34|Fall of Jerusalem
+X|2Chr.36.22-23|Ezra.1.1-3|Cyrus' decree
+X|Ezra.2.1-70|Neh.7.6-73|List of returning exiles
+X|2Sam.22.1-51|Ps.18.1-50|David's song of deliverance
+X|1Chr.16.8-22|Ps.105.1-15|David's psalm of thanks
+# OT-internal fulfilments
+P|jericho-rebuilder-curse|Curse on the man who rebuilds Jericho|Josh.6.26|1Kgs.16.34|ot-internal|1Kgs.16.34
+P|josiah-by-name|A son named Josiah will burn bones on Bethel's altar|1Kgs.13.2|2Kgs.23.15-16|ot-internal|2Kgs.23.16
+P|elis-house-judged|Judgment on Eli's house|1Sam.2.31-34|1Sam.4.11;1Kgs.2.27|ot-internal|1Kgs.2.27
+P|ahab-dogs-blood|Dogs will lick Ahab's blood|1Kgs.21.19|1Kgs.22.38|ot-internal|1Kgs.22.38
+P|jezebel-eaten-by-dogs|Dogs will eat Jezebel at Jezreel|1Kgs.21.23|2Kgs.9.35-37|ot-internal|2Kgs.9.36
+P|famine-ends-samaria|A measure of flour for a shekel tomorrow|2Kgs.7.1|2Kgs.7.16-18|ot-internal|2Kgs.7.16
+P|seventy-years-ended|The seventy years of exile end with Cyrus|Jer.25.11-12|2Chr.36.21-22;Ezra.1.1|ot-internal|Ezra.1.1
+P|davids-son-builds-house|David's son will build a house for my name|2Sam.7.12-13|1Kgs.8.20|ot-internal|1Kgs.8.20
+P|kingdom-torn-from-solomon|The kingdom torn from Solomon's son, one tribe left|1Kgs.11.11-13|1Kgs.12.15-20|ot-internal|1Kgs.12.15
+P|jehu-four-generations|Jehu's sons on the throne to the fourth generation|2Kgs.10.30|2Kgs.15.12|ot-internal|2Kgs.15.12
+P|davidic-throne-forever|David's throne established forever|2Sam.7.16|Luke.1.32-33;Acts.2.30|applied|Acts.2.30

@@ -1,0 +1,1 @@
+Batch b04 (Job, Psalms, Proverbs, Ecclesiastes, Song): events (E), psalm superscription links (R author_of / A allusions to narrative), traditional messianic readings (P traditional or applied). Follow ../PROMPT.md.

@@ -1,0 +1,95 @@
+# Genesis
+E|creation-week|Creation in six days and the seventh-day rest|Gen.1.1-2.3|God|| creation,sabbath
+E|eden-garden|Man and woman placed in the garden of Eden|Gen.2.4-25|Adam,Eve|Eden|creation,marriage
+E|the-fall|The fall: the serpent, disobedience and the curse|Gen.3.1-24|Adam,Eve|Eden|sin,judgment
+E|cain-murders-abel|Cain murders Abel|Gen.4.1-16|Cain,Abel,Adam,Eve|Nod|sin
+E|flood-and-ark|The flood and Noah's ark|Gen.6.9-8.22|Noah,Shem,Ham,Japheth|Ararat|judgment,salvation
+E|noah-covenant-rainbow|Covenant with Noah and the rainbow sign|Gen.9.1-17|Noah||covenant
+E|tower-of-babel|Tower of Babel and the scattering of languages|Gen.11.1-9||Babel,Shinar|judgment
+E|call-of-abram|Call of Abram and departure from Haran|Gen.12.1-9|Abraham,Lot,Sarah|Haran,Shechem,Bethel|covenant,blessing,land
+E|abram-melchizedek|Abram rescues Lot and is blessed by Melchizedek|Gen.14.1-24|Abraham,Lot,Melchizedek|Salem,Dan|blessing
+E|covenant-between-the-pieces|Covenant between the pieces|Gen.15.1-21|Abraham||covenant,faith,land
+E|hagar-and-ishmael-born|Hagar flees; Ishmael is born|Gen.16.1-16|Hagar,Sarah,Abraham,person:ishmael-son-of-hagar||
+E|covenant-of-circumcision|Covenant of circumcision; names Abraham and Sarah|Gen.17.1-27|Abraham,Sarah,person:ishmael-son-of-hagar||covenant
+E|sodom-destroyed|Abraham intercedes; Sodom and Gomorrah destroyed|Gen.18.16-19.29|Abraham,Lot|Sodom,Gomorrah|judgment,prayer
+E|birth-of-isaac|Birth of Isaac|Gen.21.1-7|Isaac,Sarah,Abraham||
+E|binding-of-isaac|The binding of Isaac on Mount Moriah|Gen.22.1-19|Abraham,Isaac|Moriah|faith,atonement
+E|wife-for-isaac|A wife for Isaac: Rebekah|Gen.24.1-67|Abraham,Isaac,Rebekah,Laban|Nahor|marriage
+E|esau-sells-birthright|Esau sells his birthright|Gen.25.27-34|Esau,Jacob||
+E|jacob-steals-blessing|Jacob takes Esau's blessing|Gen.27.1-40|Isaac,Jacob,Esau,Rebekah||blessing
+E|jacobs-ladder|Jacob's dream at Bethel|Gen.28.10-22|Jacob|Bethel|covenant
+E|jacob-marries-leah-rachel|Jacob serves Laban and marries Leah and Rachel|Gen.29.1-30|Jacob,Laban,Leah,Rachel|Haran|marriage
+E|jacob-wrestles|Jacob wrestles with God and is named Israel|Gen.32.22-32|Jacob|Peniel|
+E|jacob-esau-reconcile|Jacob and Esau reconcile|Gen.33.1-17|Jacob,Esau|Succoth|
+E|joseph-sold|Joseph is sold into slavery|Gen.37.1-36|Joseph,Reuben,Judah,Jacob|Dothan,Shechem|
+E|judah-and-tamar|Judah and Tamar|Gen.38.1-30|Judah,Tamar,Perez,Zerah|Timnath|
+E|joseph-and-potiphar|Joseph in Potiphar's house and in prison|Gen.39.1-23|Joseph,Potiphar|Egypt|
+E|joseph-interprets-pharaoh|Joseph interprets Pharaoh's dreams and is exalted|Gen.41.1-57|Joseph,Pharaoh|Egypt|wisdom
+E|joseph-reveals-himself|Joseph makes himself known to his brothers|Gen.45.1-28|Joseph,Benjamin,Jacob|Egypt|
+E|jacob-blesses-sons|Jacob blesses his twelve sons|Gen.49.1-33|Jacob,Judah,Joseph,Reuben,Levi||blessing,prophecy
+# Exodus
+E|israel-oppressed-in-egypt|Israel enslaved in Egypt|Exod.1.1-22|Pharaoh|Egypt|suffering
+E|birth-of-moses|Birth and rescue of Moses|Exod.2.1-10|Moses|Egypt|
+E|burning-bush|The burning bush: God reveals his name to Moses|Exod.3.1-4.17|Moses,Aaron|Horeb|
+E|ten-plagues|The plagues on Egypt|Exod.7.14-11.10|Moses,Aaron,Pharaoh|Egypt|judgment
+E|first-passover|The first Passover|Exod.12.1-28|Moses,Aaron|Egypt|redemption,atonement
+E|crossing-the-red-sea|Crossing of the Red Sea|Exod.14.1-31|Moses,Pharaoh|Red Sea|salvation
+E|song-of-the-sea|Song of Moses and Miriam|Exod.15.1-21|Moses,Miriam||worship
+E|manna-and-quail|Manna and quail in the wilderness|Exod.16.1-36|Moses,Aaron|Sin|
+E|water-from-the-rock-rephidim|Water from the rock at Massah and Meribah|Exod.17.1-7|Moses|Rephidim,Massah|
+E|battle-with-amalek|Battle with Amalek|Exod.17.8-16|Moses,Joshua,Aaron,Hur|Rephidim|
+E|sinai-covenant-given|The LORD comes down on Sinai; the Ten Commandments|Exod.19.1-20.21|Moses|Sinai|covenant,law,holiness
+E|covenant-confirmed-with-blood|The covenant confirmed with blood|Exod.24.1-18|Moses,Aaron,Nadab,Abihu|Sinai|covenant
+E|golden-calf|The golden calf|Exod.32.1-35|Moses,Aaron,Joshua|Sinai|idolatry,judgment
+E|moses-sees-glory|Moses sees the LORD's glory|Exod.33.12-34.9|Moses|Sinai|glory
+E|tabernacle-built-and-filled|Tabernacle built and filled with glory|Exod.40.1-38|Moses|Sinai|temple,glory
+# Leviticus
+E|ordination-of-priests|Ordination of Aaron and his sons|Lev.8.1-36|Moses,Aaron||priesthood
+E|nadab-and-abihu|Nadab and Abihu offer strange fire|Lev.10.1-7|Nadab,Abihu,Aaron,Moses||holiness,judgment
+E|day-of-atonement|The Day of Atonement instituted|Lev.16.1-34|Aaron,Moses||atonement
+E|blasphemer-stoned|A blasphemer is stoned|Lev.24.10-23|Moses||judgment
+# Numbers
+E|census-at-sinai|Census of Israel in the wilderness of Sinai|Num.1.1-54|Moses,Aaron|Sinai|
+E|twelve-spies|Twelve spies sent into Canaan|Num.13.1-14.45|Moses,Joshua,Caleb|Kadesh,Hebron,Paran|faith,land
+E|korah-rebellion|Rebellion of Korah, Dathan and Abiram|Num.16.1-50|Korah,Dathan,Abiram,Moses,Aaron||judgment
+E|aarons-rod-buds|Aaron's staff buds|Num.17.1-13|Aaron,Moses||priesthood
+E|moses-strikes-rock|Moses strikes the rock at Meribah|Num.20.1-13|Moses,Aaron,Miriam|Kadesh,Meribah|
+E|death-of-aaron|Death of Aaron on Mount Hor|Num.20.22-29|Aaron,Eleazar,Moses|Hor|
+E|bronze-serpent|The bronze serpent|Num.21.4-9|Moses||salvation
+E|balaam-and-balak|Balaam and Balak|Num.22.1-24.25|Balaam,Balak|Moab,Pethor|blessing,prophecy
+E|baal-peor-phinehas|Sin at Baal-peor and Phinehas' zeal|Num.25.1-18|Phinehas,Zimri,Cozbi|Shittim|idolatry,priesthood
+E|joshua-commissioned|Joshua commissioned to succeed Moses|Num.27.12-23|Moses,Joshua,Eleazar||
+# Deuteronomy
+E|shema-given|The Shema and the great commandment|Deut.6.1-25|Moses||love,law
+E|blessings-and-curses|Blessings and curses at Ebal and Gerizim|Deut.27.1-28.68|Moses|Ebal,Gerizim|blessing,judgment
+E|song-of-moses|The Song of Moses|Deut.32.1-47|Moses,Joshua||
+E|death-of-moses|Death of Moses on Mount Nebo|Deut.34.1-12|Moses,Joshua|Nebo,Moab|
+# Promises and fulfilments
+P|seed-of-the-woman|The offspring of the woman will crush the serpent|Gen.3.15|Rom.16.20;Gal.4.4|traditional|
+P|blessing-to-all-nations|All nations blessed in Abraham|Gen.12.3|Gal.3.8;Acts.3.25|applied|Gal.3.8
+P|land-to-abrams-seed|The land given to Abraham's offspring|Gen.15.18|Josh.21.43|ot-internal|Josh.21.43
+P|egyptian-bondage-400-years|Abraham's offspring afflicted 400 years, then brought out|Gen.15.13-14|Exod.12.40-41|ot-internal|Exod.12.41
+P|son-to-sarah|Sarah will bear a son at the set time|Gen.18.10|Gen.21.1-2|ot-internal|Gen.21.1
+P|joseph-bones|Joseph's bones to be carried up from Egypt|Gen.50.25|Exod.13.19;Josh.24.32|ot-internal|Josh.24.32
+P|scepter-from-judah|The scepter shall not depart from Judah|Gen.49.10|Rev.5.5|traditional|
+P|star-out-of-jacob|A star shall come out of Jacob|Num.24.17|Matt.2.2|traditional|
+P|prophet-like-moses|A prophet like Moses|Deut.18.15|Acts.3.22-23;Acts.7.37|applied|Acts.3.22
+P|passover-bone-unbroken|Not a bone of the Passover lamb broken|Exod.12.46|John.19.36|explicit|John.19.36
+P|lifted-serpent|As the serpent was lifted up, so the Son of Man|Num.21.9|John.3.14|applied|John.3.14
+P|hanged-on-a-tree-curse|Cursed is everyone hanged on a tree|Deut.21.23|Gal.3.13|applied|Gal.3.13
+P|generation-dies-in-wilderness|The rebellious generation will die in the wilderness|Num.14.29-35|Num.26.64-65|ot-internal|Num.26.65
+P|caleb-gets-hebron|Caleb will possess the land he walked on|Num.14.24|Josh.14.13-14|ot-internal|Josh.14.14
+# Relations
+R|Moses|prophet_to|group:israelites|Deut.34.10|
+R|Moses|succeeded_by|Joshua|Num.27.18-23|leader of Israel
+R|Aaron|succeeded_by|Eleazar|Num.20.26-28|high priest
+R|Joshua|disciple_of|Moses|Exod.33.11|Moses' assistant
+R|Abraham|prefigures|Jesus Christ|John.8.56|interpretation: Christian typology (Abraham rejoiced to see my day)
+R|Melchizedek|prefigures|Jesus Christ|Heb.7.1-3|typology stated by Hebrews
+R|Moses|author_of|book:Deut|Deut.31.9|traditional attribution; Deut 31:9 says Moses wrote this law
+R|Moses|author_of|book:Gen|Luke.24.27|traditional attribution of the Pentateuch
+R|Moses|author_of|book:Exod|Exod.24.4|traditional attribution
+R|Moses|author_of|book:Lev|Lev.1.1|traditional attribution
+R|Moses|author_of|book:Num|Num.33.2|traditional attribution
+R|Isaac|prefigures|Jesus Christ|Heb.11.17-19|typology suggested by Hebrews (figuratively received back)
+R|Joseph|rules_over|Egypt|Gen.41.41-43|second to Pharaoh

@@ -1,0 +1,153 @@
+K|creation|Gen.1.1-31|Genesis
+K|covenant|Gen.17.1-8|Genesis
+K|redemption|Exod.6.6-8|Exodus
+K|law|Exod.20.1-17|Exodus
+K|holiness|Lev.11.44-45|Leviticus
+K|atonement|Lev.17.11|Leviticus
+K|love|Lev.19.18|Leviticus
+K|blessing|Num.6.22-27|Numbers
+K|faith|Num.14.11|Numbers
+K|love|Deut.6.4-9|Deuteronomy
+K|election|Deut.7.6-9|Deuteronomy
+K|land|Josh.1.1-9|Joshua
+K|covenant|Josh.24.14-25|Joshua
+K|kingship|Judg.21.25|Judges
+K|salvation|Judg.2.16-18|Judges
+K|redemption|Ruth.3.9-13|Ruth
+K|steadfast-love|Ruth.2.20|Ruth
+K|kingship|1Sam.8.4-9|1 Samuel
+K|prayer|1Sam.1.10-17|1 Samuel
+K|covenant|2Sam.23.5|2 Samuel
+K|messiah|2Sam.23.1|2 Samuel
+K|temple|1Kgs.8.27-30|1 Kings
+K|wisdom|1Kgs.4.29-34|1 Kings
+K|prophecy|2Kgs.17.13|2 Kings
+K|exile|2Kgs.17.23|2 Kings
+K|worship|1Chr.16.8-36|1 Chronicles
+K|kingship|1Chr.29.10-13|1 Chronicles
+K|repentance|2Chr.7.14|2 Chronicles
+K|prayer|2Chr.7.14|2 Chronicles
+K|exile|Ezra.2.1|Ezra
+K|law|Ezra.7.10|Ezra
+K|law|Neh.8.1-8|Nehemiah
+K|prayer|Neh.1.4-11|Nehemiah
+K|salvation|Esth.4.14|Esther (God unnamed)
+K|suffering|Job.1.20-22|Job
+K|wisdom|Job.28.12-28|Job
+K|redemption|Job.19.25|Job
+K|shepherd|Ps.23.1-6|Psalms
+K|sin|Ps.51.1-12|Psalms
+K|law|Ps.119.1-16|Psalms
+K|worship|Ps.100.1-5|Psalms
+K|wisdom|Prov.1.1-7|Proverbs
+K|fear-of-the-lord|Prov.1.7|Proverbs
+K|wisdom|Eccl.7.11-12|Ecclesiastes
+K|judgment|Eccl.12.13-14|Ecclesiastes
+K|love|Song.8.6-7|Song of Songs
+K|holiness|Isa.6.1-7|Isaiah
+K|servant-of-the-lord|Isa.52.13-53.12|Isaiah
+K|salvation|Isa.12.2-3|Isaiah
+K|covenant|Jer.31.31-34|Jeremiah
+K|hope|Jer.29.11|Jeremiah
+K|steadfast-love|Lam.3.22-23|Lamentations
+K|suffering|Lam.1.12|Lamentations
+K|glory|Ezek.1.28|Ezekiel
+K|spirit|Ezek.36.26-27|Ezekiel
+K|kingdom-of-god|Dan.7.13-14|Daniel
+K|prayer|Dan.9.3-19|Daniel
+K|steadfast-love|Hos.6.6|Hosea
+K|marriage|Hos.2.19-20|Hosea
+K|day-of-the-lord|Joel.2.1-11|Joel
+K|spirit|Joel.2.28-29|Joel
+K|righteousness|Amos.5.24|Amos
+K|judgment|Amos.4.12|Amos
+K|day-of-the-lord|Obad.1.15|Obadiah
+K|salvation|Jonah.2.9|Jonah
+K|steadfast-love|Jonah.4.2|Jonah
+K|righteousness|Mic.6.8|Micah
+K|steadfast-love|Mic.7.18-20|Micah
+K|wrath|Nah.1.2-3|Nahum
+K|faith|Hab.2.4|Habakkuk
+K|hope|Hab.3.17-19|Habakkuk
+K|day-of-the-lord|Zeph.1.14-18|Zephaniah
+K|love|Zeph.3.17|Zephaniah
+K|temple|Hag.1.2-8|Haggai
+K|glory|Hag.2.6-9|Haggai
+K|messiah|Zech.9.9|Zechariah
+K|spirit|Zech.4.6|Zechariah
+K|covenant|Mal.2.4-7|Malachi
+K|love|Mal.1.2|Malachi
+K|kingdom-of-god|Matt.13.44-46|Matthew
+K|discipleship|Matt.28.18-20|Matthew
+K|gospel|Mark.1.14-15|Mark
+K|redemption|Mark.10.45|Mark
+K|salvation|Luke.19.10|Luke
+K|prayer|Luke.11.1-13|Luke
+K|love|John.3.16|John
+K|light|John.8.12|John
+K|faith|John.20.31|John
+K|spirit|Acts.1.8|Acts
+K|church|Acts.2.42-47|Acts
+K|righteousness|Rom.3.21-26|Romans
+K|grace|Rom.5.15-21|Romans
+K|adoption|Rom.8.14-17|Romans
+K|love|1Cor.13.1-13|1 Corinthians
+K|resurrection|1Cor.15.12-22|1 Corinthians
+K|new-creation|2Cor.5.17|2 Corinthians
+K|covenant|2Cor.3.6|2 Corinthians
+K|faith|Gal.2.16|Galatians
+K|spirit|Gal.5.16-25|Galatians
+K|grace|Eph.2.8-10|Ephesians
+K|church|Eph.5.25-27|Ephesians
+K|love|Phil.2.1-2|Philippians
+K|hope|Phil.3.20-21|Philippians
+K|creation|Col.1.15-17|Colossians
+K|hope|Col.1.27|Colossians
+K|resurrection|1Thess.4.13-18|1 Thessalonians
+K|hope|1Thess.4.13|1 Thessalonians
+K|judgment|2Thess.1.5-10|2 Thessalonians
+K|love|2Thess.1.3|2 Thessalonians
+K|gospel|1Tim.1.11|1 Timothy
+K|salvation|1Tim.1.15|1 Timothy
+K|law|2Tim.3.16-17|2 Timothy (Scripture)
+K|faith|2Tim.4.7|2 Timothy
+K|grace|Titus.2.11-14|Titus
+K|salvation|Titus.3.4-7|Titus
+K|love|Phlm.1.4-7|Philemon
+K|priesthood|Heb.4.14-16|Hebrews
+K|faith|Heb.11.1-6|Hebrews
+K|faith|Jas.2.14-26|James
+K|wisdom|Jas.1.5|James
+K|hope|1Pet.1.3-5|1 Peter
+K|suffering|1Pet.4.12-19|1 Peter
+K|prophecy|2Pet.1.19-21|2 Peter
+K|day-of-the-lord|2Pet.3.10-13|2 Peter
+K|love|1John.4.7-12|1 John
+K|light|1John.1.5-7|1 John
+K|love|2John.1.5-6|2 John
+K|love|3John.1.6|3 John
+K|faith|Jude.1.3|Jude
+K|love|Jude.1.21|Jude
+K|worship|Rev.4.8-11|Revelation
+K|new-creation|Rev.21.1-5|Revelation
+# Occasion events for the letters
+E|paul-plans-spain-visit|Paul's plan to visit Rome on the way to Spain|Rom.15.22-29|person:paul|Rome,Spain,Jerusalem|gospel
+E|chloes-report|Report from Chloe's household about divisions|1Cor.1.10-17|person:paul,Chloe,Apollos,Cephas|Corinth|church
+E|titus-brings-comfort|Titus arrives in Macedonia with good news|2Cor.7.5-16|person:paul,Titus|Macedonia|repentance
+E|paul-recounts-call|Paul recounts his call and Jerusalem visits|Gal.1.11-2.10|person:paul,Cephas,Barnabas,Titus|Damascus,Arabia,Jerusalem|gospel,grace
+E|tychicus-sent-ephesus|Tychicus sent to report Paul's affairs|Eph.6.21-22|person:paul,Tychicus||
+E|epaphroditus-illness|Epaphroditus' illness and return|Phil.2.25-30|person:paul,Epaphroditus|Philippi|
+E|epaphras-labors-colossae|Epaphras' labor for Colossae|Col.4.12-13|Epaphras|Colosse,Laodicea,Hierapolis|prayer
+E|timothy-reports-thessalonica|Timothy's report on the Thessalonians|1Thess.3.1-10|person:paul,Timotheus|Athens,Thessalonica|faith,love
+E|timothy-left-in-ephesus|Timothy left in Ephesus to correct false teaching|1Tim.1.3-7|person:paul,Timotheus|Ephesus,Macedonia|
+E|pauls-final-imprisonment|Paul's final imprisonment and farewell|2Tim.4.6-18|person:paul,Demas,Luke,person:john-mark|Rome,Thessalonica|faith,suffering
+E|titus-left-in-crete|Titus left in Crete to appoint elders|Titus.1.5-9|person:paul,Titus|Crete|church
+E|diotrephes-opposes|Diotrephes refuses to receive the brothers|3John.1.9-12|Diotrephes,Demetrius||church
+E|exhortation-to-the-elect-lady|Letter to the elect lady and her children|2John.1.1-13|||love
+E|false-teachers-jude|Jude warns of intruding false teachers|Jude.1.3-16|Jude,Enoch,Michael||judgment
+E|hebrews-timothy-released|Timothy released; greetings from Italy|Heb.13.23-24|Timotheus|Italy|
+E|peter-writes-from-babylon|Peter writes with Silvanus and Mark from "Babylon"|1Pet.5.12-13|person:simon-peter,Silvanus,person:john-mark|Babylon|
+E|james-to-the-dispersion|James writes to the twelve tribes in the dispersion|Jas.1.1|person:james-brother-of-jesus||
+E|first-john-purpose|Purpose of 1 John: that you may know you have eternal life|1John.5.13|||faith
+E|peter-nears-death|Peter anticipates his death|2Pet.1.12-15|person:simon-peter||
+E|paul-writes-with-own-hand|Paul's own-hand greeting and authentication|2Thess.3.17|person:paul||

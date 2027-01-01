@@ -1,0 +1,42 @@
+-- Empty schema for data-private/esv.sqlite (0 rows shipped). Generated from the private app schema; contains no content.
+CREATE TABLE alias(object_id text, name text, source_id text);
+CREATE TABLE article(id text primary key, kind text, book text, title text, file text);
+CREATE VIRTUAL TABLE article_fts using fts5(title, text, id unindexed, article_id unindexed, tokenize='porter unicode61');
+CREATE TABLE article_link(section_id text, to_start text, to_end text, label text);
+CREATE TABLE article_section(id text primary key, article_id text, seq int, title text, text text);
+CREATE TABLE edge(id text primary key, src text not null, rel text not null, dst text not null, ref_start text, ref_end text,
+  source_id text, method text, confidence real, version text, attribution text, note text, props text);
+CREATE TABLE esv_footnote(id text primary key, osis text, text text);
+CREATE VIRTUAL TABLE esv_fts using fts5(text, osis unindexed, content='esv_verse', tokenize='porter unicode61');
+CREATE TABLE esv_heading(id text primary key, osis text, kind text, text text, seq int);
+CREATE TABLE esv_media(id text primary key, file text, rel_path text, kind text, title text, caption text, era text, alt text, credit text, book text,
+  start_osis text, end_osis text, source_xhtml text, bytes int, width int, height int, context_json text, source text);
+CREATE VIRTUAL TABLE esv_media_fts using fts5(id unindexed, title, caption, kind unindexed, tokenize='porter unicode61');
+CREATE TABLE esv_media_place(media_id text, place_id text, name text);
+CREATE TABLE esv_note(id integer primary key, start_osis text, end_osis text, kind text, anchor text, file text, text text, source text);
+CREATE VIRTUAL TABLE esv_note_fts using fts5(text, content='esv_note', content_rowid='id', tokenize='porter unicode61');
+CREATE TABLE esv_title(osis text primary key, text text, source text);
+CREATE TABLE esv_verse(osis text primary key, book text, chapter int, verse int, text text, source text, ord int, para_start int);
+CREATE TABLE esv_xref(id text, from_osis text, to_start text, to_end text, label text);
+CREATE TABLE external_id(object_id text, scheme text, value text);
+CREATE VIRTUAL TABLE heading_fts using fts5(text, osis unindexed, tokenize='porter unicode61');
+CREATE TABLE lemma_verse(lemma_id text, osis text, n int, primary key(lemma_id, osis)) without rowid;
+CREATE TABLE media(id text primary key, kind text, title text, era text, caption text, table_text text, image text, book text, anchor_osis text, context text, file text);
+CREATE TABLE media_link(media_id text, to_start text, to_end text, label text);
+CREATE TABLE meta(k text primary key, v text);
+CREATE TABLE note_link(note_id text, to_start text, to_end text, label text);
+CREATE TABLE object(id text primary key, type text not null, label text, subtype text, props text, source_id text, method text, confidence real, version text);
+CREATE TABLE object_type(type text primary key, id_pattern text);
+CREATE TABLE relation(rel text primary key, domain text, range text, inverse text, meaning text);
+CREATE TABLE run(id text primary key, kind text, books text, items_in int, items_ok int, items_rejected int, prompt_file text, output_file text, created text);
+CREATE TABLE source(id text primary key, name text, license text, url text, about text, version text, file text, sha256 text, attribution text);
+CREATE TABLE study_note(id text primary key, start_osis text, end_osis text, kind text, level int, book text, title text, text text, html_file text);
+CREATE VIRTUAL TABLE study_note_fts using fts5(title, text, id unindexed, start_osis unindexed, end_osis unindexed, tokenize='porter unicode61');
+CREATE TABLE verse_mark(osis text, kind text, ref text);
+CREATE INDEX article_link_to on article_link(to_start);
+CREATE INDEX edge_dst on edge(dst);
+CREATE INDEX edge_src on edge(src);
+CREATE INDEX footnote_osis on esv_footnote(osis);
+CREATE INDEX heading_osis on esv_heading(osis);
+CREATE INDEX study_note_end on study_note(end_osis);
+CREATE INDEX study_note_start on study_note(start_osis);

@@ -1,0 +1,61 @@
+E|hosea-marries-gomer|Hosea marries Gomer; children as signs|Hos.1.1-2.1|Hosea,Gomer,Jezreel|| marriage,covenant,steadfast-love
+E|hosea-redeems-wife|Hosea buys back his wife|Hos.3.1-5|Hosea||redemption,steadfast-love
+E|locust-plague-joel|The locust plague and call to repent|Joel.1.1-2.17|person:joel-1660||repentance,day-of-the-lord
+E|spirit-poured-out-promise|Promise of the Spirit poured out|Joel.2.28-32|person:joel-1660||spirit,salvation
+E|amos-oracles-against-nations|Amos' oracles against the nations|Amos.1.3-2.16|person:amos-238|Damascus,Gaza,Tyre,Edom|judgment
+E|amos-and-amaziah|Amos confronted by Amaziah at Bethel|Amos.7.10-17|person:amos-238,Amaziah,Jeroboam|Bethel|prophecy
+E|obadiah-against-edom|Oracle against Edom|Obad.1.1-21|person:obadiah-2226|Edom|judgment,day-of-the-lord
+E|jonah-flees|Jonah flees and is swallowed by a great fish|Jonah.1.1-17|Jonah|Joppa,Tarshish|
+E|jonah-prays|Jonah's prayer from the fish|Jonah.2.1-10|Jonah||prayer,salvation
+E|nineveh-repents|Jonah preaches; Nineveh repents|Jonah.3.1-10|Jonah|Nineveh|repentance
+E|jonah-and-the-plant|Jonah angry; the plant and God's compassion|Jonah.4.1-11|Jonah|Nineveh|steadfast-love
+E|micah-ruler-from-bethlehem|A ruler from Bethlehem promised|Mic.5.1-5|person:micah-2053|place:bethlehem-218|messiah
+E|what-the-lord-requires|What the LORD requires|Mic.6.1-8|person:micah-2053||righteousness
+E|nahum-against-nineveh|Oracle of Nineveh's fall|Nah.1.1-3.19|Nahum|Nineveh|judgment
+E|habakkuks-complaint|Habakkuk's complaint and the LORD's answer|Hab.1.1-2.20|Habakkuk||faith,righteousness
+E|habakkuks-prayer|Habakkuk's prayer|Hab.3.1-19|Habakkuk||prayer,hope
+E|day-of-wrath-zephaniah|The great day of the LORD|Zeph.1.1-18|person:zephaniah-3040,person:josiah-1730||day-of-the-lord,wrath
+E|haggai-rebuild-temple|Haggai urges rebuilding the temple|Hag.1.1-15|Haggai,Zerubbabel,person:joshua-893|Jerusalem|temple
+E|zechariah-night-visions|Zechariah's night visions|Zech.1.7-6.15|person:zechariah-3016,person:joshua-893,Zerubbabel|Jerusalem|temple,prophecy
+E|king-on-a-donkey-oracle|Your king comes on a donkey|Zech.9.9-10|person:zechariah-3016|Jerusalem|messiah,kingship
+E|thirty-pieces-zechariah|The shepherd paid thirty pieces of silver|Zech.11.4-17|person:zechariah-3016||shepherd
+E|malachi-disputes|Malachi's disputations|Mal.1.1-3.18|Malachi||covenant,priesthood
+E|elijah-before-the-day|Elijah to be sent before the day of the LORD|Mal.4.1-6|Malachi||day-of-the-lord
+# fulfilments
+P|out-of-egypt-my-son|Out of Egypt I called my son|Hos.11.1|Matt.2.15|explicit|Matt.2.15
+P|not-my-people-my-people|Those not my people will be called my people|Hos.2.23|Rom.9.25-26;1Pet.2.10|applied|Rom.9.25
+P|o-death-where-sting|O death, where are your plagues|Hos.13.14|1Cor.15.54-55|applied|1Cor.15.55
+P|spirit-on-all-flesh|I will pour out my Spirit on all flesh|Joel.2.28-32|Acts.2.16-21|explicit|Acts.2.16
+P|call-on-the-name-saved|Joel, salvation for those who call on the LORD|Joel.2.32|Rom.10.13|applied|Rom.10.13
+P|davids-tent-restored|I will raise up the fallen booth of David|Amos.9.11-12|Acts.15.15-17|applied|Acts.15.15
+P|sign-of-jonah|Jonah three days in the fish|Jonah.1.17|Matt.12.39-40|applied|Matt.12.40
+P|ruler-from-bethlehem|From Bethlehem a ruler of Israel|Mic.5.2|Matt.2.5-6;John.7.42|explicit|Matt.2.5
+P|righteous-live-by-faith|The righteous shall live by his faith|Hab.2.4|Rom.1.17;Gal.3.11;Heb.10.38|applied|Rom.1.17
+P|messenger-prepares-way|My messenger will prepare the way|Mal.3.1|Matt.11.10;Mark.1.2;Luke.7.27|explicit|Matt.11.10
+P|elijah-will-come|I will send you Elijah the prophet|Mal.4.5-6|Matt.11.14;Matt.17.10-13;Luke.1.17|applied|Matt.17.12
+P|king-on-donkey|Your king comes, humble and riding on a donkey|Zech.9.9|Matt.21.4-5;John.12.14-15|explicit|Matt.21.4
+P|thirty-pieces-of-silver|Thirty pieces of silver thrown to the potter|Zech.11.12-13|Matt.27.9-10|explicit|Matt.27.9
+P|strike-the-shepherd|Strike the shepherd and the sheep will scatter|Zech.13.7|Matt.26.31;Mark.14.27|explicit|Matt.26.31
+P|look-on-him-pierced|They will look on him whom they pierced|Zech.12.10|John.19.37;Rev.1.7|explicit|John.19.37
+P|nineveh-overthrown|Nineveh will be overthrown (Nahum)|Nah.2.8-13|Zeph.2.13|traditional|
+P|temple-glory-greater|The latter glory of this house greater than the former|Hag.2.7-9|John.2.19-21|traditional|
+P|branch-builds-temple|The man named Branch will build the temple|Zech.6.12-13|John.2.19-21|traditional|
+# relations
+R|Hosea|prophet_to|group:israelites|Hos.4.1|northern kingdom
+R|person:amos-238|prophet_to|Bethel|Amos.7.13|
+R|Jonah|prophet_to|Nineveh|Jonah.3.2|
+R|Haggai|prophet_to|Zerubbabel|Hag.1.1|
+R|person:zechariah-3016|prophet_to|group:israelites|Zech.1.3|returned exiles
+R|Hosea|spouse_of|Gomer|Hos.1.3|
+R|Hosea|author_of|book:Hos|Hos.1.1|traditional attribution
+R|person:joel-1660|author_of|book:Joel|Joel.1.1|traditional attribution
+R|person:amos-238|author_of|book:Amos|Amos.1.1|traditional attribution
+R|person:obadiah-2226|author_of|book:Obad|Obad.1.1|traditional attribution
+R|Jonah|author_of|book:Jonah|Jonah.1.1|traditional attribution; the book itself is anonymous
+R|person:micah-2053|author_of|book:Mic|Mic.1.1|traditional attribution
+R|Nahum|author_of|book:Nah|Nah.1.1|traditional attribution
+R|Habakkuk|author_of|book:Hab|Hab.1.1|traditional attribution
+R|person:zephaniah-3040|author_of|book:Zeph|Zeph.1.1|traditional attribution
+R|Haggai|author_of|book:Hag|Hag.1.1|traditional attribution
+R|person:zechariah-3016|author_of|book:Zech|Zech.1.1|traditional attribution
+R|Malachi|author_of|book:Mal|Mal.1.1|traditional attribution ("Malachi" may be a title, "my messenger")

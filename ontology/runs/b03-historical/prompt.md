@@ -1,0 +1,1 @@
+Batch b03 (Josh, Judg, Ruth, 1-2 Sam, 1-2 Kgs, 1-2 Chr, Ezra, Neh, Esth): events (E), succession and office relations (R), Samuel/Kings–Chronicles and Kings–Isaiah parallels (X), OT-internal fulfilments (P). Follow ../PROMPT.md.

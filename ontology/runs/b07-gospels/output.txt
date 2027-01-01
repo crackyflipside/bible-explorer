@@ -1,0 +1,228 @@
+# Quotations of the OT in the Gospels
+Q|Matt.1.23|Isa.7.14|that it might be fulfilled
+Q|Matt.2.6|Mic.5.2|thus it is written by the prophet
+Q|Matt.2.15|Hos.11.1|that it might be fulfilled
+Q|Matt.2.18|Jer.31.15|then was fulfilled
+Q|Matt.3.3|Isa.40.3|spoken of by the prophet Esaias
+Q|Matt.4.4|Deut.8.3|it is written
+Q|Matt.4.6|Ps.91.11-12|it is written (the devil quoting)
+Q|Matt.4.7|Deut.6.16|it is written again
+Q|Matt.4.10|Deut.6.13|it is written
+Q|Matt.4.15-16|Isa.9.1-2|that it might be fulfilled
+Q|Matt.5.21|Exod.20.13|it was said by them of old time
+Q|Matt.5.27|Exod.20.14|ye have heard
+Q|Matt.5.31|Deut.24.1|it hath been said
+Q|Matt.5.33|Num.30.2|ye have heard
+Q|Matt.5.38|Exod.21.24|an eye for an eye
+Q|Matt.5.43|Lev.19.18|thou shalt love thy neighbour
+Q|Matt.8.17|Isa.53.4|that it might be fulfilled
+Q|Matt.9.13|Hos.6.6|go and learn what that meaneth
+Q|Matt.10.35-36|Mic.7.6|
+Q|Matt.11.10|Mal.3.1|this is he, of whom it is written
+Q|Matt.12.7|Hos.6.6|
+Q|Matt.12.18-21|Isa.42.1-4|that it might be fulfilled
+Q|Matt.13.14-15|Isa.6.9-10|in them is fulfilled the prophecy of Esaias
+Q|Matt.13.35|Ps.78.2|that it might be fulfilled
+Q|Matt.15.4|Exod.20.12|God commanded
+Q|Matt.15.8-9|Isa.29.13|well did Esaias prophesy
+Q|Matt.19.4|Gen.1.27|have ye not read
+Q|Matt.19.5|Gen.2.24|for this cause
+Q|Matt.19.18-19|Exod.20.12-16|
+Q|Matt.21.5|Zech.9.9|that it might be fulfilled
+Q|Matt.21.9|Ps.118.25-26|Hosanna
+Q|Matt.21.13|Isa.56.7|it is written
+Q|Matt.21.16|Ps.8.2|have ye never read
+Q|Matt.21.42|Ps.118.22-23|did ye never read
+Q|Matt.22.24|Deut.25.5|Moses said
+Q|Matt.22.32|Exod.3.6|have ye not read
+Q|Matt.22.37|Deut.6.5|
+Q|Matt.22.39|Lev.19.18|
+Q|Matt.22.44|Ps.110.1|David in spirit calls him Lord
+Q|Matt.23.39|Ps.118.26|
+Q|Matt.24.15|Dan.9.27|spoken of by Daniel the prophet
+Q|Matt.24.29|Isa.13.10|
+Q|Matt.26.31|Zech.13.7|it is written
+Q|Matt.26.64|Dan.7.13|
+Q|Matt.27.9-10|Zech.11.12-13|then was fulfilled (attributed to Jeremiah)
+Q|Matt.27.46|Ps.22.1|Eli, Eli, lama sabachthani
+Q|Mark.1.2|Mal.3.1|as it is written in the prophets
+Q|Mark.1.3|Isa.40.3|
+Q|Mark.4.12|Isa.6.9-10|
+Q|Mark.7.6-7|Isa.29.13|well hath Esaias prophesied
+Q|Mark.10.6|Gen.1.27|
+Q|Mark.10.7-8|Gen.2.24|
+Q|Mark.11.9|Ps.118.26|
+Q|Mark.11.17|Isa.56.7|is it not written
+Q|Mark.12.10-11|Ps.118.22-23|
+Q|Mark.12.26|Exod.3.6|
+Q|Mark.12.29-30|Deut.6.4-5|Hear, O Israel
+Q|Mark.12.31|Lev.19.18|
+Q|Mark.12.36|Ps.110.1|
+Q|Mark.13.14|Dan.9.27|
+Q|Mark.14.27|Zech.13.7|
+Q|Mark.15.34|Ps.22.1|
+Q|Luke.2.23|Exod.13.2|as it is written in the law of the Lord
+Q|Luke.2.24|Lev.12.8|
+Q|Luke.3.4-6|Isa.40.3-5|as it is written in the book of Esaias
+Q|Luke.4.4|Deut.8.3|
+Q|Luke.4.8|Deut.6.13|
+Q|Luke.4.10-11|Ps.91.11-12|
+Q|Luke.4.12|Deut.6.16|
+Q|Luke.4.18-19|Isa.61.1-2|he found the place where it was written
+Q|Luke.7.27|Mal.3.1|
+Q|Luke.8.10|Isa.6.9|
+Q|Luke.10.27|Deut.6.5|
+Q|Luke.19.38|Ps.118.26|
+Q|Luke.19.46|Isa.56.7|
+Q|Luke.20.17|Ps.118.22|
+Q|Luke.20.37|Exod.3.6|
+Q|Luke.20.42-43|Ps.110.1|
+Q|Luke.22.37|Isa.53.12|this that is written must yet be accomplished
+Q|Luke.23.30|Hos.10.8|
+Q|Luke.23.46|Ps.31.5|into thy hands
+Q|John.1.23|Isa.40.3|as said the prophet Esaias
+Q|John.2.17|Ps.69.9|it was written
+Q|John.6.31|Ps.78.24|as it is written
+Q|John.6.45|Isa.54.13|it is written in the prophets
+Q|John.10.34|Ps.82.6|is it not written in your law
+Q|John.12.13|Ps.118.25-26|Hosanna
+Q|John.12.15|Zech.9.9|as it is written
+Q|John.12.38|Isa.53.1|that the saying of Esaias might be fulfilled
+Q|John.12.40|Isa.6.10|
+Q|John.13.18|Ps.41.9|that the scripture may be fulfilled
+Q|John.15.25|Ps.35.19|that the word might be fulfilled
+Q|John.19.24|Ps.22.18|that the scripture might be fulfilled
+Q|John.19.36|Exod.12.46|a bone of him shall not be broken
+Q|John.19.37|Zech.12.10|another scripture saith
+# Synoptic and John parallels
+X|Matt.3.1-12|Mark.1.1-8|John the Baptist preaches
+X|Matt.3.1-12|Luke.3.1-20|John the Baptist preaches
+X|Matt.3.13-17|Mark.1.9-11|Baptism of Jesus
+X|Matt.3.13-17|Luke.3.21-22|Baptism of Jesus
+X|Matt.4.1-11|Luke.4.1-13|Temptation of Jesus
+X|Matt.4.1-11|Mark.1.12-13|Temptation of Jesus
+X|Matt.4.18-22|Mark.1.16-20|Calling of the first disciples
+X|Matt.8.1-4|Mark.1.40-45|Cleansing a leper
+X|Matt.8.1-4|Luke.5.12-16|Cleansing a leper
+X|Matt.8.5-13|Luke.7.1-10|Centurion's servant
+X|Matt.8.14-17|Mark.1.29-34|Peter's mother-in-law healed
+X|Matt.8.23-27|Mark.4.35-41|Calming the storm
+X|Matt.8.23-27|Luke.8.22-25|Calming the storm
+X|Matt.8.28-34|Mark.5.1-20|Demoniacs and the swine
+X|Matt.8.28-34|Luke.8.26-39|Demoniac and the swine
+X|Matt.9.1-8|Mark.2.1-12|Healing the paralytic
+X|Matt.9.1-8|Luke.5.17-26|Healing the paralytic
+X|Matt.9.9-13|Mark.2.13-17|Calling of Matthew (Levi)
+X|Matt.9.9-13|Luke.5.27-32|Calling of Levi
+X|Matt.9.18-26|Mark.5.21-43|Jairus' daughter and the woman
+X|Matt.9.18-26|Luke.8.40-56|Jairus' daughter and the woman
+X|Matt.10.1-4|Mark.3.13-19|The Twelve chosen
+X|Matt.10.1-4|Luke.6.12-16|The Twelve chosen
+X|Matt.12.1-8|Mark.2.23-28|Lord of the Sabbath
+X|Matt.12.1-8|Luke.6.1-5|Lord of the Sabbath
+X|Matt.12.22-32|Mark.3.20-30|Beelzebul controversy
+X|Matt.13.1-23|Mark.4.1-20|Parable of the sower
+X|Matt.13.1-23|Luke.8.4-15|Parable of the sower
+X|Matt.13.31-32|Mark.4.30-32|Parable of the mustard seed
+X|Matt.13.53-58|Mark.6.1-6|Rejection at Nazareth
+X|Matt.14.1-12|Mark.6.14-29|Death of John the Baptist
+X|Matt.14.13-21|Mark.6.30-44|Feeding of the five thousand
+X|Matt.14.13-21|Luke.9.10-17|Feeding of the five thousand
+X|Matt.14.13-21|John.6.1-14|Feeding of the five thousand
+X|Matt.14.22-33|Mark.6.45-52|Walking on the water
+X|Matt.14.22-33|John.6.16-21|Walking on the water
+X|Matt.15.32-39|Mark.8.1-10|Feeding of the four thousand
+X|Matt.16.13-20|Mark.8.27-30|Peter's confession
+X|Matt.16.13-20|Luke.9.18-21|Peter's confession
+X|Matt.16.21-28|Mark.8.31-9.1|First passion prediction
+X|Matt.17.1-8|Mark.9.2-8|Transfiguration
+X|Matt.17.1-8|Luke.9.28-36|Transfiguration
+X|Matt.17.14-20|Mark.9.14-29|Boy with an unclean spirit
+X|Matt.19.13-15|Mark.10.13-16|Jesus blesses the children
+X|Matt.19.16-30|Mark.10.17-31|The rich young man
+X|Matt.19.16-30|Luke.18.18-30|The rich ruler
+X|Matt.20.29-34|Mark.10.46-52|Blind men at Jericho (Bartimaeus)
+X|Matt.21.1-11|Mark.11.1-11|Triumphal entry
+X|Matt.21.1-11|Luke.19.28-40|Triumphal entry
+X|Matt.21.1-11|John.12.12-19|Triumphal entry
+X|Matt.21.12-17|Mark.11.15-19|Cleansing the temple
+X|Matt.21.33-46|Mark.12.1-12|Parable of the tenants
+X|Matt.22.15-22|Mark.12.13-17|Paying taxes to Caesar
+X|Matt.22.34-40|Mark.12.28-34|The great commandment
+X|Matt.24.1-36|Mark.13.1-37|Olivet discourse
+X|Matt.24.1-36|Luke.21.5-36|Olivet discourse
+X|Matt.26.6-13|Mark.14.3-9|Anointing at Bethany
+X|Matt.26.6-13|John.12.1-8|Anointing at Bethany
+X|Matt.26.17-30|Mark.14.12-26|The Last Supper
+X|Matt.26.17-30|Luke.22.7-23|The Last Supper
+X|Matt.26.36-46|Mark.14.32-42|Gethsemane
+X|Matt.26.36-46|Luke.22.39-46|Mount of Olives prayer
+X|Matt.26.47-56|Mark.14.43-52|Betrayal and arrest
+X|Matt.26.47-56|John.18.1-11|Betrayal and arrest
+X|Matt.26.69-75|Mark.14.66-72|Peter's denial
+X|Matt.26.69-75|Luke.22.54-62|Peter's denial
+X|Matt.27.11-26|Mark.15.1-15|Jesus before Pilate
+X|Matt.27.11-26|Luke.23.1-25|Jesus before Pilate
+X|Matt.27.11-26|John.18.28-19.16|Jesus before Pilate
+X|Matt.27.32-56|Mark.15.21-41|Crucifixion
+X|Matt.27.32-56|Luke.23.26-49|Crucifixion
+X|Matt.27.32-56|John.19.17-37|Crucifixion
+X|Matt.27.57-61|Mark.15.42-47|Burial of Jesus
+X|Matt.27.57-61|John.19.38-42|Burial of Jesus
+X|Matt.28.1-10|Mark.16.1-8|Resurrection: the empty tomb
+X|Matt.28.1-10|Luke.24.1-12|Resurrection: the empty tomb
+X|Matt.28.1-10|John.20.1-10|Resurrection: the empty tomb
+X|Matt.6.9-13|Luke.11.2-4|The Lord's Prayer
+X|Matt.5.3-12|Luke.6.20-23|The Beatitudes
+X|Mark.1.21-28|Luke.4.31-37|Unclean spirit in the Capernaum synagogue
+# Key events (Theographic events are merged with same_as where they overlap)
+E|annunciation-to-mary|Gabriel announces Jesus' birth to Mary|Luke.1.26-38|person:mary-mother-of-jesus,Gabriel|Nazareth|messiah
+E|birth-of-jesus-luke|Birth of Jesus in Bethlehem|Luke.2.1-20|person:mary-mother-of-jesus,person:joseph-marys-husband,person:jesus-christ|place:bethlehem-218|messiah
+E|visit-of-the-magi|Visit of the magi|Matt.2.1-12|Herod,person:jesus-christ|place:bethlehem-218,Jerusalem|messiah,worship
+E|flight-into-egypt|Flight into Egypt and the massacre at Bethlehem|Matt.2.13-23|person:joseph-marys-husband,Herod|Egypt,place:bethlehem-218,Nazareth|
+E|boy-jesus-in-temple|The boy Jesus in the temple|Luke.2.41-52|person:jesus-christ,person:mary-mother-of-jesus|Jerusalem|temple,wisdom
+E|baptism-of-jesus|Baptism of Jesus|Matt.3.13-17|person:jesus-christ,person:john-the-baptist|Jordan|spirit
+E|temptation-of-jesus|Temptation in the wilderness|Matt.4.1-11|person:jesus-christ,Satan||
+E|sermon-on-the-mount|Sermon on the Mount|Matt.5.1-7.29|person:jesus-christ||kingdom-of-god,righteousness,discipleship
+E|wedding-at-cana|Water turned to wine at Cana|John.2.1-11|person:jesus-christ,person:mary-mother-of-jesus|Cana|glory
+E|nicodemus-born-again|Jesus and Nicodemus: born again|John.3.1-21|person:jesus-christ,Nicodemus|Jerusalem|spirit,love,salvation
+E|woman-at-the-well|The Samaritan woman at the well|John.4.1-42|person:jesus-christ|Sychar,Samaria|worship
+E|feeding-five-thousand|Feeding of the five thousand|John.6.1-14|person:jesus-christ,person:philip-the-apostle,Andrew|Galilee|
+E|bread-of-life-discourse|Bread of life discourse|John.6.22-71|person:jesus-christ,person:simon-peter|Capernaum|
+E|peters-confession|Peter's confession at Caesarea Philippi|Matt.16.13-20|person:jesus-christ,person:simon-peter|Caesarea Philippi|messiah,church
+E|transfiguration|The transfiguration|Matt.17.1-13|person:jesus-christ,person:simon-peter,person:james-son-of-zebedee,person:john-the-apostle,Moses,Elijah||glory
+E|good-samaritan|Parable of the good Samaritan|Luke.10.25-37|person:jesus-christ|Jericho|love
+E|prodigal-son|Parable of the prodigal son|Luke.15.11-32|person:jesus-christ||repentance,grace
+E|raising-of-lazarus|Raising of Lazarus|John.11.1-44|person:jesus-christ,person:lazarus-1812,Martha,person:mary-sister-of-lazarus|Bethany|resurrection
+E|zacchaeus|Zacchaeus|Luke.19.1-10|person:jesus-christ,Zacchaeus|Jericho|salvation,repentance
+E|triumphal-entry|Triumphal entry into Jerusalem|Matt.21.1-11|person:jesus-christ|Jerusalem,Bethphage|messiah,kingship
+E|last-supper|The Last Supper|Luke.22.7-23|person:jesus-christ,person:simon-peter,person:judas-iscariot|Jerusalem|covenant
+E|foot-washing|Jesus washes the disciples' feet|John.13.1-20|person:jesus-christ,person:simon-peter,person:judas-iscariot|Jerusalem|love
+E|upper-room-discourse|Farewell discourse and high-priestly prayer|John.14.1-17.26|person:jesus-christ,Thomas,person:philip-the-apostle||spirit,prayer,love
+E|gethsemane|Prayer in Gethsemane|Matt.26.36-46|person:jesus-christ,person:simon-peter|Gethsemane|prayer
+E|trial-before-pilate|Trial before Pilate|John.18.28-19.16|person:jesus-christ,person:pontius-pilate|Jerusalem|kingship
+E|crucifixion-of-jesus|Crucifixion of Jesus|John.19.16-37|person:jesus-christ,person:mary-mother-of-jesus,person:john-the-apostle,person:pontius-pilate|Golgotha|atonement,suffering
+E|resurrection-of-jesus|Resurrection of Jesus|John.20.1-18|person:jesus-christ,person:mary-magdalene,person:simon-peter|Jerusalem|resurrection
+E|road-to-emmaus|Road to Emmaus|Luke.24.13-35|person:jesus-christ,Cleopas|Emmaus|resurrection
+E|thomas-believes|Jesus appears to Thomas|John.20.24-29|person:jesus-christ,Thomas||faith,resurrection
+E|peter-restored|Peter restored by the Sea of Tiberias|John.21.1-25|person:jesus-christ,person:simon-peter,person:john-the-apostle|Tiberias|love,shepherd
+E|great-commission|The Great Commission|Matt.28.16-20|person:jesus-christ|Galilee|discipleship
+# Relations
+R|person:simon-peter|disciple_of|person:jesus-christ|Matt.4.18-20|
+R|Andrew|disciple_of|person:jesus-christ|Matt.4.18-20|
+R|person:james-son-of-zebedee|disciple_of|person:jesus-christ|Matt.4.21-22|
+R|person:john-the-apostle|disciple_of|person:jesus-christ|Matt.4.21-22|
+R|Matthew|disciple_of|person:jesus-christ|Matt.9.9|
+R|person:philip-the-apostle|disciple_of|person:jesus-christ|John.1.43|
+R|Nathanael|disciple_of|person:jesus-christ|John.1.45-49|
+R|Andrew|disciple_of|person:john-the-baptist|John.1.35-40|
+R|person:mary-magdalene|disciple_of|person:jesus-christ|Luke.8.1-2|
+R|person:john-the-baptist|prefigures|Elijah|Matt.17.12-13|Jesus identifies John with the expected Elijah (Mal 4:5)
+R|Jonah|prefigures|person:jesus-christ|Matt.12.40|typology stated by Jesus (sign of Jonah)
+R|person:jesus-christ|born_at|place:bethlehem-218|Matt.2.1|
+R|Herod|rules_over|Judaea|Matt.2.1|Herod the Great
+R|person:pontius-pilate|rules_over|Judaea|Luke.3.1|governor
+R|Matthew|author_of|book:Matt|Matt.9.9|traditional attribution (the Gospel is anonymous)
+R|person:john-mark|author_of|book:Mark|Acts.12.12|traditional attribution (early church tradition)
+R|Luke|author_of|book:Luke|Col.4.14|traditional attribution
+R|person:john-the-apostle|author_of|book:John|John.21.24|traditional attribution ("the disciple whom Jesus loved")

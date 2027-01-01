@@ -1,0 +1,4138 @@
+# Entities without a hand-written (Grok) summary — resume list
+# format: entity id | label | mentions | reason. Reason 'queued' = in priority.json, not yet written; 'thin' = in skip.txt (little text, kept extractive); 'low' = outside the top-300 list.
+# resume: cd ontology/ref && python3 summ_dossier.py --prio 0 99 --fit  (skips done + skip.txt), write summ/txt/NNN.txt, python3 summ/mk.py, python3 summ_load.py load
+event:prophecies-of-jeremiah | Prophecies of Jeremiah | 1364 | low
+event:prophecies-of-isaiah | Prophecies of Isaiah | 1292 | low
+event:prophecies-of-ezekiel | Prophecies of Ezekiel | 1273 | low
+event:holy-week | Holy Week | 1186 | low
+event:jobs-trial | Job's Trial | 1070 | low
+group:nation-of-israel | Nation of Israel | 746 | low
+place:babylon | Babylon | 551 | low
+event:prophecies-of-daniel | Prophecies of Daniel | 357 | low
+event:tabernacle-built | Tabernacle Built | 301 | low
+person:jacob-israel | Jacob (Israel) | 261 | low
+event:war-with-canaanites | War with Canaanites | 244 | low
+place:samaria | Samaria | 227 | low
+event:exodus-from-egypt | Exodus from Egypt | 223 | low
+event:prophecies-of-zechariah | Prophecies of Zechariah | 211 | low
+event:prophecies-of-hosea | Prophecies of Hosea | 197 | low
+person:joshua-1727 | Joshua | 189 | low
+person:simon-peter | Simon Peter | 178 | low
+place:canaan | Canaan | 177 | low
+event:olivet-discourse | Olivet Discourse | 166 | low
+place:gilead | Gilead | 166 | low
+place:moab-1 | Moab 1 | 162 | low
+person:joseph-son-of-jacob | Joseph (son of Jacob) | 155 | low
+person:esau-edom | Esau (Edom) | 151 | low
+place:moab | Moab | 149 | low
+person:moab | Moab | 149 | low
+place:zion-af20c46 | Zion | 148 | low
+event:prophecies-of-amos | Prophecies of Amos | 146 | low
+event:wilderness-wanderings | Wilderness Wanderings | 142 | low
+event:sermon-on-the-mount | Sermon on the Mount | 141 | low
+place:galilee | Galilee | 141 | low
+place:zion | Zion | 140 | low
+group:tribe-of-benjamin | Tribe of Benjamin | 139 | low
+event:second-missionary-journey | Second Missionary Journey | 138 | low
+person:pharaoh-of-the-exodus | Pharaoh (of the Exodus) | 135 | low
+event:upper-room-discourse | Upper Room Discourse | 125 | low
+event:resurrection-and-ascension | Resurrection and Ascension | 124 | low
+person:jeremiah-853 | Jeremiah | 124 | low
+place:jericho | Jericho | 121 | low
+person:joab-1617 | Joab | 119 | low
+place:ammon | Ammon | 118 | thin
+person:hezekiah-1512 | Hezekiah | 116 | low
+place:lebanon-720 | Lebanon | 113 | low
+group:kingdom-of-judah | Kingdom of Judah (southern kingdom) | 112 | low
+event:nehemiah-rebuilds-the-wall-of-jerusalem | Nehemiah rebuilds the wall of Jerusalem | 110 | low
+event:construction-of-solomons-temple | Construction of Solomon's Temple | 107 | low
+event:prophecies-of-micah | Prophecies of Micah | 105 | low
+event:crucifixion-and-burial | Crucifixion and Burial | 105 | low
+group:tribe-of-judah | Tribe of Judah | 103 | low
+event:the-last-supper | The Last Supper | 101 | low
+group:tribe-of-manasseh | Tribe of Manasseh | 98 | low
+place:judea | Judea | 96 | low
+event:ezra-reads-the-law | Ezra reads the Law | 95 | low
+place:midian | Midian | 95 | low
+person:elijah-1131 | Elijah | 92 | low
+place:syria-1 | Syria 1 | 89 | low
+place:gibeah-466 | Gibeah | 86 | low
+place:bethlehem-218 | Bethlehem | 84 | low
+person:jonathan-1692 | Jonathan | 83 | low
+event:deliverance-by-gideon | Deliverance by Gideon | 83 | low
+event:first-missionary-journey | First Missionary Journey | 82 | low
+person:jeroboam-872 | Jeroboam | 81 | low
+person:ahab-113 | Ahab | 80 | low
+place:negeb | Negeb | 79 | low
+event:exiles-return-with-zerubbabel | Exiles return with Zerubbabel | 77 | low
+place:beth-aven | Beth-aven | 76 | low
+event:7-years-of-famine | 7 years of famine | 76 | low
+place:syria | Syria | 75 | low
+event:prophecies-of-joel | Prophecies of Joel | 73 | low
+group:kingdom-of-israel | Kingdom of Israel (northern kingdom; also called Ephraim) | 71 | low
+place:gath | Gath | 70 | low
+person:daniel-975 | Daniel | 69 | low
+person:jehoshaphat-808 | Jehoshaphat | 69 | low
+place:gilgal-476 | Gilgal | 68 | low
+event:usurpation-by-abimelech | Usurpation by Abimelech | 64 | low
+place:ai-36 | Ai | 63 | low
+person:pharaoh-of-joseph | Pharaoh (of Joseph) | 63 | low
+event:construction-of-the-second-temple | Construction of the Second Temple | 62 | low
+place:bethel-of-palestine | Bethel (of Palestine) | 62 | low
+event:third-missionary-journey | Third Missionary Journey | 62 | low
+place:mizpah-811 | Mizpah | 62 | low
+person:eleazar-1062 | Eleazar | 61 | low
+event:david-kills-goliath | David Kills Goliath | 58 | low
+event:prophecies-of-habakkuk | Prophecies of Habakkuk | 56 | low
+group:tribe-of-dan | Tribe of Dan | 56 | low
+event:prophecies-of-malachi | Prophecies of Malachi | 55 | low
+place:beersheba | Beersheba | 55 | low
+person:asa-318 | Asa | 53 | low
+event:prophecies-of-zephaniah | Prophecies of Zephaniah | 53 | low
+group:tribe-of-reuben | Tribe of Reuben | 52 | low
+event:deliverance-by-barak-and-deborah | Deliverance by Barak And Deborah | 52 | low
+group:tribe-of-levi | Tribe of Levi | 52 | low
+person:zedekiah-1950 | Zedekiah | 52 | low
+person:baal-573 | Baal | 52 | low
+place:jezreel-643 | Jezreel | 51 | low
+group:tribe-of-ephraim | Tribe of Ephraim | 51 | low
+event:bread-of-life-sermon | Bread of Life Sermon | 50 | low
+person:mordecai-2107 | Mordecai | 50 | low
+place:mount-sinai | Mount Sinai | 50 | low
+event:daniel-interprets-nebuchadnezzars-dream | Daniel interprets Nebuchadnezzar's dream | 49 | low
+group:tribe-of-gad | Tribe of Gad | 49 | low
+person:josiah-1730 | Josiah | 49 | low
+event:prophecies-of-jonah | Prophecies of Jonah | 48 | low
+event:bethesda-pool-healing | Bethesda pool healing | 47 | low
+place:red-sea | Red Sea | 47 | low
+event:prophecies-of-nahum | Prophecies of Nahum | 47 | low
+person:jehu-817 | Jehu | 47 | low
+event:deliverance-by-jephthah | Deliverance by Jephthah | 47 | low
+event:feeding-of-five-thousand | Feeding of Five Thousand | 46 | low
+place:amalek | Amalek | 46 | low
+event:lazarus-raised-from-the-dead | Lazarus Raised from the Dead | 46 | low
+place:city-of-david | City of David | 46 | low
+event:triumphal-entry | Triumphal Entry | 45 | low
+place:dan-323 | Dan | 45 | low
+group:tribe-of-joseph | Tribe of Joseph | 44 | low
+place:mount-seir-852 | Mount Seir | 44 | low
+event:dividing-the-land | Dividing the land | 43 | low
+event:sodom-destroyed | Sodom Destroyed | 43 | low
+group:tribe-of-naphtali | Tribe of Naphtali | 43 | low
+event:ten-commandments-given | Ten Commandments Given | 42 | low
+place:arabah-79 | Arabah | 41 | low
+event:gadarene-demoniacs | Gadarene Demoniacs | 41 | low
+event:john-the-baptist-begins-ministry | John the Baptist Begins Ministry | 41 | low
+group:tribe-of-zebulun | Tribe of Zebulun | 40 | low
+person:zadok-2973 | Zadok | 40 | low
+event:mission-to-antioch-in-pisidia | Mission to Antioch in Pisidia | 40 | low
+event:fall-of-jerusalem | Fall of Jerusalem | 39 | low
+event:the-great-flood | The Great Flood | 38 | low
+place:sidon-494 | Sidon | 38 | low
+event:paul-goes-before-agrippa | Paul goes before Agrippa | 38 | low
+event:the-samaritan-woman | The Samaritan Woman | 38 | low
+event:prophecies-of-haggai | Prophecies of Haggai | 38 | low
+person:ahaz-118 | Ahaz | 37 | low
+group:tribe-of-asher | Tribe of Asher | 37 | low
+place:tarshish | Tarshish | 36 | low
+person:abimelech-41 | Abimelech | 36 | low
+place:cush | Cush | 35 | low
+place:beth-shemesh-234 | Beth-shemesh | 34 | low
+event:creation-of-all-things | Creation of all things | 34 | low
+event:the-transfiguration | The Transfiguration | 34 | low
+event:jerusalem-council | Jerusalem Council | 34 | low
+person:amaziah-214 | Amaziah | 34 | low
+person:uzziah-375 | Uzziah | 33 | low
+event:peter-meets-cornelius | Peter meets Cornelius | 33 | low
+event:healing-the-man-with-palsy | Healing the Man with Palsy | 33 | low
+place:ramah-972 | Ramah | 33 | low
+person:judah-patriarch | Judah (patriarch) | 32 | low
+person:asaph-levite | Asaph (Levite) | 32 | low
+place:mount-of-olives | Mount of Olives | 32 | low
+event:haman-plots-to-destroy-the-jews | Haman plots to destroy the Jews | 32 | low
+group:tribe-of-issachar | Tribe of Issachar | 32 | low
+place:libnah-728 | Libnah | 31 | low
+event:fall-of-babylon | Fall of Babylon | 31 | low
+person:nun | Nun | 30 | thin
+place:sidon-1093 | Sidon | 30 | low
+place:salt-sea | Salt Sea | 30 | thin
+person:nathan-2153 | Nathan | 29 | low
+place:mount-ephraim | Mount Ephraim | 29 | low
+event:daniel-in-the-lions-den | Daniel in the lions' den | 28 | low
+person:caleb-537 | Caleb | 28 | low
+place:geba-447 | Geba | 28 | low
+event:peter-preaches-at-pentecost | Peter preaches at Pentecost | 28 | low
+place:eden | Eden | 28 | low
+event:jesus-walks-on-water | Jesus Walks on Water | 27 | low
+place:judah | Judah | 27 | thin
+group:tribe-of-simeon | Tribe of Simeon | 27 | low
+person:jehoiada-793 | Jehoiada | 26 | low
+person:ahaziah-121 | Ahaziah | 26 | low
+person:gedaliah-1287 | Gedaliah | 26 | low
+place:ramah-975 | Ramah | 26 | low
+person:korah-levite | Korah (Levite) | 26 | low
+event:temptations-of-jesus | Temptations of Jesus | 26 | low
+place:mount-zion-abd9596 | Mount Zion | 25 | low
+place:en-mishpat | En-mishpat | 25 | thin
+place:hamath | Hamath | 25 | low
+event:the-fall | The Fall | 24 | low
+person:manasseh-son-of-hezekiah | Manasseh (son of Hezekiah) | 24 | low
+place:holy-place-1 | Holy Place 1 | 24 | low
+person:adonijah-97 | Adonijah | 24 | low
+place:east | East | 24 | thin
+event:70-sent-out | 70 Sent Out | 24 | low
+person:timotheus | Timotheus | 24 | thin
+event:birth-of-john-the-baptist | Birth of John the Baptist | 24 | low
+place:most-holy-place-2 | Most Holy Place 2 | 24 | low
+place:holy-place-2 | Holy Place 2 | 23 | low
+person:abimelech-king-of-gerar | Abimelech (King of Gerar) | 23 | low
+person:joash-1633 | Joash | 23 | low
+place:bethany-186 | Bethany | 23 | low
+person:nehemiah-2172 | Nehemiah | 23 | low
+person:benaiah-439 | Benaiah | 23 | low
+person:herod-antipas | Herod Antipas | 23 | low
+person:hiram-1532 | Hiram | 23 | low
+place:mount-carmel | Mount Carmel | 23 | low
+person:shaphan-2550 | Shaphan | 23 | low
+event:healing-blind-bartimaeus | Healing Blind Bartimaeus | 22 | low
+place:aroer-93 | Aroer | 22 | low
+place:river-of-arnon | River of Arnon | 22 | low
+place:goshen-490 | Goshen | 22 | low
+place:hazor-545 | Hazor | 22 | low
+place:lebo-hamath | Lebo-hamath | 22 | low
+person:ezra-1245 | Ezra | 22 | low
+place:riblah-1001 | Riblah | 22 | low
+event:ahasuerus-feasts-and-vashti-is-deposed | Ahasuerus feasts and Vashti is deposed | 22 | low
+event:creation-of-adam-and-eve | Creation of Adam and Eve | 22 | low
+place:gad | Gad | 21 | thin
+person:joshua-893 | Joshua | 21 | low
+event:jesus-and-nicodemus | Jesus and Nicodemus | 21 | low
+person:amnon-232 | Amnon | 21 | low
+event:prophecies-of-obadiah | Prophecies of Obadiah | 21 | low
+person:baruch-410 | Baruch | 21 | low
+place:hamath-1 | Hamath 1 | 21 | low
+place:mount-zion | Mount Zion | 21 | low
+event:fishers-of-men | Fishers of Men | 21 | low
+person:jehoiada-792 | Jehoiada | 21 | low
+person:ishmael-631 | Ishmael | 21 | low
+event:the-good-shepherd-teaching | The Good Shepherd Teaching | 21 | low
+event:god-instructs-noah-to-build-the-ark | God instructs Noah to build the ark | 20 | low
+place:debir-325 | Debir | 20 | low
+event:birth-of-jesus | Birth of Jesus | 20 | low
+place:succoth-1113 | Succoth | 20 | low
+event:esther-is-made-queen | Esther is made queen | 20 | low
+place:mount-hor-842 | Mount Hor | 20 | low
+person:jotham-1735 | Jotham | 20 | low
+person:hilkiah-1524 | Hilkiah | 20 | low
+person:abijah-38 | Abijah | 20 | low
+event:god-makes-a-covenant-with-noah | God makes a covenant with Noah | 20 | low
+place:dibon-331 | Dibon | 19 | low
+person:joash-1632 | Joash | 19 | low
+event:john-beheaded | John Beheaded | 19 | low
+place:jaar | Jaar | 19 | low
+event:paul-preaches-in-athens | Paul preaches in Athens | 19 | low
+event:healing-centurions-servant | Healing Centurion's Servant | 19 | low
+event:saul-is-converted | Saul is converted | 19 | low
+event:riot-in-ephesus | Riot in Ephesus | 19 | low
+person:joram-804 | Joram | 19 | low
+person:james-son-of-zebedee | James (Son of Zebedee) | 18 | low
+person:benjamin-patriarch | Benjamin (patriarch) | 18 | low
+event:abraham-and-lot-separate | Abraham and Lot Separate | 18 | low
+person:hadarezer | Hadarezer | 18 | thin
+event:mary-visits-elizabeth | Mary Visits Elizabeth | 18 | low
+person:ishmael-son-of-hagar | Ishmael (Son of Hagar) | 18 | low
+place:kedar | Kedar | 18 | low
+place:sheba | Sheba | 17 | low
+person:machir-1877 | Machir | 17 | low
+place:rabbah-1 | Rabbah 1 | 17 | low
+place:timnah-1164 | Timnah | 17 | low
+event:temple-presentation-of-jesus | Temple Presentation of Jesus | 17 | low
+person:ornan | Ornan | 17 | thin
+person:sisera-army-captain | Sisera (army captain) | 17 | low
+event:feeding-of-four-thousand | Feeding of Four Thousand | 17 | low
+person:micah-2049 | Micah | 17 | low
+event:peters-confession-upon-this-rock | Peter's Confession "Upon this Rock" | 16 | low
+person:jehoram-803 | Jehoram | 16 | low
+place:brook-kidron | Brook Kidron | 16 | low
+person:darius-978 | Darius | 16 | low
+place:beyond-the-river | Beyond the River | 16 | low
+place:river-244 | River | 16 | low
+place:zebulun | Zebulun | 16 | low
+person:phinehas-levite | Phinehas (Levite) | 16 | low
+place:naphtali | Naphtali | 16 | low
+event:deliverance-by-ehud | Deliverance by Ehud | 16 | low
+person:nethaniah-2198 | Nethaniah | 16 | low
+event:jesus-calls-matthew | Jesus Calls Matthew | 16 | low
+event:conversion-of-ethiopian-eunuch | Conversion of Ethiopian Eunuch | 15 | low
+person:joseph-marys-husband | Joseph (Mary's Husband) | 15 | low
+person:johanan-1666 | Johanan | 15 | low
+place:valley-of-hinnom | Valley of Hinnom | 15 | low
+person:amon-236 | Amon | 15 | low
+event:john-the-baptist-witnesses | John the Baptist Witnesses | 15 | low
+person:shechem-2588 | Shechem | 15 | low
+person:jephunneh-840 | Jephunneh | 15 | low
+event:temple-cleansed | Temple Cleansed | 15 | low
+person:athaliah-359 | Athaliah | 15 | low
+place:edrei-358 | Edrei | 15 | low
+event:matthias-replaces-judas | Matthias replaces Judas | 15 | low
+place:bozrah-256 | Bozrah | 15 | low
+person:pharaoh-2336 | Pharaoh | 15 | low
+event:healing-canaanite-daughter | Healing Canaanite Daughter | 15 | low
+person:shimei-2684 | Shimei | 15 | low
+person:philip-the-apostle | Philip the Apostle | 15 | low
+place:zin-1261 | Zin | 15 | low
+place:plain | Plain | 14 | thin
+person:mephibosheth-1999 | Mephibosheth | 14 | low
+place:beth-horon-214 | Beth-horon | 14 | low
+person:asahel-320 | Asahel | 14 | low
+person:jehoahaz-784 | Jehoahaz | 14 | low
+person:mary-magdalene | Mary Magdalene | 14 | low
+person:jeroboam-873 | Jeroboam | 14 | low
+place:benjamin-territory | Benjamin (Territory) | 14 | low
+person:abigail-26 | Abigail | 14 | low
+place:rabbah | Rabbah | 14 | low
+person:tamar-2822 | Tamar | 13 | low
+place:meribah-of-kadesh | Meribah (of Kadesh) | 13 | low
+place:samaria-2 | Samaria 2 | 13 | low
+person:ahimaaz-144 | Ahimaaz | 13 | low
+place:issachar | Issachar | 13 | thin
+person:kish-1784 | Kish | 13 | low
+place:wilderness-of-sinai | Wilderness of Sinai | 13 | low
+person:simeon-2741 | Simeon | 13 | low
+place:dedan | Dedan | 13 | thin
+place:kedesh-676 | Kedesh | 13 | low
+place:michmas | Michmas | 13 | thin
+person:omri-2243 | Omri | 13 | low
+person:hezron-1520 | Hezron | 13 | low
+event:the-annunciation | The Annunciation | 13 | low
+person:nadab-2128 | Nadab | 12 | low
+place:meshech | Meshech | 12 | low
+person:portius-festus | Portius Festus | 12 | low
+place:sea-of-chinnereth | Sea of Chinnereth | 12 | queued
+place:greece | Greece | 12 | thin
+place:sepharvaim | Sepharvaim | 12 | queued
+place:luz-737 | Luz | 12 | low
+place:paddan | Paddan | 12 | low
+person:agrippa | Agrippa | 12 | thin
+place:millo | Millo | 12 | queued
+place:saron | Saron | 12 | queued
+person:hur-1571 | Hur | 12 | low
+place:shunem | Shunem | 12 | queued
+place:arabia | Arabia | 12 | low
+place:reuben | Reuben | 12 | low
+place:south-3 | South 3 | 12 | low
+place:caphtor | Caphtor | 12 | low
+place:jarmuth-624 | Jarmuth | 12 | low
+person:levi-patriarch | Levi (patriarch) | 12 | low
+place:mount-tabor | Mount Tabor | 12 | low
+place:tahpanhes | Tahpanhes | 12 | queued
+place:mareshah | Mareshah | 12 | queued
+place:troas | Troas | 12 | queued
+place:jabesh-gilead | Jabesh-gilead | 12 | queued
+person:zerah-2984 | Zerah | 12 | low
+person:miriam-2087 | Miriam | 12 | low
+place:shur | Shur | 12 | queued
+person:heman-1490 | Heman | 12 | low
+person:eber-heber | Eber (Heber) | 12 | low
+place:mamre | Mamre | 12 | queued
+person:tobiah-2872 | Tobiah | 12 | low
+place:teman | Teman | 12 | queued
+person:josedech | Josedech | 12 | thin
+person:amminadab-228 | Amminadab | 11 | low
+person:ish-bosheth | Ish-bosheth | 11 | queued
+person:james-brother-of-jesus | James (Brother of Jesus) | 11 | low
+person:bathsheba | Bathsheba | 11 | queued
+person:ahimelech-126 | Ahimelech | 11 | low
+place:thebes | Thebes | 11 | queued
+person:nahshon | Nahshon | 11 | queued
+person:amasa-207 | Amasa | 11 | low
+person:manasseh-son-of-joseph | Manasseh (son of Joseph) | 11 | low
+place:beth-shan | Beth-shan | 11 | low
+place:baal-peor | Baal-peor | 11 | low
+person:haggai | Haggai | 11 | queued
+person:zebedee | Zebedee | 11 | queued
+person:japheth | Japheth | 11 | queued
+place:athens | Athens | 11 | queued
+place:naioth | Naioth | 11 | queued
+place:lod | Lod | 11 | queued
+person:pekah | Pekah | 11 | queued
+person:lazarus-1812 | Lazarus | 11 | queued
+person:ahijah-135 | Ahijah | 11 | low
+place:bethsaida | Bethsaida | 11 | low
+place:zobah | Zobah | 11 | queued
+person:amram-242 | Amram | 11 | low
+person:hannah | Hannah | 11 | queued
+place:bela | Bela | 11 | queued
+place:hazeroth | Hazeroth | 11 | queued
+place:ethiopia | Ethiopia | 11 | queued
+person:ephraim | Ephraim | 11 | queued
+place:ziph-1266 | Ziph | 11 | low
+person:naaman-2122 | Naaman | 11 | low
+person:mary-sister-of-lazarus | Mary (sister of Lazarus) | 11 | queued
+person:shealtiel | Shealtiel | 11 | queued
+person:melchisedec | Melchisedec | 11 | queued
+place:gilboa | Gilboa | 11 | queued
+place:gihon-473 | Gihon | 11 | low
+person:kedar | Kedar | 10 | queued
+person:ephron | Ephron | 10 | queued
+place:ophrah-914 | Ophrah | 10 | low
+person:seth | Seth | 10 | queued
+person:herod | Herod | 10 | queued
+place:gozan | Gozan | 10 | queued
+place:ophel | Ophel | 10 | queued
+place:beersheba-2 | Beersheba 2 | 10 | low
+person:apollos | Apollos | 10 | queued
+person:bilhah | Bilhah | 10 | queued
+place:pathros | Pathros | 10 | queued
+place:lud | Lud | 10 | low
+person:arphaxad | Arphaxad | 10 | queued
+person:artaxerxes-314 | Artaxerxes | 10 | low
+place:tubal | Tubal | 10 | low
+person:neriah | Neriah | 10 | queued
+place:abarim | Abarim | 10 | queued
+place:jeshimon | Jeshimon | 10 | queued
+place:elealeh | Elealeh | 10 | queued
+place:medeba | Medeba | 10 | queued
+person:elkanah-1168 | Elkanah | 10 | low
+person:barabbas | Barabbas | 10 | queued
+place:havvoth-jair | Havvoth-jair | 10 | low
+place:tarsus | Tarsus | 10 | queued
+place:jattir | Jattir | 10 | queued
+place:north | North | 10 | low
+place:ono | Ono | 10 | queued
+person:john-mark | John Mark | 10 | low
+person:nahor-brother-of-abraham | Nahor (brother of Abraham) | 10 | low
+place:kibroth-hattaavah | Kibroth-hattaavah | 10 | queued
+place:kadesh-barnea | Kadesh-barnea | 10 | queued
+person:enoch-father-of-methuselah | Enoch (father of Methuselah) | 10 | low
+place:rephidim | Rephidim | 10 | queued
+place:zeboiim | Zeboiim | 10 | low
+person:terah | Terah | 10 | queued
+person:izhar | Izhar | 10 | queued
+place:valley-of-achor | Valley of Achor | 10 | low
+place:gibbethon | Gibbethon | 10 | queued
+person:vashti | Vashti | 10 | queued
+place:corner-gate | Corner Gate | 10 | queued
+place:mount-ebal | Mount Ebal | 10 | low
+place:river-1010 | River | 10 | low
+place:kishon | Kishon | 10 | queued
+place:en-rogel | En-rogel | 10 | queued
+person:cornelius | Cornelius | 10 | queued
+person:sanballat | Sanballat | 10 | queued
+place:plain-of-jordan | Plain of Jordan | 10 | low
+place:paddan-aram | Paddan-aram | 10 | low
+place:admah | Admah | 10 | queued
+place:pamphylia | Pamphylia | 10 | queued
+place:aram-maacah | Aram-maacah | 9 | low
+place:kidron | Kidron | 9 | low
+person:gaal | Gaal | 9 | low
+person:abel | Abel | 9 | low
+place:derbe | Derbe | 9 | low
+person:jonadab-799 | Jonadab | 9 | low
+place:zoar | Zoar | 9 | low
+person:zelophehad | Zelophehad | 9 | low
+person:eliakim-1084 | Eliakim | 9 | low
+person:deborah-997 | Deborah | 9 | low
+place:beth-horon-733 | Beth-horon | 9 | low
+event:tower-of-babel | Tower of Babel | 9 | low
+place:elath | Elath | 9 | low
+person:hivite | Hivite | 9 | low
+person:zebah | Zebah | 9 | low
+place:valley-of-salt | Valley of Salt | 9 | low
+place:shittim | Shittim | 9 | low
+person:bethuel | Bethuel | 9 | low
+place:abel | Abel | 9 | low
+place:kir | Kir | 9 | low
+person:beor-466 | Beor | 9 | low
+place:mount-gerizim | Mount Gerizim | 9 | low
+place:rephaim | Rephaim | 9 | low
+place:pirathon | Pirathon | 9 | low
+place:massah | Massah | 9 | low
+person:zalmunna | Zalmunna | 9 | low
+person:laadan-1823 | Laadan | 9 | low
+person:caleb-538 | Caleb | 9 | low
+person:rezin-2435 | Rezin | 9 | low
+place:michmash | Michmash | 9 | low
+person:caiaphas | Caiaphas | 9 | low
+person:pharaoh-2332 | Pharaoh | 9 | low
+place:water-gate | Water Gate | 9 | low
+person:molech | Molech | 8 | low
+person:maachah-1841 | Maachah | 8 | low
+place:senir | Senir | 8 | low
+person:chemosh | Chemosh | 8 | low
+person:tubal | Tubal | 8 | low
+place:ashan | Ashan | 8 | low
+place:argob | Argob | 8 | low
+person:ehud-1039 | Ehud | 8 | low
+place:horesh | Horesh | 8 | low
+person:mary-wife-of-cleophas | Mary (wife of Cleophas) | 8 | low
+place:sin | Sin | 8 | low
+person:hananiah-1395 | Hananiah | 8 | low
+place:rimmon-1004 | Rimmon | 8 | low
+person:shelah | Shelah | 8 | low
+place:asshur | Asshur | 8 | low
+place:sheep-gate | Sheep Gate | 8 | low
+person:felix | Felix | 8 | low
+person:anak | Anak | 8 | low
+person:elisabeth | Elisabeth | 8 | low
+place:berea | Berea | 8 | low
+place:succoth-1114 | Succoth | 8 | low
+place:cana | Cana | 8 | low
+place:etham | Etham | 8 | low
+person:matthew | Matthew | 8 | low
+person:bichri | Bichri | 8 | low
+place:gaash | Gaash | 8 | low
+place:valley-of-jezreel | Valley of Jezreel | 8 | low
+person:belshazzar | Belshazzar | 8 | low
+place:italy | Italy | 8 | low
+person:pharaoh-nechoh | Pharaoh-nechoh | 8 | low
+place:beth-jeshimoth | Beth-jeshimoth | 8 | low
+person:dathan | Dathan | 8 | low
+person:menahem | Menahem | 8 | low
+person:joash-1630 | Joash | 8 | low
+person:queen-of-sheba | Queen of Sheba | 8 | low
+person:hanun-1404 | Hanun | 8 | low
+person:eliphaz-1144 | Eliphaz | 8 | low
+place:valley-of-rephaim | Valley of Rephaim | 8 | low
+place:mephaath | Mephaath | 8 | low
+person:enos | Enos | 8 | low
+person:darius-980 | Darius | 8 | low
+person:mahli-1889 | Mahli | 8 | low
+place:dor | Dor | 8 | low
+place:chephirah | Chephirah | 8 | low
+place:hazar-shual | Hazar-shual | 8 | low
+place:migdol | Migdol | 8 | low
+place:moladah | Moladah | 8 | low
+place:horonaim | Horonaim | 8 | low
+person:bezaleel-490 | Bezaleel | 8 | low
+person:uzzah | Uzzah | 8 | low
+person:peleg | Peleg | 8 | low
+person:salah | Salah | 8 | low
+place:kingdom-of-judah | Kingdom of Judah | 8 | low
+person:mushi | Mushi | 8 | low
+place:brook-eshcol | Brook Eshcol | 8 | low
+place:kedemoth | Kedemoth | 8 | low
+person:shebna-2577 | Shebna | 8 | low
+place:rehob-989 | Rehob | 8 | low
+place:elim | Elim | 8 | low
+person:dinah | Dinah | 8 | low
+place:bezer | Bezer | 8 | low
+place:thyatira | Thyatira | 8 | low
+place:zarephath | Zarephath | 8 | low
+place:antioch-pisidia | Antioch (Pisidia) | 8 | low
+place:baharum | Baharum | 8 | low
+place:oboth | Oboth | 8 | low
+place:valley-of-the-son-of-hinnom | Valley of the Son of Hinnom | 8 | low
+place:dung-gate | Dung Gate | 8 | low
+person:jehoahaz-2516 | Jehoahaz | 8 | low
+place:ur-of-the-chaldees | Ur of the Chaldees | 8 | low
+place:marah | Marah | 8 | low
+person:kadmiel | Kadmiel | 8 | low
+place:salecah | Salecah | 8 | low
+place:golan | Golan | 8 | low
+place:hazar-enan | Hazar-enan | 8 | low
+person:micah-2055 | Micah | 8 | low
+place:beth-peor | Beth-peor | 8 | low
+place:salem | Salem | 8 | low
+place:philippi | Philippi | 8 | low
+person:barzillai-411 | Barzillai | 7 | low
+place:arad | Arad | 7 | low
+person:methuselah | Methuselah | 7 | low
+event:stephen-is-stoned | Stephen is stoned | 7 | low
+place:peniel | Peniel | 7 | low
+person:tamar-2821 | Tamar | 7 | low
+place:forest | Forest | 7 | low
+person:dan | Dan | 7 | low
+person:zechariah-3004 | Zechariah | 7 | low
+place:mesopotamia | Mesopotamia | 7 | low
+person:zilpah | Zilpah | 7 | low
+place:beth-arabah | Beth-arabah | 7 | low
+place:eshtemoa | Eshtemoa | 7 | low
+place:jokneam | Jokneam | 7 | low
+place:rimmon-1003 | Rimmon | 7 | low
+place:maon | Maon | 7 | low
+person:zippor | Zippor | 7 | low
+person:dagon | Dagon | 7 | low
+person:the-giant-in-gath | the giant in Gath | 7 | low
+person:cainan-antediluvian-patriarch | Cainan (antediluvian patriarch) | 7 | low
+place:arimathea | Arimathea | 7 | low
+place:harim | Harim | 7 | low
+person:rahab | Rahab | 7 | low
+person:ahaziah-120 | Ahaziah | 7 | low
+person:shimei-2699 | Shimei | 7 | low
+place:golgotha | Golgotha | 7 | low
+place:lo-debar | Lo-debar | 7 | low
+person:mahalaleel-line-of-seth | Mahalaleel (line of Seth) | 7 | low
+person:rechab-2403 | Rechab | 7 | low
+person:amos-238 | Amos | 7 | low
+person:achan | Achan | 7 | low
+place:ibleam | Ibleam | 7 | low
+place:baal-meon | Baal-meon | 7 | low
+place:beth-zur | Beth-zur | 7 | low
+place:kir-hareseth | Kir-hareseth | 7 | low
+person:javan | Javan | 7 | low
+person:jared | Jared | 7 | low
+place:kiriath-arba | Kiriath-arba | 7 | low
+place:aram-naharaim | Aram-naharaim | 7 | low
+place:alexandria | Alexandria | 7 | low
+person:lamech-father-of-noah | Lamech (father of Noah) | 7 | low
+place:mount-hermon | Mount Hermon | 7 | low
+person:bela-436 | Bela | 7 | low
+place:sebam | Sebam | 7 | low
+person:jonadab-1688 | Jonadab | 7 | low
+person:nahor-father-of-terah | Nahor (father of Terah) | 7 | low
+person:stephen | Stephen | 7 | low
+place:lehi | Lehi | 7 | low
+person:meshech | Meshech | 7 | low
+place:halah | Halah | 7 | low
+place:fish-gate | Fish Gate | 7 | low
+place:phenicia | Phenicia | 7 | low
+person:elihu-1130 | Elihu | 7 | low
+place:besor | Besor | 6 | low
+place:pontus | Pontus | 6 | low
+place:gennesaret | Gennesaret | 6 | low
+person:milcah-wife-of-nahor | Milcah (wife of Nahor) | 6 | low
+place:hena | Hena | 6 | low
+person:jael | Jael | 6 | low
+place:field | Field | 6 | low
+place:hushah | Hushah | 6 | low
+person:jerahmeel-843 | Jerahmeel | 6 | low
+place:jezreel-3 | Jezreel 3 | 6 | low
+place:ezem | Ezem | 6 | low
+person:salmon | Salmon | 6 | low
+person:ebed-melech | Ebed-melech | 6 | low
+event:babylonian-captivity | Babylonian Captivity | 6 | low
+place:daberath | Daberath | 6 | low
+place:tob | Tob | 6 | low
+event:eutychus-revived | Eutychus revived | 6 | low
+person:er-1209 | Er | 6 | low
+event:fig-tree-cursed | Fig Tree Cursed | 6 | low
+person:ahimelech-149 | Ahimelech | 6 | low
+person:priscilla | Priscilla | 6 | low
+person:simon-the-pharisee | Simon the Pharisee | 6 | low
+place:heliopolis | Heliopolis | 6 | low
+person:zebulun | Zebulun | 6 | low
+person:jonathan-1693 | Jonathan | 6 | low
+place:decapolis | Decapolis | 6 | low
+place:habor | Habor | 6 | low
+place:baal-gad | Baal-gad | 6 | low
+place:zanoah-1239 | Zanoah | 6 | low
+place:ijon | Ijon | 6 | low
+place:vale-of-siddim | Vale of Siddim | 6 | low
+place:jotbathah | Jotbathah | 6 | low
+person:tilgath-pilneser | Tilgath-pilneser | 6 | low
+person:elishama-1155 | Elishama | 6 | low
+person:reu | Reu | 6 | low
+person:goliath | Goliath | 6 | low
+person:zechariah-3016 | Zechariah | 6 | low
+place:pool-691 | Pool | 6 | low
+person:elimelech | Elimelech | 6 | low
+person:phinehas-2350 | Phinehas | 6 | low
+place:perga | Perga | 6 | low
+place:syene | Syene | 6 | low
+person:eliab-1073 | Eliab | 6 | low
+person:herod-agrippa-i | Herod Agrippa I | 6 | low
+person:meraioth | Meraioth | 6 | low
+person:reuel-2430 | Reuel | 6 | low
+place:abel-meholah | Abel-meholah | 6 | low
+place:phrygia | Phrygia | 6 | low
+person:joktan | Joktan | 6 | low
+place:miletus | Miletus | 6 | low
+place:babylon-3 | Babylon 3 | 6 | low
+person:eliphaz-1145 | Eliphaz | 6 | low
+person:shishak | Shishak | 6 | low
+person:cush-son-of-ham | Cush (son of Ham) | 6 | low
+place:beth-hoglah | Beth-hoglah | 6 | low
+person:serug | Serug | 6 | low
+place:tema | Tema | 6 | low
+place:harosheth-hagoyim | Harosheth-hagoyim | 6 | low
+person:obadiah-2215 | Obadiah | 6 | low
+person:joseph-of-arimathea | Joseph (of Arimathea) | 6 | low
+person:zephaniah-3039 | Zephaniah | 6 | low
+place:akrabbim | Akrabbim | 6 | low
+place:magog | Magog | 6 | low
+person:bashemath | Bashemath | 6 | low
+place:baal-zephon | Baal-zephon | 6 | low
+place:ararat | Ararat | 6 | low
+person:ahinoam-153 | Ahinoam | 6 | low
+place:bethphage | Bethphage | 6 | low
+person:heber-1469 | Heber | 6 | low
+person:adah | Adah | 6 | low
+place:raamses | Raamses | 6 | low
+place:gath-rimmon-444 | Gath-rimmon | 6 | low
+place:carchemish | Carchemish | 6 | low
+place:valley-of-elah | Valley of Elah | 6 | low
+person:meremoth-2006 | Meremoth | 6 | low
+place:hachilah | Hachilah | 6 | low
+place:uz | Uz | 6 | low
+person:asher | Asher | 6 | low
+place:azmon | Azmon | 6 | low
+person:ammihud-223 | Ammihud | 6 | low
+place:gebal | Gebal | 6 | low
+place:ahava | Ahava | 6 | low
+person:othniel | Othniel | 6 | low
+place:bahurim | Bahurim | 6 | low
+place:hadid | Hadid | 6 | low
+place:achshaph | Achshaph | 6 | low
+person:onan | Onan | 6 | low
+place:sardis | Sardis | 6 | low
+person:naphtali | Naphtali | 6 | low
+person:nathanael | Nathanael | 6 | low
+place:aphek-73 | Aphek | 6 | low
+person:delilah | Delilah | 6 | low
+place:en-dor | En-dor | 6 | low
+person:ram-2391 | Ram | 6 | low
+place:baalah-135 | Baalah | 6 | low
+person:aquila | Aquila | 6 | low
+place:ariel | Ariel | 6 | low
+place:areopagus | Areopagus | 6 | low
+person:obed-2228 | Obed | 6 | low
+person:joah-1621 | Joah | 6 | low
+place:ephrath | Ephrath | 6 | low
+person:zedekiah-3029 | Zedekiah | 5 | low
+person:gideoni | Gideoni | 5 | low
+person:asshur | Asshur | 5 | low
+person:zuar | Zuar | 5 | low
+person:anah-248 | Anah | 5 | low
+person:pagiel | Pagiel | 5 | low
+person:shelumiel | Shelumiel | 5 | low
+person:eliab-1074 | Eliab | 5 | low
+place:beth-shean | Beth-shean | 5 | low
+person:shedeur | Shedeur | 5 | low
+person:abiel | Abiel | 5 | low
+person:tychicus | Tychicus | 5 | low
+place:penuel | Penuel | 5 | low
+place:sibmah | Sibmah | 5 | low
+place:lebanon-585 | Lebanon | 5 | low
+person:dishan | Dishan | 5 | low
+person:ocran | Ocran | 5 | low
+place:kerioth | Kerioth | 5 | low
+person:ananias-disciple-at-damascus | Ananias (Disciple at Damascus) | 5 | low
+person:talmon | Talmon | 5 | low
+person:kenaz-1778 | Kenaz | 5 | low
+place:antipatris | Antipatris | 5 | low
+person:gamaliel-1276 | Gamaliel | 5 | low
+person:aholiab | Aholiab | 5 | low
+place:tamar-1135 | Tamar | 5 | low
+person:eliasaph-1091 | Eliasaph | 5 | low
+person:chedorlaomer | Chedorlaomer | 5 | low
+person:hammedatha | Hammedatha | 5 | low
+place:jericho-2 | Jericho 2 | 5 | low
+person:ahira | Ahira | 5 | low
+person:hophni | Hophni | 5 | low
+place:solomons-portico | Solomon's Portico | 5 | low
+person:ebiasaph | Ebiasaph | 5 | low
+person:agag-109 | Agag | 5 | low
+person:nebajoth | Nebajoth | 5 | low
+person:elizur | Elizur | 5 | low
+person:pallu | Pallu | 5 | low
+person:pharaoh-2333 | Pharaoh | 5 | low
+place:sea-of-galilee | Sea of Galilee | 5 | low
+place:beer-lahai-roi | Beer-lahai-roi | 5 | low
+person:sherebiah-2667 | Sherebiah | 5 | low
+person:helon | Helon | 5 | low
+person:pashur-2283 | Pashur | 5 | low
+person:ezer-1238 | Ezer | 5 | low
+person:shobal-2719 | Shobal | 5 | low
+place:ebenezer | Ebenezer | 5 | low
+person:abishag | Abishag | 5 | low
+place:tishbe | Tishbe | 5 | low
+person:ebed-1027 | Ebed | 5 | low
+person:michael-2068 | Michael | 5 | low
+person:hanani-1379 | Hanani | 5 | low
+place:goiim | Goiim | 5 | low
+group:writing-prophets | Writing prophets | 5 | low
+person:gershom-1302 | Gershom | 5 | low
+person:magog | Magog | 5 | low
+person:eliab-1075 | Eliab | 5 | low
+person:bildad | Bildad | 5 | low
+place:tarshish-2 | Tarshish 2 | 5 | low
+person:pedahzur | Pedahzur | 5 | low
+place:soco | Soco | 5 | low
+person:james-son-of-alphaeus | James (Son of Alphaeus) | 5 | low
+person:diana | Diana | 5 | low
+place:moresheth | Moresheth | 5 | low
+person:nethaneel-2188 | Nethaneel | 5 | low
+place:zarethan | Zarethan | 5 | low
+person:shallum-2520 | Shallum | 5 | low
+person:shallum-2519 | Shallum | 5 | low
+person:adoniram | Adoniram | 5 | low
+person:abidan | Abidan | 5 | low
+person:hadad-1339 | Hadad | 5 | low
+place:chinnereth-293 | Chinnereth | 5 | low
+place:caphtor-a329990 | Caphtor | 5 | low
+place:eltolad | Eltolad | 5 | low
+person:ahitub-164 | Ahitub | 5 | low
+person:pharaoh-2330 | Pharaoh | 5 | low
+person:elizaphan-1189 | Elizaphan | 5 | low
+person:azariah-545 | Azariah | 5 | low
+person:shemaiah-2619 | Shemaiah | 5 | low
+place:azmaveth | Azmaveth | 5 | low
+place:libya | Libya | 5 | low
+person:zebul | Zebul | 5 | low
+person:hilkiah-1523 | Hilkiah | 5 | low
+place:sela | Sela | 5 | low
+place:meribah-of-horeb | Meribah (of Horeb) | 5 | low
+person:jehu-816 | Jehu | 5 | low
+person:ahilud | Ahilud | 5 | low
+person:beriah-478 | Beriah | 5 | low
+person:shammah-2700 | Shammah | 5 | low
+place:hahiroth | Hahiroth | 5 | low
+person:lotan | Lotan | 5 | low
+person:jason | Jason | 5 | low
+person:seraiah-2494 | Seraiah | 5 | low
+place:jekabzeel | Jekabzeel | 5 | low
+person:ahitub-163 | Ahitub | 5 | low
+person:benaiah-442 | Benaiah | 5 | low
+place:goshen-491 | Goshen | 5 | low
+person:zerahiah-3047 | Zerahiah | 5 | low
+place:mount-gilboa | Mount Gilboa | 5 | low
+person:nathan-2152 | Nathan | 5 | low
+person:sibbechai | Sibbechai | 5 | low
+person:nicodemus | Nicodemus | 5 | low
+person:tirzah | Tirzah | 5 | low
+place:nahalal | Nahalal | 5 | low
+person:zurishaddai | Zurishaddai | 5 | low
+person:hiram-1533 | Hiram | 5 | low
+place:mizpah-1 | Mizpah 1 | 5 | low
+person:zibeon-3062 | Zibeon | 5 | low
+person:akkub-181 | Akkub | 5 | low
+place:red-sea-2 | Red Sea 2 | 5 | low
+place:horse-gate | Horse Gate | 5 | low
+place:crete | Crete | 5 | low
+person:aholibamah-1761 | Aholibamah | 5 | low
+person:ammishaddai | Ammishaddai | 5 | low
+person:meshelemiah | Meshelemiah | 5 | low
+person:joses | Joses | 5 | low
+person:abinadab-641 | Abinadab | 5 | low
+place:juttah | Juttah | 5 | low
+person:aristarchus | Aristarchus | 5 | low
+place:beth-millo | Beth-millo | 5 | low
+place:shepham | Shepham | 5 | low
+person:ahiezer-131 | Ahiezer | 5 | low
+person:nimshi | Nimshi | 5 | low
+place:iye-abarim | Iye-abarim | 5 | low
+person:haggith | Haggith | 5 | low
+place:tabor-mountain | Tabor (Mountain) | 5 | low
+person:uri-2895 | Uri | 5 | low
+person:enan | Enan | 5 | low
+person:rehum-2413 | Rehum | 5 | low
+person:aholibah | Aholibah | 5 | low
+place:punon | Punon | 4 | low
+place:jogbehah | Jogbehah | 4 | low
+place:beth-marcaboth | Beth-marcaboth | 4 | low
+person:arioch | Arioch | 4 | low
+person:chenaanah-932 | Chenaanah | 4 | low
+person:ahaz-119 | Ahaz | 4 | low
+place:kanah-666 | Kanah | 4 | low
+person:james-the-less | James the Less (son of Mary) | 4 | low
+place:beth-anath | Beth-anath | 4 | low
+person:husham | Husham | 4 | low
+person:hatach | Hatach | 4 | low
+place:rameses | Rameses | 4 | low
+person:jobab-1641 | Jobab | 4 | low
+place:shimron | Shimron | 4 | low
+person:baal-zebub | Baal-zebub | 4 | low
+person:abinoam | Abinoam | 4 | low
+place:moreh-shechem | Moreh (Shechem) | 4 | low
+place:beth-shemesh-236 | Beth-shemesh | 4 | low
+person:zadok-2975 | Zadok | 4 | low
+place:philadelphia | Philadelphia | 4 | low
+person:gera-1299 | Gera | 4 | low
+place:cappadocia | Cappadocia | 4 | low
+place:nimrim | Nimrim | 4 | low
+place:gibeah-467 | Gibeah | 4 | low
+place:cenchreae | Cenchreae | 4 | low
+place:naamah-2 | Naamah 2 | 4 | low
+place:timnath-heres | Timnath-heres | 4 | low
+person:joel-1647 | Joel | 4 | low
+place:rock | Rock | 4 | low
+place:rezeph | Rezeph | 4 | low
+place:beth-togarmah | Beth-togarmah | 4 | low
+place:assos | Assos | 4 | low
+person:shaul-2477 | Shaul | 4 | low
+place:kue | Kue | 4 | low
+place:emmaus | Emmaus | 4 | low
+place:masrekah | Masrekah | 4 | low
+person:abiezer-763 | Abiezer | 4 | low
+person:jeremiah-854 | Jeremiah | 4 | low
+place:hilen | Hilen | 4 | low
+place:zered | Zered | 4 | low
+person:malchi-shua | Malchi-shua | 4 | low
+person:annas | Annas | 4 | low
+place:calah | Calah | 4 | low
+place:zalmonah | Zalmonah | 4 | low
+place:eglath-shelishiyah | Eglath-shelishiyah | 4 | low
+place:almon-diblathaim | Almon-diblathaim | 4 | low
+person:aholah | Aholah | 4 | low
+person:carmi-920 | Carmi | 4 | low
+person:hadad-1338 | Hadad | 4 | low
+place:ataroth-113 | Ataroth | 4 | low
+person:tola-2878 | Tola | 4 | low
+place:ham-2 | Ham 2 | 4 | low
+place:helkath | Helkath | 4 | low
+place:gob | Gob | 4 | low
+place:india | India | 4 | low
+person:heber-1470 | Heber | 4 | low
+place:rehob-987 | Rehob | 4 | low
+person:rehum-2414 | Rehum | 4 | low
+place:mount-paran | Mount Paran | 4 | low
+person:mahlon | Mahlon | 4 | low
+place:hethlon | Hethlon | 4 | low
+place:ephes-dammim | Ephes-dammim | 4 | low
+person:jeush-913 | Jeush | 4 | low
+place:new-gate | New Gate | 4 | low
+place:gilgal-477 | Gilgal | 4 | low
+place:sarid | Sarid | 4 | low
+person:lazarus-1811 | Lazarus | 4 | low
+place:baal-perazim | Baal-perazim | 4 | low
+person:elah-1045 | Elah | 4 | low
+person:simon-the-sorcerer | Simon the Sorcerer | 4 | low
+person:eliezer-1114 | Eliezer | 4 | low
+place:mount-shapher | Mount Shapher | 4 | low
+group:assyrians | Assyrians | 4 | low
+person:merab | Merab | 4 | low
+person:shimshai | Shimshai | 4 | low
+place:pethor | Pethor | 4 | low
+place:zaanannim | Zaanannim | 4 | low
+place:beth-nimrah | Beth-nimrah | 4 | low
+person:samlah | Samlah | 4 | low
+place:haradah | Haradah | 4 | low
+place:abdon | Abdon | 4 | low
+place:libnah-729 | Libnah | 4 | low
+person:oreb | Oreb | 4 | low
+place:achzib-19 | Achzib | 4 | low
+person:hashabiah-1434 | Hashabiah | 4 | low
+place:telassar | Telassar | 4 | low
+place:hauran | Hauran | 4 | low
+person:togarmah | Togarmah | 4 | low
+person:imla | Imla | 4 | low
+place:beth-pelet | Beth-pelet | 4 | low
+place:erech | Erech | 4 | low
+person:shethar-boznai | Shethar-boznai | 4 | low
+person:simon-father-of-judas-iscariot | Simon (father of Judas Iscariot) | 4 | low
+place:kishion | Kishion | 4 | low
+place:abronah | Abronah | 4 | low
+place:ophrah-913 | Ophrah | 4 | low
+person:azel | Azel | 4 | low
+person:amorite | Amorite | 4 | low
+person:hanoch | Hanoch | 4 | low
+group:samaritans | Samaritans | 4 | low
+place:caesarea-philippi | Caesarea Philippi | 4 | low
+person:geshem | Geshem | 4 | low
+place:cherith | Cherith | 4 | low
+place:cherub | Cherub | 4 | low
+place:achzib-18 | Achzib | 4 | low
+person:mahlah | Mahlah | 4 | low
+place:beautiful-gate | Beautiful Gate | 4 | low
+place:enaim | Enaim | 4 | low
+place:gittaim | Gittaim | 4 | low
+group:gentiles | Gentiles (the nations) | 4 | low
+person:jehoshaphat-806 | Jehoshaphat | 4 | low
+person:baanah-582 | Baanah | 4 | low
+place:kehelathah | Kehelathah | 4 | low
+person:nimrod | Nimrod | 4 | low
+place:pisidia | Pisidia | 4 | low
+person:pashur-2285 | Pashur | 4 | low
+place:gedor-455 | Gedor | 4 | low
+place:shaalabbin | Shaalabbin | 4 | low
+person:zabdi-2954 | Zabdi | 4 | low
+place:baalath-137 | Baalath | 4 | low
+person:joiada | Joiada | 4 | low
+place:paphos | Paphos | 4 | low
+place:makheloth | Makheloth | 4 | low
+person:shavsha | Shavsha | 4 | low
+place:valley-of-jiphthahel | Valley of Jiphthahel | 4 | low
+place:zela | Zela | 4 | low
+place:gethsemane | Gethsemane | 4 | low
+place:mount-nebo | Mount Nebo | 4 | low
+person:zophar | Zophar | 4 | low
+person:uzzi-2917 | Uzzi | 4 | low
+place:broad-wall | Broad Wall | 4 | low
+place:beth-haccherem | Beth-haccherem | 4 | low
+place:bozkath | Bozkath | 4 | low
+person:mattaniah-1951 | Mattaniah | 4 | low
+person:mizraim | Mizraim | 4 | low
+person:gemariah-1296 | Gemariah | 4 | low
+place:terah | Terah | 4 | low
+place:pelusium | Pelusium | 4 | low
+person:jezaniah | Jezaniah | 4 | low
+person:bartholomew | Bartholomew | 4 | low
+person:azariah-379 | Azariah | 4 | low
+place:janoah-621 | Janoah | 4 | low
+person:toi | Toi | 4 | low
+place:pergamum | Pergamum | 4 | low
+person:eliashib-1100 | Eliashib | 4 | low
+place:bezek-245 | Bezek | 4 | low
+place:spain | Spain | 4 | low
+place:kittim | Kittim | 4 | low
+place:ellasar | Ellasar | 4 | low
+person:shaul-2562 | Shaul | 4 | low
+place:minnith | Minnith | 4 | low
+place:gudgodah | Gudgodah | 4 | low
+place:dothan | Dothan | 4 | low
+place:en-shemesh | En-shemesh | 4 | low
+place:avith | Avith | 4 | low
+person:gabriel | Gabriel | 4 | low
+place:zin-1262 | Zin | 4 | low
+place:dophkah | Dophkah | 4 | low
+place:highway | Highway | 4 | low
+place:beth-horon-734 | Beth-horon | 4 | low
+person:milcah-daughter-of-zelophehad | Milcah (daughter of Zelophehad) | 4 | low
+place:gallim | Gallim | 4 | low
+person:eve | Eve | 4 | low
+place:luhith | Luhith | 4 | low
+person:seraiah-2498 | Seraiah | 4 | low
+place:moserah | Moserah | 4 | low
+place:ulai | Ulai | 4 | low
+place:rimmon-perez | Rimmon-perez | 4 | low
+place:akeldama | Akeldama | 4 | low
+place:anab | Anab | 4 | low
+place:gederah | Gederah | 4 | low
+place:rissah | Rissah | 4 | low
+person:elah-1046 | Elah | 4 | low
+person:eglon | Eglon | 4 | low
+person:joiarib-797 | Joiarib | 4 | low
+place:babel | Babel | 4 | low
+place:en-gannim-388 | En-gannim | 4 | low
+person:rechab-2402 | Rechab | 4 | low
+place:immer | Immer | 4 | low
+person:lydia | Lydia | 4 | low
+person:abinadab-43 | Abinadab | 4 | low
+place:tel-melah | Tel-melah | 4 | low
+place:madon | Madon | 4 | low
+place:madmannah | Madmannah | 4 | low
+place:mysia | Mysia | 4 | low
+place:etam-414 | Etam | 4 | low
+person:rizpah | Rizpah | 4 | low
+place:bamoth | Bamoth | 4 | low
+place:shaaraim-1055 | Shaaraim | 4 | low
+place:bamoth-baal | Bamoth-baal | 4 | low
+person:pharaoh-during-abrahams-journey | Pharaoh (during Abraham's Journey) | 4 | low
+person:herodias | Herodias | 4 | low
+person:jonas | Jonas | 4 | low
+place:zedad | Zedad | 4 | low
+place:mashal | Mashal | 4 | low
+person:seir | Seir | 4 | low
+person:lamech-descendant-of-cain | Lamech (descendant of Cain) | 4 | low
+place:gath-hepher | Gath-hepher | 4 | low
+place:uphaz | Uphaz | 4 | low
+place:mithkah | Mithkah | 4 | low
+place:rogelim | Rogelim | 4 | low
+person:ephratah | Ephratah | 4 | low
+place:nephtoah | Nephtoah | 4 | low
+person:jether-907 | Jether | 4 | low
+person:keturah | Keturah | 4 | low
+place:rithmah | Rithmah | 4 | low
+place:smyrna | Smyrna | 4 | low
+place:valley-of-jehoshaphat | Valley of Jehoshaphat | 4 | low
+place:gilo | Gilo | 4 | low
+place:chorazin | Chorazin | 4 | low
+place:dinhabah | Dinhabah | 4 | low
+person:jaalam | Jaalam | 4 | low
+place:on | On | 4 | low
+person:jotham-1734 | Jotham | 4 | low
+person:shobach | Shobach | 4 | low
+place:uzza | Uzza | 4 | low
+person:shemaiah-2638 | Shemaiah | 4 | low
+person:dishon-1016 | Dishon | 4 | low
+person:aiah | Aiah | 4 | low
+place:rehoboth-991 | Rehoboth | 4 | low
+person:hanameel | Hanameel | 4 | low
+place:thebez | Thebez | 4 | low
+place:laish | Laish | 4 | low
+person:hosah | Hosah | 4 | low
+person:jedaiah-752 | Jedaiah | 4 | low
+person:hoglah | Hoglah | 4 | low
+place:arvad | Arvad | 4 | low
+person:josiah-1731 | Josiah | 4 | low
+place:hepher | Hepher | 4 | low
+place:kenath | Kenath | 4 | low
+person:shallum-2514 | Shallum | 4 | low
+place:hiddekel | Hiddekel | 4 | low
+place:adummim | Adummim | 4 | low
+place:tel-harsha | Tel-harsha | 4 | low
+person:shobal-2720 | Shobal | 4 | low
+person:jamin-720 | Jamin | 4 | low
+person:jachin-679 | Jachin | 4 | low
+person:tatnai | Tatnai | 4 | low
+place:alush | Alush | 4 | low
+person:simon-zelotes | Simon Zelotes | 4 | low
+place:beth-aven-1 | Beth-aven 1 | 4 | low
+group:babylonians | Babylonians (Chaldeans) | 4 | low
+place:beth-rehob | Beth-rehob | 4 | low
+place:geliloth | Geliloth | 4 | low
+place:peor | Peor | 4 | low
+place:bene-jaakan | Bene-jaakan | 4 | low
+person:iddo-1595 | Iddo | 4 | low
+person:nadab-2129 | Nadab | 4 | low
+place:valley-of-hamongog | Valley of Hamongog | 4 | low
+person:shaphat-2553 | Shaphat | 4 | low
+place:bochim | Bochim | 4 | low
+place:javan | Javan | 4 | low
+place:helam | Helam | 4 | low
+place:mattanah | Mattanah | 4 | low
+person:chimham | Chimham | 4 | low
+person:korah-1793 | Korah | 4 | low
+place:zaphon | Zaphon | 4 | low
+person:ahijah-136 | Ahijah | 4 | low
+person:doeg | Doeg | 4 | low
+person:abishua-51 | Abishua | 4 | low
+place:kain | Kain | 4 | low
+place:kiriath-sepher | Kiriath-sepher | 4 | low
+person:jeiel-827 | Jeiel | 4 | low
+person:zerah-3102 | Zerah | 4 | low
+place:hashmonah | Hashmonah | 4 | low
+place:misrephoth-maim | Misrephoth-maim | 4 | low
+group:the-twelve-apostles | The Twelve apostles | 4 | low
+place:pekod | Pekod | 4 | low
+place:tahath | Tahath | 4 | low
+person:jemuel | Jemuel | 4 | low
+place:bithynia | Bithynia | 4 | low
+person:achsah | Achsah | 4 | low
+place:taberah | Taberah | 4 | low
+place:maacah | Maacah | 4 | low
+place:beth-eked | Beth-eked | 4 | low
+place:most-holy-place-1 | Most Holy Place 1 | 4 | low
+covenant:new-covenant | New covenant | 4 | low
+person:jehiel-771 | Jehiel | 4 | low
+person:hosea | Hosea | 3 | low
+person:malluch-1921 | Malluch | 3 | low
+person:sheshai | Sheshai | 3 | low
+group:seven-churches | Seven churches of Asia | 3 | low
+person:azariah-543 | Azariah | 3 | low
+person:pekahiah | Pekahiah | 3 | low
+group:ammonites | Ammonites | 3 | low
+person:zuph | Zuph | 3 | low
+person:iddo-1594 | Iddo | 3 | low
+person:augustus | Augustus | 3 | low
+person:jehudi | Jehudi | 3 | low
+group:romans | Romans | 3 | low
+person:shobab-2715 | Shobab | 3 | low
+person:ahiman-146 | Ahiman | 3 | low
+place:esau | Esau | 3 | low
+person:phichol | Phichol | 3 | low
+person:zachariah | Zachariah | 3 | low
+place:ashnah | Ashnah | 3 | low
+person:bigvai-497 | Bigvai | 3 | low
+person:serah | Serah | 3 | low
+person:demetrius | Demetrius | 3 | low
+person:carmi-921 | Carmi | 3 | low
+person:malchiel | Malchiel | 3 | low
+person:hegai | Hegai | 3 | low
+person:ammiel-221 | Ammiel | 3 | low
+place:nobah | Nobah | 3 | low
+group:kings-of-israel-united | Kings of the united monarchy | 3 | low
+person:imnah-1616 | Imnah | 3 | low
+place:old-gate | Old Gate | 3 | low
+person:guni-1330 | Guni | 3 | low
+place:hazar-susah | Hazar-susah | 3 | low
+person:amariah-204 | Amariah | 3 | low
+person:ahisamach | Ahisamach | 3 | low
+person:timna | Timna | 3 | low
+person:bebai-420 | Bebai | 3 | low
+person:shemaiah-2643 | Shemaiah | 3 | low
+person:nepheg-2179 | Nepheg | 3 | low
+person:hamutal | Hamutal | 3 | low
+person:arba | Arba | 3 | low
+place:zaphon-2 | Zaphon 2 | 3 | low
+place:ataroth-addar | Ataroth-addar | 3 | low
+person:shuah-2728 | Shuah | 3 | low
+person:amaziah-217 | Amaziah | 3 | low
+group:israelites | Israelites | 3 | low
+person:shupham | Shupham | 3 | low
+group:moabites | Moabites | 3 | low
+person:bernice | Bernice | 3 | low
+place:forest-of-ephraim | Forest of Ephraim | 3 | low
+place:ramoth-981 | Ramoth | 3 | low
+person:asaph-329 | Asaph | 3 | low
+person:shemida | Shemida | 3 | low
+place:senaah | Senaah | 3 | low
+place:siloam | Siloam | 3 | low
+place:south | South | 3 | low
+place:hammath | Hammath | 3 | low
+person:eleazar-1065 | Eleazar | 3 | low
+place:heleph | Heleph | 3 | low
+person:isui | Isui | 3 | low
+person:ahio-154 | Ahio | 3 | low
+place:azazel-ab9a5ec | Azazel | 3 | low
+place:beth-aven-2 | Beth-aven 2 | 3 | low
+place:eloth | Eloth | 3 | low
+person:dodo-1021 | Dodo | 3 | low
+place:ether | Ether | 3 | low
+person:shubael-2579 | Shubael | 3 | low
+person:zillah | Zillah | 3 | low
+group:egyptians | Egyptians | 3 | low
+person:berechiah-469 | Berechiah | 3 | low
+person:zipporah | Zipporah | 3 | low
+person:gatam | Gatam | 3 | low
+person:azgad-552 | Azgad | 3 | low
+person:hamul | Hamul | 3 | low
+place:lydda | Lydda | 3 | low
+place:arumah | Arumah | 3 | low
+person:sheshan | Sheshan | 3 | low
+person:elishama-1160 | Elishama | 3 | low
+person:poti-pherah | Poti-pherah | 3 | low
+person:puah-2355 | Puah | 3 | low
+person:jokshan | Jokshan | 3 | low
+person:ezra-1246 | Ezra | 3 | low
+place:attalia | Attalia | 3 | low
+person:demas | Demas | 3 | low
+person:erastus | Erastus | 3 | low
+person:shimron | Shimron | 3 | low
+place:pi-hahiroth | Pi-hahiroth | 3 | low
+person:ashtoreth | Ashtoreth | 3 | low
+group:herodians | Herodians | 3 | low
+person:gera-1298 | Gera | 3 | low
+person:jude | Jude | 3 | low
+person:jedaiah-753 | Jedaiah | 3 | low
+person:asahiah | Asahiah | 3 | low
+place:abel-mizraim | Abel-mizraim | 3 | low
+person:benaiah-440 | Benaiah | 3 | low
+person:heleb | Heleb | 3 | low
+person:shalmaneser | Shalmaneser | 3 | low
+person:shebaniah-2573 | Shebaniah | 3 | low
+place:hazazon-tamar | Hazazon-tamar | 3 | low
+person:achbor-62 | Achbor | 3 | low
+person:huram-1569 | Huram | 3 | low
+person:elpaal | Elpaal | 3 | low
+person:shillem | Shillem | 3 | low
+place:beth-haram | Beth-haram | 3 | low
+person:gallio | Gallio | 3 | low
+place:red-sea-3 | Red Sea 3 | 3 | low
+person:epaphras | Epaphras | 3 | low
+person:shebaniah-2574 | Shebaniah | 3 | low
+person:moadiah | Moadiah | 3 | low
+place:gerasa | Gerasa | 3 | low
+person:simon-2749 | Simon | 3 | low
+group:levites | Levites | 3 | low
+person:zeresh | Zeresh | 3 | low
+place:kabzeel | Kabzeel | 3 | low
+person:zacchaeus | Zacchaeus | 3 | low
+person:elnathan-1181 | Elnathan | 3 | low
+place:aphek-72 | Aphek | 3 | low
+place:put | Put | 3 | low
+place:perez-uzza | Perez-uzza | 3 | low
+person:jeroham-874 | Jeroham | 3 | low
+person:abijah-37 | Abijah | 3 | low
+person:sherebiah-2668 | Sherebiah | 3 | low
+person:omar | Omar | 3 | low
+person:on | On | 3 | low
+person:ahitub-165 | Ahitub | 3 | low
+person:zaccur-2965 | Zaccur | 3 | low
+person:dorcas | Dorcas | 3 | low
+person:hadad-1342 | Hadad | 3 | low
+person:anah-247 | Anah | 3 | low
+person:talmai-2819 | Talmai | 3 | low
+person:johanan-1698 | Johanan | 3 | low
+person:eliashib-1099 | Eliashib | 3 | low
+person:phut | Phut | 3 | low
+person:miniamin-2077 | Miniamin | 3 | low
+place:telaim | Telaim | 3 | low
+person:ginnethon | Ginnethon | 3 | low
+group:philistines | Philistines | 3 | low
+person:obadiah-2219 | Obadiah | 3 | low
+person:jabesh | Jabesh | 3 | low
+place:calneh | Calneh | 3 | low
+person:milcom | Milcom | 3 | low
+person:bakbukiah | Bakbukiah | 3 | low
+place:migron | Migron | 3 | low
+person:michah | Michah | 3 | low
+place:timnah-3 | Timnah 3 | 3 | low
+person:zeeb | Zeeb | 3 | low
+person:rimmon | Rimmon | 3 | low
+person:trophimus | Trophimus | 3 | low
+person:artaxerxes-313 | Artaxerxes | 3 | low
+person:elihu-1126 | Elihu | 3 | low
+person:helez-1482 | Helez | 3 | low
+place:en-tappuah | En-tappuah | 3 | low
+person:ikkesh | Ikkesh | 3 | low
+group:amalekites | Amalekites | 3 | low
+person:jahzeel | Jahzeel | 3 | low
+person:ashbel | Ashbel | 3 | low
+place:havilah-of-arabia | Havilah (of Arabia) | 3 | low
+person:shephatiah-2661 | Shephatiah | 3 | low
+person:parosh-2274 | Parosh | 3 | low
+person:maaseiah-1866 | Maaseiah | 3 | low
+place:eden-2 | Eden 2 | 3 | low
+place:geder | Geder | 3 | low
+person:achbor-63 | Achbor | 3 | low
+place:baal | Baal | 3 | low
+person:machir-1878 | Machir | 3 | low
+group:sadducees | Sadducees | 3 | low
+person:eliphalet | Eliphalet | 3 | low
+person:maharai | Maharai | 3 | low
+place:jabneel-613 | Jabneel | 3 | low
+place:kedesh-4 | Kedesh 4 | 3 | low
+group:scribes | Scribes | 3 | low
+person:eliada-1078 | Eliada | 3 | low
+person:abigail-27 | Abigail | 3 | low
+place:ataroth-114 | Ataroth | 3 | low
+person:nahath-2876 | Nahath | 3 | low
+person:philip-2345 | Philip | 3 | low
+person:arad | Arad | 3 | low
+person:bukki-523 | Bukki | 3 | low
+person:shemiramoth-2651 | Shemiramoth | 3 | low
+person:elishua | Elishua | 3 | low
+person:memucan | Memucan | 3 | low
+person:ashkenaz | Ashkenaz | 3 | low
+place:canneh | Canneh | 3 | low
+person:gareb | Gareb | 3 | low
+place:betah | Betah | 3 | low
+place:lycaonia | Lycaonia | 3 | low
+person:joiakim | Joiakim | 3 | low
+place:mizpah-4 | Mizpah 4 | 3 | low
+person:jediael-757 | Jediael | 3 | low
+person:nahash-2137 | Nahash | 3 | low
+person:hashum-1446 | Hashum | 3 | low
+place:azazel | Azazel | 3 | low
+person:adonikam | Adonikam | 3 | low
+person:mizzah | Mizzah | 3 | low
+person:zattu | Zattu | 3 | low
+place:ivvah-a9ac5f9 | Ivvah | 3 | low
+person:abinadab-44 | Abinadab | 3 | low
+person:talmai-2818 | Talmai | 3 | low
+group:edomites | Edomites | 3 | low
+place:aphek-71 | Aphek | 3 | low
+person:adoni-bezek | Adoni-bezek | 3 | low
+place:meribah-kadesh | Meribah-kadesh | 3 | low
+person:nahath-2146 | Nahath | 3 | low
+person:chilion | Chilion | 3 | low
+person:nahash-2136 | Nahash | 3 | low
+person:jeremiah-848 | Jeremiah | 3 | low
+place:fair-havens | Fair Havens | 3 | low
+person:stephanas | Stephanas | 3 | low
+place:bethsaida-2 | Bethsaida 2 | 3 | low
+person:bilgah-501 | Bilgah | 3 | low
+place:sirion | Sirion | 3 | low
+person:zerah-3043 | Zerah | 3 | low
+person:becher-423 | Becher | 3 | low
+person:ananias-husband-of-sapphira | Ananias (Husband of Sapphira) | 3 | low
+person:esar-haddon | Esar-haddon | 3 | low
+person:azariah-378 | Azariah | 3 | low
+group:priests-aaronic | Aaronic priests | 3 | low
+person:eliab-1077 | Eliab | 3 | low
+person:luke | Luke | 3 | low
+person:jashub-1638 | Jashub | 3 | low
+person:meshullam-2031 | Meshullam | 3 | low
+person:judas-barsabas | Judas Barsabas | 3 | low
+person:ibhar | Ibhar | 3 | low
+person:zepho | Zepho | 3 | low
+person:shemaiah-2627 | Shemaiah | 3 | low
+person:hodevah | Hodevah | 3 | low
+place:harod | Harod | 3 | low
+group:canaanites | Canaanites | 3 | low
+person:rehabiah | Rehabiah | 3 | low
+person:adin-86 | Adin | 3 | low
+place:hammon | Hammon | 3 | low
+place:pai | Pai | 3 | low
+person:shammah-2538 | Shammah | 3 | low
+place:mahaneh-dan | Mahaneh-dan | 3 | low
+person:asenath | Asenath | 3 | low
+person:mamre | Mamre | 3 | low
+person:ira-609 | Ira | 3 | low
+group:twelve-tribes | Twelve tribes of Israel | 3 | low
+person:naamah | Naamah | 3 | low
+place:addon | Addon | 3 | low
+group:pharisees | Pharisees | 3 | low
+place:neah | Neah | 3 | low
+place:rahab | Rahab | 3 | low
+person:kenaz-1776 | Kenaz | 3 | low
+person:hori-1552 | Hori | 3 | low
+person:kish-1785 | Kish | 3 | low
+place:cuth | Cuth | 3 | low
+person:shuthelah-2734 | Shuthelah | 3 | low
+person:mikloth-2078 | Mikloth | 3 | low
+person:jezer | Jezer | 3 | low
+person:gedor | Gedor | 3 | low
+place:city-of-palms-1 | City of Palms 1 | 3 | low
+place:bath-rabbim | Bath-rabbim | 2 | low
+place:gareb | Gareb | 2 | low
+place:atad | Atad | 2 | low
+place:jorkeam | Jorkeam | 2 | low
+person:amon-218 | Amon | 2 | low
+person:jehoshabeath | Jehoshabeath | 2 | low
+place:shaphir | Shaphir | 2 | low
+person:hanani-1382 | Hanani | 2 | low
+person:pedaiah-2293 | Pedaiah | 2 | low
+place:sea-of-tiberias | Sea of Tiberias | 2 | low
+place:mortar | Mortar | 2 | low
+person:joram-1705 | Joram | 2 | low
+place:harod-2 | Harod 2 | 2 | low
+place:migdol-3 | Migdol 3 | 2 | low
+person:hachaliah | Hachaliah | 2 | low
+person:massa | Massa | 2 | low
+person:sered | Sered | 2 | low
+place:adoraim | Adoraim | 2 | low
+place:betonim | Betonim | 2 | low
+place:holon-572 | Holon | 2 | low
+person:hirah | Hirah | 2 | low
+person:zur-3111 | Zur | 2 | low
+place:mount-seir-853 | Mount Seir | 2 | low
+person:simon-2748 | Simon | 2 | low
+person:elhanan-1070 | Elhanan | 2 | low
+person:tabbaoth | Tabbaoth | 2 | low
+place:rehoboth-990 | Rehoboth | 2 | low
+person:hasshub | Hasshub | 2 | low
+place:sirah | Sirah | 2 | low
+place:zereth-shahar | Zereth-shahar | 2 | low
+person:nohah | Nohah | 2 | low
+person:hasupha | Hasupha | 2 | low
+place:ophni | Ophni | 2 | low
+person:melzar | Melzar | 2 | low
+place:siphmoth | Siphmoth | 2 | low
+person:jesharelah | Jesharelah | 2 | low
+place:gimzo | Gimzo | 2 | low
+place:bilhah | Bilhah | 2 | low
+person:romamti-ezer | Romamti-ezer | 2 | low
+place:sitnah | Sitnah | 2 | low
+place:zephath | Zephath | 2 | low
+place:abiezer | Abiezer | 2 | low
+person:hattil | Hattil | 2 | low
+person:jether-654 | Jether | 2 | low
+person:zibeon-3061 | Zibeon | 2 | low
+place:arab | Arab | 2 | low
+place:shihor-1 | Shihor 1 | 2 | low
+place:manahath | Manahath | 2 | low
+person:gamaliel-1277 | Gamaliel | 2 | low
+place:jeruel | Jeruel | 2 | low
+person:ziph | Ziph | 2 | low
+place:mishal | Mishal | 2 | low
+place:dabbesheth | Dabbesheth | 2 | low
+place:mozah | Mozah | 2 | low
+place:hazar-addar | Hazar-addar | 2 | low
+place:shimron-meron | Shimron-meron | 2 | low
+person:abijah-36 | Abijah | 2 | low
+place:elon | Elon | 2 | low
+place:adami-nekeb | Adami-nekeb | 2 | low
+person:eliel-1110 | Eliel | 2 | low
+place:mezahab | Mezahab | 2 | low
+person:tahrea | Tahrea | 2 | low
+person:zohar | Zohar | 2 | low
+person:besai | Besai | 2 | low
+place:madmen | Madmen | 2 | low
+person:jochebed | Jochebed | 2 | low
+place:beth-car | Beth-car | 2 | low
+place:hannathon | Hannathon | 2 | low
+person:bohan | Bohan | 2 | low
+person:nekoda-2175 | Nekoda | 2 | low
+person:ahiam | Ahiam | 2 | low
+place:mount-moriah | Mount Moriah | 2 | low
+person:rab-mag | Rab-mag | 2 | low
+person:hagabah | Hagabah | 2 | low
+person:elhanan-1071 | Elhanan | 2 | low
+place:raamah | Raamah | 2 | low
+person:hazarmaveth | Hazarmaveth | 2 | low
+place:casiphia | Casiphia | 2 | low
+place:moreh-little-hermon | Moreh (little Hermon) | 2 | low
+place:silla | Silla | 2 | low
+person:padon | Padon | 2 | low
+place:dilean | Dilean | 2 | low
+person:manahath | Manahath | 2 | low
+place:zemaraim | Zemaraim | 2 | low
+person:obadiah-2218 | Obadiah | 2 | low
+person:shimei-2692 | Shimei | 2 | low
+place:atroth-shophan | Atroth-shophan | 2 | low
+person:tibni | Tibni | 2 | low
+person:irijah | Irijah | 2 | low
+place:dura | Dura | 2 | low
+person:hushim-1579 | Hushim | 2 | low
+place:hammoth-dor | Hammoth-dor | 2 | low
+place:gath-2 | Gath 2 | 2 | low
+place:beth-haggan | Beth-haggan | 2 | low
+place:me-jarkon | Me-jarkon | 2 | low
+place:beth-tappuah | Beth-tappuah | 2 | low
+person:mattaniah-1959 | Mattaniah | 2 | low
+place:tahtimhodshi | Tahtimhodshi | 2 | low
+person:hananiah-1384 | Hananiah | 2 | low
+place:abel-keramim | Abel-keramim | 2 | low
+place:maroth | Maroth | 2 | low
+place:kiriath-baal | Kiriath-baal | 2 | low
+person:nathan-2154 | Nathan | 2 | low
+place:beth-shemesh-235 | Beth-shemesh | 2 | low
+person:bezai-488 | Bezai | 2 | low
+place:valley-of-slaughter | Valley of Slaughter | 2 | low
+person:caphthorim | Caphthorim | 2 | low
+person:pelatiah-2307 | Pelatiah | 2 | low
+person:almodad | Almodad | 2 | low
+person:amasai-209 | Amasai | 2 | low
+place:eltekon | Eltekon | 2 | low
+place:rabbith | Rabbith | 2 | low
+place:rakkon | Rakkon | 2 | low
+place:biziothiah | Biziothiah | 2 | low
+person:eldad | Eldad | 2 | low
+place:sansannah | Sansannah | 2 | low
+person:seba | Seba | 2 | low
+place:nophah | Nophah | 2 | low
+person:delaiah-1002 | Delaiah | 2 | low
+person:baanah-583 | Baanah | 2 | low
+place:bethesda | Bethesda | 2 | low
+place:straight-gate | Straight Gate | 2 | low
+place:gabbatha | Gabbatha | 2 | low
+person:zichri-3069 | Zichri | 2 | low
+place:salamis | Salamis | 2 | low
+place:shiloah | Shiloah | 2 | low
+place:zeboim | Zeboim | 2 | low
+person:bedad | Bedad | 2 | low
+place:humtah | Humtah | 2 | low
+person:elishah | Elishah | 2 | low
+person:zechariah-2970 | Zechariah | 2 | low
+person:zelek | Zelek | 2 | low
+person:medad | Medad | 2 | low
+person:eshcol | Eshcol | 2 | low
+place:meronoth | Meronoth | 2 | low
+person:jashobeam-738 | Jashobeam | 2 | low
+person:joash-1631 | Joash | 2 | low
+place:ahlab | Ahlab | 2 | low
+person:zimran | Zimran | 2 | low
+place:lud-2 | Lud 2 | 2 | low
+person:nephusim | Nephusim | 2 | low
+person:jetur | Jetur | 2 | low
+place:shalishah | Shalishah | 2 | low
+person:mispereth | Mispereth | 2 | low
+person:sharezer | Sharezer | 2 | low
+person:ittai-657 | Ittai | 2 | low
+person:sinite | Sinite | 2 | low
+person:zephon | Zephon | 2 | low
+person:seraiah-2495 | Seraiah | 2 | low
+person:zizah | Zizah | 2 | low
+person:sheleph | Sheleph | 2 | low
+place:beth-anoth | Beth-anoth | 2 | low
+person:pathrusim | Pathrusim | 2 | low
+person:raamah | Raamah | 2 | low
+place:salmone | Salmone | 2 | low
+person:jachin-680 | Jachin | 2 | low
+person:shaul-2563 | Shaul | 2 | low
+person:micah-2053 | Micah | 2 | low
+place:horem | Horem | 2 | low
+place:baalah-134 | Baalah | 2 | low
+place:gur | Gur | 2 | low
+place:patmos | Patmos | 2 | low
+person:jahleel | Jahleel | 2 | low
+person:habaiah | Habaiah | 2 | low
+person:nadab-2130 | Nadab | 2 | low
+person:barachel | Barachel | 2 | low
+place:adria | Adria | 2 | low
+place:addar | Addar | 2 | low
+person:gaius-1271 | Gaius | 2 | low
+person:sabtecha | Sabtecha | 2 | low
+place:seneh | Seneh | 2 | low
+place:migdol-2 | Migdol 2 | 2 | low
+place:aner | Aner | 2 | low
+place:cushan | Cushan | 2 | low
+place:etam-416 | Etam | 2 | low
+person:chushan-rishathaim | Chushan-rishathaim | 2 | low
+place:rhegium | Rhegium | 2 | low
+person:hothir | Hothir | 2 | low
+person:assir-352 | Assir | 2 | low
+place:koa | Koa | 2 | low
+person:mordecai-2106 | Mordecai | 2 | low
+place:dannah | Dannah | 2 | low
+place:rekem | Rekem | 2 | low
+place:judea-2 | Judea 2 | 2 | low
+person:haggi | Haggi | 2 | low
+person:eliashib-1101 | Eliashib | 2 | low
+person:hananiah-1386 | Hananiah | 2 | low
+place:anem | Anem | 2 | low
+place:migdal-el | Migdal-el | 2 | low
+place:uzal | Uzal | 2 | low
+person:tema | Tema | 2 | low
+place:mizpeh-813 | Mizpeh | 2 | low
+place:ptolemais | Ptolemais | 2 | low
+place:dibon-gad | Dibon-gad | 2 | low
+person:hatipha | Hatipha | 2 | low
+place:neballat | Neballat | 2 | low
+place:jeshua | Jeshua | 2 | low
+place:beth-pazzez | Beth-pazzez | 2 | low
+place:chesil | Chesil | 2 | low
+place:havilah-of-eden | Havilah (of Eden) | 2 | low
+place:atharim | Atharim | 2 | low
+person:mibsam-2046 | Mibsam | 2 | low
+person:magdiel | Magdiel | 2 | low
+place:valley-of-sorek | Valley of Sorek | 2 | low
+person:kishi | Kishi | 2 | low
+person:abijah-14 | Abijah | 2 | low
+place:kinah | Kinah | 2 | low
+person:hur-1572 | Hur | 2 | low
+person:eshban | Eshban | 2 | low
+person:azaliah | Azaliah | 2 | low
+person:jeroham-877 | Jeroham | 2 | low
+place:shilhim | Shilhim | 2 | low
+person:baanah-585 | Baanah | 2 | low
+place:rakkath | Rakkath | 2 | low
+place:beth-dagon-197 | Beth-dagon | 2 | low
+place:shallecheth | Shallecheth | 2 | low
+place:amana | Amana | 2 | low
+place:gomer | Gomer | 2 | low
+place:en-haddah | En-haddah | 2 | low
+person:jabez | Jabez | 2 | low
+person:publius | Publius | 2 | low
+place:machbenah | Machbenah | 2 | low
+person:adaiah-1592 | Adaiah | 2 | low
+person:mehunim | Mehunim | 2 | low
+place:ephraim | Ephraim | 2 | low
+person:harsha | Harsha | 2 | low
+place:secu | Secu | 2 | low
+place:bamah | Bamah | 2 | low
+place:aiath | Aiath | 2 | low
+person:zidon | Zidon | 2 | low
+place:hamonah | Hamonah | 2 | low
+person:shepho | Shepho | 2 | low
+person:shashak | Shashak | 2 | low
+place:nimrod | Nimrod | 2 | low
+person:evil-merodach | Evil-merodach | 2 | low
+person:uzzi-2918 | Uzzi | 2 | low
+person:tikvah-2855 | Tikvah | 2 | low
+person:nethaniah-2199 | Nethaniah | 2 | low
+place:rehoboth-992 | Rehoboth | 2 | low
+place:tabor-town | Tabor (town) | 2 | low
+place:misgab | Misgab | 2 | low
+person:amittai | Amittai | 2 | low
+person:hariph-1703 | Hariph | 2 | low
+place:parbar | Parbar | 2 | low
+person:jedaiah-755 | Jedaiah | 2 | low
+person:shimrith | Shimrith | 2 | low
+person:ajah | Ajah | 2 | low
+place:hor-haggidgad | Hor-haggidgad | 2 | low
+person:lemuel | Lemuel | 2 | low
+person:elkanah-1167 | Elkanah | 2 | low
+place:eder-355 | Eder | 2 | low
+place:helbah | Helbah | 2 | low
+place:waters-of-merom | Waters of Merom | 2 | low
+place:migdal-gad | Migdal-gad | 2 | low
+person:ziha-3078 | Ziha | 2 | low
+place:parah | Parah | 2 | low
+place:hierapolis | Hierapolis | 2 | low
+person:binnui-512 | Binnui | 2 | low
+group:judges-of-israel | Judges of Israel | 2 | low
+place:azal | Azal | 2 | low
+person:ithran | Ithran | 2 | low
+person:joel-1654 | Joel | 2 | low
+person:henadad-1493 | Henadad | 2 | low
+person:ram-2392 | Ram | 2 | low
+place:maarath | Maarath | 2 | low
+person:girgasite | Girgasite | 2 | low
+person:abihail-32 | Abihail | 2 | low
+person:beriah-481 | Beriah | 2 | low
+person:tahpenes | Tahpenes | 2 | low
+person:johanan-1669 | Johanan | 2 | low
+person:potiphar | Potiphar | 2 | low
+place:beon | Beon | 2 | low
+person:gether | Gether | 2 | low
+place:lasea | Lasea | 2 | low
+person:naarah | Naarah | 2 | low
+person:reaiah-1421 | Reaiah | 2 | low
+person:julius | Julius | 2 | low
+place:shema | Shema | 2 | low
+person:adbeel | Adbeel | 2 | low
+place:naarah | Naarah | 2 | low
+person:asaiah-328 | Asaiah | 2 | low
+place:giah | Giah | 2 | low
+place:beth-dagon-198 | Beth-dagon | 2 | low
+place:ziddim | Ziddim | 2 | low
+place:baalath-136 | Baalath | 2 | low
+place:city-of-the-lord | City of the Lord | 2 | low
+place:tophel | Tophel | 2 | low
+person:mahath-150 | Mahath | 2 | low
+place:athach | Athach | 2 | low
+place:hakkephirim | Hakkephirim | 2 | low
+place:heres | Heres | 2 | low
+person:madai | Madai | 2 | low
+person:hasrah | Hasrah | 2 | low
+person:sophereth | Sophereth | 2 | low
+person:ophir | Ophir | 2 | low
+place:tiphsah-1169 | Tiphsah | 2 | low
+place:hazor-hadattah | Hazor-hadattah | 2 | low
+person:jedaiah-756 | Jedaiah | 2 | low
+person:hurai | Hurai | 2 | low
+place:lahmam | Lahmam | 2 | low
+person:ahio-156 | Ahio | 2 | low
+place:beer-elim | Beer-elim | 2 | low
+place:hosah | Hosah | 2 | low
+person:appaim | Appaim | 2 | low
+place:ezel | Ezel | 2 | low
+person:archippus | Archippus | 2 | low
+person:michaiah-2069 | Michaiah | 2 | low
+place:netaim | Netaim | 2 | low
+place:chesalon | Chesalon | 2 | low
+place:beth-emek | Beth-emek | 2 | low
+person:sia | Sia | 2 | low
+place:kartah | Kartah | 2 | low
+person:jerushah | Jerushah | 2 | low
+person:maachah-1844 | Maachah | 2 | low
+place:bered | Bered | 2 | low
+person:tirhakah | Tirhakah | 2 | low
+person:tobiah-2871 | Tobiah | 2 | low
+place:minni | Minni | 2 | low
+place:middin | Middin | 2 | low
+person:eliam-1089 | Eliam | 2 | low
+person:shemaiah-2623 | Shemaiah | 2 | low
+place:baal-hamon | Baal-hamon | 2 | low
+place:ummah | Ummah | 2 | low
+place:tel-abib | Tel-abib | 2 | low
+place:jabez | Jabez | 2 | low
+person:hanan-1373 | Hanan | 2 | low
+person:tartan | Tartan | 2 | low
+place:beeroth-bene-jaakan | Beeroth Bene-jaakan | 2 | low
+place:salim | Salim | 2 | low
+person:theophilus | Theophilus | 2 | low
+person:zacher | Zacher | 2 | low
+person:mered | Mered | 2 | low
+place:balah | Balah | 2 | low
+person:tamah | Tamah | 2 | low
+place:baal-tamar | Baal-tamar | 2 | low
+place:gath-3 | Gath 3 | 2 | low
+place:bethel-3 | Bethel 3 | 2 | low
+place:tadmor | Tadmor | 2 | low
+person:naphish | Naphish | 2 | low
+person:amraphel | Amraphel | 2 | low
+person:simeon-2742 | Simeon | 2 | low
+place:throne | Throne | 2 | low
+person:pochereth | Pochereth | 2 | low
+person:shammai-2543 | Shammai | 2 | low
+place:eshan | Eshan | 2 | low
+person:eri | Eri | 2 | low
+person:sopater | Sopater | 2 | low
+place:bileam | Bileam | 2 | low
+place:hamath-2 | Hamath 2 | 2 | low
+place:syrtis | Syrtis | 2 | low
+person:ahab-114 | Ahab | 2 | low
+person:hilkiah-1528 | Hilkiah | 2 | low
+person:izri | Izri | 2 | low
+place:zaanan | Zaanan | 2 | low
+person:jeush-1602 | Jeush | 2 | low
+person:neziah | Neziah | 2 | low
+place:amam | Amam | 2 | low
+place:remeth | Remeth | 2 | low
+place:laban | Laban | 2 | low
+person:jehozabad-812 | Jehozabad | 2 | low
+person:zimmah-3084 | Zimmah | 2 | low
+person:mibzar | Mibzar | 2 | low
+person:nehemiah-2171 | Nehemiah | 2 | low
+person:ebal-son-of-shobal | Ebal (son of Shobal) | 2 | low
+place:aphik | Aphik | 2 | low
+person:hadoram | Hadoram | 2 | low
+place:lakkum | Lakkum | 2 | low
+place:kiriath-huzoth | Kiriath-huzoth | 2 | low
+place:recah | Recah | 2 | low
+place:adramyttium | Adramyttium | 2 | low
+person:elishama-1157 | Elishama | 2 | low
+place:buz | Buz | 2 | low
+place:cabbon | Cabbon | 2 | low
+place:parvaim | Parvaim | 2 | low
+person:uzal | Uzal | 2 | low
+place:sur | Sur | 2 | low
+place:beth-le-aphrah | Beth-le-aphrah | 2 | low
+place:beth-gamul | Beth-gamul | 2 | low
+person:gedaliah-1288 | Gedaliah | 2 | low
+person:abiah-15 | Abiah | 2 | low
+place:ashkenaz | Ashkenaz | 2 | low
+place:hara | Hara | 2 | low
+place:sychar | Sychar | 2 | low
+person:maachah-1934 | Maachah | 2 | low
+person:bilshan | Bilshan | 2 | low
+person:mishael-2090 | Mishael | 2 | low
+person:teresh | Teresh | 2 | low
+person:zaccai | Zaccai | 2 | low
+person:elymas | Elymas | 2 | low
+place:sheshach | Sheshach | 2 | low
+person:nogah | Nogah | 2 | low
+place:en-hakkore | En-hakkore | 2 | low
+place:abel-shittim | Abel-shittim | 2 | low
+person:kelita | Kelita | 2 | low
+place:beth-biri | Beth-biri | 2 | low
+person:ira-610 | Ira | 2 | low
+place:nibshan | Nibshan | 2 | low
+place:madmenah | Madmenah | 2 | low
+place:merom | Merom | 2 | low
+person:laish | Laish | 2 | low
+place:sharon | Sharon | 2 | low
+place:en-gannim-387 | En-gannim | 2 | low
+person:shemaiah-2625 | Shemaiah | 2 | low
+person:tiras | Tiras | 2 | low
+person:azubah-567 | Azubah | 2 | low
+person:jucal | Jucal | 2 | low
+person:diklah | Diklah | 2 | low
+group:kings-of-judah | Kings of Judah | 2 | low
+person:sisera | Sisera | 2 | low
+place:zenan | Zenan | 2 | low
+place:meconah | Meconah | 2 | low
+place:nicopolis | Nicopolis | 2 | low
+place:giloh | Giloh | 2 | low
+place:rhodes | Rhodes | 2 | low
+place:timnath-serah | Timnath-serah | 2 | low
+place:jotbah | Jotbah | 2 | low
+person:adriel | Adriel | 2 | low
+person:zephaniah-3041 | Zephaniah | 2 | low
+person:jeaterai | Jeaterai | 2 | low
+place:gath-rimmon-445 | Gath-rimmon | 2 | low
+place:amphipolis | Amphipolis | 2 | low
+place:shen | Shen | 2 | low
+place:uzzen-sheerah | Uzzen-sheerah | 2 | low
+person:dodo-1022 | Dodo | 2 | low
+person:ulam-2889 | Ulam | 2 | low
+person:kedemah | Kedemah | 2 | low
+person:shamgar | Shamgar | 2 | low
+place:iim | Iim | 2 | low
+place:hill-mizar | Hill Mizar | 2 | low
+place:cnidus | Cnidus | 2 | low
+place:aznoth-tabor | Aznoth-tabor | 2 | low
+place:mount-baalhermon | Mount Baalhermon | 2 | low
+person:onesimus | Onesimus | 2 | low
+person:shamer-2725 | Shamer | 2 | low
+person:reba | Reba | 2 | low
+person:shallum-2515 | Shallum | 2 | low
+place:neiel | Neiel | 2 | low
+place:coos | Coos | 2 | low
+place:place-954 | Place of a Skull | 2 | low
+place:adadah | Adadah | 2 | low
+place:illyricum | Illyricum | 2 | low
+place:zuph | Zuph | 2 | low
+person:maachah-wife-of-machir | Maachah (wife of Machir) | 2 | low
+place:valley-of-mizpeh | Valley of Mizpeh | 2 | low
+person:bukkiah | Bukkiah | 2 | low
+person:hezekiah-1514 | Hezekiah | 2 | low
+person:mash | Mash | 2 | low
+person:aner | Aner | 2 | low
+person:tanhumeth | Tanhumeth | 2 | low
+place:jagur | Jagur | 2 | low
+person:jahath-692 | Jahath | 2 | low
+place:jabneel-614 | Jabneel | 2 | low
+person:hanani-1380 | Hanani | 2 | low
+person:rapha | Rapha | 2 | low
+place:bethul | Bethul | 2 | low
+person:shage | Shage | 2 | low
+person:giddel-1313 | Giddel | 2 | low
+person:shalmai | Shalmai | 2 | low
+person:akan | Akan | 2 | low
+place:amad | Amad | 2 | low
+person:naphtuhim | Naphtuhim | 2 | low
+place:idalah | Idalah | 2 | low
+person:mezahab | Mezahab | 2 | low
+person:mehida | Mehida | 2 | low
+person:peninnah | Peninnah | 2 | low
+place:clauda | Clauda | 2 | low
+place:sea-of-jazer | Sea of Jazer | 2 | low
+person:zabad-1746 | Zabad | 2 | low
+place:patara | Patara | 2 | low
+person:lebanah | Lebanah | 2 | low
+place:bealoth-162 | Bealoth | 2 | low
+place:kedesh-naphtali | Kedesh-naphtali | 2 | low
+place:bezek-246 | Bezek | 2 | low
+place:taralah | Taralah | 2 | low
+person:galal-1274 | Galal | 2 | low
+person:sheariah | Sheariah | 2 | low
+person:azariah-2925 | Azariah | 2 | low
+place:bor-ashan | Bor-ashan | 2 | low
+place:chesulloth | Chesulloth | 2 | low
+place:japhia | Japhia | 2 | low
+person:azrikam-565 | Azrikam | 2 | low
+group:kings-of-israel-north | Kings of Israel (northern kingdom) | 2 | low
+person:seraiah-2500 | Seraiah | 2 | low
+place:melita | Melita | 2 | low
+place:hadad-rimmon | Hadad-rimmon | 2 | low
+place:trachonitis | Trachonitis | 2 | low
+person:epaphroditus | Epaphroditus | 2 | low
+place:gurbaal | Gurbaal | 2 | low
+person:elipheleh | Elipheleh | 2 | low
+person:harhur | Harhur | 2 | low
+person:ezekiel | Ezekiel | 2 | low
+place:beten | Beten | 2 | low
+person:hotham | Hotham | 2 | low
+person:giddel-1312 | Giddel | 2 | low
+person:michaiah-2057 | Michaiah | 2 | low
+person:hobab | Hobab | 2 | low
+person:shephatiah-2657 | Shephatiah | 2 | low
+person:elah-1043 | Elah | 2 | low
+place:adamah | Adamah | 2 | low
+place:jokmeam-648 | Jokmeam | 2 | low
+person:helem | Helem | 2 | low
+place:emek-keziz | Emek-keziz | 2 | low
+person:azariah-542 | Azariah | 2 | low
+place:nimrah | Nimrah | 2 | low
+place:jokmeam-647 | Jokmeam | 2 | low
+person:jair-664 | Jair | 2 | low
+person:jobab-son-of-joktan | Jobab (son of Joktan) | 2 | low
+person:enoch-son-of-cain | Enoch (son of Cain) | 2 | low
+person:mehetabel | Mehetabel | 2 | low
+person:ashur | Ashur | 2 | low
+person:elpalet | Elpalet | 2 | low
+person:ohad | Ohad | 2 | low
+place:ge-harashim | Ge-harashim | 2 | low
+person:rehob-2410 | Rehob | 2 | low
+person:unni-2891 | Unni | 2 | low
+place:mizpah-810 | Mizpah | 2 | low
+place:ziz | Ziz | 2 | low
+place:esek | Esek | 2 | low
+person:cozbi | Cozbi | 2 | low
+person:sabtah | Sabtah | 2 | low
+person:barzillai-413 | Barzillai | 2 | low
+person:adrammelech-104 | Adrammelech | 2 | low
+person:giddalti | Giddalti | 2 | low
+person:jarah | Jarah | 2 | low
+person:michaiah-2072 | Michaiah | 2 | low
+place:gidom | Gidom | 2 | low
+person:shilhi | Shilhi | 2 | low
+person:melech | Melech | 2 | low
+place:jahzah | Jahzah | 2 | low
+person:zetham | Zetham | 2 | low
+person:ithream | Ithream | 2 | low
+place:colossae | Colossae | 2 | low
+person:sons-of-jashen | sons of Jashen | 2 | low
+person:jetheth | Jetheth | 2 | low
+person:jacob | Jacob | 2 | low
+person:helah | Helah | 2 | low
+place:taanath-shiloh | Taanath-shiloh | 2 | low
+person:hul | Hul | 2 | low
+person:nekoda-2176 | Nekoda | 2 | low
+place:berothah | Berothah | 2 | low
+person:rephaiah-2396 | Rephaiah | 2 | low
+person:jaddua-687 | Jaddua | 2 | low
+place:ananiah | Ananiah | 2 | low
+person:maaseiah-1868 | Maaseiah | 2 | low
+person:jeremoth-857 | Jeremoth | 2 | low
+place:kartan | Kartan | 2 | low
+place:laishah | Laishah | 2 | low
+place:nain | Nain | 2 | low
+person:allon | Allon | 2 | low
+person:ibzan | Ibzan | 2 | low
+place:pi-beseth | Pi-beseth | 2 | low
+person:orpah | Orpah | 2 | low
+place:hazor-547 | Hazor | 2 | low
+person:timnah | Timnah | 2 | low
+place:naaran | Naaran | 2 | low
+place:beth-eden | Beth-eden | 2 | low
+place:bethuel | Bethuel | 2 | low
+person:cheran | Cheran | 2 | low
+place:gog | Gog | 2 | low
+person:hillel | Hillel | 2 | low
+person:mallothi | Mallothi | 2 | low
+person:shuni | Shuni | 2 | low
+person:phurah | Phurah | 2 | low
+place:ashteroth-karnaim | Ashteroth-karnaim | 2 | low
+place:irpeel | Irpeel | 2 | low
+person:ananias-high-priest | Ananias (High Priest) | 2 | low
+person:joseph-son-of-asaph | Joseph (son of Asaph) | 2 | low
+place:bethany-187 | Bethany | 2 | low
+place:hukkok | Hukkok | 2 | low
+person:arod | Arod | 2 | low
+person:joel-1660 | Joel | 2 | low
+place:mesha | Mesha | 2 | low
+person:sotai | Sotai | 2 | low
+person:zabad-2945 | Zabad | 2 | low
+person:daniel-939 | Daniel | 2 | low
+person:habakkuk | Habakkuk | 2 | low
+person:alemeth | Alemeth | 2 | low
+person:ehi | Ehi | 2 | low
+person:ulla | Ulla | 2 | low
+person:darkon | Darkon | 2 | low
+place:kartah-ac0f6e7 | Kartah | 2 | low
+person:mikneiah | Mikneiah | 2 | low
+place:holon-573 | Holon | 2 | low
+person:kittim | Kittim | 2 | low
+person:jeduthun | Jeduthun | 2 | low
+place:zelzah | Zelzah | 2 | low
+person:maaseiah-1849 | Maaseiah | 2 | low
+person:uriel-2900 | Uriel | 2 | low
+person:shammai-2542 | Shammai | 2 | low
+place:chezib | Chezib | 2 | low
+person:asaph-331 | Asaph | 2 | low
+person:eshton | Eshton | 2 | low
+person:adoni-zedek | Adoni-zedek | 2 | low
+place:sela-2 | Sela 2 | 2 | low
+person:jaaziah | Jaaziah | 2 | low
+person:zur-3110 | Zur | 2 | low
+person:malcham | Malcham | 2 | low
+place:shihor | Shihor | 2 | low
+person:hashabiah-1429 | Hashabiah | 2 | low
+place:chinneroth | Chinneroth | 2 | low
+person:elkanah-1170 | Elkanah | 2 | low
+place:debir-326 | Debir | 2 | low
+person:reelaiah | Reelaiah | 2 | low
+person:perida | Perida | 2 | low
+person:joanna-1629 | Joanna | 2 | low
+place:el-paran | El-paran | 2 | low
+place:ai-3 | Ai 3 | 2 | low
+place:adithaim | Adithaim | 2 | low
+person:ginath | Ginath | 2 | low
+place:baal-shalishah | Baal-shalishah | 2 | low
+place:elkosh | Elkosh | 2 | low
+person:sippai | Sippai | 2 | low
+person:jaala | Jaala | 2 | low
+place:janoah-622 | Janoah | 2 | low
+person:matthias | Matthias | 2 | low
+place:janim | Janim | 2 | low
+place:baale-judah | Baale-judah | 2 | low
+place:bozez | Bozez | 2 | low
+person:abital | Abital | 2 | low
+place:gederoth | Gederoth | 2 | low
+place:kibzaim | Kibzaim | 2 | low
+person:shelomoth | Shelomoth | 2 | low
+person:phaltiel | Phaltiel | 2 | low
+person:amon-235 | Amon | 2 | low
+person:arah-283 | Arah | 2 | low
+place:zior | Zior | 2 | low
+place:seleucia | Seleucia | 2 | low
+person:aholibamah-173 | Aholibamah | 2 | low
+person:rezin-2436 | Rezin | 2 | low
+place:south-2 | South 2 | 2 | low
+place:puteoli | Puteoli | 2 | low
+place:chilmad | Chilmad | 2 | low
+person:maasiai | Maasiai | 2 | low
+person:neariah-2161 | Neariah | 2 | low
+person:salome | Salome | 2 | low
+person:huppim | Huppim | 2 | low
+place:secacah | Secacah | 2 | low
+place:halhul | Halhul | 2 | low
+place:valley-of-zered | Valley of Zered | 2 | low
+person:micha-2051 | Micha | 2 | low
+person:jada | Jada | 2 | low
+place:maareh-geba | Maareh-geba | 2 | low
+person:isshiah | Isshiah | 2 | low
+place:beth-meon | Beth-meon | 2 | low
+place:shion | Shion | 2 | low
+person:shallum-2517 | Shallum | 2 | low
+person:zibiah | Zibiah | 2 | low
+person:azariah-373 | Azariah | 2 | low
+place:zimri | Zimri | 2 | low
+place:syracuse | Syracuse | 2 | low
+person:naharai | Naharai | 2 | low
+place:gihon-472 | Gihon | 2 | low
+place:abel-beth-maacah | Abel-beth-maacah | 2 | low
+person:jonathan-1694 | Jonathan | 2 | low
+place:meroz | Meroz | 2 | low
+place:river-3 | River 3 | 2 | low
+person:jaaziel | Jaaziel | 2 | low
+person:anath | Anath | 2 | low
+person:iram | Iram | 2 | low
+place:bene-berak | Bene-berak | 2 | low
+person:abishur | Abishur | 2 | low
+place:suph | Suph | 2 | low
+person:bakbuk | Bakbuk | 2 | low
+person:eleazar-1064 | Eleazar | 2 | low
+person:hakupha | Hakupha | 2 | low
+place:hazar-gaddah | Hazar-gaddah | 2 | low
+person:elkanah-1169 | Elkanah | 2 | low
+person:hoshaiah-1557 | Hoshaiah | 2 | low
+person:shelemiah-2600 | Shelemiah | 2 | low
+place:adam | Adam | 2 | low
+person:beriah-480 | Beriah | 2 | low
+person:jehoshaphat-809 | Jehoshaphat | 2 | low
+person:meshullam-2026 | Meshullam | 2 | low
+place:lud-1 | Lud 1 | 2 | low
+person:casluhim | Casluhim | 2 | low
+person:gazzam | Gazzam | 2 | low
+person:mattaniah-1952 | Mattaniah | 2 | low
+person:bigvai-496 | Bigvai | 2 | low
+person:segub-2484 | Segub | 2 | low
+place:heshmon | Heshmon | 2 | low
+person:cleophas | Cleophas | 2 | low
+person:barkos | Barkos | 2 | low
+place:moseroth | Moseroth | 2 | low
+place:ebron | Ebron | 2 | low
+person:hatita | Hatita | 2 | low
+person:mattan-1948 | Mattan | 2 | low
+place:pison | Pison | 2 | low
+person:keros | Keros | 2 | low
+place:allon-bacuth | Allon-bacuth | 2 | low
+person:benaiah-450 | Benaiah | 2 | low
+place:arabia-2 | Arabia 2 | 2 | low
+place:rehob-988 | Rehob | 2 | low
+person:adaiah-72 | Adaiah | 2 | low
+place:ramath-lehi | Ramath-lehi | 2 | low
+person:jeriah | Jeriah | 2 | low
+place:en-rimmon | En-rimmon | 2 | low
+person:shobai | Shobai | 2 | low
+person:abimael | Abimael | 2 | low
+place:kattath | Kattath | 2 | low
+person:evi | Evi | 2 | low
+place:accad | Accad | 2 | low
+person:azareel-84 | Azareel | 2 | low
+person:ater-356 | Ater | 2 | low
+person:shimeath | Shimeath | 2 | low
+place:tamar-1134 | Tamar | 2 | low
+place:dalmatia | Dalmatia | 2 | low
+place:helbon | Helbon | 2 | low
+person:salma | Salma | 2 | low
+person:homam | Homam | 2 | low
+person:onesiphorus | Onesiphorus | 2 | low
+person:attai-363 | Attai | 2 | low
+place:appii-forum | Appii Forum | 2 | low
+person:binea | Binea | 2 | low
+person:beno | Beno | 2 | low
+person:shubael-2580 | Shubael | 2 | low
+place:valley-of-zeboim | Valley of Zeboim | 2 | low
+person:zadok-2974 | Zadok | 2 | low
+person:assir-351 | Assir | 2 | low
+place:pharpar | Pharpar | 2 | low
+person:meshullam-2034 | Meshullam | 2 | low
+person:azrikam-564 | Azrikam | 2 | low
+place:dalmanutha | Dalmanutha | 2 | low
+place:avvim | Avvim | 2 | low
+place:dizahab | Dizahab | 2 | low
+place:sharuhen | Sharuhen | 2 | low
+person:hanan-1371 | Hanan | 2 | low
+person:mishma-2095 | Mishma | 2 | low
+place:abilene | Abilene | 2 | low
+place:shaveh-kiriathaim | Shaveh-kiriathaim | 2 | low
+place:socoh-1106 | Socoh | 2 | low
+place:tochen | Tochen | 2 | low
+place:galeed | Galeed | 2 | low
+place:baal-peor-a3d6e81 | Baal-peor | 2 | low
+place:moriah | Moriah | 2 | low
+person:eliathah | Eliathah | 2 | low
+place:valley-of-beracah | Valley of Beracah | 2 | low
+place:gebim | Gebim | 2 | low
+place:enam | Enam | 2 | low
+place:cabul-265 | Cabul | 2 | low
+person:oded-2236 | Oded | 2 | low
+place:almon | Almon | 2 | low
+person:azariah-541 | Azariah | 2 | low
+person:ishbak | Ishbak | 2 | low
+place:ramathaim-zophim | Ramathaim-zophim | 2 | low
+place:sephar | Sephar | 2 | low
+person:areli | Areli | 2 | low
+place:dimnah | Dimnah | 2 | low
+place:berothai | Berothai | 2 | low
+place:jeshanah | Jeshanah | 2 | low
+person:aran | Aran | 2 | low
+person:alvah | Alvah | 2 | low
+person:nergal-sharezer | Nergal-sharezer | 2 | low
+place:willows | Willows | 2 | low
+person:henoch | Henoch | 2 | low
+person:jarha | Jarha | 2 | low
+person:shuah-2727 | Shuah | 2 | low
+place:metheg-ammah | Metheg-ammah | 2 | low
+place:hapharaim | Hapharaim | 2 | low
+person:ulam-2890 | Ulam | 2 | low
+person:ishmael-632 | Ishmael | 2 | low
+place:abana | Abana | 2 | low
+place:en-hazor | En-hazor | 2 | low
+person:nadab-2131 | Nadab | 2 | low
+place:lebaoth | Lebaoth | 2 | low
+person:hashabiah-1430 | Hashabiah | 2 | low
+person:hadar | Hadar | 2 | low
+place:allammelech | Allammelech | 2 | low
+place:cozeba | Cozeba | 2 | low
+person:joshua-1728 | Joshua | 2 | low
+person:pithon | Pithon | 2 | low
+person:gadi | Gadi | 2 | low
+place:hadrach | Hadrach | 2 | low
+place:hali | Hali | 2 | low
+place:phenice | Phenice | 2 | low
+place:ithnan | Ithnan | 2 | low
+person:ben-ammi | Ben-ammi | 2 | low
+person:onam-2248 | Onam | 2 | low
+place:myra | Myra | 2 | low
+person:elishama-1156 | Elishama | 2 | low
+place:karka | Karka | 2 | low
+place:etam-415 | Etam | 2 | low
+place:elishah | Elishah | 2 | low
+person:mahazioth | Mahazioth | 2 | low
+place:hezron | Hezron | 2 | low
+place:ituraea | Ituraea | 2 | low
+place:chitlish | Chitlish | 2 | low
+person:uriel-2901 | Uriel | 2 | low
+person:reaiah-2399 | Reaiah | 2 | low
+person:hemdan | Hemdan | 2 | low
+place:neapolis | Neapolis | 2 | low
+place:eglaim | Eglaim | 2 | low
+person:sharar | Sharar | 2 | low
+person:azariah-377 | Azariah | 2 | low
+person:isuah | Isuah | 2 | low
+person:chenaniah-935 | Chenaniah | 2 | low
+person:ilai | Ilai | 2 | low
+person:achbor-64 | Achbor | 2 | low
+person:japhlet | Japhlet | 2 | low
+person:kenaz-1777 | Kenaz | 2 | low
+place:baal-hazor | Baal-hazor | 2 | low
+place:beth-maacah | Beth-maacah | 2 | low
+place:salt | Salt | 2 | low
+person:huldah | Huldah | 2 | low
+place:kanah-667 | Kanah | 2 | low
+place:karkor | Karkor | 2 | low
+place:hanes | Hanes | 2 | low
+person:seraiah-2496 | Seraiah | 2 | low
+place:destruction | Destruction | 2 | low
+place:samos | Samos | 2 | low
+person:obed-2229 | Obed | 2 | low
+person:medan | Medan | 2 | low
+person:zophah | Zophah | 2 | low
+person:baladan | Baladan | 2 | low
+person:jecoliah | Jecoliah | 2 | low
+person:jekameam | Jekameam | 2 | low
+person:maher-shalal-hash-baz | Maher-shalal-hash-baz | 2 | low
+person:ribai | Ribai | 2 | low
+person:bazluth | Bazluth | 2 | low
+person:joel-1655 | Joel | 2 | low
+person:ozni | Ozni | 2 | low
+person:anah-249 | Anah | 2 | low
+person:shephatiah-2662 | Shephatiah | 2 | low
+person:beor-465 | Beor | 2 | low
+place:armageddon | Armageddon | 2 | low
+place:ammah | Ammah | 2 | low
+person:jerah | Jerah | 2 | low
+person:ludim | Ludim | 2 | low
+person:zerah-3045 | Zerah | 2 | low
+place:shahazumah | Shahazumah | 2 | low
+place:jokdeam | Jokdeam | 2 | low
+place:apollonia | Apollonia | 2 | low
+person:agabus | Agabus | 2 | low
+person:eliud | Eliud | 2 | low
+place:lycia | Lycia | 2 | low
+person:hattush-1460 | Hattush | 2 | low
+place:iphtah | Iphtah | 2 | low
+place:ephah | Ephah | 2 | low
+person:gibeon | Gibeon | 2 | low
+place:lebonah | Lebonah | 2 | low
+person:phaseah | Phaseah | 2 | low
+place:jehud | Jehud | 2 | low
+person:pinon | Pinon | 2 | low
+person:eglah | Eglah | 2 | low
+place:pithom | Pithom | 2 | low
+person:jasher | Jasher | 2 | low
+place:bethlehem-3 | Bethlehem 3 | 2 | low
+person:mishma-2094 | Mishma | 2 | low
+person:bocheru | Bocheru | 2 | low
+place:idumea | Idumea | 2 | low
+place:merathaim | Merathaim | 2 | low
+place:beth-barah | Beth-barah | 2 | low
+place:samothrace | Samothrace | 2 | low
+person:hanan-1374 | Hanan | 2 | low
+place:cabul-264 | Cabul | 2 | low
+person:iddo-1597 | Iddo | 2 | low
+person:shimei-2685 | Shimei | 2 | low
+place:anim | Anim | 2 | low
+place:jarmuth-625 | Jarmuth | 2 | low
+person:eldaah | Eldaah | 2 | low
+place:sibraim | Sibraim | 2 | low
+person:melchiah | Melchiah | 2 | low
+person:anamim | Anamim | 2 | low
+person:lehabim | Lehabim | 2 | low
+person:amariah-198 | Amariah | 2 | low
+person:matred | Matred | 2 | low
+place:lasharon | Lasharon | 2 | low
+place:beth-diblathaim | Beth-diblathaim | 2 | low
+person:sosthenes | Sosthenes | 2 | low
+place:kamon | Kamon | 2 | low
+place:chisloth-tabor | Chisloth-tabor | 2 | low
+person:cononiah | Cononiah | 2 | low
+person:jairus | Jairus | 2 | low
+person:ebal-son-of-joktan | Ebal (son of Joktan) | 2 | low
+person:eder | Eder | 2 | low
+person:simon-2747 | Simon | 2 | low
+place:ecbatana | Ecbatana | 2 | low
+person:azubah-568 | Azubah | 2 | low
+place:shaalbim | Shaalbim | 2 | low
+person:jonathan-1701 | Jonathan | 2 | low
+person:abida | Abida | 2 | low
+place:chephar-haammoni | Chephar-haammoni | 2 | low
+person:dishon-1017 | Dishon | 2 | low
+place:riblah-1002 | Riblah | 2 | low
+person:lo-ruhamah | Lo-ruhamah | 2 | low
+place:nezib | Nezib | 2 | low
+place:sea-of-the-plain | Sea of the Plain | 2 | low
+place:zophim | Zophim | 2 | low
+place:mitylene | Mitylene | 2 | low
+person:jahaziel-698 | Jahaziel | 2 | low
+person:tertullus | Tertullus | 2 | low
+person:zedekiah-3031 | Zedekiah | 2 | low
+person:gahar | Gahar | 2 | low
+place:nod | Nod | 2 | low
+place:makaz | Makaz | 2 | low
+person:zemarite | Zemarite | 2 | low
+place:hobah | Hobah | 2 | low
+person:riphath | Riphath | 2 | low
+person:hephzi-bah | Hephzi-bah | 2 | low
+place:beth-gilgal | Beth-gilgal | 2 | low
+person:joshbekashah | Joshbekashah | 2 | low
+place:dumah-345 | Dumah | 2 | low
+place:tabbath | Tabbath | 2 | low
+person:hammelech | Hammelech | 2 | low
+place:eneglaim | Eneglaim | 2 | low
+person:amariah-199 | Amariah | 2 | low
+person:hymenaeus | Hymenaeus | 2 | low
+place:aenon | Aenon | 2 | low
+person:azor | Azor | 2 | low
+place:racal | Racal | 2 | low
+person:claudius-4th-roman-emperor | Claudius (4th Roman Emperor) | 2 | low
+person:alexander-189 | Alexander | 2 | low
+place:resen | Resen | 2 | low
+place:tiphsah-1168 | Tiphsah | 2 | low
+place:tiberias | Tiberias | 2 | low
+person:pelaiah-2302 | Pelaiah | 2 | low
+place:sepharad | Sepharad | 2 | low
+place:ziphron | Ziphron | 2 | low
+person:arvadite | Arvadite | 2 | low
+person:amariah-200 | Amariah | 2 | low
+place:ebez | Ebez | 2 | low
+place:beth-shittah | Beth-shittah | 2 | low
+place:zanoah-1240 | Zanoah | 2 | low
+person:zavan | Zavan | 2 | low
+place:chios | Chios | 2 | low
+person:rab-saris | Rab-saris | 2 | low
+person:helek | Helek | 2 | low
+place:magadan | Magadan | 2 | low
+person:elioenai-1135 | Elioenai | 2 | low
+person:jehoaddan | Jehoaddan | 2 | low
+place:beth-arbel | Beth-arbel | 2 | low
+place:eth-kazin | Eth-kazin | 2 | low
+person:jerimoth-867 | Jerimoth | 2 | low
+place:shebarim | Shebarim | 2 | low
+place:beth-ezel | Beth-ezel | 2 | low
+place:tabor-plain | Tabor (Plain) | 2 | low
+place:shihor-libnath | Shihor-libnath | 2 | low
+person:delaiah-1004 | Delaiah | 2 | low
+place:acco | Acco | 2 | low
+place:anaharath | Anaharath | 2 | low
+person:shammah-2540 | Shammah | 2 | low
+place:zair | Zair | 2 | low
+place:zer | Zer | 2 | low
+place:debir-327 | Debir | 2 | low
+person:lucius | Lucius | 2 | low
+place:beth-lebaoth | Beth-lebaoth | 2 | low
+person:crispus | Crispus | 2 | low
+place:shoa | Shoa | 2 | low
+place:naamah | Naamah | 2 | low
+place:three-taverns | Three Taverns | 2 | low
+place:suphah | Suphah | 2 | low
+person:jonathan-1695 | Jonathan | 2 | low
+place:alemeth | Alemeth | 2 | low
+place:baal-hermon | Baal-hermon | 2 | low
+place:luz-738 | Luz | 2 | low
+place:hadashah | Hadashah | 2 | low
+place:dimonah | Dimonah | 2 | low
+person:shemaiah-2624 | Shemaiah | 2 | low
+person:ethan-1223 | Ethan | 2 | low
+person:hezrai | Hezrai | 2 | low
+person:joab-1619 | Joab | 2 | low
+place:geba-3 | Geba 3 | 2 | low
+person:ethan-1622 | Ethan | 2 | low
+person:dumah | Dumah | 2 | low
+place:aven | Aven | 2 | low
+place:nahaliel | Nahaliel | 2 | low
+person:tidal | Tidal | 2 | low
+person:alvan | Alvan | 2 | low
+place:yiron | Yiron | 2 | low
+place:helkath-hazzurim | Helkath-hazzurim | 2 | low
+person:lud | Lud | 2 | low
+place:shual | Shual | 2 | low
+person:maacah | Maacah | 2 | low
+place:kedesh-5 | Kedesh 5 | 2 | low
+person:azariah-385 | Azariah | 2 | low
+place:shikkeron | Shikkeron | 2 | low
+person:ater-355 | Ater | 2 | low
+person:zerah-3044 | Zerah | 2 | low
+place:ir-shemesh | Ir-shemesh | 2 | low
+person:epher-1201 | Epher | 2 | low
+person:amok | Amok | 2 | low
+person:daniel-974 | Daniel | 2 | low
+place:mearah | Mearah | 2 | low
+person:eliahba | Eliahba | 2 | low
+place:beeshterah | Beeshterah | 2 | low
+person:dodanim | Dodanim | 2 | low
+person:hamathite | Hamathite | 2 | low
+place:lasha | Lasha | 2 | low
+person:asriel | Asriel | 2 | low
+place:aija | Aija | 2 | low
+person:onam-2249 | Onam | 2 | low
+person:shimei-2687 | Shimei | 2 | low
+person:aeneas | Aeneas | 2 | low
+person:meshillemith | Meshillemith | 2 | low
+place:gibeath-elohim | Gibeath-elohim | 2 | low
+place:mahalab | Mahalab | 2 | low
+place:hereth | Hereth | 2 | low
+place:rimmono | Rimmono | 2 | low
+place:avva | Avva | 2 | low
+place:ithlah | Ithlah | 2 | low
+place:mareal | Mareal | 2 | low
+place:helech | Helech | 2 | low
+place:zererah | Zererah | 2 | low
+place:hazer-hatticon | Hazer-hatticon | 2 | low
+place:goah | Goah | 2 | low
+place:serpents-stone | Serpent's Stone | 2 | low
+place:haeleph | Haeleph | 2 | low
+place:prison-gate | Prison Gate | 2 | low
+place:ayyah | Ayyah | 2 | low
+place:caleb-ephrathah | Caleb-Ephrathah | 2 | low
+place:amaw | Amaw | 2 | low
+place:gibeath-haaraloth | Gibeath-haaraloth | 2 | low
+place:beth-ashbea | Beth-ashbea | 2 | low
+place:diviners-oak | Diviners' Oak | 2 | low
+place:cun | Cun | 2 | low
+place:arubboth | Arubboth | 2 | low
+place:shaalim | Shaalim | 2 | low
+place:waheb | Waheb | 2 | low
+person:jonathan-1700 | Jonathan | 1 | low
+person:agur | Agur | 1 | low
+person:raham | Raham | 1 | low
+person:ahinoam-152 | Ahinoam | 1 | low
+person:shammai-2544 | Shammai | 1 | low
+person:baara | Baara | 1 | low
+person:uzzia | Uzzia | 1 | low
+person:carshena | Carshena | 1 | low
+place:allon | Allon | 1 | low
+person:dekar | Dekar | 1 | low
+person:zilthai-3082 | Zilthai | 1 | low
+person:imna | Imna | 1 | low
+place:jair | Jair | 1 | low
+person:argob | Argob | 1 | low
+place:sheba-2 | Sheba 2 | 1 | low
+person:melchi-1988 | Melchi | 1 | low
+place:kir-2 | Kir 2 | 1 | low
+person:philip-2346 | Philip | 1 | low
+person:ahishahar | Ahishahar | 1 | low
+person:eliel-1104 | Eliel | 1 | low
+person:azzan | Azzan | 1 | low
+person:zichri-3075 | Zichri | 1 | low
+person:uzzi-2923 | Uzzi | 1 | low
+place:beer-2 | Beer 2 | 1 | low
+person:anammelech | Anammelech | 1 | low
+person:shemuel-2653 | Shemuel | 1 | low
+person:ishmael-635 | Ishmael | 1 | low
+person:tiberius | Tiberius | 1 | low
+person:eunice | Eunice | 1 | low
+person:jehohanan-788 | Jehohanan | 1 | low
+person:michri | Michri | 1 | low
+person:eliada-1079 | Eliada | 1 | low
+place:nebo-3 | Nebo 3 | 1 | low
+person:sheresh | Sheresh | 1 | low
+person:miamin | Miamin | 1 | low
+person:hanani-1381 | Hanani | 1 | low
+person:shemaiah-2631 | Shemaiah | 1 | low
+person:amasiah | Amasiah | 1 | low
+person:zerahiah-3048 | Zerahiah | 1 | low
+person:noadiah-2208 | Noadiah | 1 | low
+person:jehozabad-814 | Jehozabad | 1 | low
+person:philemon | Philemon | 1 | low
+place:nodab | Nodab | 1 | low
+person:heman-1489 | Heman | 1 | low
+person:tikvah-2856 | Tikvah | 1 | low
+place:pool-957 | Pool | 1 | low
+person:taphath | Taphath | 1 | low
+person:sharai | Sharai | 1 | low
+person:ahian | Ahian | 1 | low
+person:iphedeiah | Iphedeiah | 1 | low
+person:hananiah-1392 | Hananiah | 1 | low
+person:shimeah | Shimeah | 1 | low
+person:jerimoth-869 | Jerimoth | 1 | low
+person:shimeon | Shimeon | 1 | low
+person:justus | Justus | 1 | low
+person:johanan-1668 | Johanan | 1 | low
+person:zebadiah-2996 | Zebadiah | 1 | low
+person:paseah-2280 | Paseah | 1 | low
+person:ahi-125 | Ahi | 1 | low
+person:jachin-681 | Jachin | 1 | low
+person:shimei-2696 | Shimei | 1 | low
+person:hananiah-1394 | Hananiah | 1 | low
+person:shimri-2704 | Shimri | 1 | low
+person:nehemiah-2173 | Nehemiah | 1 | low
+person:mithredath-2098 | Mithredath | 1 | low
+person:baalis | Baalis | 1 | low
+person:rhesa | Rhesa | 1 | low
+person:so | So | 1 | low
+event:crucifixion-of-jesus | Crucifixion of Jesus | 1 | low
+person:jether-909 | Jether | 1 | low
+person:zechariah-3022 | Zechariah | 1 | low
+person:zethan | Zethan | 1 | low
+person:nebushasban | Nebushasban | 1 | low
+person:bavai | Bavai | 1 | low
+person:shashai | Shashai | 1 | low
+person:jamlech | Jamlech | 1 | low
+place:nahor | Nahor | 1 | low
+place:rumah-a0009b3 | Rumah | 1 | low
+place:ham-514 | Ham | 1 | low
+person:ucal | Ucal | 1 | low
+person:lysanias | Lysanias | 1 | low
+event:prodigal-son | Parable of the prodigal son | 1 | low
+person:aridai | Aridai | 1 | low
+person:nicolas | Nicolas | 1 | low
+person:uzziah-2926 | Uzziah | 1 | low
+person:nethaniah-2200 | Nethaniah | 1 | low
+person:addi | Addi | 1 | low
+person:ahiezer-132 | Ahiezer | 1 | low
+person:jehohanan-786 | Jehohanan | 1 | low
+person:tilon | Tilon | 1 | low
+person:ishi-624 | Ishi | 1 | low
+person:jobab-1642 | Jobab | 1 | low
+place:hamath-zobah | Hamath-zobah | 1 | low
+person:cyrenius | Cyrenius | 1 | low
+place:ephraim-1 | Ephraim 1 | 1 | low
+person:jedaiah-754 | Jedaiah | 1 | low
+person:jaziz | Jaziz | 1 | low
+person:meshullam-2032 | Meshullam | 1 | low
+person:miriam-2088 | Miriam | 1 | low
+person:bebai-422 | Bebai | 1 | low
+person:joel-1657 | Joel | 1 | low
+person:jeremoth-858 | Jeremoth | 1 | low
+place:ramah-6 | Ramah 6 | 1 | low
+person:elioenai-1137 | Elioenai | 1 | low
+person:elmodam | Elmodam | 1 | low
+person:crescens | Crescens | 1 | low
+person:zichri-3073 | Zichri | 1 | low
+person:junia | Junia | 1 | low
+person:adna-92 | Adna | 1 | low
+person:maai | Maai | 1 | low
+person:eliel-1106 | Eliel | 1 | low
+person:reumah | Reumah | 1 | low
+person:admatha | Admatha | 1 | low
+person:asa-319 | Asa | 1 | low
+person:shiloni | Shiloni | 1 | low
+person:simri | Simri | 1 | low
+person:elah-1044 | Elah | 1 | low
+place:upper-beth-horon | Upper Beth-horon | 1 | low
+person:meshullam-2027 | Meshullam | 1 | low
+person:jahdiel | Jahdiel | 1 | low
+place:ir-nahash | Ir-nahash | 1 | low
+person:merodach-baladan | Merodach-baladan | 1 | low
+place:beth-baal-meon | Beth-baal-meon | 1 | low
+person:shimri-2703 | Shimri | 1 | low
+person:harhaiah | Harhaiah | 1 | low
+person:abimelech-42 | Abimelech | 1 | low
+person:sherezer | Sherezer | 1 | low
+person:jemima | Jemima | 1 | low
+person:maaseiah-1851 | Maaseiah | 1 | low
+person:jozabad-1741 | Jozabad | 1 | low
+person:ishmerai | Ishmerai | 1 | low
+person:zabad-2946 | Zabad | 1 | low
+person:mattan-1949 | Mattan | 1 | low
+person:pedaiah-2297 | Pedaiah | 1 | low
+person:zichri-3068 | Zichri | 1 | low
+person:ammihud-226 | Ammihud | 1 | low
+person:obed-2231 | Obed | 1 | low
+person:meshullam-2039 | Meshullam | 1 | low
+person:maaseiah-1863 | Maaseiah | 1 | low
+person:matthan | Matthan | 1 | low
+person:ehud-1040 | Ehud | 1 | low
+person:zeror | Zeror | 1 | low
+person:ahijah-138 | Ahijah | 1 | low
+person:jashub-740 | Jashub | 1 | low
+place:babylon-2 | Babylon 2 | 1 | low
+person:eliezer-1123 | Eliezer | 1 | low
+person:haniel | Haniel | 1 | low
+person:azariah-384 | Azariah | 1 | low
+person:jadon | Jadon | 1 | low
+person:obadiah-2220 | Obadiah | 1 | low
+person:bigvai-498 | Bigvai | 1 | low
+person:zaccur-2964 | Zaccur | 1 | low
+person:amos-239 | Amos | 1 | low
+person:zaccur-2968 | Zaccur | 1 | low
+person:eliphal | Eliphal | 1 | low
+person:olympas | Olympas | 1 | low
+person:shabbethai-2509 | Shabbethai | 1 | low
+person:hammoleketh | Hammoleketh | 1 | low
+person:amaziah-216 | Amaziah | 1 | low
+person:shephatiah-2659 | Shephatiah | 1 | low
+person:herodion | Herodion | 1 | low
+person:gera-1301 | Gera | 1 | low
+person:hashabiah-1436 | Hashabiah | 1 | low
+person:sherah | Sherah | 1 | low
+person:rohgah | Rohgah | 1 | low
+person:shelemiah-2599 | Shelemiah | 1 | low
+person:nahath-2140 | Nahath | 1 | low
+person:azariah-539 | Azariah | 1 | low
+person:hanun-1406 | Hanun | 1 | low
+person:phebe | Phebe | 1 | low
+place:gedor-3 | Gedor 3 | 1 | low
+person:joah-1625 | Joah | 1 | low
+person:bered | Bered | 1 | low
+place:kiriath-sannah | Kiriath-sannah | 1 | low
+person:eliel-1105 | Eliel | 1 | low
+person:igal-1599 | Igal | 1 | low
+person:armoni | Armoni | 1 | low
+person:zalaph | Zalaph | 1 | low
+person:akkub-180 | Akkub | 1 | low
+person:adaiah-71 | Adaiah | 1 | low
+person:agag-108 | Agag | 1 | low
+person:debir | Debir | 1 | low
+person:jesimiel | Jesimiel | 1 | low
+person:shimei-691 | Shimei | 1 | low
+person:pelaliah | Pelaliah | 1 | low
+person:ethnan | Ethnan | 1 | low
+person:mattaniah-1953 | Mattaniah | 1 | low
+person:besodeiah | Besodeiah | 1 | low
+person:hezekiah-1513 | Hezekiah | 1 | low
+person:shamed | Shamed | 1 | low
+person:jadau | Jadau | 1 | low
+person:abiah-17 | Abiah | 1 | low
+place:tehaphnehes | Tehaphnehes | 1 | low
+person:ira-608 | Ira | 1 | low
+place:meshech-tubal | Meshech-Tubal | 1 | low
+person:harbonah | Harbonah | 1 | low
+person:jeroham-875 | Jeroham | 1 | low
+person:salathiel | Salathiel | 1 | low
+person:mattaniah-1954 | Mattaniah | 1 | low
+person:apelles | Apelles | 1 | low
+person:fortunatus | Fortunatus | 1 | low
+person:jarib-733 | Jarib | 1 | low
+person:eshtemoa | Eshtemoa | 1 | low
+person:vaniah | Vaniah | 1 | low
+person:ananiah | Ananiah | 1 | low
+person:akkub-183 | Akkub | 1 | low
+person:jahdai | Jahdai | 1 | low
+person:hazaiah | Hazaiah | 1 | low
+person:shimei-2690 | Shimei | 1 | low
+person:hasadiah | Hasadiah | 1 | low
+person:zilthai-3083 | Zilthai | 1 | low
+person:joel-1649 | Joel | 1 | low
+person:nathan-2156 | Nathan | 1 | low
+place:gederah-2 | Gederah 2 | 1 | low
+person:henadad-1495 | Henadad | 1 | low
+person:azariah-386 | Azariah | 1 | low
+person:parnach | Parnach | 1 | low
+person:jahaziel-699 | Jahaziel | 1 | low
+person:magpiash | Magpiash | 1 | low
+person:shemariah-2647 | Shemariah | 1 | low
+person:jeroham-879 | Jeroham | 1 | low
+person:eliel-1111 | Eliel | 1 | low
+person:pileha | Pileha | 1 | low
+person:jahath-693 | Jahath | 1 | low
+person:shelemiah-2601 | Shelemiah | 1 | low
+person:gazez-1283 | Gazez | 1 | low
+person:maath | Maath | 1 | low
+person:zabbud | Zabbud | 1 | low
+person:hilkiah-1526 | Hilkiah | 1 | low
+person:shemaiah-2636 | Shemaiah | 1 | low
+person:mattaniah-1956 | Mattaniah | 1 | low
+person:zephaniah-3040 | Zephaniah | 1 | low
+person:shamsherai | Shamsherai | 1 | low
+person:shallum-2526 | Shallum | 1 | low
+person:tobadonijah | Tobadonijah | 1 | low
+person:shemer | Shemer | 1 | low
+person:meshullam-2021 | Meshullam | 1 | low
+person:jozabad-1745 | Jozabad | 1 | low
+person:seled | Seled | 1 | low
+person:shimei-2689 | Shimei | 1 | low
+person:azriel-561 | Azriel | 1 | low
+person:damaris | Damaris | 1 | low
+person:harbona | Harbona | 1 | low
+person:azaz | Azaz | 1 | low
+person:shemaiah-2632 | Shemaiah | 1 | low
+person:elisheba | Elisheba | 1 | low
+place:geba-448 | Geba | 1 | low
+person:mattaniah-1960 | Mattaniah | 1 | low
+person:zebadiah-2988 | Zebadiah | 1 | low
+person:nethaneel-2193 | Nethaneel | 1 | low
+person:hananiah-1393 | Hananiah | 1 | low
+person:misham | Misham | 1 | low
+person:ahumai | Ahumai | 1 | low
+person:beeri-432 | Beeri | 1 | low
+person:ezer-1243 | Ezer | 1 | low
+person:hilkiah-1529 | Hilkiah | 1 | low
+person:joel-1650 | Joel | 1 | low
+person:mirma | Mirma | 1 | low
+person:syntyche | Syntyche | 1 | low
+person:azareel-370 | Azareel | 1 | low
+place:gederah-3 | Gederah 3 | 1 | low
+person:ismachiah | Ismachiah | 1 | low
+place:beth-haran | Beth-haran | 1 | low
+person:manasseh-1932 | Manasseh | 1 | low
+person:achim | Achim | 1 | low
+person:heber-1473 | Heber | 1 | low
+person:eliakim-1088 | Eliakim | 1 | low
+person:maaseiah-1858 | Maaseiah | 1 | low
+person:jehubbah | Jehubbah | 1 | low
+person:ismaiah | Ismaiah | 1 | low
+person:kenaz-1779 | Kenaz | 1 | low
+person:abijah-35 | Abijah | 1 | low
+person:joash-1636 | Joash | 1 | low
+place:galilee-2 | Galilee 2 | 1 | low
+person:zadok-2977 | Zadok | 1 | low
+person:jeremiah-850 | Jeremiah | 1 | low
+person:rinnah | Rinnah | 1 | low
+person:jeroham-878 | Jeroham | 1 | low
+person:meshullemeth | Meshullemeth | 1 | low
+person:azariah-381 | Azariah | 1 | low
+person:jehu-818 | Jehu | 1 | low
+person:nepheg-2178 | Nepheg | 1 | low
+person:jesher | Jesher | 1 | low
+person:eliashib-1097 | Eliashib | 1 | low
+person:jehoiada-796 | Jehoiada | 1 | low
+person:jakim-714 | Jakim | 1 | low
+person:bedan-428 | Bedan | 1 | low
+person:ahihud-134 | Ahihud | 1 | low
+person:jasiel | Jasiel | 1 | low
+person:epher-1203 | Epher | 1 | low
+person:shelemiah-2594 | Shelemiah | 1 | low
+place:gibeah-4 | Gibeah 4 | 1 | low
+person:ammiel-222 | Ammiel | 1 | low
+person:jerimoth-870 | Jerimoth | 1 | low
+place:hammon-1 | Hammon 1 | 1 | low
+person:elioenai-1136 | Elioenai | 1 | low
+person:zadok-2979 | Zadok | 1 | low
+person:telah | Telah | 1 | low
+person:ahio-155 | Ahio | 1 | low
+person:kemuel-1773 | Kemuel | 1 | low
+person:shephatiah-2660 | Shephatiah | 1 | low
+person:jaasau | Jaasau | 1 | low
+person:letushim | Letushim | 1 | low
+person:benjamin-460 | Benjamin | 1 | low
+person:imri-604 | Imri | 1 | low
+person:ithiel-650 | Ithiel | 1 | low
+person:jehohanan-787 | Jehohanan | 1 | low
+person:bezai-489 | Bezai | 1 | low
+person:elihoreph | Elihoreph | 1 | low
+person:eber-a-benjamite | Eber (a Benjamite) | 1 | low
+person:azariah-540 | Azariah | 1 | low
+person:shimei-2694 | Shimei | 1 | low
+person:shimei-2233 | Shimei | 1 | low
+person:jered | Jered | 1 | low
+person:ahihud-133 | Ahihud | 1 | low
+person:zuriel | Zuriel | 1 | low
+person:bedan-427 | Bedan | 1 | low
+event:ascension | Ascension of Jesus | 1 | low
+event:good-samaritan | Parable of the good Samaritan | 1 | low
+person:hothan | Hothan | 1 | low
+person:gabbai | Gabbai | 1 | low
+person:geber-1285 | Geber | 1 | low
+person:jerahmeel-844 | Jerahmeel | 1 | low
+person:jezliah | Jezliah | 1 | low
+person:sisamai | Sisamai | 1 | low
+person:meshullam-2024 | Meshullam | 1 | low
+person:tyrannus | Tyrannus | 1 | low
+place:aram-naharaim-a3c7b44 | Aram-naharaim | 1 | low
+person:rephael | Rephael | 1 | low
+person:hemath | Hemath | 1 | low
+person:hananiah-1385 | Hananiah | 1 | low
+person:ammiel-220 | Ammiel | 1 | low
+person:zethar | Zethar | 1 | low
+person:amnon-233 | Amnon | 1 | low
+person:shaphat-2555 | Shaphat | 1 | low
+person:levi-1821 | Levi | 1 | low
+person:shaashgaz | Shaashgaz | 1 | low
+person:sceva | Sceva | 1 | low
+person:abinadab-45 | Abinadab | 1 | low
+person:pethahiah-2322 | Pethahiah | 1 | low
+person:rephaiah-2425 | Rephaiah | 1 | low
+person:guni-1331 | Guni | 1 | low
+person:abda | Abda | 1 | low
+person:raphu | Raphu | 1 | low
+person:geber-1286 | Geber | 1 | low
+person:nobah | Nobah | 1 | low
+person:jakim-713 | Jakim | 1 | low
+person:lahmi | Lahmi | 1 | low
+person:maaseiah-1861 | Maaseiah | 1 | low
+person:johanan-1671 | Johanan | 1 | low
+event:lions-den | Daniel in the lions' den | 1 | low
+person:pispah | Pispah | 1 | low
+person:ahimaaz-145 | Ahimaaz | 1 | low
+place:zalmon-a93ed69 | Zalmon | 1 | low
+place:ataroth-3 | Ataroth 3 | 1 | low
+person:ebed-1028 | Ebed | 1 | low
+place:gibea | Gibea | 1 | low
+place:gedor-4 | Gedor 4 | 1 | low
+person:benaiah-447 | Benaiah | 1 | low
+person:mephibosheth-2000 | Mephibosheth | 1 | low
+person:jediael-758 | Jediael | 1 | low
+person:ur | Ur | 1 | low
+person:gaddiel | Gaddiel | 1 | low
+person:ashpenaz | Ashpenaz | 1 | low
+person:zerah-3046 | Zerah | 1 | low
+person:azur-570 | Azur | 1 | low
+person:jekuthiel | Jekuthiel | 1 | low
+person:rei | Rei | 1 | low
+person:adaiah-76 | Adaiah | 1 | low
+person:joseph-1719 | Joseph | 1 | low
+place:mount-sion | Mount Sion | 1 | low
+person:abihud | Abihud | 1 | low
+person:korah-1796 | Korah | 1 | low
+person:hermogenes | Hermogenes | 1 | low
+person:joel-1648 | Joel | 1 | low
+person:zechariah-3009 | Zechariah | 1 | low
+person:eliashib-1096 | Eliashib | 1 | low
+person:josiphiah | Josiphiah | 1 | low
+person:hizkiah | Hizkiah | 1 | low
+person:zabbai-2951 | Zabbai | 1 | low
+place:socoh-3 | Socoh 3 | 1 | low
+person:tabrimon | Tabrimon | 1 | low
+person:shemariah-2645 | Shemariah | 1 | low
+person:ammihud-227 | Ammihud | 1 | low
+person:bunni-527 | Bunni | 1 | low
+person:uzziah-2927 | Uzziah | 1 | low
+place:shaaraim-1056 | Shaaraim | 1 | low
+person:jesaiah-883 | Jesaiah | 1 | low
+person:jidlaph | Jidlaph | 1 | low
+person:timaeus | Timaeus | 1 | low
+person:rabsaris | Rabsaris | 1 | low
+place:moresheth-gath | Moresheth-gath | 1 | low
+person:hashabiah-1428 | Hashabiah | 1 | low
+person:hoshaiah-1556 | Hoshaiah | 1 | low
+person:lapidoth | Lapidoth | 1 | low
+person:jehalelel | Jehalelel | 1 | low
+person:jozadak | Jozadak | 1 | low
+person:andronicus | Andronicus | 1 | low
+person:rezon | Rezon | 1 | low
+person:pethuel | Pethuel | 1 | low
+person:ara | Ara | 1 | low
+person:amzi-246 | Amzi | 1 | low
+person:zibia | Zibia | 1 | low
+person:maaseiah-1859 | Maaseiah | 1 | low
+person:tabeel | Tabeel | 1 | low
+person:shephatiah-2664 | Shephatiah | 1 | low
+person:hananiah-1388 | Hananiah | 1 | low
+person:laadah | Laadah | 1 | low
+person:eliel-1108 | Eliel | 1 | low
+person:hananiah-1387 | Hananiah | 1 | low
+person:joseph-son-of-judah | Joseph (son of Judah) | 1 | low
+person:jashobeam-739 | Jashobeam | 1 | low
+person:maaseiah-1864 | Maaseiah | 1 | low
+person:zechariah-3028 | Zechariah | 1 | low
+person:elihoenai | Elihoenai | 1 | low
+person:simeon-2743 | Simeon | 1 | low
+place:hazor-3 | Hazor 3 | 1 | low
+person:ithmah | Ithmah | 1 | low
+person:hilkiah-1527 | Hilkiah | 1 | low
+person:malluch-1920 | Malluch | 1 | low
+person:shaphat-2552 | Shaphat | 1 | low
+event:triumphal-entry-g | Triumphal entry into Jerusalem | 1 | low
+person:malluch-1922 | Malluch | 1 | low
+person:jozabad-1744 | Jozabad | 1 | low
+place:geba-2 | Geba 2 | 1 | low
+person:meres | Meres | 1 | low
+person:johanan-1675 | Johanan | 1 | low
+person:zatthu | Zatthu | 1 | low
+person:shabbethai-2510 | Shabbethai | 1 | low
+place:ramah-8 | Ramah 8 | 1 | low
+person:lois | Lois | 1 | low
+person:linus | Linus | 1 | low
+person:elnathan-1179 | Elnathan | 1 | low
+person:aretas | Aretas | 1 | low
+person:chelub-930 | Chelub | 1 | low
+person:drusilla | Drusilla | 1 | low
+person:bukki-522 | Bukki | 1 | low
+person:tola-2879 | Tola | 1 | low
+person:mnason | Mnason | 1 | low
+place:mahaneh-dan-2 | Mahaneh-dan 2 | 1 | low
+person:ahasbai | Ahasbai | 1 | low
+person:ishi-623 | Ishi | 1 | low
+place:gedor-456 | Gedor | 1 | low
+person:matri | Matri | 1 | low
+person:gaius-of-derbe | Gaius (of Derbe) | 1 | low
+person:ahi-124 | Ahi | 1 | low
+person:hattush-1459 | Hattush | 1 | low
+person:jonathan-1696 | Jonathan | 1 | low
+person:elishama-1159 | Elishama | 1 | low
+place:gebal-2 | Gebal 2 | 1 | low
+person:hashum-1447 | Hashum | 1 | low
+person:ishma | Ishma | 1 | low
+person:adin-87 | Adin | 1 | low
+person:zechariah-3007 | Zechariah | 1 | low
+person:phygellus | Phygellus | 1 | low
+person:hoshama | Hoshama | 1 | low
+person:nahash-2138 | Nahash | 1 | low
+person:jonathan-1697 | Jonathan | 1 | low
+person:zichri-3065 | Zichri | 1 | low
+person:huz | Huz | 1 | low
+person:cosam | Cosam | 1 | low
+place:zobah-hamath | Zobah-Hamath | 1 | low
+place:eltekeh | Eltekeh | 1 | low
+person:shallum-2518 | Shallum | 1 | low
+person:binnui-511 | Binnui | 1 | low
+person:azareel-371 | Azareel | 1 | low
+person:sodi | Sodi | 1 | low
+person:uthai-2906 | Uthai | 1 | low
+person:abitub | Abitub | 1 | low
+person:jahaziel-700 | Jahaziel | 1 | low
+person:jerioth | Jerioth | 1 | low
+person:jehohanan-790 | Jehohanan | 1 | low
+person:omri-2246 | Omri | 1 | low
+person:zaccur-2967 | Zaccur | 1 | low
+person:amariah-201 | Amariah | 1 | low
+person:melea | Melea | 1 | low
+person:jahmai | Jahmai | 1 | low
+person:elioenai-1138 | Elioenai | 1 | low
+person:zechariah-3012 | Zechariah | 1 | low
+person:azzur | Azzur | 1 | low
+place:judgment | Judgment | 1 | low
+person:pildash | Pildash | 1 | low
+person:jeshohaiah | Jeshohaiah | 1 | low
+person:huppah | Huppah | 1 | low
+person:levi-1822 | Levi | 1 | low
+person:maon | Maon | 1 | low
+person:zaccur-2963 | Zaccur | 1 | low
+person:ahiman-147 | Ahiman | 1 | low
+person:jahath-690 | Jahath | 1 | low
+person:jaddua-686 | Jaddua | 1 | low
+person:athaiah | Athaiah | 1 | low
+person:athaliah-360 | Athaliah | 1 | low
+person:horam | Horam | 1 | low
+person:jekamiah | Jekamiah | 1 | low
+person:jeriel | Jeriel | 1 | low
+person:jahaziel-697 | Jahaziel | 1 | low
+person:jabal | Jabal | 1 | low
+person:zia | Zia | 1 | low
+person:ezra-1244 | Ezra | 1 | low
+person:adiel-85 | Adiel | 1 | low
+person:sallai | Sallai | 1 | low
+person:basmath | Basmath | 1 | low
+person:shobi | Shobi | 1 | low
+person:jeberechiah | Jeberechiah | 1 | low
+person:mattatha | Mattatha | 1 | low
+person:elkanah-1171 | Elkanah | 1 | low
+person:jerimoth-866 | Jerimoth | 1 | low
+person:joash-1634 | Joash | 1 | low
+place:rabbah-2 | Rabbah 2 | 1 | low
+person:benaiah-444 | Benaiah | 1 | low
+person:joash-1637 | Joash | 1 | low
+person:bunni-528 | Bunni | 1 | low
+person:iru | Iru | 1 | low
+place:gilead-2 | Gilead 2 | 1 | low
+person:mibhar | Mibhar | 1 | low
+person:haggiah | Haggiah | 1 | low
+person:amasai-212 | Amasai | 1 | low
+person:zebudah | Zebudah | 1 | low
+person:laadan-1802 | Laadan | 1 | low
+person:jehezekel | Jehezekel | 1 | low
+person:azariah-544 | Azariah | 1 | low
+place:tolad | Tolad | 1 | low
+person:elasah-1056 | Elasah | 1 | low
+person:phlegon | Phlegon | 1 | low
+person:delaiah-1003 | Delaiah | 1 | low
+person:nethaneel-2191 | Nethaneel | 1 | low
+person:er-1210 | Er | 1 | low
+person:rehum-2416 | Rehum | 1 | low
+person:heber-1474 | Heber | 1 | low
+person:shethar | Shethar | 1 | low
+person:abdi-6 | Abdi | 1 | low
+person:josabad | Josabad | 1 | low
+place:naphath-dor | Naphath-dor | 1 | low
+person:regem-melech | Regem-melech | 1 | low
+person:ardon | Ardon | 1 | low
+person:coz | Coz | 1 | low
+group:magi | Magi (wise men from the east) | 1 | low
+person:jobab-1643 | Jobab | 1 | low
+person:joel-1658 | Joel | 1 | low
+person:meshullam-2028 | Meshullam | 1 | low
+person:zichri-3074 | Zichri | 1 | low
+place:rhodes-2 | Rhodes 2 | 1 | low
+person:hattush-1458 | Hattush | 1 | low
+person:parshandatha | Parshandatha | 1 | low
+person:er-1211 | Er | 1 | low
+person:birsha | Birsha | 1 | low
+person:judas-of-galilee | Judas (of Galilee) | 1 | low
+person:zaza | Zaza | 1 | low
+person:jehoshaphat-807 | Jehoshaphat | 1 | low
+person:zebadiah-2990 | Zebadiah | 1 | low
+person:ishmael-634 | Ishmael | 1 | low
+place:shaaraim-2 | Shaaraim 2 | 1 | low
+person:hakkatan | Hakkatan | 1 | low
+person:peresh | Peresh | 1 | low
+person:hodiah | Hodiah | 1 | low
+person:mattaniah-1957 | Mattaniah | 1 | low
+person:tabeal | Tabeal | 1 | low
+person:azriel-562 | Azriel | 1 | low
+person:hodaiah | Hodaiah | 1 | low
+place:zeredah-2 | Zeredah 2 | 1 | low
+person:bera | Bera | 1 | low
+person:piram | Piram | 1 | low
+person:chesed | Chesed | 1 | low
+person:jehu-820 | Jehu | 1 | low
+person:neariah-2162 | Neariah | 1 | low
+person:shemiramoth-2652 | Shemiramoth | 1 | low
+person:ahinadab | Ahinadab | 1 | low
+person:jehoram-805 | Jehoram | 1 | low
+person:rechah | Rechah | 1 | low
+person:shua | Shua | 1 | low
+person:carcas | Carcas | 1 | low
+person:aharhel | Aharhel | 1 | low
+person:hathath | Hathath | 1 | low
+person:amzi-245 | Amzi | 1 | low
+place:gederothaim | Gederothaim | 1 | low
+person:hur-1574 | Hur | 1 | low
+person:jathniel | Jathniel | 1 | low
+person:elioenai-1140 | Elioenai | 1 | low
+person:mehuman | Mehuman | 1 | low
+person:adaiah-73 | Adaiah | 1 | low
+person:hananiah-1389 | Hananiah | 1 | low
+place:beth-azmaveth | Beth-azmaveth | 1 | low
+person:amplias | Amplias | 1 | low
+person:iddo-1596 | Iddo | 1 | low
+person:elnathan-1180 | Elnathan | 1 | low
+person:shallum-2523 | Shallum | 1 | low
+person:raddai | Raddai | 1 | low
+person:rephaiah-2426 | Rephaiah | 1 | low
+person:zechariah-3008 | Zechariah | 1 | low
+person:ammihud-225 | Ammihud | 1 | low
+person:eliakim-1086 | Eliakim | 1 | low
+person:gaham | Gaham | 1 | low
+person:esli | Esli | 1 | low
+person:seorim | Seorim | 1 | low
+person:zechariah-3023 | Zechariah | 1 | low
+person:josibiah | Josibiah | 1 | low
+place:mount-horeb | Mount Horeb | 1 | low
+person:quartus | Quartus | 1 | low
+person:julia | Julia | 1 | low
+person:joha-1665 | Joha | 1 | low
+person:joseph-1713 | Joseph | 1 | low
+person:maaziah | Maaziah | 1 | low
+person:nethaneel-2189 | Nethaneel | 1 | low
+person:nebai | Nebai | 1 | low
+person:amram-243 | Amram | 1 | low
+person:eliezer-1117 | Eliezer | 1 | low
+person:birzavith | Birzavith | 1 | low
+person:amariah-206 | Amariah | 1 | low
+person:izrahiah | Izrahiah | 1 | low
+person:jehohanan-785 | Jehohanan | 1 | low
+person:adiel-83 | Adiel | 1 | low
+person:shallum-2524 | Shallum | 1 | low
+person:shebna-2578 | Shebna | 1 | low
+person:abiud | Abiud | 1 | low
+person:haggeri | Haggeri | 1 | low
+person:mehetabeel | Mehetabeel | 1 | low
+person:baruch-408 | Baruch | 1 | low
+person:philetus | Philetus | 1 | low
+person:rufus-2449 | Rufus | 1 | low
+person:aniam | Aniam | 1 | low
+person:mahol | Mahol | 1 | low
+person:hananiah-1397 | Hananiah | 1 | low
+person:jehdeiah-767 | Jehdeiah | 1 | low
+person:helkai | Helkai | 1 | low
+person:zenas | Zenas | 1 | low
+person:lucifer | Lucifer | 1 | low
+person:mahalaleel | Mahalaleel | 1 | low
+person:addar | Addar | 1 | low
+person:ben-hanan | Ben-hanan | 1 | low
+person:jaroah | Jaroah | 1 | low
+person:eladah | Eladah | 1 | low
+person:adaiah-70 | Adaiah | 1 | low
+person:arieh | Arieh | 1 | low
+person:shimei-2688 | Shimei | 1 | low
+person:stachys | Stachys | 1 | low
+person:jokim | Jokim | 1 | low
+person:jecamiah | Jecamiah | 1 | low
+person:shobek | Shobek | 1 | low
+person:joel-1653 | Joel | 1 | low
+person:eker | Eker | 1 | low
+person:ezbai | Ezbai | 1 | low
+person:shoham | Shoham | 1 | low
+person:beri | Beri | 1 | low
+place:bethlehem-ephrathah | Bethlehem Ephrathah | 1 | low
+person:suah | Suah | 1 | low
+place:calno | Calno | 1 | low
+place:bozrah-2 | Bozrah 2 | 1 | low
+person:zebadiah-2989 | Zebadiah | 1 | low
+person:bariah | Bariah | 1 | low
+person:bishlam | Bishlam | 1 | low
+place:bealoth-161 | Bealoth | 1 | low
+person:eran | Eran | 1 | low
+person:shelomi | Shelomi | 1 | low
+person:asyncritus | Asyncritus | 1 | low
+person:shilshah | Shilshah | 1 | low
+person:shabbethai-2511 | Shabbethai | 1 | low
+place:aphekah | Aphekah | 1 | low
+person:hananiah-1391 | Hananiah | 1 | low
+person:zechariah-3005 | Zechariah | 1 | low
+person:pethahiah-2320 | Pethahiah | 1 | low
+person:shamir | Shamir | 1 | low
+person:jahaziah | Jahaziah | 1 | low
+person:sheber | Sheber | 1 | low
+person:azariah-383 | Azariah | 1 | low
+person:arah-282 | Arah | 1 | low
+person:shemaiah-2642 | Shemaiah | 1 | low
+person:seraiah-2497 | Seraiah | 1 | low
+person:aphses | Aphses | 1 | low
+place:shibah | Shibah | 1 | low
+person:chenaanah-933 | Chenaanah | 1 | low
+person:palal | Palal | 1 | low
+person:eleazar-1068 | Eleazar | 1 | low
+person:libni | Libni | 1 | low
+place:karnaim | Karnaim | 1 | low
+person:baanah-584 | Baanah | 1 | low
+person:jibsam | Jibsam | 1 | low
+person:jahdo | Jahdo | 1 | low
+person:ethan-1222 | Ethan | 1 | low
+person:elioenai-1141 | Elioenai | 1 | low
+person:manaen | Manaen | 1 | low
+place:pau | Pau | 1 | low
+person:jehoiada-795 | Jehoiada | 1 | low
+person:ard-293 | Ard | 1 | low
+person:meshobab | Meshobab | 1 | low
+person:zechariah-3006 | Zechariah | 1 | low
+person:nebo | Nebo | 1 | low
+person:pedaiah-2296 | Pedaiah | 1 | low
+person:dara | Dara | 1 | low
+person:maaz | Maaz | 1 | low
+person:zabad-2948 | Zabad | 1 | low
+person:ithiel-651 | Ithiel | 1 | low
+place:leshem | Leshem | 1 | low
+person:claudius-lysias | Claudius Lysias | 1 | low
+person:carchemish | Carchemish | 1 | low
+person:zechariah-3021 | Zechariah | 1 | low
+person:gaddi | Gaddi | 1 | low
+person:simeon-2744 | Simeon | 1 | low
+person:chelluh | Chelluh | 1 | low
+person:jediael-760 | Jediael | 1 | low
+person:chenaniah-936 | Chenaniah | 1 | low
+person:reuel-2432 | Reuel | 1 | low
+person:ir | Ir | 1 | low
+person:palti | Palti | 1 | low
+place:ramah-9 | Ramah 9 | 1 | low
+person:uzzi-2920 | Uzzi | 1 | low
+place:sidon-1094 | Sidon | 1 | low
+person:timon | Timon | 1 | low
+person:jeziah | Jeziah | 1 | low
+person:sapphira | Sapphira | 1 | low
+person:aholibamah-172 | Aholibamah | 1 | low
+event:ananias-and-sapphira | Ananias and Sapphira | 1 | low
+person:arza | Arza | 1 | low
+person:bigtha | Bigtha | 1 | low
+person:ahiah-127 | Ahiah | 1 | low
+person:eliezer-1115 | Eliezer | 1 | low
+person:baanah-586 | Baanah | 1 | low
+person:eutychus | Eutychus | 1 | low
+person:hasenuah | Hasenuah | 1 | low
+person:joab-1620 | Joab | 1 | low
+person:paseah-2282 | Paseah | 1 | low
+person:elkanah-1173 | Elkanah | 1 | low
+place:geba-4 | Geba 4 | 1 | low
+person:hazo | Hazo | 1 | low
+person:zedekiah-3032 | Zedekiah | 1 | low
+person:zabdi-2955 | Zabdi | 1 | low
+person:kemuel-1774 | Kemuel | 1 | low
+person:zaham | Zaham | 1 | low
+person:shecaniah-2582 | Shecaniah | 1 | low
+person:amariah-205 | Amariah | 1 | low
+person:hizkijah | Hizkijah | 1 | low
+person:samgar-nebo | Samgar-nebo | 1 | low
+person:shapham | Shapham | 1 | low
+person:habaziniah | Habaziniah | 1 | low
+place:place-1153 | Place of a Skull | 1 | low
+person:adrammelech-103 | Adrammelech | 1 | low
+person:segub-2483 | Segub | 1 | low
+person:nicanor | Nicanor | 1 | low
+person:ben | Ben | 1 | low
+person:shallum-2522 | Shallum | 1 | low
+person:jachan | Jachan | 1 | low
+person:tappuah | Tappuah | 1 | low
+place:aroer-4 | Aroer 4 | 1 | low
+person:ahlai-167 | Ahlai | 1 | low
+person:gershom-1303 | Gershom | 1 | low
+person:obadiah-2217 | Obadiah | 1 | low
+person:jonan | Jonan | 1 | low
+person:jannes | Jannes | 1 | low
+place:gibeah-3 | Gibeah 3 | 1 | low
+person:malluch-1918 | Malluch | 1 | low
+person:rezia | Rezia | 1 | low
+person:urbane | Urbane | 1 | low
+person:hodaviah-1541 | Hodaviah | 1 | low
+person:zacchur | Zacchur | 1 | low
+person:beninu | Beninu | 1 | low
+person:uel | Uel | 1 | low
+person:miniamin-2086 | Miniamin | 1 | low
+person:tharshish | Tharshish | 1 | low
+person:temeni | Temeni | 1 | low
+person:abihail-29 | Abihail | 1 | low
+person:jehush | Jehush | 1 | low
+person:eliah-1081 | Eliah | 1 | low
+person:uzzi-2919 | Uzzi | 1 | low
+person:tirhanah | Tirhanah | 1 | low
+person:amariah-202 | Amariah | 1 | low
+person:hiel | Hiel | 1 | low
+place:beth-gader | Beth-gader | 1 | low
+person:eleazar-1066 | Eleazar | 1 | low
+person:joiarib-1682 | Joiarib | 1 | low
+person:pelatiah-2305 | Pelatiah | 1 | low
+person:zereth | Zereth | 1 | low
+person:maaseiah-1869 | Maaseiah | 1 | low
+person:jeremiah-855 | Jeremiah | 1 | low
+person:shemuel-2654 | Shemuel | 1 | low
+person:zabbai-2952 | Zabbai | 1 | low
+person:ahijah-140 | Ahijah | 1 | low
+place:bozrah-257 | Bozrah | 1 | low
+person:shemaiah-2634 | Shemaiah | 1 | low
+person:obadiah-2223 | Obadiah | 1 | low
+person:shaphat-2556 | Shaphat | 1 | low
+person:asaiah-327 | Asaiah | 1 | low
+person:pedaiah-2295 | Pedaiah | 1 | low
+person:antothijah | Antothijah | 1 | low
+person:benhail | Benhail | 1 | low
+person:darius-979 | Darius | 1 | low
+person:saraph | Saraph | 1 | low
+person:igal-1598 | Igal | 1 | low
+person:jeremoth-856 | Jeremoth | 1 | low
+person:mary-mother-of-john-mark | Mary (Mother of John Mark) | 1 | low
+person:benaiah-446 | Benaiah | 1 | low
+person:kezia | Kezia | 1 | low
+person:shiphrah | Shiphrah | 1 | low
+person:joel-1651 | Joel | 1 | low
+person:jonathan-1691 | Jonathan | 1 | low
+person:rehob-2411 | Rehob | 1 | low
+person:obil | Obil | 1 | low
+person:abihail-28 | Abihail | 1 | low
+person:sheal | Sheal | 1 | low
+person:lael | Lael | 1 | low
+person:abdeel | Abdeel | 1 | low
+person:meraiah | Meraiah | 1 | low
+place:zalmon | Zalmon | 1 | low
+person:jose | Jose | 1 | low
+person:naham | Naham | 1 | low
+event:jephthahs-vow | Jephthah's vow | 1 | low
+person:eliashib-1094 | Eliashib | 1 | low
+place:hammath-2 | Hammath 2 | 1 | low
+person:epaenetus | Epaenetus | 1 | low
+person:ezer-1241 | Ezer | 1 | low
+event:golden-calf | The golden calf | 1 | low
+person:zichri-3067 | Zichri | 1 | low
+person:kemuel-1775 | Kemuel | 1 | low
+person:hoham | Hoham | 1 | low
+person:philologus | Philologus | 1 | low
+person:obed-2232 | Obed | 1 | low
+place:rumah | Rumah | 1 | low
+person:shitrai | Shitrai | 1 | low
+person:judas-jew-of-damascus | Judas (Jew of Damascus) | 1 | low
+person:maaseiah-1853 | Maaseiah | 1 | low
+person:bimhal | Bimhal | 1 | low
+person:mehir | Mehir | 1 | low
+person:ahban | Ahban | 1 | low
+person:mahalah | Mahalah | 1 | low
+person:zechariah-3027 | Zechariah | 1 | low
+person:alameth | Alameth | 1 | low
+person:jehaleleel | Jehaleleel | 1 | low
+person:harumaph | Harumaph | 1 | low
+person:gedaliah-1290 | Gedaliah | 1 | low
+person:shephatiah-2658 | Shephatiah | 1 | low
+person:pudens | Pudens | 1 | low
+person:phinehas-2351 | Phinehas | 1 | low
+person:shemaiah-2620 | Shemaiah | 1 | low
+person:hezion | Hezion | 1 | low
+person:huram-1575 | Huram | 1 | low
+person:tryphosa | Tryphosa | 1 | low
+person:miniamin-2085 | Miniamin | 1 | low
+person:shiphi | Shiphi | 1 | low
+person:shama | Shama | 1 | low
+person:maadai | Maadai | 1 | low
+person:hassenaah | Hassenaah | 1 | low
+person:malchiah-1902 | Malchiah | 1 | low
+person:jerimoth-868 | Jerimoth | 1 | low
+person:jezoar | Jezoar | 1 | low
+person:jotham-1736 | Jotham | 1 | low
+person:pharaoh-2335 | Pharaoh | 1 | low
+person:elnaam | Elnaam | 1 | low
+person:bartimaeus | Bartimaeus | 1 | low
+person:asareel | Asareel | 1 | low
+person:zedekiah-3030 | Zedekiah | 1 | low
+person:bedeiah | Bedeiah | 1 | low
+person:machi | Machi | 1 | low
+person:azaziah-548 | Azaziah | 1 | low
+person:tahan-2813 | Tahan | 1 | low
+person:shimri-2705 | Shimri | 1 | low
+person:paruah | Paruah | 1 | low
+person:secundus | Secundus | 1 | low
+person:ahuzzath | Ahuzzath | 1 | low
+person:adina | Adina | 1 | low
+place:aphek-4 | Aphek 4 | 1 | low
+person:parmashta | Parmashta | 1 | low
+person:hattush-1457 | Hattush | 1 | low
+person:pelatiah-2304 | Pelatiah | 1 | low
+person:hilkiah-1525 | Hilkiah | 1 | low
+place:kiriathaim-2 | Kiriathaim 2 | 1 | low
+person:jehonathan-802 | Jehonathan | 1 | low
+person:shimrath | Shimrath | 1 | low
+place:nebaioth | Nebaioth | 1 | low
+person:jaazaniah-668 | Jaazaniah | 1 | low
+person:abdi-8 | Abdi | 1 | low
+person:azaziah-547 | Azaziah | 1 | low
+person:zorobabel | Zorobabel | 1 | low
+person:eleazar-1067 | Eleazar | 1 | low
+person:elzabad-1187 | Elzabad | 1 | low
+person:hamuel | Hamuel | 1 | low
+person:ezer-1240 | Ezer | 1 | low
+person:zechariah-3010 | Zechariah | 1 | low
+person:azariah-374 | Azariah | 1 | low
+person:naarai | Naarai | 1 | low
+person:hezeki | Hezeki | 1 | low
+person:joah-1626 | Joah | 1 | low
+person:milalai | Milalai | 1 | low
+person:jamin-722 | Jamin | 1 | low
+place:ain-3 | Ain 3 | 1 | low
+person:jehdeiah-766 | Jehdeiah | 1 | low
+person:joed | Joed | 1 | low
+person:nathan-melech | Nathan-melech | 1 | low
+person:shecaniah-2581 | Shecaniah | 1 | low
+person:parmenas | Parmenas | 1 | low
+person:eliezer-1118 | Eliezer | 1 | low
+person:rachab | Rachab | 1 | low
+person:shamhuth | Shamhuth | 1 | low
+person:adonijah-98 | Adonijah | 1 | low
+place:jabneh | Jabneh | 1 | low
+person:beriah-479 | Beriah | 1 | low
+person:jerimoth-864 | Jerimoth | 1 | low
+person:aspatha | Aspatha | 1 | low
+person:eliezer-1116 | Eliezer | 1 | low
+person:adnah-95 | Adnah | 1 | low
+person:eliam-1090 | Eliam | 1 | low
+person:zabdi-2956 | Zabdi | 1 | low
+place:cuthah | Cuthah | 1 | low
+person:chuza | Chuza | 1 | low
+place:river-2 | River 2 | 1 | low
+person:hashum-1448 | Hashum | 1 | low
+person:johanan-1674 | Johanan | 1 | low
+person:hashbadana | Hashbadana | 1 | low
+person:menan | Menan | 1 | low
+person:theudas | Theudas | 1 | low
+person:tryphena | Tryphena | 1 | low
+person:nedabiah | Nedabiah | 1 | low
+person:abishua-52 | Abishua | 1 | low
+person:eliezer-1119 | Eliezer | 1 | low
+place:gederothaim-ac36af4 | Gederothaim | 1 | low
+person:ephlal | Ephlal | 1 | low
+person:benaiah-445 | Benaiah | 1 | low
+person:johanan-1673 | Johanan | 1 | low
+person:obed-2230 | Obed | 1 | low
+person:attai-365 | Attai | 1 | low
+place:mount-lebanon | Mount Lebanon | 1 | low
+person:shallum-2521 | Shallum | 1 | low
+person:oren | Oren | 1 | low
+person:obadiah-2224 | Obadiah | 1 | low
+person:shemeber | Shemeber | 1 | low
+person:malchus | Malchus | 1 | low
+person:jamin-721 | Jamin | 1 | low
+person:naum | Naum | 1 | low
+person:heresh | Heresh | 1 | low
+person:shelemiah-2597 | Shelemiah | 1 | low
+person:melatiah | Melatiah | 1 | low
+person:baaseiah | Baaseiah | 1 | low
+person:jeshishai | Jeshishai | 1 | low
+person:jezrahiah | Jezrahiah | 1 | low
+person:ohel | Ohel | 1 | low
+person:zur-3109 | Zur | 1 | low
+person:buzi | Buzi | 1 | low
+place:horonaim-2 | Horonaim 2 | 1 | low
+person:elioenai-1139 | Elioenai | 1 | low
+place:kerioth-hezron | Kerioth-hezron | 1 | low
+person:eleazar-1063 | Eleazar | 1 | low
+person:eliezer-1121 | Eliezer | 1 | low
+place:iyim | Iyim | 1 | low
+place:chinnereth-294 | Chinnereth | 1 | low
+place:telem | Telem | 1 | low
+person:zebadiah-2993 | Zebadiah | 1 | low
+person:shiphtan | Shiphtan | 1 | low
+person:asahel-321 | Asahel | 1 | low
+person:gera-1300 | Gera | 1 | low
+person:atarah | Atarah | 1 | low
+person:eluzai | Eluzai | 1 | low
+person:zabad-2950 | Zabad | 1 | low
+person:shemaiah-2628 | Shemaiah | 1 | low
+person:gesham | Gesham | 1 | low
+person:maaseiah-1854 | Maaseiah | 1 | low
+place:skull | Skull | 1 | low
+person:meshullam-2023 | Meshullam | 1 | low
+person:shemaiah-2633 | Shemaiah | 1 | low
+person:elidad | Elidad | 1 | low
+person:obadiah-2216 | Obadiah | 1 | low
+person:phanuel | Phanuel | 1 | low
+person:shephathiah | Shephathiah | 1 | low
+person:eliashib-1093 | Eliashib | 1 | low
+place:ramath-mizpeh-a63c954 | Ramath-mizpeh | 1 | low
+person:ozem-2260 | Ozem | 1 | low
+person:puah-2372 | Puah | 1 | low
+person:uriel-2902 | Uriel | 1 | low
+person:azaniah | Azaniah | 1 | low
+person:ethbaal | Ethbaal | 1 | low
+person:binnui-510 | Binnui | 1 | low
+person:mahath-1891 | Mahath | 1 | low
+person:unni-2892 | Unni | 1 | low
+person:joab-1618 | Joab | 1 | low
+person:jozabad-1739 | Jozabad | 1 | low
+person:dalaiah | Dalaiah | 1 | low
+person:ram-2393 | Ram | 1 | low
+person:akkub-182 | Akkub | 1 | low
+person:elkanah-1174 | Elkanah | 1 | low
+person:maachah-1846 | Maachah | 1 | low
+place:shihor-2 | Shihor 2 | 1 | low
+person:shimei-2686 | Shimei | 1 | low
+person:mishmannah | Mishmannah | 1 | low
+person:shimei-2691 | Shimei | 1 | low
+person:shamariah | Shamariah | 1 | low
+person:johanan-1672 | Johanan | 1 | low
+person:ahoah | Ahoah | 1 | low
+person:ishod | Ishod | 1 | low
+person:narcissus | Narcissus | 1 | low
+person:gilalai | Gilalai | 1 | low
+person:elihu-1128 | Elihu | 1 | low
+place:baalath-beer | Baalath-beer | 1 | low
+person:shear-jashub | Shear-jashub | 1 | low
+person:shinab | Shinab | 1 | low
+person:hallohesh | Hallohesh | 1 | low
+person:zithri | Zithri | 1 | low
+person:joanna-1628 | Joanna | 1 | low
+person:jabin | Jabin | 1 | low
+person:aristobulus | Aristobulus | 1 | low
+person:jaresiah | Jaresiah | 1 | low
+person:johanan-1667 | Johanan | 1 | low
+person:euodias | Euodias | 1 | low
+person:benjamin-458 | Benjamin | 1 | low
+person:shimei-2695 | Shimei | 1 | low
+person:antipas | Antipas | 1 | low
+person:pethahiah-2321 | Pethahiah | 1 | low
+person:jeush-1603 | Jeush | 1 | low
+person:ziphah | Ziphah | 1 | low
+person:jushab-hesed | Jushab-hesed | 1 | low
+person:zechariah-3014 | Zechariah | 1 | low
+person:harnepher | Harnepher | 1 | low
+person:shelemiah-2598 | Shelemiah | 1 | low
+person:ishbah | Ishbah | 1 | low
+person:malchiram | Malchiram | 1 | low
+person:zabad-2949 | Zabad | 1 | low
+person:pedaiah-2298 | Pedaiah | 1 | low
+person:iddo-1591 | Iddo | 1 | low
+place:kitron | Kitron | 1 | low
+person:hananiah-1390 | Hananiah | 1 | low
+person:tiria | Tiria | 1 | low
+person:ahishar | Ahishar | 1 | low
+person:jehizkiah | Jehizkiah | 1 | low
+person:shaphat-2554 | Shaphat | 1 | low
+person:hashub-1443 | Hashub | 1 | low
+person:jaakobah | Jaakobah | 1 | low
+person:pethahiah-2319 | Pethahiah | 1 | low
+person:kish-1786 | Kish | 1 | low
+person:hanun-1405 | Hanun | 1 | low
+person:nahbi | Nahbi | 1 | low
+person:jeremiah-851 | Jeremiah | 1 | low
+person:maaseiah-1856 | Maaseiah | 1 | low
+person:zichri-3070 | Zichri | 1 | low
+person:hur-1573 | Hur | 1 | low
+person:shimon | Shimon | 1 | low
+place:nobah-2 | Nobah 2 | 1 | low
+place:kiriath-arim | Kiriath-arim | 1 | low
+person:rehum-2415 | Rehum | 1 | low
+person:jahaziel-696 | Jahaziel | 1 | low
+person:machbanai | Machbanai | 1 | low
+person:hakkoz | Hakkoz | 1 | low
+person:beeri-433 | Beeri | 1 | low
+place:gilgal-4 | Gilgal 4 | 1 | low
+person:ephai | Ephai | 1 | low
+person:ishpan | Ishpan | 1 | low
+person:seraiah-2499 | Seraiah | 1 | low
+person:methusael | Methusael | 1 | low
+person:jorim | Jorim | 1 | low
+person:jeroham-876 | Jeroham | 1 | low
+person:ishi-626 | Ishi | 1 | low
+person:jether-906 | Jether | 1 | low
+person:nereus | Nereus | 1 | low
+place:sela-3 | Sela 3 | 1 | low
+person:malchiah-1904 | Malchiah | 1 | low
+person:joshua-1729 | Joshua | 1 | low
+person:jaazaniah-670 | Jaazaniah | 1 | low
+person:micha-2056 | Micha | 1 | low
+person:henadad-1494 | Henadad | 1 | low
+person:jeuel | Jeuel | 1 | low
+person:shemaiah-2621 | Shemaiah | 1 | low
+place:atroth-beth-joab | Atroth-beth-joab | 1 | low
+person:ishmael-633 | Ishmael | 1 | low
+person:jeush-1601 | Jeush | 1 | low
+person:ophrah | Ophrah | 1 | low
+person:ezbon | Ezbon | 1 | low
+person:shemaiah-2639 | Shemaiah | 1 | low
+person:hagab | Hagab | 1 | low
+place:magbish | Magbish | 1 | low
+person:obadiah-2221 | Obadiah | 1 | low
+person:baruch-407 | Baruch | 1 | low
+person:shobab-2716 | Shobab | 1 | low
+person:hanan-1372 | Hanan | 1 | low
+person:parosh-2276 | Parosh | 1 | low
+person:jaazaniah-669 | Jaazaniah | 1 | low
+person:jeremiah-852 | Jeremiah | 1 | low
+place:naphoth-dor | Naphoth-dor | 1 | low
+person:puah-2373 | Puah | 1 | low
+person:hori-1553 | Hori | 1 | low
+person:pashur-2287 | Pashur | 1 | low
+person:beera | Beera | 1 | low
+person:shamma | Shamma | 1 | low
+person:ziza-3098 | Ziza | 1 | low
+person:peulthai | Peulthai | 1 | low
+person:regem | Regem | 1 | low
+person:rephah | Rephah | 1 | low
+person:malchiah-1905 | Malchiah | 1 | low
+person:pharaoh-2334 | Pharaoh | 1 | low
+person:asaiah-326 | Asaiah | 1 | low
+person:haruz | Haruz | 1 | low
+person:obadiah-2222 | Obadiah | 1 | low
+person:pashur-2284 | Pashur | 1 | low
+person:candace | Candace | 1 | low
+person:amal | Amal | 1 | low
+place:bealoth-1 | Bealoth 1 | 1 | low
+person:ashvath | Ashvath | 1 | low
+person:ahuzam | Ahuzam | 1 | low
+person:piltai | Piltai | 1 | low
+person:sarsechim | Sarsechim | 1 | low
+person:abiah-16 | Abiah | 1 | low
+person:amasa-208 | Amasa | 1 | low
+person:jaanai | Jaanai | 1 | low
+person:adino | Adino | 1 | low
+person:azrikam-563 | Azrikam | 1 | low
+person:joel-1656 | Joel | 1 | low
+person:darda | Darda | 1 | low
+person:jehonathan-800 | Jehonathan | 1 | low
+person:joah-1623 | Joah | 1 | low
+person:vajezatha | Vajezatha | 1 | low
+person:parosh-2275 | Parosh | 1 | low
+person:benaiah-448 | Benaiah | 1 | low
+person:shemaiah-2635 | Shemaiah | 1 | low
+person:jeuz | Jeuz | 1 | low
+person:baruch-409 | Baruch | 1 | low
+person:jehoiarib | Jehoiarib | 1 | low
+person:john-relative-of-the-high-priest | John (Relative of the High Priest) | 1 | low
+person:alexander-family-of-annas | Alexander (family of Annas) | 1 | low
+person:azariah-376 | Azariah | 1 | low
+person:manasseh-1929 | Manasseh | 1 | low
+person:abagtha | Abagtha | 1 | low
+person:jeroham-880 | Jeroham | 1 | low
+person:rufus-2448 | Rufus | 1 | low
+person:shemaiah-2629 | Shemaiah | 1 | low
+person:kish-1787 | Kish | 1 | low
+person:naam | Naam | 1 | low
+person:mattathias-1963 | Mattathias | 1 | low
+person:tamar-2823 | Tamar | 1 | low
+person:delaiah-1001 | Delaiah | 1 | low
+person:adalia | Adalia | 1 | low
+person:abihail-30 | Abihail | 1 | low
+person:diotrephes | Diotrephes | 1 | low
+person:micah-2050 | Micah | 1 | low
+person:jeremiah-849 | Jeremiah | 1 | low
+person:elasah-1055 | Elasah | 1 | low
+person:jesus | Jesus | 1 | low
+person:tertius | Tertius | 1 | low
+person:thahash | Thahash | 1 | low
+person:zebadiah-2992 | Zebadiah | 1 | low
+person:jozabad-1743 | Jozabad | 1 | low
+person:ishmaiah | Ishmaiah | 1 | low
+person:chenani | Chenani | 1 | low
+person:eliezer-son-of-harim | Eliezer (Son of Harim) | 1 | low
+person:shelemiah-2595 | Shelemiah | 1 | low
+person:azgad-553 | Azgad | 1 | low
+person:jonathan-1702 | Jonathan | 1 | low
+person:ammihud-224 | Ammihud | 1 | low
+person:heman-1488 | Heman | 1 | low
+person:nethaneel-2195 | Nethaneel | 1 | low
+place:mizpeh-814 | Mizpeh | 1 | low
+person:shemaiah-2644 | Shemaiah | 1 | low
+person:zechariah-3019 | Zechariah | 1 | low
+place:socoh-1105 | Socoh | 1 | low
+person:azarael | Azarael | 1 | low
+person:joseph-1711 | Joseph | 1 | low
+person:mary-of-rome | Mary (of Rome) | 1 | low
+person:zadok-2978 | Zadok | 1 | low
+person:alexander-186 | Alexander | 1 | low
+person:asiel | Asiel | 1 | low
+person:jambres | Jambres | 1 | low
+person:hashabiah-1435 | Hashabiah | 1 | low
+person:joah-1624 | Joah | 1 | low
+person:meshullam-2033 | Meshullam | 1 | low
+person:pedaiah-2292 | Pedaiah | 1 | low
+person:bunni-526 | Bunni | 1 | low
+person:azareel-372 | Azareel | 1 | low
+person:achaicus | Achaicus | 1 | low
+person:zabad-2947 | Zabad | 1 | low
+person:pharosh | Pharosh | 1 | low
+event:sermon-on-the-mount-g | Sermon on the Mount | 1 | low
+person:amasai-211 | Amasai | 1 | low
+person:nethaneel-2192 | Nethaneel | 1 | low
+person:alexander-jew-of-ephesus | Alexander (Jew of Ephesus) | 1 | low
+person:rhoda | Rhoda | 1 | low
+group:seven-deacons | The Seven (Acts 6) | 1 | low
+person:tubal-cain | Tubal-cain | 1 | low
+person:benjamin-461 | Benjamin | 1 | low
+person:clement | Clement | 1 | low
+person:meremoth-2007 | Meremoth | 1 | low
+person:hashub-1444 | Hashub | 1 | low
+person:azrikam-566 | Azrikam | 1 | low
+person:meshillemoth | Meshillemoth | 1 | low
+person:pasach | Pasach | 1 | low
+person:zaccur-2966 | Zaccur | 1 | low
+person:eliah-1082 | Eliah | 1 | low
+person:hashabiah-1431 | Hashabiah | 1 | low
+place:mizpeh-3 | Mizpeh 3 | 1 | low
+person:meshullam-2035 | Meshullam | 1 | low
+person:jashen | Jashen | 1 | low
+person:hashubah | Hashubah | 1 | low
+person:sadoc | Sadoc | 1 | low
+person:obadiah-2226 | Obadiah | 1 | low
+person:gamul | Gamul | 1 | low
+person:ichabod | Ichabod | 1 | low
+person:vophsi | Vophsi | 1 | low
+person:eleazar-1069 | Eleazar | 1 | low
+person:anani | Anani | 1 | low
+person:korah-1794 | Korah | 1 | low
+person:nathan-2157 | Nathan | 1 | low
+place:pas-dammim | Pas-dammim | 1 | low
+person:blastus | Blastus | 1 | low
+person:lo-ammi | Lo-ammi | 1 | low
+person:beth-rapha | Beth-rapha | 1 | low
+person:uzai | Uzai | 1 | low
+person:ibneiah | Ibneiah | 1 | low
+person:mehujael | Mehujael | 1 | low
+person:asnah | Asnah | 1 | low
+person:ahimelech-148 | Ahimelech | 1 | low
+person:eliadah | Eliadah | 1 | low
+person:malchiah-1903 | Malchiah | 1 | low
+person:othni | Othni | 1 | low
+person:eubulus | Eubulus | 1 | low
+person:hod | Hod | 1 | low
+person:athaliah-361 | Athaliah | 1 | low
+person:eliel-1109 | Eliel | 1 | low
+person:jozabad-1737 | Jozabad | 1 | low
+person:apphia | Apphia | 1 | low
+person:nehushta | Nehushta | 1 | low
+person:eliezer-1120 | Eliezer | 1 | low
+person:ader | Ader | 1 | low
+person:nethaneel-2190 | Nethaneel | 1 | low
+person:imri-605 | Imri | 1 | low
+person:azariah-382 | Azariah | 1 | low
+person:adnah-94 | Adnah | 1 | low
+place:ramah-7 | Ramah 7 | 1 | low
+person:amariah-203 | Amariah | 1 | low
+place:jetur | Jetur | 1 | low
+place:el-bethel | El-bethel | 1 | low
+person:maaseiah-1860 | Maaseiah | 1 | low
+person:epher-1202 | Epher | 1 | low
+person:sacar | Sacar | 1 | low
+person:nemuel | Nemuel | 1 | low
+place:naphish | Naphish | 1 | low
+person:ezer-1239 | Ezer | 1 | low
+person:uri-2896 | Uri | 1 | low
+person:ramoth | Ramoth | 1 | low
+person:abiram | Abiram | 1 | low
+person:likhi | Likhi | 1 | low
+place:pavement | Pavement | 1 | low
+person:reaia | Reaia | 1 | low
+person:jesiah | Jesiah | 1 | low
+person:haziel | Haziel | 1 | low
+person:maaseiah-1850 | Maaseiah | 1 | low
+person:garmite | Garmite | 1 | low
+person:berachah | Berachah | 1 | low
+person:chislon | Chislon | 1 | low
+person:joel-1659 | Joel | 1 | low
+person:joha-1664 | Joha | 1 | low
+place:eshtemoh | Eshtemoh | 1 | low
+person:pelaiah-2301 | Pelaiah | 1 | low
+person:jerubbesheth | Jerubbesheth | 1 | low
+person:bilgah-500 | Bilgah | 1 | low
+person:adaiah-74 | Adaiah | 1 | low
+person:elnathan-1178 | Elnathan | 1 | low
+person:nethaniah-2201 | Nethaniah | 1 | low
+person:uzzi-2922 | Uzzi | 1 | low
+person:azriel-560 | Azriel | 1 | low
+person:rephaiah-2423 | Rephaiah | 1 | low
+place:ebenezer-2 | Ebenezer 2 | 1 | low
+person:lahad | Lahad | 1 | low
+person:joelah | Joelah | 1 | low
+person:asahel-323 | Asahel | 1 | low
+person:hodesh | Hodesh | 1 | low
+person:azur-569 | Azur | 1 | low
+person:zobebah | Zobebah | 1 | low
+place:valley-of-aijalon-a2e6de9 | Valley of Aijalon | 1 | low
+person:agee | Agee | 1 | low
+place:tibhath | Tibhath | 1 | low
+person:asaph-332 | Asaph | 1 | low
+person:idbash | Idbash | 1 | low
+person:shimei-2693 | Shimei | 1 | low
+event:resurrection-of-jesus | Resurrection of Jesus | 1 | low
+person:igeal | Igeal | 1 | low
+person:mithredath-2097 | Mithredath | 1 | low
+person:apollyon | Apollyon | 1 | low
+place:rimmon-3 | Rimmon 3 | 1 | low
+place:ramath-mizpeh | Ramath-mizpeh | 1 | low
+person:gazez-1282 | Gazez | 1 | low
+person:zechariah-3017 | Zechariah | 1 | low
+person:hanniel | Hanniel | 1 | low
+person:jahzerah | Jahzerah | 1 | low
+person:noadiah-2209 | Noadiah | 1 | low
+person:dodo-1020 | Dodo | 1 | low
+place:ashnah-2 | Ashnah 2 | 1 | low
+person:jahath-694 | Jahath | 1 | low
+person:deborah-996 | Deborah | 1 | low
+person:kelaiah | Kelaiah | 1 | low
+person:michaiah-2070 | Michaiah | 1 | low
+person:elead | Elead | 1 | low
+person:ezer-1242 | Ezer | 1 | low
+place:pul | Pul | 1 | low
+person:hermes | Hermes | 1 | low
+person:pedahel | Pedahel | 1 | low
+person:huri | Huri | 1 | low
+person:ishiah | Ishiah | 1 | low
+place:azotus | Azotus | 1 | low
+person:maachah-daughter-of-nahor | Maachah (Daughter of Nahor) | 1 | low
+person:semei | Semei | 1 | low
+place:bether-1 | Bether 1 | 1 | low
+event:fall-of-jericho | Fall of Jericho | 1 | low
+person:anan | Anan | 1 | low
+place:trogyllium-a6f61d3 | Trogyllium | 1 | low
+person:archelaus | Archelaus | 1 | low
+place:dibon-3 | Dibon 3 | 1 | low
+person:zoheth | Zoheth | 1 | low
+person:benaiah-449 | Benaiah | 1 | low
+person:aphiah | Aphiah | 1 | low
+person:harum | Harum | 1 | low
+person:zechariah-3018 | Zechariah | 1 | low
+person:eliashib-1095 | Eliashib | 1 | low
+person:diblaim | Diblaim | 1 | low
+person:ben-zoheth | Ben-zoheth | 1 | low
+person:nahamani | Nahamani | 1 | low
+person:shelemiah-2596 | Shelemiah | 1 | low
+person:uthai-2907 | Uthai | 1 | low
+person:hesed | Hesed | 1 | low
+person:ahiah-128 | Ahiah | 1 | low
+person:joshaviah | Joshaviah | 1 | low
+person:gedaliah-1289 | Gedaliah | 1 | low
+person:eliakim-1087 | Eliakim | 1 | low
+person:persis | Persis | 1 | low
+place:karnaim-adf5c7b | Karnaim | 1 | low
+person:jozabad-1738 | Jozabad | 1 | low
+person:ozem-2261 | Ozem | 1 | low
+person:elihu-1127 | Elihu | 1 | low
+person:semachiah | Semachiah | 1 | low
+person:arah-284 | Arah | 1 | low
+person:iddo-1593 | Iddo | 1 | low
+person:jephunneh-841 | Jephunneh | 1 | low
+person:johanan-1670 | Johanan | 1 | low
+person:abihail-31 | Abihail | 1 | low
+person:gispa | Gispa | 1 | low
+person:jubal | Jubal | 1 | low
+person:ahijah-137 | Ahijah | 1 | low
+place:gibbar | Gibbar | 1 | low
+person:janna | Janna | 1 | low
+person:hanan-1376 | Hanan | 1 | low
+person:jehohanan-789 | Jehohanan | 1 | low
+person:hermas | Hermas | 1 | low
+person:dalphon | Dalphon | 1 | low
+place:valley-of-decision | Valley of Decision | 1 | low
+person:hanan-1375 | Hanan | 1 | low
+person:ater-357 | Ater | 1 | low
+person:shuah-2729 | Shuah | 1 | low
+person:bunah | Bunah | 1 | low
+person:shemaiah-2622 | Shemaiah | 1 | low
+person:imnah-602 | Imnah | 1 | low
+person:jozabad-1740 | Jozabad | 1 | low
+person:mattathias-1964 | Mattathias | 1 | low
+person:maaseiah-1852 | Maaseiah | 1 | low
+person:ishi-625 | Ishi | 1 | low
+person:hareph | Hareph | 1 | low
+person:joel-1652 | Joel | 1 | low
+person:sergius-paulus | Sergius Paulus | 1 | low
+place:sea-of-the-philistines | Sea of the Philistines | 1 | low
+person:paltiel | Paltiel | 1 | low
+person:amasai-210 | Amasai | 1 | low
+person:elzabad-1188 | Elzabad | 1 | low
+person:joram-1706 | Joram | 1 | low
+person:gaius-of-macedonia | Gaius (of Macedonia) | 1 | low
+person:benaiah-441 | Benaiah | 1 | low
+person:azariah-380 | Azariah | 1 | low
+person:joezer | Joezer | 1 | low
+person:adonijah-99 | Adonijah | 1 | low
+person:jobab-1644 | Jobab | 1 | low
+place:havilah-3 | Havilah 3 | 1 | low
+person:salu | Salu | 1 | low
+person:jeribai | Jeribai | 1 | low
+person:mattathah | Mattathah | 1 | low
+person:zechariah-3020 | Zechariah | 1 | low
+person:genubath | Genubath | 1 | low
+person:elijah-1132 | Elijah | 1 | low
+person:adna-93 | Adna | 1 | low
+person:omri-2245 | Omri | 1 | low
+person:jeremoth-859 | Jeremoth | 1 | low
+person:jalon | Jalon | 1 | low
+person:hazelelponi | Hazelelponi | 1 | low
+person:zadok-2976 | Zadok | 1 | low
+person:ard-294 | Ard | 1 | low
+place:arad-2 | Arad 2 | 1 | low
+person:calcol | Calcol | 1 | low
+place:cush-2 | Cush 2 | 1 | low
+person:shemaiah-2626 | Shemaiah | 1 | low
+person:ammizabad | Ammizabad | 1 | low
+person:abdi-7 | Abdi | 1 | low
+person:jesaiah-884 | Jesaiah | 1 | low
+person:pedaiah-2294 | Pedaiah | 1 | low
+person:ephod | Ephod | 1 | low
+person:eliezer-abrahams-steward | Eliezer (Abraham's Steward) | 1 | low
+person:arnan | Arnan | 1 | low
+person:shamer-2533 | Shamer | 1 | low
+person:shimhi | Shimhi | 1 | low
+person:uri-2897 | Uri | 1 | low
+person:adlai | Adlai | 1 | low
+person:ahimaaz-143 | Ahimaaz | 1 | low
+place:ephron-2 | Ephron 2 | 1 | low
+person:ibri | Ibri | 1 | low
+person:hananiah-1396 | Hananiah | 1 | low
+person:shammah-2539 | Shammah | 1 | low
+person:zechariah-3013 | Zechariah | 1 | low
+person:geuel | Geuel | 1 | low
+person:shallum-2525 | Shallum | 1 | low
+person:ahlai-166 | Ahlai | 1 | low
+person:athlai | Athlai | 1 | low
+person:jorai | Jorai | 1 | low
+person:maaseiah-1865 | Maaseiah | 1 | low
+person:malachi | Malachi | 1 | low
+person:irad | Irad | 1 | low
+person:ahiram | Ahiram | 1 | low
+person:elishaphat | Elishaphat | 1 | low
+person:jogli | Jogli | 1 | low
+person:cainan-son-of-arphaxad | Cainan (son of Arphaxad) | 1 | low
+person:shephatiah-2663 | Shephatiah | 1 | low
+person:maachah-1845 | Maachah | 1 | low
+person:rakem | Rakem | 1 | low
+person:zeruah | Zeruah | 1 | low
+person:mahath-1892 | Mahath | 1 | low
+person:sheva | Sheva | 1 | low
+person:arisai | Arisai | 1 | low
+person:jether-908 | Jether | 1 | low
+person:zechariah-3024 | Zechariah | 1 | low
+person:susanna | Susanna | 1 | low
+person:elkanah-1172 | Elkanah | 1 | low
+person:nethaneel-2196 | Nethaneel | 1 | low
+person:zimmah-3085 | Zimmah | 1 | low
+person:bebai-421 | Bebai | 1 | low
+person:bezer | Bezer | 1 | low
+person:joshaphat | Joshaphat | 1 | low
+person:nethaneel-2194 | Nethaneel | 1 | low
+person:jerijah | Jerijah | 1 | low
+place:bethlehem-2 | Bethlehem 2 | 1 | low
+person:jaasiel | Jaasiel | 1 | low
+event:zacchaeus | Zacchaeus | 1 | low
+person:chelub-929 | Chelub | 1 | low
+person:zebadiah-2991 | Zebadiah | 1 | low
+person:nagge | Nagge | 1 | low
+person:meshullam-2025 | Meshullam | 1 | low
+person:halohesh | Halohesh | 1 | low
+person:mattaniah-1958 | Mattaniah | 1 | low
+person:biztha | Biztha | 1 | low
+person:zechariah-3026 | Zechariah | 1 | low
+person:attai-364 | Attai | 1 | low
+person:shuthelah-2735 | Shuthelah | 1 | low
+person:jediael-759 | Jediael | 1 | low
+person:hashabnah | Hashabnah | 1 | low
+person:maachah-1842 | Maachah | 1 | low
+person:elnathan-1177 | Elnathan | 1 | low
+person:nethaneel-2197 | Nethaneel | 1 | low
+person:shiza | Shiza | 1 | low
+person:shallun | Shallun | 1 | low
+person:chalcol | Chalcol | 1 | low
+person:mijamin | Mijamin | 1 | low
+person:zabud | Zabud | 1 | low
+person:meshullam-2037 | Meshullam | 1 | low
+person:aziza | Aziza | 1 | low
+person:benjamin-459 | Benjamin | 1 | low
+person:obadiah-2225 | Obadiah | 1 | low
+person:shemaiah-2640 | Shemaiah | 1 | low
+person:barzillai-412 | Barzillai | 1 | low
+person:leummim | Leummim | 1 | low
+person:ahijah-139 | Ahijah | 1 | low
+person:jerimoth-865 | Jerimoth | 1 | low
+person:jerahmeel-845 | Jerahmeel | 1 | low
+place:valley-of-the-passengers | Valley of the Passengers | 1 | low
+person:bakbakkar | Bakbakkar | 1 | low
+place:abel-maim | Abel-maim | 1 | low
+person:jozabad-1742 | Jozabad | 1 | low
+person:hodaviah-1540 | Hodaviah | 1 | low
+place:gilgal-3 | Gilgal 3 | 1 | low
+event:baptism-of-jesus | Baptism of Jesus | 1 | low
+person:gedaliah-1291 | Gedaliah | 1 | low
+person:mattaniah-1955 | Mattaniah | 1 | low
+person:hadlai | Hadlai | 1 | low
+person:hachmoni | Hachmoni | 1 | low
+person:galal-1273 | Galal | 1 | low
+place:jegar-sahadutha | Jegar-sahadutha | 1 | low
+person:zebadiah-2995 | Zebadiah | 1 | low
+person:shebaniah-2575 | Shebaniah | 1 | low
+person:becher-424 | Becher | 1 | low
+person:ziza-3097 | Ziza | 1 | low
+person:tebah | Tebah | 1 | low
+person:maaseiah-1862 | Maaseiah | 1 | low
+person:patrobas | Patrobas | 1 | low
+person:jarib-734 | Jarib | 1 | low
+person:jedaiah-751 | Jedaiah | 1 | low
+person:mikloth-2079 | Mikloth | 1 | low
+person:zebadiah-2994 | Zebadiah | 1 | low
+person:zidkijah | Zidkijah | 1 | low
+person:meshullam-2030 | Meshullam | 1 | low
+person:machnadebai | Machnadebai | 1 | low
+person:shelesh | Shelesh | 1 | low
+person:zichri-3071 | Zichri | 1 | low
+person:elah-1048 | Elah | 1 | low
+person:joseph-1714 | Joseph | 1 | low
+person:hashub-1442 | Hashub | 1 | low
+person:meshullam-2020 | Meshullam | 1 | low
+person:ishbi-benob | Ishbi-benob | 1 | low
+place:perez-uzzah | Perez-uzzah | 1 | low
+person:elihu-1129 | Elihu | 1 | low
+person:benaiah-443 | Benaiah | 1 | low
+person:shenazar | Shenazar | 1 | low
+person:artemas | Artemas | 1 | low
+person:maaseiah-1857 | Maaseiah | 1 | low
+person:jehu-819 | Jehu | 1 | low
+person:malluch-1919 | Malluch | 1 | low
+person:omri-2244 | Omri | 1 | low
+person:bechorath | Bechorath | 1 | low
+place:gadara | Gadara | 1 | low
+person:mahalath | Mahalath | 1 | low
+person:tebaliah | Tebaliah | 1 | low
+person:imrah | Imrah | 1 | low
+person:eber-amok-family-head | Eber (Amok Family Head) | 1 | low
+place:hukok | Hukok | 1 | low
+person:binnui-509 | Binnui | 1 | low
+person:gemalli | Gemalli | 1 | low
+place:gedor-2 | Gedor 2 | 1 | low
+person:meshullam-2029 | Meshullam | 1 | low
+person:asahel-322 | Asahel | 1 | low
+person:hashabiah-1437 | Hashabiah | 1 | low
+person:shehariah | Shehariah | 1 | low
+person:jehoiada-794 | Jehoiada | 1 | low
+person:jedidah | Jedidah | 1 | low
+person:mishael-2091 | Mishael | 1 | low
+person:marsena | Marsena | 1 | low
+person:heli | Heli | 1 | low
+person:sethur | Sethur | 1 | low
+person:dionysius | Dionysius | 1 | low
+person:eliel-1107 | Eliel | 1 | low
+person:jehozabad-813 | Jehozabad | 1 | low
+person:ramiah | Ramiah | 1 | low
+person:achsa | Achsa | 1 | low
+person:jeremai | Jeremai | 1 | low
+person:claudia | Claudia | 1 | low
+person:gershom-1304 | Gershom | 1 | low
+person:chloe | Chloe | 1 | low
+person:zemira | Zemira | 1 | low
+person:ariel | Ariel | 1 | low
+place:sea-of-chinneroth | Sea of Chinneroth | 1 | low
+person:melchi-1987 | Melchi | 1 | low
+person:asshurim | Asshurim | 1 | low
+person:resheph | Resheph | 1 | low
+place:hazazon-tamar-1 | Hazazon-tamar 1 | 1 | low
+person:jonathan-1699 | Jonathan | 1 | low
+person:azbuk | Azbuk | 1 | low
+place:kiriathaim-696 | Kiriathaim | 1 | low
+person:hanani-1383 | Hanani | 1 | low
+person:nathan-2155 | Nathan | 1 | low
+person:hashabiah-1432 | Hashabiah | 1 | low
+person:pashur-2286 | Pashur | 1 | low
+person:shemaiah-2637 | Shemaiah | 1 | low
+person:rechab-2404 | Rechab | 1 | low
+place:ether-2 | Ether 2 | 1 | low
+person:beraiah | Beraiah | 1 | low
+person:zechariah-3025 | Zechariah | 1 | low
+place:south-1 | South 1 | 1 | low
+person:shemaiah-2630 | Shemaiah | 1 | low
+person:meshullam-2038 | Meshullam | 1 | low
+person:iscah | Iscah | 1 | low
+person:pelatiah-2306 | Pelatiah | 1 | low
+person:bezaleel-491 | Bezaleel | 1 | low
+person:ziha-3079 | Ziha | 1 | low
+person:eliashib-1098 | Eliashib | 1 | low
+person:jeziel | Jeziel | 1 | low
+person:abdiel | Abdiel | 1 | low
+person:zechariah-3015 | Zechariah | 1 | low
+person:gaius-1272 | Gaius | 1 | low
+person:elah-1047 | Elah | 1 | low
+person:malchiah-1901 | Malchiah | 1 | low
+person:jeshebeab | Jeshebeab | 1 | low
+person:zichri-3076 | Zichri | 1 | low
+person:adaiah-75 | Adaiah | 1 | low
+person:bealiah | Bealiah | 1 | low
+place:jezreel-644 | Jezreel | 1 | low
+person:chelal | Chelal | 1 | low
+person:tahan-2812 | Tahan | 1 | low
+person:kallai | Kallai | 1 | low
+person:michaiah-2071 | Michaiah | 1 | low
+person:poratha | Poratha | 1 | low
+person:meshullam-2036 | Meshullam | 1 | low
+person:prochorus | Prochorus | 1 | low
+person:eliab-1076 | Eliab | 1 | low
+person:joahaz | Joahaz | 1 | low
+person:joseph-1717 | Joseph | 1 | low
+person:ezri | Ezri | 1 | low
+person:beerah | Beerah | 1 | low
+person:ishijah | Ishijah | 1 | low
+person:elika | Elika | 1 | low
+person:shemaiah-2641 | Shemaiah | 1 | low
+person:iri | Iri | 1 | low
+person:jehoshaphat-810 | Jehoshaphat | 1 | low
+person:mibsam-2047 | Mibsam | 1 | low
+person:senuah | Senuah | 1 | low
+person:azaziah-549 | Azaziah | 1 | low
+person:elishama-1158 | Elishama | 1 | low
+person:joash-1635 | Joash | 1 | low
+place:abel-mizraim-a70ac98 | Abel-mizraim | 1 | low
+person:joiarib-1683 | Joiarib | 1 | low
+person:ispah | Ispah | 1 | low
+person:jehonathan-801 | Jehonathan | 1 | low
+place:migron-2 | Migron 2 | 1 | low
+person:shachia | Shachia | 1 | low
+person:tehinnah | Tehinnah | 1 | low
+person:nahum | Nahum | 1 | low
+person:elienai | Elienai | 1 | low
+person:susi | Susi | 1 | low
+person:hanan-1378 | Hanan | 1 | low
+person:conaniah | Conaniah | 1 | low
+person:zichri-3072 | Zichri | 1 | low
+person:oded-2237 | Oded | 1 | low
+person:eliasaph-1092 | Eliasaph | 1 | low
+person:haahashtari | Haahashtari | 1 | low
+person:telem | Telem | 1 | low
+person:paarai | Paarai | 1 | low
+place:goshen-3 | Goshen 3 | 1 | low
+person:manasseh-1931 | Manasseh | 1 | low
+person:zebina | Zebina | 1 | low
+person:heber-1472 | Heber | 1 | low
+person:aher | Aher | 1 | low
+person:anna | Anna | 1 | low
+person:hanan-1370 | Hanan | 1 | low
+place:edrei-2 | Edrei 2 | 1 | low
+person:keren-happuch | Keren-happuch | 1 | low
+person:maaseiah-1867 | Maaseiah | 1 | low
+person:meonothai | Meonothai | 1 | low
+person:molid | Molid | 1 | low
+person:shaharaim | Shaharaim | 1 | low
+person:binnui-508 | Binnui | 1 | low
+person:amaziah-215 | Amaziah | 1 | low
+person:zichri-3066 | Zichri | 1 | low
+person:neri | Neri | 1 | low
+person:aridatha | Aridatha | 1 | low
+person:anub | Anub | 1 | low
+person:gemariah-1295 | Gemariah | 1 | low
+person:hashabiah-1433 | Hashabiah | 1 | low
+person:rephaiah-2424 | Rephaiah | 1 | low
+person:jehudijah | Jehudijah | 1 | low
+person:zechariah-3003 | Zechariah | 1 | low
+person:nahash-2139 | Nahash | 1 | low
+person:putiel | Putiel | 1 | low
+place:nahalol | Nahalol | 1 | low
+person:hanan-1377 | Hanan | 1 | low
+person:heber-1471 | Heber | 1 | low
+person:malchiah-1907 | Malchiah | 1 | low
+person:shemaah | Shemaah | 1 | low
+person:shemariah-2646 | Shemariah | 1 | low
+person:uzziah-2928 | Uzziah | 1 | low
+person:uzzi-2921 | Uzzi | 1 | low
+person:dodavah | Dodavah | 1 | low
+person:malchiah-1906 | Malchiah | 1 | low
+person:meshullam-2022 | Meshullam | 1 | low
+person:igdaliah | Igdaliah | 1 | low
+person:dibri | Dibri | 1 | low
+person:helez-1483 | Helez | 1 | low
+person:ashriel | Ashriel | 1 | low
+person:maaseiah-1855 | Maaseiah | 1 | low
+person:shebaniah-2572 | Shebaniah | 1 | low
+person:asaiah-325 | Asaiah | 1 | low
+person:jakeh | Jakeh | 1 | low
+person:bithiah | Bithiah | 1 | low
+person:ibnijah | Ibnijah | 1 | low
+person:joshah | Joshah | 1 | low
+place:goiim-2 | Goiim 2 | 1 | low
+place:city-of-palms-2 | City of Palms 2 | 1 | low
+event:jerusalem-council-g | The Jerusalem council | 1 | low
+person:gilead-1318 | Gilead | 1 | low
+place:tartessos | Tartessos | 0 | low
+place:abila | Abila | 0 | low
+place:thapsacus | Thapsacus | 0 | low
+theme:priesthood | Priesthood | 0 | low
+theme:kingdom-of-god | Kingdom of God / of heaven | 0 | low
+theme:wisdom | Wisdom | 0 | low
+theme:peace | Peace (shalom) | 0 | low
+theme:marriage | Marriage | 0 | low
+theme:day-of-the-lord | Day of the LORD | 0 | low
+theme:law | Law and instruction (Torah) | 0 | low
+theme:new-creation | New creation | 0 | low
+theme:redemption | Redemption | 0 | low
+group:apostles | Apostles | 0 | low
+place:bether-2 | Bether 2 | 0 | low
+place:tjaru | Tjaru | 0 | low
+theme:glory | Glory | 0 | low
+theme:sin | Sin and iniquity | 0 | low
+place:punt | Punt | 0 | low
+place:nuhashe | Nuhashe | 0 | low
+theme:election | Election and choosing | 0 | low
+place:hatti | Hatti | 0 | low
+theme:remnant | Remnant | 0 | low
+place:pitru | Pitru | 0 | low
+place:magdala | Magdala | 0 | low
+place:ama | Ama | 0 | low
+theme:atonement | Atonement and sacrifice | 0 | low
+place:kumidi | Kumidi | 0 | low
+theme:idolatry | Idolatry | 0 | low
+place:eridu | Eridu | 0 | low
+place:sutu | Sutu | 0 | low
+place:thisbe | Thisbe | 0 | low
+theme:fear-of-the-lord | Fear of the LORD | 0 | low
+theme:hope | Hope | 0 | low
+place:saparda | Saparda | 0 | low
+place:gutium | Gutium | 0 | low
+theme:light | Light | 0 | low
+place:hilakku | Hilakku | 0 | low
+place:adulis | Adulis | 0 | low
+theme:repentance | Repentance | 0 | low
+theme:faith | Faith and trust | 0 | low
+place:arsinoe | Arsinoe | 0 | low
+place:adasa | Adasa | 0 | low
+theme:exile | Exile and return | 0 | low
+place:heracleopolis-magna | Heracleopolis Magna | 0 | low
+place:batanea | Batanea | 0 | low
+theme:righteousness | Righteousness and justice | 0 | low
+theme:messiah | Messiah / Anointed one | 0 | low
+theme:forgiveness | Forgiveness | 0 | low
+theme:wrath | Wrath of God | 0 | low
+place:sparta | Sparta | 0 | low
+place:abila-lysaniou | Abila Lysaniou | 0 | low
+theme:covenant | Covenant | 0 | low
+group:genealogy-of-jesus | Genealogy of Jesus | 0 | low
+place:arbela | Arbela | 0 | low
+place:carthage | Carthage | 0 | low
+theme:grace | Grace and favor | 0 | low
+theme:love | Love | 0 | low
+theme:creation | Creation | 0 | low
+theme:prayer | Prayer | 0 | low
+place:tegarama | Tegarama | 0 | low
+place:lydia | Lydia | 0 | low
+theme:prophecy | Prophets and prophecy | 0 | low
+theme:adoption | Adoption as children | 0 | low
+theme:land | The land promise | 0 | low
+place:salona | Salona | 0 | low
+theme:judgment | Judgment | 0 | low
+theme:gospel | Gospel (good news) | 0 | low
+theme:resurrection | Resurrection | 0 | low
+theme:holiness | Holiness | 0 | low
+theme:blessing | Blessing | 0 | low
+place:upu | Upu | 0 | low
+theme:discipleship | Discipleship | 0 | low
+place:chalcis | Chalcis | 0 | low
+place:etruria | Etruria | 0 | low
+place:scythia | Scythia | 0 | low
+place:ur-2 | Ur 2 | 0 | low
+theme:church | Assembly / church | 0 | low
+theme:sabbath | Sabbath | 0 | low
+theme:shepherd | Shepherd | 0 | low
+theme:salvation | Salvation | 0 | low
+place:herods-palace | Herod’s palace | 0 | low
+theme:spirit | Spirit / breath | 0 | low
+place:gergesa | Gergesa | 0 | low
+theme:temple | Temple and tabernacle | 0 | low
+theme:steadfast-love | Steadfast love and mercy | 0 | low
+theme:worship | Worship and praise | 0 | low
+book:Song | Song of Solomon | 0 | low
+book:Rev | Revelation | 0 | low
+theme:servant-of-the-lord | Servant of the LORD | 0 | low
+book:Exod | Exodus | 0 | low
+prophecy:new-heavens-new-earth | New heavens and a new earth | 0 | low
+book:Ps | Psalms | 0 | low
+book:Eccl | Ecclesiastes | 0 | low
+book:Dan | Daniel | 0 | low
+book:Phlm | Philemon | 0 | low
+book:Judg | Judges | 0 | low
+book:Job | Job | 0 | low
+book:Deut | Deuteronomy | 0 | low
+book:Eph | Ephesians | 0 | low
+book:Jude | Jude | 0 | low
+book:Mal | Malachi | 0 | low
+book:Lev | Leviticus | 0 | low
+book:Heb | Hebrews | 0 | low
+book:Prov | Proverbs | 0 | low
+book:Gen | Genesis | 0 | low
+book:Gal | Galatians | 0 | low
+book:Ruth | Ruth | 0 | low
+book:Luke | Luke | 0 | low
+book:Joel | Joel | 0 | low
+book:Nah | Nahum | 0 | low
+book:Matt | Matthew | 0 | low
+book:Mic | Micah | 0 | low
+book:Titus | Titus | 0 | low
+book:Hab | Habakkuk | 0 | low
+book:Hos | Hosea | 0 | low
