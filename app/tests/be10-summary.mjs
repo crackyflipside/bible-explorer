@@ -1,0 +1,31 @@
+import { spawn } from 'node:child_process'; import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path';
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+const prof = fs.mkdtempSync(path.join(os.tmpdir(), 'bshoot-'));
+const chrome = spawn('google-chrome', ['--headless=new', '--no-sandbox', '--disable-gpu', '--remote-debugging-port=0', '--user-data-dir=' + prof, '--no-first-run', 'about:blank']);
+let port; for (let i = 0; i < 100 && !port; i++) { await sleep(100); try { port = fs.readFileSync(path.join(prof, 'DevToolsActivePort'), 'utf8').split('\n')[0]; } catch {} }
+const page = (await (await fetch(`http://127.0.0.1:${port}/json/list`)).json()).find(t => t.type === 'page');
+const ws = new WebSocket(page.webSocketDebuggerUrl); await new Promise(r => ws.onopen = r);
+let id = 0; const pending = new Map(); const errors = [];
+ws.onmessage = e => { const m = JSON.parse(e.data); if (m.id && pending.has(m.id)) { pending.get(m.id)(m); pending.delete(m.id); } if (m.method === 'Runtime.exceptionThrown') errors.push(m.params.exceptionDetails?.exception?.description); };
+const send = (method, params = {}) => new Promise(r => { const i = ++id; pending.set(i, r); ws.send(JSON.stringify({ id: i, method, params })); });
+const ev = async x => { const r = await send('Runtime.evaluate', { expression: x, awaitPromise: true, returnByValue: true }); if (r.result?.exceptionDetails) errors.push(r.result.exceptionDetails.exception?.description); return r.result?.result?.value; };
+await send('Runtime.enable'); await send('Page.enable');
+await send('Emulation.setDeviceMetricsOverride', { width: 1600, height: 950, deviceScaleFactor: 1, mobile: false });
+const mouse = (type, x, y) => send('Input.dispatchMouseEvent', { type, x, y, button: 'left' });
+
+const PORT = process.env.TPORT || '8799';
+await send('Page.navigate', { url: `http://127.0.0.1:${PORT}/` }); await sleep(3500);
+await ev(`BERef.open({id:'place:capernaum', name:'Capernaum', type:'Place', tab:''})`); await sleep(2000);
+console.log('tabs:', await ev(`[...document.querySelectorAll('#ref-tabs button')].map(b=>b.textContent.trim()).join(' | ')`));
+console.log('active:', await ev(`document.querySelector('#ref-tabs button.on')?.textContent`));
+console.log('note:', await ev(`document.querySelector('.sm-note')?.textContent`));
+let s = await send('Page.captureScreenshot', { format: 'png' }); fs.writeFileSync('./shots/be10-summary-capernaum.png', Buffer.from(s.result.data, 'base64'));
+await ev(`document.querySelector('.sm-text a.stag[data-src=smith]').click()`); await sleep(1500);
+console.log('after tag click, active:', await ev(`document.querySelector('#ref-tabs button.on')?.textContent`));
+await ev(`document.querySelector('#ref-tabs button[data-rtab=summary]').click()`); await sleep(1200);
+await ev(`BERef.open({id:'person:aaron', name:'Aaron', type:'Person', tab:''})`); await sleep(1800);
+s = await send('Page.captureScreenshot', { format: 'png' }); fs.writeFileSync('./shots/be10-summary-aaron.png', Buffer.from(s.result.data, 'base64'));
+await ev(`BERef.open({id:'person:zuph', name:'Zuph', type:'Person', tab:''})`); await sleep(1800);
+console.log('zuph:', await ev(`document.querySelector('#ref-body').innerText.slice(0,400)`));
+if (errors.length) console.log('errors', errors);
+ws.close(); chrome.kill(); process.exit(0);

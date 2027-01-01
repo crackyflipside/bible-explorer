@@ -1,0 +1,7373 @@
+[
+[
+"amtract",
+"AARON",
+"Aaron",
+"person:aaron",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Aaron\""
+],
+[
+"amtract",
+"ABARIM",
+"Abarim",
+"place:abarim",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Abarim\""
+],
+[
+"amtract",
+"ABEL",
+"Abel",
+"person:abel",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Abel\""
+],
+[
+"amtract",
+"ABIA",
+"Abia",
+"person:abijah-38",
+"name_match",
+0.55,
+"entry title equals the name; matched an alternate name of the entity, so the entry may be about someone else; several namesakes: linked to the most-mentioned one (20 vs 2 verses)"
+],
+[
+"amtract",
+"ABIATHAR",
+"Abiathar",
+"person:abiathar",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Abiathar\""
+],
+[
+"amtract",
+"ABIHU",
+"Abihu",
+"person:abihu",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Abihu\""
+],
+[
+"amtract",
+"ABIJAH",
+"Abijah",
+"person:abijah-38",
+"name_match",
+0.55,
+"entry title equals the name (type cue: Person); several namesakes: linked to the most-mentioned one (20 vs 3 verses)"
+],
+[
+"amtract",
+"ABILENE",
+"Abilene",
+"place:abilene",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Abilene\""
+],
+[
+"amtract",
+"ABISHAG",
+"Abishag",
+"person:abishag",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Abishag\""
+],
+[
+"amtract",
+"ABISHAI",
+"Abishai",
+"person:abishai",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Abishai\""
+],
+[
+"amtract",
+"ABNER",
+"Abner",
+"person:abner",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Abner\""
+],
+[
+"amtract",
+"ABRAHAM",
+"Abraham",
+"person:abraham",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Abraham\""
+],
+[
+"amtract",
+"ABRAM",
+"Abram",
+"person:abraham",
+"name_match",
+0.6,
+"entry title equals the name; matched an alternate name of the entity, so the entry may be about someone else"
+],
+[
+"amtract",
+"ABSALOM",
+"Absalom",
+"person:absalom",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Absalom\""
+],
+[
+"amtract",
+"ACCAD",
+"Accad",
+"place:accad",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Accad\""
+],
+[
+"amtract",
+"ACHAIA",
+"Achaia",
+"place:achaia",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Achaia\""
+],
+[
+"amtract",
+"ACHAN",
+"Achan",
+"person:achan",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Achan\""
+],
+[
+"amtract",
+"ACHSAH",
+"Achsah",
+"person:achsah",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Achsah\""
+],
+[
+"amtract",
+"ACHSHAPH",
+"Achshaph",
+"place:achshaph",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Achshaph\""
+],
+[
+"amtract",
+"ADAM",
+"Adam",
+"person:adam",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Adam\""
+],
+[
+"amtract",
+"ADMAH",
+"Admah",
+"place:admah",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Admah\""
+],
+[
+"amtract",
+"ADONIJAH",
+"Adonijah",
+"person:adonijah-97",
+"name_match",
+0.55,
+"entry title equals the name (type cue: Person); several namesakes: linked to the most-mentioned one (24 vs 1 verses)"
+],
+[
+"amtract",
+"ADONIRAM",
+"Adoniram",
+"person:adoniram",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Adoniram\""
+],
+[
+"amtract",
+"ADORAIM",
+"Adoraim",
+"place:adoraim",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Adoraim\""
+],
+[
+"amtract",
+"ADRAMYTTIUM",
+"Adramyttium",
+"place:adramyttium",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Adramyttium\""
+],
+[
+"amtract",
+"ADRIA",
+"Adria",
+"place:adria",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Adria\""
+],
+[
+"amtract",
+"ADRIEL",
+"Adriel",
+"person:adriel",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Adriel\""
+],
+[
+"amtract",
+"ADULLAM",
+"Adullam",
+"place:adullam",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Adullam\""
+],
+[
+"amtract",
+"ADUMMIM",
+"Adummim",
+"place:adummim",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Adummim\""
+],
+[
+"amtract",
+"AGABUS",
+"Agabus",
+"person:agabus",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Agabus\""
+],
+[
+"amtract",
+"AGUR",
+"Agur",
+"person:agur",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Agur\""
+],
+[
+"amtract",
+"AHAB",
+"Ahab",
+"person:ahab-113",
+"name_match",
+0.55,
+"entry title equals the name (type cue: Person); several namesakes: linked to the most-mentioned one (80 vs 2 verses)"
+],
+[
+"amtract",
+"AHASUERUS",
+"Ahasuerus",
+"person:ahasuerus",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Ahasuerus\""
+],
+[
+"amtract",
+"AHAVA",
+"Ahava",
+"place:ahava",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Ahava\""
+],
+[
+"amtract",
+"AHAZ",
+"Ahaz",
+"person:ahaz-118",
+"name_match",
+0.55,
+"entry title equals the name (type cue: Person); several namesakes: linked to the most-mentioned one (37 vs 4 verses)"
+],
+[
+"amtract",
+"AHIKAM",
+"Ahikam",
+"person:ahikam",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Ahikam\""
+],
+[
+"amtract",
+"AHITHOPHEL",
+"Ahithophel",
+"person:ahithophel",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Ahithophel\""
+],
+[
+"amtract",
+"AI",
+"Ai",
+"place:ai-3",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Ai 3\""
+],
+[
+"amtract",
+"AIN",
+"Ain",
+"place:ain-3",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Ain 3\""
+],
+[
+"amtract",
+"AKRABBIM",
+"Akrabbim",
+"place:akrabbim",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Akrabbim\""
+],
+[
+"amtract",
+"ALEXANDRIA",
+"Alexandria",
+"place:alexandria",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Alexandria\""
+],
+[
+"amtract",
+"ALMON-DIBLATHAIM",
+"Almon-diblathaim",
+"place:almon-diblathaim",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Almon-diblathaim\""
+],
+[
+"amtract",
+"AMALEK",
+"Amalek",
+"person:amalek",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Amalek\""
+],
+[
+"amtract",
+"AMALEKITES",
+"Amalekites",
+"group:amalekites",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Amalekites\""
+],
+[
+"amtract",
+"AMANA",
+"Amana",
+"place:amana",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Amana\""
+],
+[
+"amtract",
+"AMAZIAH",
+"Amaziah",
+"person:amaziah-214",
+"name_match",
+0.55,
+"entry title equals the name (type cue: Person); several namesakes: linked to the most-mentioned one (34 vs 3 verses)"
+],
+[
+"amtract",
+"AMMONITES",
+"Ammonites",
+"group:ammonites",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Ammonites\""
+],
+[
+"amtract",
+"AMNON",
+"Amnon",
+"person:amnon-232",
+"name_match",
+0.55,
+"entry title equals the name (type cue: Person); several namesakes: linked to the most-mentioned one (21 vs 1 verses)"
+],
+[
+"amtract",
+"AMOZ",
+"Amoz",
+"person:amoz",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Amoz\""
+],
+[
+"amtract",
+"AMPHIPOLIS",
+"Amphipolis",
+"place:amphipolis",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Amphipolis\""
+],
+[
+"amtract",
+"AMRAPHEL",
+"Amraphel",
+"person:amraphel",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Amraphel\""
+],
+[
+"amtract",
+"ANATHOTH",
+"Anathoth",
+"place:anathoth",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Anathoth\""
+],
+[
+"amtract",
+"ANDREW",
+"Andrew",
+"person:andrew",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Andrew\""
+],
+[
+"amtract",
+"ANDRONICUS",
+"Andronicus",
+"person:andronicus",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Andronicus\""
+],
+[
+"amtract",
+"ANER",
+"Aner",
+"place:aner",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Aner\""
+],
+[
+"amtract",
+"ANNA",
+"Anna",
+"person:anna",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Anna\""
+],
+[
+"amtract",
+"ANNAS",
+"Annas",
+"person:annas",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Annas\""
+],
+[
+"amtract",
+"ANTIPAS",
+"Antipas",
+"person:antipas",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Antipas\""
+],
+[
+"amtract",
+"ANTIPATRIS",
+"Antipatris",
+"place:antipatris",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Antipatris\""
+],
+[
+"amtract",
+"APHEK",
+"Aphek",
+"place:aphek-4",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Aphek 4\""
+],
+[
+"amtract",
+"APOLLONIA",
+"Apollonia",
+"place:apollonia",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Apollonia\""
+],
+[
+"amtract",
+"APOLLOS",
+"Apollos",
+"person:apollos",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Apollos\""
+],
+[
+"amtract",
+"APPHIA",
+"Apphia",
+"person:apphia",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Apphia\""
+],
+[
+"amtract",
+"APPII-FORUM",
+"Appii-forum",
+"place:appii-forum",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Appii Forum\""
+],
+[
+"amtract",
+"AQUILA",
+"Aquila",
+"person:aquila",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Aquila\""
+],
+[
+"amtract",
+"AR",
+"Ar",
+"place:ar",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Ar\""
+],
+[
+"amtract",
+"ARABIA",
+"Arabia",
+"place:arabia",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Arabia\""
+],
+[
+"amtract",
+"ARABIA",
+"Arabia",
+"place:arabia-2",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Arabia 2\""
+],
+[
+"amtract",
+"ARAD",
+"Arad",
+"place:arad",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Arad\""
+],
+[
+"amtract",
+"ARAD",
+"Arad",
+"place:arad-2",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Arad 2\""
+],
+[
+"amtract",
+"ARARAT",
+"Ararat",
+"place:ararat",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Ararat\""
+],
+[
+"amtract",
+"ARAUNAH",
+"Araunah",
+"person:ornan",
+"name_match",
+0.6,
+"entry title equals the name; matched an alternate name of the entity, so the entry may be about someone else"
+],
+[
+"amtract",
+"ARBA",
+"Arba",
+"person:arba",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Arba\""
+],
+[
+"amtract",
+"ARCHIPPUS",
+"Archippus",
+"person:archippus",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Archippus\""
+],
+[
+"amtract",
+"AREOPAGUS",
+"Areopagus",
+"place:areopagus",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Areopagus\""
+],
+[
+"amtract",
+"ARETAS",
+"Aretas",
+"person:aretas",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Aretas\""
+],
+[
+"amtract",
+"ARGOB",
+"Argob",
+"place:argob",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Argob\""
+],
+[
+"amtract",
+"ARIEL",
+"Ariel",
+"person:ariel",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Ariel\""
+],
+[
+"amtract",
+"ARIEL",
+"Ariel",
+"place:ariel",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Ariel\""
+],
+[
+"amtract",
+"ARIOCH",
+"Arioch",
+"person:arioch",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Arioch\""
+],
+[
+"amtract",
+"ARISTARCHUS",
+"Aristarchus",
+"person:aristarchus",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Aristarchus\""
+],
+[
+"amtract",
+"ARMAGEDDON",
+"Armageddon",
+"place:armageddon",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Armageddon\""
+],
+[
+"amtract",
+"ARNON",
+"Arnon",
+"place:arnon",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Arnon\""
+],
+[
+"amtract",
+"AROER",
+"Aroer",
+"place:aroer-4",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Aroer 4\""
+],
+[
+"amtract",
+"ARPAD",
+"Arpad",
+"place:arpad",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Arpad\""
+],
+[
+"amtract",
+"ARPHAXAD",
+"Arphaxad",
+"person:arphaxad",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Arphaxad\""
+],
+[
+"amtract",
+"ARTEMAS",
+"Artemas",
+"person:artemas",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Artemas\""
+],
+[
+"amtract",
+"ARVAD",
+"Arvad",
+"place:arvad",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Arvad\""
+],
+[
+"amtract",
+"ASA",
+"Asa",
+"person:asa-318",
+"name_match",
+0.55,
+"entry title equals the name (type cue: Person); several namesakes: linked to the most-mentioned one (53 vs 1 verses)"
+],
+[
+"amtract",
+"ASAPH",
+"Asaph",
+"person:asaph-levite",
+"name_match",
+0.55,
+"entry title equals the name; several namesakes: linked to the most-mentioned one (32 vs 3 verses)"
+],
+[
+"amtract",
+"ASENATH",
+"Asenath",
+"person:asenath",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Asenath\""
+],
+[
+"amtract",
+"ASHDOD",
+"Ashdod",
+"place:ashdod",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Ashdod\""
+],
+[
+"amtract",
+"ASHER",
+"Asher",
+"person:asher",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Asher\""
+],
+[
+"amtract",
+"ASHKENAZ",
+"Ashkenaz",
+"person:ashkenaz",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Ashkenaz\""
+],
+[
+"amtract",
+"ASHPENAZ",
+"Ashpenaz",
+"person:ashpenaz",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Ashpenaz\""
+],
+[
+"amtract",
+"ASIA",
+"Asia",
+"place:asia",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Asia\""
+],
+[
+"amtract",
+"ASSOS",
+"Assos",
+"place:assos",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Assos\""
+],
+[
+"amtract",
+"ASSYRIA",
+"Assyria",
+"place:assyria",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Assyria\""
+],
+[
+"amtract",
+"ATAD",
+"Atad",
+"place:atad",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Atad\""
+],
+[
+"amtract",
+"ATAROTH",
+"Ataroth",
+"place:ataroth-3",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Ataroth 3\""
+],
+[
+"amtract",
+"ATHENS",
+"Athens",
+"place:athens",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Athens\""
+],
+[
+"amtract",
+"ATTALIA",
+"Attalia",
+"place:attalia",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Attalia\""
+],
+[
+"amtract",
+"AUGUSTUS",
+"Augustus",
+"person:augustus",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Augustus\""
+],
+[
+"amtract",
+"AZARIAH",
+"Azariah",
+"person:uzziah-375",
+"name_match",
+0.55,
+"entry title equals the name (type cue: Person); several namesakes: linked to the most-mentioned one (33 vs 5 verses)"
+],
+[
+"amtract",
+"AZEKAH",
+"Azekah",
+"place:azekah",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Azekah\""
+],
+[
+"amtract",
+"BAAL-GAD’",
+"Baal-gad’",
+"place:baal-gad",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Baal-gad\""
+],
+[
+"amtract",
+"BAAL-HAZOR",
+"Baal-hazor",
+"place:baal-hazor",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Baal-hazor\""
+],
+[
+"amtract",
+"BAAL-MEON",
+"Baal-meon",
+"place:baal-meon",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Baal-meon\""
+],
+[
+"amtract",
+"BAAL-PERAZIM",
+"Baal-perazim",
+"place:baal-perazim",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Baal-perazim\""
+],
+[
+"amtract",
+"BAAL-ZEPHON",
+"Baal-zephon",
+"place:baal-zephon",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Baal-zephon\""
+],
+[
+"amtract",
+"BAALIS",
+"Baalis",
+"person:baalis",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Baalis\""
+],
+[
+"amtract",
+"BAASHA",
+"Baasha",
+"person:baasha",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Baasha\""
+],
+[
+"amtract",
+"BABEL",
+"Babel",
+"place:babel",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Babel\""
+],
+[
+"amtract",
+"BABYLON",
+"Babylon",
+"place:babylon",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Babylon\""
+],
+[
+"amtract",
+"BABYLON",
+"Babylon",
+"place:babylon-2",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Babylon 2\""
+],
+[
+"amtract",
+"BABYLON",
+"Babylon",
+"place:babylon-3",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Babylon 3\""
+],
+[
+"amtract",
+"BABYLONIA",
+"Babylonia",
+"place:babylonia",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Babylonia\""
+],
+[
+"amtract",
+"BAHURIM",
+"Bahurim",
+"place:bahurim",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Bahurim\""
+],
+[
+"amtract",
+"BALAK",
+"Balak",
+"person:balak",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Balak\""
+],
+[
+"amtract",
+"BARABBAS",
+"Barabbas",
+"person:barabbas",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Barabbas\""
+],
+[
+"amtract",
+"BARAK",
+"Barak",
+"person:barak",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Barak\""
+],
+[
+"amtract",
+"BARNABAS",
+"Barnabas",
+"person:barnabas",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Barnabas\""
+],
+[
+"amtract",
+"BARTHOLOMEW",
+"Bartholomew",
+"person:bartholomew",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Bartholomew\""
+],
+[
+"amtract",
+"BARUCH",
+"Baruch",
+"person:baruch-410",
+"name_match",
+0.55,
+"entry title equals the name (type cue: Person); several namesakes: linked to the most-mentioned one (21 vs 1 verses)"
+],
+[
+"amtract",
+"BASHAN",
+"Bashan",
+"place:bashan",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Bashan\""
+],
+[
+"amtract",
+"BEER",
+"Beer",
+"place:beer-2",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Beer 2\""
+],
+[
+"amtract",
+"BEER-LAHAI-ROI",
+"Beer-lahai-roi",
+"place:beer-lahai-roi",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Beer-lahai-roi\""
+],
+[
+"amtract",
+"BEESHTERAH",
+"Beeshterah",
+"place:beeshterah",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Beeshterah\""
+],
+[
+"amtract",
+"BELA",
+"Bela",
+"place:bela",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Bela\""
+],
+[
+"amtract",
+"BELSHAZZAR",
+"Belshazzar",
+"person:belshazzar",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Belshazzar\""
+],
+[
+"amtract",
+"BERA",
+"Bera",
+"person:bera",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Bera\""
+],
+[
+"amtract",
+"BEREA",
+"Berea",
+"place:berea",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Berea\""
+],
+[
+"amtract",
+"BESOR",
+"Besor",
+"place:besor",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Besor\""
+],
+[
+"amtract",
+"BETH-ARBEL",
+"Beth-arbel",
+"place:beth-arbel",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Beth-arbel\""
+],
+[
+"amtract",
+"BETH-AVEN",
+"Beth-aven",
+"place:beth-aven",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Beth-aven\""
+],
+[
+"amtract",
+"BETH-AVEN",
+"Beth-aven",
+"place:beth-aven-1",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Beth-aven 1\""
+],
+[
+"amtract",
+"BETH-AVEN",
+"Beth-aven",
+"place:beth-aven-2",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Beth-aven 2\""
+],
+[
+"amtract",
+"BETH-CAR",
+"Beth-car",
+"place:beth-car",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Beth-car\""
+],
+[
+"amtract",
+"BETH-HOGLAH",
+"Beth-hoglah",
+"place:beth-hoglah",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Beth-hoglah\""
+],
+[
+"amtract",
+"BETH-JESHIMOTH",
+"Beth-jeshimoth",
+"place:beth-jeshimoth",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Beth-jeshimoth\""
+],
+[
+"amtract",
+"BETH-NIMRAH",
+"Beth-nimrah",
+"place:beth-nimrah",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Beth-nimrah\""
+],
+[
+"amtract",
+"BETH-PEOR",
+"Beth-peor",
+"place:beth-peor",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Beth-peor\""
+],
+[
+"amtract",
+"BETH-SHEMESH",
+"Beth-shemesh",
+"place:beth-shemesh-234",
+"name_match",
+0.55,
+"entry title equals the name (type cue: Place); several namesakes: linked to the most-mentioned one (34 vs 4 verses)"
+],
+[
+"amtract",
+"BETHANY",
+"Bethany",
+"place:bethany-186",
+"name_match",
+0.55,
+"entry title equals the name (type cue: Place); several namesakes: linked to the most-mentioned one (23 vs 2 verses)"
+],
+[
+"amtract",
+"BETHEL",
+"Bethel",
+"place:bethel-3",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Bethel 3\""
+],
+[
+"amtract",
+"BETHESDA",
+"Bethesda",
+"place:bethesda",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Bethesda\""
+],
+[
+"amtract",
+"BETHLEHEM",
+"Bethlehem",
+"place:bethlehem-2",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Bethlehem 2\""
+],
+[
+"amtract",
+"BETHLEHEM",
+"Bethlehem",
+"place:bethlehem-3",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Bethlehem 3\""
+],
+[
+"amtract",
+"BETHPHAGE",
+"Bethphage",
+"place:bethphage",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Bethphage\""
+],
+[
+"amtract",
+"BETHSAIDA",
+"Bethsaida",
+"place:bethsaida",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Bethsaida\""
+],
+[
+"amtract",
+"BETHSAIDA",
+"Bethsaida",
+"place:bethsaida-2",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Bethsaida 2\""
+],
+[
+"amtract",
+"BEZER",
+"Bezer",
+"place:bezer",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Bezer\""
+],
+[
+"amtract",
+"BILDAD",
+"Bildad",
+"person:bildad",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Bildad\""
+],
+[
+"amtract",
+"BILHAH",
+"Bilhah",
+"person:bilhah",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Bilhah\""
+],
+[
+"amtract",
+"BLASTUS",
+"Blastus",
+"person:blastus",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Blastus\""
+],
+[
+"amtract",
+"BLESSING",
+"Blessing",
+"theme:blessing",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Blessing\""
+],
+[
+"amtract",
+"BOAZ",
+"Boaz",
+"person:boaz",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Boaz\""
+],
+[
+"amtract",
+"BOCHIM",
+"Bochim",
+"place:bochim",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Bochim\""
+],
+[
+"amtract",
+"BOZRAH",
+"Bozrah",
+"place:bozrah-2",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Bozrah 2\""
+],
+[
+"amtract",
+"CAESAREA",
+"Caesarea",
+"place:caesarea",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Caesarea\""
+],
+[
+"amtract",
+"CAESAREA-PHILIPPI",
+"Caesarea-philippi",
+"place:caesarea-philippi",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Caesarea Philippi\""
+],
+[
+"amtract",
+"CAIAPHAS",
+"Caiaphas",
+"person:caiaphas",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Caiaphas\""
+],
+[
+"amtract",
+"CAIN",
+"Cain",
+"person:cain",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Cain\""
+],
+[
+"amtract",
+"CALAH",
+"Calah",
+"place:calah",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Calah\""
+],
+[
+"amtract",
+"CALNEH",
+"Calneh",
+"place:calneh",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Calneh\""
+],
+[
+"amtract",
+"CALVARY",
+"Calvary",
+"place:golgotha",
+"name_match",
+0.6,
+"entry title equals the name (type cue: Place); matched an alternate name of the entity, so the entry may be about someone else"
+],
+[
+"amtract",
+"CANA",
+"Cana",
+"place:cana",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Cana\""
+],
+[
+"amtract",
+"CANAAN",
+"Canaan",
+"person:canaan",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Canaan\""
+],
+[
+"amtract",
+"CANAANITES",
+"Canaanites",
+"group:canaanites",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Canaanites\""
+],
+[
+"amtract",
+"CAPERNAUM",
+"Capernaum",
+"place:capernaum",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Capernaum\""
+],
+[
+"amtract",
+"CAPPADOCIA",
+"Cappadocia",
+"place:cappadocia",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Cappadocia\""
+],
+[
+"amtract",
+"CARCHEMISH",
+"Carchemish",
+"person:carchemish",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Carchemish\""
+],
+[
+"amtract",
+"CARCHEMISH",
+"Carchemish",
+"place:carchemish",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Carchemish\""
+],
+[
+"amtract",
+"CARMEL",
+"Carmel",
+"place:carmel",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Carmel\""
+],
+[
+"amtract",
+"CASIPHIA",
+"Casiphia",
+"place:casiphia",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Casiphia\""
+],
+[
+"amtract",
+"CASLUHIM",
+"Casluhim",
+"person:casluhim",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Casluhim\""
+],
+[
+"amtract",
+"CHALDEA",
+"Chaldea",
+"place:chaldea",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Chaldea\""
+],
+[
+"amtract",
+"CHEBAR",
+"Chebar",
+"place:chebar",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Chebar\""
+],
+[
+"amtract",
+"CHEMOSH",
+"Chemosh",
+"person:chemosh",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Chemosh\""
+],
+[
+"amtract",
+"CHERITH",
+"Cherith",
+"place:cherith",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Cherith\""
+],
+[
+"amtract",
+"CHERUB",
+"Cherub",
+"place:cherub",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Cherub\""
+],
+[
+"amtract",
+"CHESULLOTH",
+"Chesulloth",
+"place:chesulloth",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Chesulloth\""
+],
+[
+"amtract",
+"CHIMHAM",
+"Chimham",
+"person:chimham",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Chimham\""
+],
+[
+"amtract",
+"CHIOS",
+"Chios",
+"place:chios",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Chios\""
+],
+[
+"amtract",
+"CHORAZIN",
+"Chorazin",
+"place:chorazin",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Chorazin\""
+],
+[
+"amtract",
+"CHUSHAN-RISHATHAIM",
+"Chushan-rishathaim",
+"person:chushan-rishathaim",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Chushan-rishathaim\""
+],
+[
+"amtract",
+"CILICIA",
+"Cilicia",
+"place:cilicia",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Cilicia\""
+],
+[
+"amtract",
+"CLAUDA",
+"Clauda",
+"place:clauda",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Clauda\""
+],
+[
+"amtract",
+"CLAUDIA",
+"Claudia",
+"person:claudia",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Claudia\""
+],
+[
+"amtract",
+"CLEMENT",
+"Clement",
+"person:clement",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Clement\""
+],
+[
+"amtract",
+"CLEOPHAS",
+"Cleophas",
+"person:cleophas",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Cleophas\""
+],
+[
+"amtract",
+"CNIDUS",
+"Cnidus",
+"place:cnidus",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Cnidus\""
+],
+[
+"amtract",
+"COMFORTER",
+"Comforter",
+"person:holy-spirit",
+"name_match",
+0.6,
+"entry title equals the name; matched an alternate name of the entity, so the entry may be about someone else"
+],
+[
+"amtract",
+"COOS",
+"Coos",
+"place:coos",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Coos\""
+],
+[
+"amtract",
+"CORINTH",
+"Corinth",
+"place:corinth",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Corinth\""
+],
+[
+"amtract",
+"CORNELIUS",
+"Cornelius",
+"person:cornelius",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Cornelius\""
+],
+[
+"amtract",
+"COVENANT",
+"Covenant",
+"theme:covenant",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Covenant\""
+],
+[
+"amtract",
+"CREATION",
+"Creation",
+"theme:creation",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Creation\""
+],
+[
+"amtract",
+"CRESCENS",
+"Crescens",
+"person:crescens",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Crescens\""
+],
+[
+"amtract",
+"CRETE",
+"Crete",
+"place:crete",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Crete\""
+],
+[
+"amtract",
+"CRISPUS",
+"Crispus",
+"person:crispus",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Crispus\""
+],
+[
+"amtract",
+"CUSH",
+"Cush",
+"person:cush-son-of-ham",
+"name_match",
+0.6,
+"entry title equals the name (type cue: Person); the ontology label has a qualifier, so this may be one of several namesakes"
+],
+[
+"amtract",
+"CYPRUS",
+"Cyprus",
+"place:cyprus",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Cyprus\""
+],
+[
+"amtract",
+"CYRENE",
+"Cyrene",
+"place:cyrene",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Cyrene\""
+],
+[
+"amtract",
+"CYRENIUS",
+"Cyrenius",
+"person:cyrenius",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Cyrenius\""
+],
+[
+"amtract",
+"CYRUS",
+"Cyrus",
+"person:cyrus",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Cyrus\""
+],
+[
+"amtract",
+"DABERATH",
+"Daberath",
+"place:daberath",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Daberath\""
+],
+[
+"amtract",
+"DAGON",
+"Dagon",
+"person:dagon",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Dagon\""
+],
+[
+"amtract",
+"DALMANUTHA",
+"Dalmanutha",
+"place:dalmanutha",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Dalmanutha\""
+],
+[
+"amtract",
+"DALMATIA",
+"Dalmatia",
+"place:dalmatia",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Dalmatia\""
+],
+[
+"amtract",
+"DAMARIS",
+"Damaris",
+"person:damaris",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Damaris\""
+],
+[
+"amtract",
+"DAMASCUS",
+"Damascus",
+"place:damascus",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Damascus\""
+],
+[
+"amtract",
+"DAN",
+"Dan",
+"person:dan",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Dan\""
+],
+[
+"amtract",
+"DANIEL",
+"Daniel",
+"person:daniel-975",
+"name_match",
+0.55,
+"entry is about a person named \"Daniel\", not the book; several people have this name: linked to the most-mentioned one (69 vs 2 verses); the entry lists several people with this name"
+],
+[
+"amtract",
+"DATHAN",
+"Dathan",
+"person:dathan",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Dathan\""
+],
+[
+"amtract",
+"DAVID",
+"David",
+"person:david",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"David\""
+],
+[
+"amtract",
+"DEBIR",
+"Debir",
+"place:debir-325",
+"name_match",
+0.55,
+"entry title equals the name (type cue: Place); several namesakes: linked to the most-mentioned one (20 vs 2 verses)"
+],
+[
+"amtract",
+"DECAPOLIS",
+"Decapolis",
+"place:decapolis",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Decapolis\""
+],
+[
+"amtract",
+"DELILAH",
+"Delilah",
+"person:delilah",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Delilah\""
+],
+[
+"amtract",
+"DEMAS",
+"Demas",
+"person:demas",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Demas\""
+],
+[
+"amtract",
+"DEMETRIUS",
+"Demetrius",
+"person:demetrius",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Demetrius\""
+],
+[
+"amtract",
+"DERBE",
+"Derbe",
+"place:derbe",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Derbe\""
+],
+[
+"amtract",
+"DEUTERONOMY",
+"Deuteronomy",
+"book:Deut",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Deuteronomy\""
+],
+[
+"amtract",
+"DIANA",
+"Diana",
+"person:diana",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Diana\""
+],
+[
+"amtract",
+"DIBON",
+"Dibon",
+"place:dibon-3",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Dibon 3\""
+],
+[
+"amtract",
+"DIKLAH",
+"Diklah",
+"person:diklah",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Diklah\""
+],
+[
+"amtract",
+"DINAH",
+"Dinah",
+"person:dinah",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Dinah\""
+],
+[
+"amtract",
+"DIONYSIUS",
+"Dionysius",
+"person:dionysius",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Dionysius\""
+],
+[
+"amtract",
+"DIOTREPHES",
+"Diotrephes",
+"person:diotrephes",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Diotrephes\""
+],
+[
+"amtract",
+"DOEG",
+"Doeg",
+"person:doeg",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Doeg\""
+],
+[
+"amtract",
+"DOR",
+"Dor",
+"place:dor",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Dor\""
+],
+[
+"amtract",
+"DORCAS",
+"Dorcas",
+"person:dorcas",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Dorcas\""
+],
+[
+"amtract",
+"DOTHAN",
+"Dothan",
+"place:dothan",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Dothan\""
+],
+[
+"amtract",
+"DRUSILLA",
+"Drusilla",
+"person:drusilla",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Drusilla\""
+],
+[
+"amtract",
+"DURA",
+"Dura",
+"place:dura",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Dura\""
+],
+[
+"amtract",
+"EAST",
+"East",
+"place:east",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"East\""
+],
+[
+"amtract",
+"EBED-MELECH",
+"Ebed-melech",
+"person:ebed-melech",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Ebed-melech\""
+],
+[
+"amtract",
+"EBENEZER",
+"Ebenezer",
+"place:ebenezer",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Ebenezer\""
+],
+[
+"amtract",
+"EBENEZER",
+"Ebenezer",
+"place:ebenezer-2",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Ebenezer 2\""
+],
+[
+"amtract",
+"ECCLESIASTES",
+"Ecclesiastes",
+"book:Eccl",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Ecclesiastes\""
+],
+[
+"amtract",
+"EDEN",
+"Eden",
+"place:eden",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Eden\""
+],
+[
+"amtract",
+"EDEN",
+"Eden",
+"place:eden-2",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Eden 2\""
+],
+[
+"amtract",
+"EDOM",
+"Edom",
+"place:edom",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Edom\""
+],
+[
+"amtract",
+"EDREI",
+"Edrei",
+"place:edrei-2",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Edrei 2\""
+],
+[
+"amtract",
+"EGLON",
+"Eglon",
+"person:eglon",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Eglon\""
+],
+[
+"amtract",
+"EGYPT",
+"Egypt",
+"place:egypt",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Egypt\""
+],
+[
+"amtract",
+"EKRON",
+"Ekron",
+"place:ekron",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Ekron\""
+],
+[
+"amtract",
+"ELAM",
+"Elam",
+"place:elam",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Elam\""
+],
+[
+"amtract",
+"ELATH",
+"Elath",
+"place:elath",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Elath\""
+],
+[
+"amtract",
+"ELDAD",
+"Eldad",
+"person:eldad",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Eldad\""
+],
+[
+"amtract",
+"ELEALEH",
+"Elealeh",
+"place:elealeh",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Elealeh\""
+],
+[
+"amtract",
+"ELEAZAR",
+"Eleazar",
+"person:eleazar-1062",
+"name_match",
+0.55,
+"entry title equals the name (type cue: Person); several namesakes: linked to the most-mentioned one (61 vs 3 verses)"
+],
+[
+"amtract",
+"ELI",
+"Eli",
+"person:eli",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Eli\""
+],
+[
+"amtract",
+"ELIJAH",
+"Elijah",
+"person:elijah-1131",
+"name_match",
+0.55,
+"entry title equals the name (type cue: Person); several namesakes: linked to the most-mentioned one (92 vs 1 verses)"
+],
+[
+"amtract",
+"ELIM",
+"Elim",
+"place:elim",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Elim\""
+],
+[
+"amtract",
+"ELIMELECH",
+"Elimelech",
+"person:elimelech",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Elimelech\""
+],
+[
+"amtract",
+"ELISABETH",
+"Elisabeth",
+"person:elisabeth",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Elisabeth\""
+],
+[
+"amtract",
+"ELISHA",
+"Elisha",
+"person:elisha",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Elisha\""
+],
+[
+"amtract",
+"ELISHAH",
+"Elishah",
+"person:elishah",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Elishah\""
+],
+[
+"amtract",
+"ELISHEBA",
+"Elisheba",
+"person:elisheba",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Elisheba\""
+],
+[
+"amtract",
+"ELLASAR",
+"Ellasar",
+"place:ellasar",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Ellasar\""
+],
+[
+"amtract",
+"ELYMAS",
+"Elymas",
+"person:elymas",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Elymas\""
+],
+[
+"amtract",
+"EMMAUS",
+"Emmaus",
+"place:emmaus",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Emmaus\""
+],
+[
+"amtract",
+"ENEGLAIM",
+"Eneglaim",
+"place:eneglaim",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Eneglaim\""
+],
+[
+"amtract",
+"ENGEDI",
+"Engedi",
+"place:engedi",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Engedi\""
+],
+[
+"amtract",
+"ENOS",
+"Enos",
+"person:enos",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Enos\""
+],
+[
+"amtract",
+"EPAPHRAS",
+"Epaphras",
+"person:epaphras",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Epaphras\""
+],
+[
+"amtract",
+"EPAPHRODITUS",
+"Epaphroditus",
+"person:epaphroditus",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Epaphroditus\""
+],
+[
+"amtract",
+"EPHESUS",
+"Ephesus",
+"place:ephesus",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Ephesus\""
+],
+[
+"amtract",
+"EPHOD",
+"Ephod",
+"person:ephod",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Ephod\""
+],
+[
+"amtract",
+"EPHRAIM",
+"Ephraim",
+"person:ephraim",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Ephraim\""
+],
+[
+"amtract",
+"EPHRATH",
+"Ephrath",
+"person:ephratah",
+"name_match",
+0.6,
+"entry title equals the name (type cue: Person); matched an alternate name of the entity, so the entry may be about someone else"
+],
+[
+"amtract",
+"EPHRON",
+"Ephron",
+"person:ephron",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Ephron\""
+],
+[
+"amtract",
+"EPHRON",
+"Ephron",
+"place:ephron-2",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Ephron 2\""
+],
+[
+"amtract",
+"ERASTUS",
+"Erastus",
+"person:erastus",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Erastus\""
+],
+[
+"amtract",
+"ERECH",
+"Erech",
+"place:erech",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Erech\""
+],
+[
+"amtract",
+"ESAR-HADDON",
+"Esar-haddon",
+"person:esar-haddon",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Esar-haddon\""
+],
+[
+"amtract",
+"ESAU",
+"Esau",
+"person:esau-edom",
+"name_match",
+0.6,
+"entry title equals the name (type cue: Person); the ontology label has a qualifier, so this may be one of several namesakes"
+],
+[
+"amtract",
+"ESHTAOL",
+"Eshtaol",
+"place:eshtaol",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Eshtaol\""
+],
+[
+"amtract",
+"ESHTEMOA",
+"Eshtemoa",
+"place:eshtemoa",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Eshtemoa\""
+],
+[
+"amtract",
+"ESTHER",
+"Esther",
+"person:esther",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Esther\""
+],
+[
+"amtract",
+"ETHAM",
+"Etham",
+"place:etham",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Etham\""
+],
+[
+"amtract",
+"ETHIOPIA",
+"Ethiopia",
+"place:ethiopia",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Ethiopia\""
+],
+[
+"amtract",
+"EUNICE",
+"Eunice",
+"person:eunice",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Eunice\""
+],
+[
+"amtract",
+"EUPHRATES",
+"Euphrates",
+"place:euphrates",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Euphrates\""
+],
+[
+"amtract",
+"EUTYCHUS",
+"Eutychus",
+"person:eutychus",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Eutychus\""
+],
+[
+"amtract",
+"EVE",
+"Eve",
+"person:eve",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Eve\""
+],
+[
+"amtract",
+"EVIL-MERODACH",
+"Evil-merodach",
+"person:evil-merodach",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Evil-merodach\""
+],
+[
+"amtract",
+"EXODUS",
+"Exodus",
+"book:Exod",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Exodus\""
+],
+[
+"amtract",
+"EZEKIEL",
+"Ezekiel",
+"person:ezekiel",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Ezekiel\""
+],
+[
+"amtract",
+"EZRA",
+"Ezra",
+"person:ezra-1245",
+"name_match",
+0.55,
+"entry is about a person named \"Ezra\", not the book; several people have this name: linked to the most-mentioned one (22 vs 3 verses)"
+],
+[
+"amtract",
+"FAIR-HAVENS",
+"Fair-havens",
+"place:fair-havens",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Fair Havens\""
+],
+[
+"amtract",
+"FELIX",
+"Felix",
+"person:felix",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Felix\""
+],
+[
+"amtract",
+"FORTUNATUS",
+"Fortunatus",
+"person:fortunatus",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Fortunatus\""
+],
+[
+"amtract",
+"GAAL",
+"Gaal",
+"person:gaal",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Gaal\""
+],
+[
+"amtract",
+"GAASH",
+"Gaash",
+"place:gaash",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Gaash\""
+],
+[
+"amtract",
+"GABBATHA",
+"Gabbatha",
+"place:gabbatha",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Gabbatha\""
+],
+[
+"amtract",
+"GABRIEL",
+"Gabriel",
+"person:gabriel",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Gabriel\""
+],
+[
+"amtract",
+"GADARA",
+"Gadara",
+"place:gadara",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Gadara\""
+],
+[
+"amtract",
+"GALATIA",
+"Galatia",
+"place:galatia",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Galatia\""
+],
+[
+"amtract",
+"GALILEE",
+"Galilee",
+"place:galilee",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Galilee\""
+],
+[
+"amtract",
+"GALILEE",
+"Galilee",
+"place:galilee-2",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Galilee 2\""
+],
+[
+"amtract",
+"GALLIO",
+"Gallio",
+"person:gallio",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Gallio\""
+],
+[
+"amtract",
+"GATH",
+"Gath",
+"place:gath",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Gath\""
+],
+[
+"amtract",
+"GATH",
+"Gath",
+"place:gath-2",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Gath 2\""
+],
+[
+"amtract",
+"GATH",
+"Gath",
+"place:gath-3",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Gath 3\""
+],
+[
+"amtract",
+"GATH-HEPHER",
+"Gath-hepher",
+"place:gath-hepher",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Gath-hepher\""
+],
+[
+"amtract",
+"GEBA",
+"Geba",
+"place:geba-2",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Geba 2\""
+],
+[
+"amtract",
+"GEBA",
+"Geba",
+"place:geba-3",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Geba 3\""
+],
+[
+"amtract",
+"GEBA",
+"Geba",
+"place:geba-4",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Geba 4\""
+],
+[
+"amtract",
+"GEBAL",
+"Gebal",
+"place:gebal",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Gebal\""
+],
+[
+"amtract",
+"GEBAL",
+"Gebal",
+"place:gebal-2",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Gebal 2\""
+],
+[
+"amtract",
+"GEDALIAH",
+"Gedaliah",
+"person:gedaliah-1287",
+"name_match",
+0.55,
+"entry title equals the name (type cue: Person); several namesakes: linked to the most-mentioned one (26 vs 2 verses)"
+],
+[
+"amtract",
+"GEDER",
+"Geder",
+"place:geder",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Geder\""
+],
+[
+"amtract",
+"GEDERAH",
+"Gederah",
+"place:gederah",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Gederah\""
+],
+[
+"amtract",
+"GEDERAH",
+"Gederah",
+"place:gederah-2",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Gederah 2\""
+],
+[
+"amtract",
+"GEDERAH",
+"Gederah",
+"place:gederah-3",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Gederah 3\""
+],
+[
+"amtract",
+"GEDOR",
+"Gedor",
+"person:gedor",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Gedor\""
+],
+[
+"amtract",
+"GEDOR",
+"Gedor",
+"place:gedor-2",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Gedor 2\""
+],
+[
+"amtract",
+"GEDOR",
+"Gedor",
+"place:gedor-3",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Gedor 3\""
+],
+[
+"amtract",
+"GEDOR",
+"Gedor",
+"place:gedor-4",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Gedor 4\""
+],
+[
+"amtract",
+"GEHAZI",
+"Gehazi",
+"person:gehazi",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Gehazi\""
+],
+[
+"amtract",
+"GENESIS",
+"Genesis",
+"book:Gen",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Genesis\""
+],
+[
+"amtract",
+"GENNESARET",
+"Gennesaret",
+"place:gennesaret",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Gennesaret\""
+],
+[
+"amtract",
+"GENTILES",
+"Gentiles",
+"group:gentiles",
+"name_match",
+0.8,
+"entry title equals the name; the ontology label has a qualifier, so this may be one of several namesakes"
+],
+[
+"amtract",
+"GERAR",
+"Gerar",
+"place:gerar",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Gerar\""
+],
+[
+"amtract",
+"GERSHON",
+"Gershon",
+"person:gershon",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Gershon\""
+],
+[
+"amtract",
+"GETHSEMANE",
+"Gethsemane",
+"place:gethsemane",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Gethsemane\""
+],
+[
+"amtract",
+"GIBBETHON",
+"Gibbethon",
+"place:gibbethon",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Gibbethon\""
+],
+[
+"amtract",
+"GIBEAH",
+"Gibeah",
+"place:gibeah-3",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Gibeah 3\""
+],
+[
+"amtract",
+"GIBEAH",
+"Gibeah",
+"place:gibeah-4",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Gibeah 4\""
+],
+[
+"amtract",
+"GIBEON",
+"Gibeon",
+"place:gibeon",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Gibeon\""
+],
+[
+"amtract",
+"GILBOA",
+"Gilboa",
+"place:gilboa",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Gilboa\""
+],
+[
+"amtract",
+"GILGAL",
+"Gilgal",
+"place:gilgal-3",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Gilgal 3\""
+],
+[
+"amtract",
+"GILGAL",
+"Gilgal",
+"place:gilgal-4",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Gilgal 4\""
+],
+[
+"amtract",
+"GILOH",
+"Giloh",
+"place:giloh",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Giloh\""
+],
+[
+"amtract",
+"GOD",
+"God",
+"person:god",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"God\""
+],
+[
+"amtract",
+"GOLAN",
+"Golan",
+"place:golan",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Golan\""
+],
+[
+"amtract",
+"GOLGOTHA",
+"Golgotha",
+"place:golgotha",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Golgotha\""
+],
+[
+"amtract",
+"GOLIATH",
+"Goliath",
+"person:goliath",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Goliath\""
+],
+[
+"amtract",
+"GOMORRAH",
+"Gomorrah",
+"place:gomorrah",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Gomorrah\""
+],
+[
+"amtract",
+"GOSHEN",
+"Goshen",
+"place:goshen-3",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Goshen 3\""
+],
+[
+"amtract",
+"GOSPEL",
+"Gospel",
+"theme:gospel",
+"name_match",
+0.8,
+"entry title equals the name; the ontology label has a qualifier, so this may be one of several namesakes"
+],
+[
+"amtract",
+"GOZAN",
+"Gozan",
+"place:gozan",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Gozan\""
+],
+[
+"amtract",
+"GREECE",
+"Greece",
+"place:greece",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Greece\""
+],
+[
+"amtract",
+"HABAKKUK",
+"Habakkuk",
+"book:Hab",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Habakkuk\""
+],
+[
+"amtract",
+"HABAKKUK",
+"Habakkuk",
+"person:habakkuk",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Habakkuk\""
+],
+[
+"amtract",
+"HAGAR",
+"Hagar",
+"person:hagar",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Hagar\""
+],
+[
+"amtract",
+"HAGGAI",
+"Haggai",
+"person:haggai",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Haggai\""
+],
+[
+"amtract",
+"HALAH",
+"Halah",
+"place:halah",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Halah\""
+],
+[
+"amtract",
+"HAM",
+"Ham",
+"person:ham",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Ham\""
+],
+[
+"amtract",
+"HAMAN",
+"Haman",
+"person:haman",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Haman\""
+],
+[
+"amtract",
+"HAMATH",
+"Hamath",
+"place:hamath",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Hamath\""
+],
+[
+"amtract",
+"HAMATH",
+"Hamath",
+"place:hamath-1",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Hamath 1\""
+],
+[
+"amtract",
+"HAMATH",
+"Hamath",
+"place:hamath-2",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Hamath 2\""
+],
+[
+"amtract",
+"HANES",
+"Hanes",
+"place:hanes",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Hanes\""
+],
+[
+"amtract",
+"HANNAH",
+"Hannah",
+"person:hannah",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Hannah\""
+],
+[
+"amtract",
+"HARA",
+"Hara",
+"place:hara",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Hara\""
+],
+[
+"amtract",
+"HAROD",
+"Harod",
+"place:harod",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Harod\""
+],
+[
+"amtract",
+"HAROD",
+"Harod",
+"place:harod-2",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Harod 2\""
+],
+[
+"amtract",
+"HAURAN",
+"Hauran",
+"place:hauran",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Hauran\""
+],
+[
+"amtract",
+"HAVILAH",
+"Havilah",
+"place:havilah-3",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Havilah 3\""
+],
+[
+"amtract",
+"HAZAEL",
+"Hazael",
+"person:hazael",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Hazael\""
+],
+[
+"amtract",
+"HAZEROTH",
+"Hazeroth",
+"place:hazeroth",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Hazeroth\""
+],
+[
+"amtract",
+"HAZOR",
+"Hazor",
+"place:hazor-3",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Hazor 3\""
+],
+[
+"amtract",
+"HEBREWS",
+"Hebrews",
+"book:Heb",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Hebrews\""
+],
+[
+"amtract",
+"HEBRON",
+"Hebron",
+"place:hebron",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Hebron\""
+],
+[
+"amtract",
+"HELBON",
+"Helbon",
+"place:helbon",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Helbon\""
+],
+[
+"amtract",
+"HELIOPOLIS",
+"Heliopolis",
+"place:heliopolis",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Heliopolis\""
+],
+[
+"amtract",
+"HENA",
+"Hena",
+"place:hena",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Hena\""
+],
+[
+"amtract",
+"HERMAS",
+"Hermas",
+"person:hermas",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Hermas\""
+],
+[
+"amtract",
+"HERMON",
+"Hermon",
+"place:hermon",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Hermon\""
+],
+[
+"amtract",
+"HEROD",
+"Herod",
+"person:herod",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Herod\""
+],
+[
+"amtract",
+"HERODIANS",
+"Herodians",
+"group:herodians",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Herodians\""
+],
+[
+"amtract",
+"HERODIAS",
+"Herodias",
+"person:herodias",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Herodias\""
+],
+[
+"amtract",
+"HESHBON",
+"Heshbon",
+"place:heshbon",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Heshbon\""
+],
+[
+"amtract",
+"HEZEKIAH",
+"Hezekiah",
+"person:hezekiah-1512",
+"name_match",
+0.55,
+"entry title equals the name (type cue: Person); several namesakes: linked to the most-mentioned one (116 vs 2 verses)"
+],
+[
+"amtract",
+"HIDDEKEL",
+"Hiddekel",
+"place:hiddekel",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Hiddekel\""
+],
+[
+"amtract",
+"HIEL",
+"Hiel",
+"person:hiel",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Hiel\""
+],
+[
+"amtract",
+"HIERAPOLIS",
+"Hierapolis",
+"place:hierapolis",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Hierapolis\""
+],
+[
+"amtract",
+"HOBAB",
+"Hobab",
+"person:hobab",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Hobab\""
+],
+[
+"amtract",
+"HOBAH",
+"Hobah",
+"place:hobah",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Hobah\""
+],
+[
+"amtract",
+"HORMAH",
+"Hormah",
+"place:hormah",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Hormah\""
+],
+[
+"amtract",
+"HOSEA",
+"Hosea",
+"book:Hos",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Hosea\""
+],
+[
+"amtract",
+"HOSEA",
+"Hosea",
+"person:hosea",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Hosea\""
+],
+[
+"amtract",
+"HULDAH",
+"Huldah",
+"person:huldah",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Huldah\""
+],
+[
+"amtract",
+"IBZAN",
+"Ibzan",
+"person:ibzan",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Ibzan\""
+],
+[
+"amtract",
+"ICHABOD",
+"Ichabod",
+"person:ichabod",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Ichabod\""
+],
+[
+"amtract",
+"ICONIUM",
+"Iconium",
+"place:iconium",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Iconium\""
+],
+[
+"amtract",
+"IDUMEA",
+"Idumea",
+"place:idumea",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Idumea\""
+],
+[
+"amtract",
+"ILLYRICUM",
+"Illyricum",
+"place:illyricum",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Illyricum\""
+],
+[
+"amtract",
+"INDIA",
+"India",
+"place:india",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"India\""
+],
+[
+"amtract",
+"ISAAC",
+"Isaac",
+"person:isaac",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Isaac\""
+],
+[
+"amtract",
+"ISAIAH",
+"Isaiah",
+"person:isaiah",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Isaiah\""
+],
+[
+"amtract",
+"ISRAEL",
+"Israel",
+"person:jacob-israel",
+"name_match",
+0.6,
+"entry title equals the name; matched an alternate name of the entity, so the entry may be about someone else; the ontology label has a qualifier, so this may be one of several namesakes"
+],
+[
+"amtract",
+"ISRAEL",
+"Israel",
+"group:kingdom-of-israel",
+"name_match",
+0.6,
+"entry title equals the name; matched an alternate name of the entity, so the entry may be about someone else; the ontology label has a qualifier, so this may be one of several namesakes"
+],
+[
+"amtract",
+"ISRAELITES",
+"Israelites",
+"group:israelites",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Israelites\""
+],
+[
+"amtract",
+"ISSACHAR",
+"Issachar",
+"place:issachar",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Issachar\""
+],
+[
+"amtract",
+"ITALY",
+"Italy",
+"place:italy",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Italy\""
+],
+[
+"amtract",
+"ITHAMAR",
+"Ithamar",
+"person:ithamar",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Ithamar\""
+],
+[
+"amtract",
+"JABAL",
+"Jabal",
+"person:jabal",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Jabal\""
+],
+[
+"amtract",
+"JABBOK",
+"Jabbok",
+"place:jabbok",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Jabbok\""
+],
+[
+"amtract",
+"JABESH",
+"Jabesh",
+"place:jabesh",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Jabesh\""
+],
+[
+"amtract",
+"JABEZ",
+"Jabez",
+"person:jabez",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Jabez\""
+],
+[
+"amtract",
+"JABIN",
+"Jabin",
+"person:jabin",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Jabin\""
+],
+[
+"amtract",
+"JABNEH",
+"Jabneh",
+"place:jabneh",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Jabneh\""
+],
+[
+"amtract",
+"JACOB",
+"Jacob",
+"person:jacob",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Jacob\""
+],
+[
+"amtract",
+"JAEL",
+"Jael",
+"person:jael",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Jael\""
+],
+[
+"amtract",
+"JAHAZ",
+"Jahaz",
+"place:jahaz",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Jahaz\""
+],
+[
+"amtract",
+"JAIRUS",
+"Jairus",
+"person:jairus",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Jairus\""
+],
+[
+"amtract",
+"JANNES",
+"Jannes",
+"person:jannes",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Jannes\""
+],
+[
+"amtract",
+"JAPHETH",
+"Japheth",
+"person:japheth",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Japheth\""
+],
+[
+"amtract",
+"JASHER",
+"Jasher",
+"person:jasher",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Jasher\""
+],
+[
+"amtract",
+"JASON",
+"Jason",
+"person:jason",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Jason\""
+],
+[
+"amtract",
+"JAVAN",
+"Javan",
+"person:javan",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Javan\""
+],
+[
+"amtract",
+"JAZER",
+"Jazer",
+"place:jazer",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Jazer\""
+],
+[
+"amtract",
+"JEDIDIAH",
+"Jedidiah",
+"person:solomon",
+"name_match",
+0.6,
+"entry title equals the name (type cue: Person); matched an alternate name of the entity, so the entry may be about someone else"
+],
+[
+"amtract",
+"JEDUTHUN",
+"Jeduthun",
+"person:jeduthun",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Jeduthun\""
+],
+[
+"amtract",
+"JEGAR-SAHADUTHA",
+"Jegar-sahadutha",
+"place:jegar-sahadutha",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Jegar-sahadutha\""
+],
+[
+"amtract",
+"JEHOIACHIN",
+"Jehoiachin",
+"person:jehoiachin",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Jehoiachin\""
+],
+[
+"amtract",
+"JEHOIAKIM",
+"Jehoiakim",
+"person:jehoiakim",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Jehoiakim\""
+],
+[
+"amtract",
+"JEHOSHAPHAT",
+"Jehoshaphat",
+"person:jehoshaphat-808",
+"name_match",
+0.55,
+"entry title equals the name (type cue: Person); several namesakes: linked to the most-mentioned one (69 vs 4 verses)"
+],
+[
+"amtract",
+"JEHOVAH",
+"Jehovah",
+"person:god",
+"name_match",
+0.6,
+"entry title equals the name; matched an alternate name of the entity, so the entry may be about someone else"
+],
+[
+"amtract",
+"JEHU",
+"Jehu",
+"person:jehu-817",
+"name_match",
+0.55,
+"entry title equals the name (type cue: Person); several namesakes: linked to the most-mentioned one (47 vs 5 verses)"
+],
+[
+"amtract",
+"JEPHTHAH",
+"Jephthah",
+"person:jephthah",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Jephthah\""
+],
+[
+"amtract",
+"JEREMIAH",
+"Jeremiah",
+"person:jeremiah-853",
+"name_match",
+0.55,
+"entry is about a person named \"Jeremiah\", not the book; several people have this name: linked to the most-mentioned one (124 vs 4 verses)"
+],
+[
+"amtract",
+"JERICHO",
+"Jericho",
+"place:jericho",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Jericho\""
+],
+[
+"amtract",
+"JERICHO",
+"Jericho",
+"place:jericho-2",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Jericho 2\""
+],
+[
+"amtract",
+"JEROBOAM",
+"Jeroboam",
+"person:jeroboam-872",
+"name_match",
+0.55,
+"entry title equals the name (type cue: Person); several namesakes: linked to the most-mentioned one (81 vs 14 verses)"
+],
+[
+"amtract",
+"JERUBBAAL",
+"Jerubbaal",
+"person:gideon",
+"name_match",
+0.6,
+"entry title equals the name; matched an alternate name of the entity, so the entry may be about someone else"
+],
+[
+"amtract",
+"JERUSALEM",
+"Jerusalem",
+"place:jerusalem",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Jerusalem\""
+],
+[
+"amtract",
+"JESHUA",
+"Jeshua",
+"person:joshua-1727",
+"name_match",
+0.55,
+"entry title equals the name (type cue: Person); several namesakes: linked to the most-mentioned one (189 vs 21 verses)"
+],
+[
+"amtract",
+"JESSE",
+"Jesse",
+"person:jesse",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Jesse\""
+],
+[
+"amtract",
+"JESUS CHRIST",
+"Jesus Christ",
+"person:jesus-christ",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Jesus Christ\""
+],
+[
+"amtract",
+"JETHRO",
+"Jethro",
+"person:jethro",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Jethro\""
+],
+[
+"amtract",
+"JEZEBEL",
+"Jezebel",
+"person:jezebel",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Jezebel\""
+],
+[
+"amtract",
+"JEZREEL",
+"Jezreel",
+"place:jezreel-3",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Jezreel 3\""
+],
+[
+"amtract",
+"JOAB",
+"Joab",
+"person:joab-1617",
+"name_match",
+0.55,
+"entry title equals the name (type cue: Person); several namesakes: linked to the most-mentioned one (119 vs 2 verses)"
+],
+[
+"amtract",
+"JOB",
+"Job",
+"book:Job",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Job\""
+],
+[
+"amtract",
+"JOB",
+"Job",
+"person:job",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Job\""
+],
+[
+"amtract",
+"JOCHEBED",
+"Jochebed",
+"person:jochebed",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Jochebed\""
+],
+[
+"amtract",
+"JOKSHAN",
+"Jokshan",
+"person:jokshan",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Jokshan\""
+],
+[
+"amtract",
+"JOKTAN",
+"Joktan",
+"person:joktan",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Joktan\""
+],
+[
+"amtract",
+"JONAH",
+"Jonah",
+"person:jonah",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Jonah\""
+],
+[
+"amtract",
+"JONATHAN",
+"Jonathan",
+"person:jonathan-1692",
+"name_match",
+0.55,
+"entry title equals the name (type cue: Person); several namesakes: linked to the most-mentioned one (83 vs 6 verses)"
+],
+[
+"amtract",
+"JOPPA",
+"Joppa",
+"place:joppa",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Joppa\""
+],
+[
+"amtract",
+"JORDAN",
+"Jordan",
+"place:jordan",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Jordan\""
+],
+[
+"amtract",
+"JOSEPH",
+"Joseph",
+"person:joseph-son-of-jacob",
+"name_match",
+0.55,
+"entry title equals the name (type cue: Person); several namesakes: linked to the most-mentioned one (155 vs 15 verses)"
+],
+[
+"amtract",
+"JOSES",
+"Joses",
+"person:joses",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Joses\""
+],
+[
+"amtract",
+"JOSHUA",
+"Joshua",
+"person:joshua-1727",
+"name_match",
+0.55,
+"entry is about a person named \"Joshua\", not the book; several people have this name: linked to the most-mentioned one (189 vs 21 verses); the entry lists several people with this name"
+],
+[
+"amtract",
+"JOSIAH",
+"Josiah",
+"person:josiah-1730",
+"name_match",
+0.55,
+"entry title equals the name (type cue: Person); several namesakes: linked to the most-mentioned one (49 vs 4 verses)"
+],
+[
+"amtract",
+"JOTHAM",
+"Jotham",
+"person:jotham-1735",
+"name_match",
+0.55,
+"entry title equals the name (type cue: Person); several namesakes: linked to the most-mentioned one (20 vs 4 verses)"
+],
+[
+"amtract",
+"JUBAL",
+"Jubal",
+"person:jubal",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Jubal\""
+],
+[
+"amtract",
+"JUDAH",
+"Judah",
+"person:judah-patriarch",
+"name_match",
+0.55,
+"entry title equals the name (type cue: Person); several namesakes: linked to the most-mentioned one (32 vs 2 verses)"
+],
+[
+"amtract",
+"JUDEA",
+"Judea",
+"place:judea",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Judea\""
+],
+[
+"amtract",
+"JUDEA",
+"Judea",
+"place:judea-2",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Judea 2\""
+],
+[
+"amtract",
+"JUDGES",
+"Judges",
+"book:Judg",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Judges\""
+],
+[
+"amtract",
+"JUDGMENT",
+"Judgment",
+"place:judgment",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Judgment\""
+],
+[
+"amtract",
+"JUDGMENT",
+"Judgment",
+"theme:judgment",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Judgment\""
+],
+[
+"amtract",
+"JULIUS",
+"Julius",
+"person:julius",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Julius\""
+],
+[
+"amtract",
+"KEDAR",
+"Kedar",
+"person:kedar",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Kedar\""
+],
+[
+"amtract",
+"KEDEMOTH",
+"Kedemoth",
+"place:kedemoth",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Kedemoth\""
+],
+[
+"amtract",
+"KEDESH",
+"Kedesh",
+"place:kedesh-4",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Kedesh 4\""
+],
+[
+"amtract",
+"KEDESH",
+"Kedesh",
+"place:kedesh-5",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Kedesh 5\""
+],
+[
+"amtract",
+"KEILAH",
+"Keilah",
+"place:keilah",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Keilah\""
+],
+[
+"amtract",
+"KETURAH",
+"Keturah",
+"person:keturah",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Keturah\""
+],
+[
+"amtract",
+"KIBROTH-HATTAAVAH",
+"Kibroth-hattaavah",
+"place:kibroth-hattaavah",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Kibroth-hattaavah\""
+],
+[
+"amtract",
+"KIR",
+"Kir",
+"place:kir",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Kir\""
+],
+[
+"amtract",
+"KIR",
+"Kir",
+"place:kir-2",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Kir 2\""
+],
+[
+"amtract",
+"KISHON",
+"Kishon",
+"place:kishon",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Kishon\""
+],
+[
+"amtract",
+"KITTIM",
+"Kittim",
+"person:kittim",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Kittim\""
+],
+[
+"amtract",
+"KOHATH",
+"Kohath",
+"person:kohath",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Kohath\""
+],
+[
+"amtract",
+"KORAH",
+"Korah",
+"person:korah-levite",
+"name_match",
+0.55,
+"entry title equals the name (type cue: Person); several namesakes: linked to the most-mentioned one (26 vs 4 verses)"
+],
+[
+"amtract",
+"LABAN",
+"Laban",
+"person:laban",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Laban\""
+],
+[
+"amtract",
+"LACHISH",
+"Lachish",
+"place:lachish",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Lachish\""
+],
+[
+"amtract",
+"LAODICEA",
+"Laodicea",
+"place:laodicea",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Laodicea\""
+],
+[
+"amtract",
+"LASEA",
+"Lasea",
+"place:lasea",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Lasea\""
+],
+[
+"amtract",
+"LEAH",
+"Leah",
+"person:leah",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Leah\""
+],
+[
+"amtract",
+"LEBANON",
+"Lebanon",
+"place:lebanon-720",
+"name_match",
+0.55,
+"entry title equals the name; several namesakes: linked to the most-mentioned one (113 vs 5 verses)"
+],
+[
+"amtract",
+"LEBONAH",
+"Lebonah",
+"place:lebonah",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Lebonah\""
+],
+[
+"amtract",
+"LEHI",
+"Lehi",
+"place:lehi",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Lehi\""
+],
+[
+"amtract",
+"LEMUEL",
+"Lemuel",
+"person:lemuel",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Lemuel\""
+],
+[
+"amtract",
+"LEVITES",
+"Levites",
+"group:levites",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Levites\""
+],
+[
+"amtract",
+"LEVITICUS",
+"Leviticus",
+"book:Lev",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Leviticus\""
+],
+[
+"amtract",
+"LIBNAH",
+"Libnah",
+"place:libnah-728",
+"name_match",
+0.55,
+"entry title equals the name (type cue: Place); several namesakes: linked to the most-mentioned one (31 vs 4 verses)"
+],
+[
+"amtract",
+"LIBYA",
+"Libya",
+"place:libya",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Libya\""
+],
+[
+"amtract",
+"LIGHT",
+"Light",
+"theme:light",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Light\""
+],
+[
+"amtract",
+"LINUS",
+"Linus",
+"person:linus",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Linus\""
+],
+[
+"amtract",
+"LOIS",
+"Lois",
+"person:lois",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Lois\""
+],
+[
+"amtract",
+"LOT",
+"Lot",
+"person:lot",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Lot\""
+],
+[
+"amtract",
+"LOVE",
+"Love",
+"theme:love",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Love\""
+],
+[
+"amtract",
+"LUCAS",
+"Lucas",
+"person:luke",
+"name_match",
+0.6,
+"entry title equals the name; matched an alternate name of the entity, so the entry may be about someone else"
+],
+[
+"amtract",
+"LUCIFER",
+"Lucifer",
+"person:lucifer",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Lucifer\""
+],
+[
+"amtract",
+"LUCIUS",
+"Lucius",
+"person:lucius",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Lucius\""
+],
+[
+"amtract",
+"LUD",
+"Lud",
+"person:lud",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Lud\""
+],
+[
+"amtract",
+"LUDIM",
+"Ludim",
+"person:ludim",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Ludim\""
+],
+[
+"amtract",
+"LUKE",
+"Luke",
+"book:Luke",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Luke\""
+],
+[
+"amtract",
+"LUKE",
+"Luke",
+"person:luke",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Luke\""
+],
+[
+"amtract",
+"LYCAONIA",
+"Lycaonia",
+"place:lycaonia",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Lycaonia\""
+],
+[
+"amtract",
+"LYCIA",
+"Lycia",
+"place:lycia",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Lycia\""
+],
+[
+"amtract",
+"LYDDA",
+"Lydda",
+"place:lydda",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Lydda\""
+],
+[
+"amtract",
+"LYDIA",
+"Lydia",
+"person:lydia",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Lydia\""
+],
+[
+"amtract",
+"LYSTRA",
+"Lystra",
+"place:lystra",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Lystra\""
+],
+[
+"amtract",
+"MACEDONIA",
+"Macedonia",
+"place:macedonia",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Macedonia\""
+],
+[
+"amtract",
+"MADAI",
+"Madai",
+"person:madai",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Madai\""
+],
+[
+"amtract",
+"MADMANNAH",
+"Madmannah",
+"place:madmannah",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Madmannah\""
+],
+[
+"amtract",
+"MADMEN",
+"Madmen",
+"place:madmen",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Madmen\""
+],
+[
+"amtract",
+"MADMENAH",
+"Madmenah",
+"place:madmenah",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Madmenah\""
+],
+[
+"amtract",
+"MAGDALA",
+"Magdala",
+"place:magdala",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Magdala\""
+],
+[
+"amtract",
+"MAHALATH",
+"Mahalath",
+"person:mahalath",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Mahalath\""
+],
+[
+"amtract",
+"MAHANAIM",
+"Mahanaim",
+"place:mahanaim",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Mahanaim\""
+],
+[
+"amtract",
+"MAHER-SHALAL-HASH-BAZ",
+"Maher-shalal-hash-baz",
+"person:maher-shalal-hash-baz",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Maher-shalal-hash-baz\""
+],
+[
+"amtract",
+"MAHLON",
+"Mahlon",
+"person:mahlon",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Mahlon\""
+],
+[
+"amtract",
+"MAKKEDAH",
+"Makkedah",
+"place:makkedah",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Makkedah\""
+],
+[
+"amtract",
+"MALACHI",
+"Malachi",
+"person:malachi",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Malachi\""
+],
+[
+"amtract",
+"MALCHUS",
+"Malchus",
+"person:malchus",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Malchus\""
+],
+[
+"amtract",
+"MAMRE",
+"Mamre",
+"place:mamre",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Mamre\""
+],
+[
+"amtract",
+"MANAEN",
+"Manaen",
+"person:manaen",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Manaen\""
+],
+[
+"amtract",
+"MANOAH",
+"Manoah",
+"person:manoah",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Manoah\""
+],
+[
+"amtract",
+"MAON",
+"Maon",
+"place:maon",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Maon\""
+],
+[
+"amtract",
+"MARAH",
+"Marah",
+"place:marah",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Marah\""
+],
+[
+"amtract",
+"MARESHAH",
+"Mareshah",
+"place:mareshah",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Mareshah\""
+],
+[
+"amtract",
+"MARRIAGE",
+"Marriage",
+"theme:marriage",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Marriage\""
+],
+[
+"amtract",
+"MARTHA",
+"Martha",
+"person:martha",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Martha\""
+],
+[
+"amtract",
+"MATTHEW",
+"Matthew",
+"person:matthew",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Matthew\""
+],
+[
+"amtract",
+"MATTHIAS",
+"Matthias",
+"person:matthias",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Matthias\""
+],
+[
+"amtract",
+"MEDAN",
+"Medan",
+"person:medan",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Medan\""
+],
+[
+"amtract",
+"MEDEBA",
+"Medeba",
+"place:medeba",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Medeba\""
+],
+[
+"amtract",
+"MEGIDDO",
+"Megiddo",
+"place:megiddo",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Megiddo\""
+],
+[
+"amtract",
+"MELITA",
+"Melita",
+"place:melita",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Melita\""
+],
+[
+"amtract",
+"MELZAR",
+"Melzar",
+"person:melzar",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Melzar\""
+],
+[
+"amtract",
+"MEMPHIS",
+"Memphis",
+"place:memphis",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Memphis\""
+],
+[
+"amtract",
+"MENAHEM",
+"Menahem",
+"person:menahem",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Menahem\""
+],
+[
+"amtract",
+"MERAB",
+"Merab",
+"person:merab",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Merab\""
+],
+[
+"amtract",
+"MEROM",
+"Merom",
+"place:merom",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Merom\""
+],
+[
+"amtract",
+"MEROZ",
+"Meroz",
+"place:meroz",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Meroz\""
+],
+[
+"amtract",
+"MESOPOTAMIA",
+"Mesopotamia",
+"place:mesopotamia",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Mesopotamia\""
+],
+[
+"amtract",
+"METHEG-AMMAH",
+"Metheg-ammah",
+"place:metheg-ammah",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Metheg-ammah\""
+],
+[
+"amtract",
+"METHUSELAH",
+"Methuselah",
+"person:methuselah",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Methuselah\""
+],
+[
+"amtract",
+"MICAH",
+"Micah",
+"book:Mic",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Micah\""
+],
+[
+"amtract",
+"MICAIAH",
+"Micaiah",
+"person:micaiah",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Micaiah\""
+],
+[
+"amtract",
+"MICHAL",
+"Michal",
+"person:michal",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Michal\""
+],
+[
+"amtract",
+"MICHMASH",
+"Michmash",
+"place:michmash",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Michmash\""
+],
+[
+"amtract",
+"MIDIAN",
+"Midian",
+"person:midian",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Midian\""
+],
+[
+"amtract",
+"MIGDOL",
+"Migdol",
+"place:migdol",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Migdol\""
+],
+[
+"amtract",
+"MIGDOL",
+"Migdol",
+"place:migdol-2",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Migdol 2\""
+],
+[
+"amtract",
+"MIGDOL",
+"Migdol",
+"place:migdol-3",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Migdol 3\""
+],
+[
+"amtract",
+"MIGRON",
+"Migron",
+"place:migron",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Migron\""
+],
+[
+"amtract",
+"MIGRON",
+"Migron",
+"place:migron-2",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Migron 2\""
+],
+[
+"amtract",
+"MILETUS",
+"Miletus",
+"place:miletus",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Miletus\""
+],
+[
+"amtract",
+"MILLO",
+"Millo",
+"place:millo",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Millo\""
+],
+[
+"amtract",
+"MINNI",
+"Minni",
+"place:minni",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Minni\""
+],
+[
+"amtract",
+"MINNITH",
+"Minnith",
+"place:minnith",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Minnith\""
+],
+[
+"amtract",
+"MITYLENE",
+"Mitylene",
+"place:mitylene",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Mitylene\""
+],
+[
+"amtract",
+"MIZRAIM",
+"Mizraim",
+"person:mizraim",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Mizraim\""
+],
+[
+"amtract",
+"MNASON",
+"Mnason",
+"person:mnason",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Mnason\""
+],
+[
+"amtract",
+"MOABITES",
+"Moabites",
+"group:moabites",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Moabites\""
+],
+[
+"amtract",
+"MORDECAI",
+"Mordecai",
+"person:mordecai-2107",
+"name_match",
+0.55,
+"entry title equals the name; several namesakes: linked to the most-mentioned one (50 vs 2 verses)"
+],
+[
+"amtract",
+"MORIAH",
+"Moriah",
+"place:moriah",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Moriah\""
+],
+[
+"amtract",
+"MORTAR",
+"Mortar",
+"place:mortar",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Mortar\""
+],
+[
+"amtract",
+"MOSES",
+"Moses",
+"person:moses",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Moses\""
+],
+[
+"amtract",
+"MYRA",
+"Myra",
+"place:myra",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Myra\""
+],
+[
+"amtract",
+"MYSIA",
+"Mysia",
+"place:mysia",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Mysia\""
+],
+[
+"amtract",
+"NABAL",
+"Nabal",
+"person:nabal",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Nabal\""
+],
+[
+"amtract",
+"NABOTH",
+"Naboth",
+"person:naboth",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Naboth\""
+],
+[
+"amtract",
+"NAHUM",
+"Nahum",
+"person:nahum",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Nahum\""
+],
+[
+"amtract",
+"NAIN",
+"Nain",
+"place:nain",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Nain\""
+],
+[
+"amtract",
+"NAIOTH",
+"Naioth",
+"place:naioth",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Naioth\""
+],
+[
+"amtract",
+"NAOMI",
+"Naomi",
+"person:naomi",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Naomi\""
+],
+[
+"amtract",
+"NAPHTALI",
+"Naphtali",
+"person:naphtali",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Naphtali\""
+],
+[
+"amtract",
+"NARCISSUS",
+"Narcissus",
+"person:narcissus",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Narcissus\""
+],
+[
+"amtract",
+"NATHAN",
+"Nathan",
+"person:nathan-2153",
+"name_match",
+0.55,
+"entry title equals the name (type cue: Person); several namesakes: linked to the most-mentioned one (29 vs 5 verses)"
+],
+[
+"amtract",
+"NATHANAEL",
+"Nathanael",
+"person:nathanael",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Nathanael\""
+],
+[
+"amtract",
+"NAZARETH",
+"Nazareth",
+"place:nazareth",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Nazareth\""
+],
+[
+"amtract",
+"NEAPOLIS",
+"Neapolis",
+"place:neapolis",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Neapolis\""
+],
+[
+"amtract",
+"NEBO",
+"Nebo",
+"place:nebo-3",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Nebo 3\""
+],
+[
+"amtract",
+"NEBUCHADNEZZAR",
+"Nebuchadnezzar",
+"person:nebuchadnezzar",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Nebuchadnezzar\""
+],
+[
+"amtract",
+"NEHEMIAH",
+"Nehemiah",
+"person:nehemiah-2172",
+"name_match",
+0.55,
+"entry is about a person named \"Nehemiah\", not the book; several people have this name: linked to the most-mentioned one (23 vs 2 verses)"
+],
+[
+"amtract",
+"NETOPHAH",
+"Netophah",
+"place:netophah",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Netophah\""
+],
+[
+"amtract",
+"NICANOR",
+"Nicanor",
+"person:nicanor",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Nicanor\""
+],
+[
+"amtract",
+"NICODEMUS",
+"Nicodemus",
+"person:nicodemus",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Nicodemus\""
+],
+[
+"amtract",
+"NICOLAS",
+"Nicolas",
+"person:nicolas",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Nicolas\""
+],
+[
+"amtract",
+"NICOPOLIS",
+"Nicopolis",
+"place:nicopolis",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Nicopolis\""
+],
+[
+"amtract",
+"NILE",
+"Nile",
+"place:nile",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Nile\""
+],
+[
+"amtract",
+"NIMROD",
+"Nimrod",
+"person:nimrod",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Nimrod\""
+],
+[
+"amtract",
+"NINEVEH",
+"Nineveh",
+"place:nineveh",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Nineveh\""
+],
+[
+"amtract",
+"NOAH",
+"Noah",
+"person:noah",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Noah\""
+],
+[
+"amtract",
+"NOB",
+"Nob",
+"place:nob",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Nob\""
+],
+[
+"amtract",
+"NOD",
+"Nod",
+"place:nod",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Nod\""
+],
+[
+"amtract",
+"OG",
+"Og",
+"person:og",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Og\""
+],
+[
+"amtract",
+"ONESIMUS",
+"Onesimus",
+"person:onesimus",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Onesimus\""
+],
+[
+"amtract",
+"ONESIPHORUS",
+"Onesiphorus",
+"person:onesiphorus",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Onesiphorus\""
+],
+[
+"amtract",
+"ONO",
+"Ono",
+"place:ono",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Ono\""
+],
+[
+"amtract",
+"OPHEL",
+"Ophel",
+"place:ophel",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Ophel\""
+],
+[
+"amtract",
+"OPHIR",
+"Ophir",
+"place:ophir",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Ophir\""
+],
+[
+"amtract",
+"ORPAH",
+"Orpah",
+"person:orpah",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Orpah\""
+],
+[
+"amtract",
+"OSEE",
+"Osee",
+"person:hosea",
+"name_match",
+0.6,
+"entry title equals the name; matched an alternate name of the entity, so the entry may be about someone else"
+],
+[
+"amtract",
+"OTHNIEL",
+"Othniel",
+"person:othniel",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Othniel\""
+],
+[
+"amtract",
+"PAMPHYLIA",
+"Pamphylia",
+"place:pamphylia",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Pamphylia\""
+],
+[
+"amtract",
+"PAPHOS",
+"Paphos",
+"place:paphos",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Paphos\""
+],
+[
+"amtract",
+"PARMENAS",
+"Parmenas",
+"person:parmenas",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Parmenas\""
+],
+[
+"amtract",
+"PARVAIM",
+"Parvaim",
+"place:parvaim",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Parvaim\""
+],
+[
+"amtract",
+"PATARA",
+"Patara",
+"place:patara",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Patara\""
+],
+[
+"amtract",
+"PATHROS",
+"Pathros",
+"place:pathros",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Pathros\""
+],
+[
+"amtract",
+"PATMOS",
+"Patmos",
+"place:patmos",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Patmos\""
+],
+[
+"amtract",
+"PAUL",
+"Paul",
+"person:paul",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Paul\""
+],
+[
+"amtract",
+"PEKAH",
+"Pekah",
+"person:pekah",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Pekah\""
+],
+[
+"amtract",
+"PEKAHIAH",
+"Pekahiah",
+"person:pekahiah",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Pekahiah\""
+],
+[
+"amtract",
+"PELEG",
+"Peleg",
+"person:peleg",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Peleg\""
+],
+[
+"amtract",
+"PENINNAH",
+"Peninnah",
+"person:peninnah",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Peninnah\""
+],
+[
+"amtract",
+"PEOR",
+"Peor",
+"place:peor",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Peor\""
+],
+[
+"amtract",
+"PEREZ-UZZAH",
+"Perez-uzzah",
+"place:perez-uzzah",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Perez-uzzah\""
+],
+[
+"amtract",
+"PERGA",
+"Perga",
+"place:perga",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Perga\""
+],
+[
+"amtract",
+"PERSIA",
+"Persia",
+"place:persia",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Persia\""
+],
+[
+"amtract",
+"PERSIS",
+"Persis",
+"person:persis",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Persis\""
+],
+[
+"amtract",
+"PHARISEES",
+"Pharisees",
+"group:pharisees",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Pharisees\""
+],
+[
+"amtract",
+"PHARPAR",
+"Pharpar",
+"place:pharpar",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Pharpar\""
+],
+[
+"amtract",
+"PHENICE",
+"Phenice",
+"place:phenice",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Phenice\""
+],
+[
+"amtract",
+"PHICHOL",
+"Phichol",
+"person:phichol",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Phichol\""
+],
+[
+"amtract",
+"PHILADELPHIA",
+"Philadelphia",
+"place:philadelphia",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Philadelphia\""
+],
+[
+"amtract",
+"PHILEMON",
+"Philemon",
+"book:Phlm",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Philemon\""
+],
+[
+"amtract",
+"PHILEMON",
+"Philemon",
+"person:philemon",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Philemon\""
+],
+[
+"amtract",
+"PHILETUS",
+"Philetus",
+"person:philetus",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Philetus\""
+],
+[
+"amtract",
+"PHILIPPI",
+"Philippi",
+"place:philippi",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Philippi\""
+],
+[
+"amtract",
+"PHILISTINES",
+"Philistines",
+"group:philistines",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Philistines\""
+],
+[
+"amtract",
+"PHRYGIA",
+"Phrygia",
+"place:phrygia",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Phrygia\""
+],
+[
+"amtract",
+"PI-BESETH",
+"Pi-beseth",
+"place:pi-beseth",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Pi-beseth\""
+],
+[
+"amtract",
+"PISGAH",
+"Pisgah",
+"place:pisgah",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Pisgah\""
+],
+[
+"amtract",
+"PISIDIA",
+"Pisidia",
+"place:pisidia",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Pisidia\""
+],
+[
+"amtract",
+"PISON",
+"Pison",
+"place:pison",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Pison\""
+],
+[
+"amtract",
+"PITHOM",
+"Pithom",
+"place:pithom",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Pithom\""
+],
+[
+"amtract",
+"PONTUS",
+"Pontus",
+"place:pontus",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Pontus\""
+],
+[
+"amtract",
+"POTIPHAR",
+"Potiphar",
+"person:potiphar",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Potiphar\""
+],
+[
+"amtract",
+"PRAYER",
+"Prayer",
+"theme:prayer",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Prayer\""
+],
+[
+"amtract",
+"PROCHORUS",
+"Prochorus",
+"person:prochorus",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Prochorus\""
+],
+[
+"amtract",
+"PUBLIUS",
+"Publius",
+"person:publius",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Publius\""
+],
+[
+"amtract",
+"PUL",
+"Pul",
+"place:pul",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Pul\""
+],
+[
+"amtract",
+"PUTEOLI",
+"Puteoli",
+"place:puteoli",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Puteoli\""
+],
+[
+"amtract",
+"QUARTUS",
+"Quartus",
+"person:quartus",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Quartus\""
+],
+[
+"amtract",
+"RAAMAH",
+"Raamah",
+"person:raamah",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Raamah\""
+],
+[
+"amtract",
+"RAAMAH",
+"Raamah",
+"place:raamah",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Raamah\""
+],
+[
+"amtract",
+"RAAMSES",
+"Raamses",
+"place:raamses",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Raamses\""
+],
+[
+"amtract",
+"RAB-MAG",
+"Rab-mag",
+"person:rab-mag",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Rab-mag\""
+],
+[
+"amtract",
+"RAB-SARIS",
+"Rab-saris",
+"person:rab-saris",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Rab-saris\""
+],
+[
+"amtract",
+"RACHEL",
+"Rachel",
+"person:rachel",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Rachel\""
+],
+[
+"amtract",
+"RAGUEL",
+"Raguel",
+"person:jethro",
+"name_match",
+0.6,
+"entry title equals the name (type cue: Person); matched an alternate name of the entity, so the entry may be about someone else"
+],
+[
+"amtract",
+"RAHAB",
+"Rahab",
+"place:rahab",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Rahab\""
+],
+[
+"amtract",
+"RAMAH",
+"Ramah",
+"place:ramah-6",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Ramah 6\""
+],
+[
+"amtract",
+"RAMAH",
+"Ramah",
+"place:ramah-7",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Ramah 7\""
+],
+[
+"amtract",
+"RAMAH",
+"Ramah",
+"place:ramah-8",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Ramah 8\""
+],
+[
+"amtract",
+"RAMAH",
+"Ramah",
+"place:ramah-9",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Ramah 9\""
+],
+[
+"amtract",
+"REBEKAH",
+"Rebekah",
+"person:rebekah",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Rebekah\""
+],
+[
+"amtract",
+"REHABIAH",
+"Rehabiah",
+"person:rehabiah",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Rehabiah\""
+],
+[
+"amtract",
+"REHOBOAM",
+"Rehoboam",
+"person:rehoboam",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Rehoboam\""
+],
+[
+"amtract",
+"REPENTANCE",
+"Repentance",
+"theme:repentance",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Repentance\""
+],
+[
+"amtract",
+"REPHIDIM",
+"Rephidim",
+"place:rephidim",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Rephidim\""
+],
+[
+"amtract",
+"RESEN",
+"Resen",
+"place:resen",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Resen\""
+],
+[
+"amtract",
+"REUBEN",
+"Reuben",
+"person:reuben",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Reuben\""
+],
+[
+"amtract",
+"REVELATION",
+"Revelation",
+"book:Rev",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Revelation\""
+],
+[
+"amtract",
+"REZEPH",
+"Rezeph",
+"place:rezeph",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Rezeph\""
+],
+[
+"amtract",
+"REZON",
+"Rezon",
+"person:rezon",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Rezon\""
+],
+[
+"amtract",
+"RHEGIUM",
+"Rhegium",
+"place:rhegium",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Rhegium\""
+],
+[
+"amtract",
+"RHODA",
+"Rhoda",
+"person:rhoda",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Rhoda\""
+],
+[
+"amtract",
+"RHODES",
+"Rhodes",
+"place:rhodes",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Rhodes\""
+],
+[
+"amtract",
+"RHODES",
+"Rhodes",
+"place:rhodes-2",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Rhodes 2\""
+],
+[
+"amtract",
+"RIBLAH",
+"Riblah",
+"place:riblah-1001",
+"name_match",
+0.55,
+"entry title equals the name (type cue: Place); several namesakes: linked to the most-mentioned one (22 vs 2 verses)"
+],
+[
+"amtract",
+"RIMMON",
+"Rimmon",
+"place:rimmon-3",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Rimmon 3\""
+],
+[
+"amtract",
+"RIPHATH",
+"Riphath",
+"person:riphath",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Riphath\""
+],
+[
+"amtract",
+"RIVER",
+"River",
+"place:river-2",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"River 2\""
+],
+[
+"amtract",
+"RIVER",
+"River",
+"place:river-3",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"River 3\""
+],
+[
+"amtract",
+"RIZPAH",
+"Rizpah",
+"person:rizpah",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Rizpah\""
+],
+[
+"amtract",
+"RUTH",
+"Ruth",
+"book:Ruth",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Ruth\""
+],
+[
+"amtract",
+"RUTH",
+"Ruth",
+"person:ruth",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Ruth\""
+],
+[
+"amtract",
+"SABBATH",
+"Sabbath",
+"theme:sabbath",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Sabbath\""
+],
+[
+"amtract",
+"SADDUCEES",
+"Sadducees",
+"group:sadducees",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Sadducees\""
+],
+[
+"amtract",
+"SALAMIS",
+"Salamis",
+"place:salamis",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Salamis\""
+],
+[
+"amtract",
+"SALATHIEL",
+"Salathiel",
+"person:salathiel",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Salathiel\""
+],
+[
+"amtract",
+"SALEM",
+"Salem",
+"place:salem",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Salem\""
+],
+[
+"amtract",
+"SALIM",
+"Salim",
+"place:salim",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Salim\""
+],
+[
+"amtract",
+"SALMON",
+"Salmon",
+"person:salmon",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Salmon\""
+],
+[
+"amtract",
+"SALMONE",
+"Salmone",
+"place:salmone",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Salmone\""
+],
+[
+"amtract",
+"SALOME",
+"Salome",
+"person:salome",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Salome\""
+],
+[
+"amtract",
+"SALT",
+"Salt",
+"place:salt",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Salt\""
+],
+[
+"amtract",
+"SALVATION",
+"Salvation",
+"theme:salvation",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Salvation\""
+],
+[
+"amtract",
+"SAMARIA",
+"Samaria",
+"place:samaria",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Samaria\""
+],
+[
+"amtract",
+"SAMARIA",
+"Samaria",
+"place:samaria-2",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Samaria 2\""
+],
+[
+"amtract",
+"SAMARITANS",
+"Samaritans",
+"group:samaritans",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Samaritans\""
+],
+[
+"amtract",
+"SAMOS",
+"Samos",
+"place:samos",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Samos\""
+],
+[
+"amtract",
+"SAMSON",
+"Samson",
+"person:samson",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Samson\""
+],
+[
+"amtract",
+"SAMUEL",
+"Samuel",
+"person:samuel",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Samuel\""
+],
+[
+"amtract",
+"SARAH",
+"Sarah",
+"person:sarah",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Sarah\""
+],
+[
+"amtract",
+"SATAN",
+"Satan",
+"person:satan",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Satan\""
+],
+[
+"amtract",
+"SAUL",
+"Saul",
+"person:saul",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Saul\""
+],
+[
+"amtract",
+"SCEVA",
+"Sceva",
+"person:sceva",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Sceva\""
+],
+[
+"amtract",
+"SECUNDUS",
+"Secundus",
+"person:secundus",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Secundus\""
+],
+[
+"amtract",
+"SEIR",
+"Seir",
+"place:seir",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Seir\""
+],
+[
+"amtract",
+"SELA",
+"Sela",
+"place:sela",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Sela\""
+],
+[
+"amtract",
+"SELA",
+"Sela",
+"place:sela-2",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Sela 2\""
+],
+[
+"amtract",
+"SELA",
+"Sela",
+"place:sela-3",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Sela 3\""
+],
+[
+"amtract",
+"SENIR",
+"Senir",
+"place:senir",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Senir\""
+],
+[
+"amtract",
+"SENNACHERIB",
+"Sennacherib",
+"person:sennacherib",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Sennacherib\""
+],
+[
+"amtract",
+"SEPHAR",
+"Sephar",
+"place:sephar",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Sephar\""
+],
+[
+"amtract",
+"SEPHARAD",
+"Sepharad",
+"place:sepharad",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Sepharad\""
+],
+[
+"amtract",
+"SEPHARVAIM",
+"Sepharvaim",
+"place:sepharvaim",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Sepharvaim\""
+],
+[
+"amtract",
+"SERAH",
+"Serah",
+"person:serah",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Serah\""
+],
+[
+"amtract",
+"SERGIUS PAULUS",
+"Sergius Paulus",
+"person:sergius-paulus",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Sergius Paulus\""
+],
+[
+"amtract",
+"SERUG",
+"Serug",
+"person:serug",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Serug\""
+],
+[
+"amtract",
+"SETH",
+"Seth",
+"person:seth",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Seth\""
+],
+[
+"amtract",
+"SEVEN",
+"Seven",
+"group:seven-deacons",
+"name_match",
+0.8,
+"entry title equals the name; the ontology label has a qualifier, so this may be one of several namesakes"
+],
+[
+"amtract",
+"SHAALBIM",
+"Shaalbim",
+"place:shaalbim",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Shaalbim\""
+],
+[
+"amtract",
+"SHADRACH",
+"Shadrach",
+"person:shadrach",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Shadrach\""
+],
+[
+"amtract",
+"SHALMANESER",
+"Shalmaneser",
+"person:shalmaneser",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Shalmaneser\""
+],
+[
+"amtract",
+"SHAMGAR",
+"Shamgar",
+"person:shamgar",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Shamgar\""
+],
+[
+"amtract",
+"SHAPHAN",
+"Shaphan",
+"person:shaphan-2550",
+"name_match",
+0.55,
+"entry title equals the name (type cue: Person); several namesakes: linked to the most-mentioned one (23 vs 1 verses)"
+],
+[
+"amtract",
+"SHAREZER",
+"Sharezer",
+"person:sharezer",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Sharezer\""
+],
+[
+"amtract",
+"SHARON",
+"Sharon",
+"place:sharon",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Sharon\""
+],
+[
+"amtract",
+"SHEAR-JASHUB",
+"Shear-jashub",
+"person:shear-jashub",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Shear-jashub\""
+],
+[
+"amtract",
+"SHECHEM",
+"Shechem",
+"place:shechem",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Shechem\""
+],
+[
+"amtract",
+"SHEM",
+"Shem",
+"person:shem",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Shem\""
+],
+[
+"amtract",
+"SHEPHERD",
+"Shepherd",
+"theme:shepherd",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Shepherd\""
+],
+[
+"amtract",
+"SHESHACH",
+"Sheshach",
+"place:sheshach",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Sheshach\""
+],
+[
+"amtract",
+"SHILOH",
+"Shiloh",
+"place:shiloh",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Shiloh\""
+],
+[
+"amtract",
+"SHINAR",
+"Shinar",
+"place:shinar",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Shinar\""
+],
+[
+"amtract",
+"SHISHAK",
+"Shishak",
+"person:shishak",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Shishak\""
+],
+[
+"amtract",
+"SHUNEM",
+"Shunem",
+"place:shunem",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Shunem\""
+],
+[
+"amtract",
+"SHUR",
+"Shur",
+"place:shur",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Shur\""
+],
+[
+"amtract",
+"SIBMAH",
+"Sibmah",
+"place:sibmah",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Sibmah\""
+],
+[
+"amtract",
+"SIHON",
+"Sihon",
+"person:sihon",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Sihon\""
+],
+[
+"amtract",
+"SILAS",
+"Silas",
+"person:silas",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Silas\""
+],
+[
+"amtract",
+"SILOAM",
+"Siloam",
+"place:siloam",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Siloam\""
+],
+[
+"amtract",
+"SINAI",
+"Sinai",
+"place:sinai",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Sinai\""
+],
+[
+"amtract",
+"SISERA",
+"Sisera",
+"person:sisera",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Sisera\""
+],
+[
+"amtract",
+"SMYRNA",
+"Smyrna",
+"place:smyrna",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Smyrna\""
+],
+[
+"amtract",
+"SO",
+"So",
+"person:so",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"So\""
+],
+[
+"amtract",
+"SODOM",
+"Sodom",
+"place:sodom",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Sodom\""
+],
+[
+"amtract",
+"SOLOMON",
+"Solomon",
+"person:solomon",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Solomon\""
+],
+[
+"amtract",
+"SOPATER",
+"Sopater",
+"person:sopater",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Sopater\""
+],
+[
+"amtract",
+"SOSTHENES",
+"Sosthenes",
+"person:sosthenes",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Sosthenes\""
+],
+[
+"amtract",
+"SPAIN",
+"Spain",
+"place:spain",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Spain\""
+],
+[
+"amtract",
+"STACHYS",
+"Stachys",
+"person:stachys",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Stachys\""
+],
+[
+"amtract",
+"STEPHANAS",
+"Stephanas",
+"person:stephanas",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Stephanas\""
+],
+[
+"amtract",
+"STEPHEN",
+"Stephen",
+"person:stephen",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Stephen\""
+],
+[
+"amtract",
+"SYENE",
+"Syene",
+"place:syene",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Syene\""
+],
+[
+"amtract",
+"SYRACUSE",
+"Syracuse",
+"place:syracuse",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Syracuse\""
+],
+[
+"amtract",
+"SYRIA",
+"Syria",
+"place:syria",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Syria\""
+],
+[
+"amtract",
+"SYRIA",
+"Syria",
+"place:syria-1",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Syria 1\""
+],
+[
+"amtract",
+"TAANACH",
+"Taanach",
+"place:taanach",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Taanach\""
+],
+[
+"amtract",
+"TABERAH",
+"Taberah",
+"place:taberah",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Taberah\""
+],
+[
+"amtract",
+"TARSHISH",
+"Tarshish",
+"place:tarshish",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Tarshish\""
+],
+[
+"amtract",
+"TARSHISH",
+"Tarshish",
+"place:tarshish-2",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Tarshish 2\""
+],
+[
+"amtract",
+"TARSUS",
+"Tarsus",
+"place:tarsus",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Tarsus\""
+],
+[
+"amtract",
+"TARTAN",
+"Tartan",
+"person:tartan",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Tartan\""
+],
+[
+"amtract",
+"TATNAI",
+"Tatnai",
+"person:tatnai",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Tatnai\""
+],
+[
+"amtract",
+"TEKOA",
+"Tekoa",
+"place:tekoa",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Tekoa\""
+],
+[
+"amtract",
+"TEMA",
+"Tema",
+"place:tema",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Tema\""
+],
+[
+"amtract",
+"TEMAN",
+"Teman",
+"place:teman",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Teman\""
+],
+[
+"amtract",
+"TERAH",
+"Terah",
+"person:terah",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Terah\""
+],
+[
+"amtract",
+"TERTIUS",
+"Tertius",
+"person:tertius",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Tertius\""
+],
+[
+"amtract",
+"TERTULLUS",
+"Tertullus",
+"person:tertullus",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Tertullus\""
+],
+[
+"amtract",
+"THEBEZ",
+"Thebez",
+"place:thebez",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Thebez\""
+],
+[
+"amtract",
+"THEOPHILUS",
+"Theophilus",
+"person:theophilus",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Theophilus\""
+],
+[
+"amtract",
+"THESSALONICA",
+"Thessalonica",
+"place:thessalonica",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Thessalonica\""
+],
+[
+"amtract",
+"THEUDAS",
+"Theudas",
+"person:theudas",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Theudas\""
+],
+[
+"amtract",
+"THOMAS",
+"Thomas",
+"person:thomas",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Thomas\""
+],
+[
+"amtract",
+"THYATIRA",
+"Thyatira",
+"place:thyatira",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Thyatira\""
+],
+[
+"amtract",
+"TIBERIAS",
+"Tiberias",
+"place:tiberias",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Tiberias\""
+],
+[
+"amtract",
+"TIBERIUS",
+"Tiberius",
+"person:tiberius",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Tiberius\""
+],
+[
+"amtract",
+"TIBNI",
+"Tibni",
+"person:tibni",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Tibni\""
+],
+[
+"amtract",
+"TIMNA",
+"Timna",
+"person:timna",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Timna\""
+],
+[
+"amtract",
+"TIMNATH-SERAH",
+"Timnath-serah",
+"place:timnath-serah",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Timnath-serah\""
+],
+[
+"amtract",
+"TIRAS",
+"Tiras",
+"person:tiras",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Tiras\""
+],
+[
+"amtract",
+"TIRHAKAH",
+"Tirhakah",
+"person:tirhakah",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Tirhakah\""
+],
+[
+"amtract",
+"TIRZAH",
+"Tirzah",
+"place:tirzah",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Tirzah\""
+],
+[
+"amtract",
+"TITUS",
+"Titus",
+"book:Titus",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Titus\""
+],
+[
+"amtract",
+"TITUS",
+"Titus",
+"person:titus",
+"name_match",
+0.7,
+"entry title equals the full ontology label \"Titus\""
+],
+[
+"amtract",
+"TOB",
+"Tob",
+"place:tob",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Tob\""
+],
+[
+"amtract",
+"TOGARMAH",
+"Togarmah",
+"person:togarmah",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Togarmah\""
+],
+[
+"amtract",
+"TOI",
+"Toi",
+"person:toi",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Toi\""
+],
+[
+"amtract",
+"TRACHONITIS",
+"Trachonitis",
+"place:trachonitis",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Trachonitis\""
+],
+[
+"amtract",
+"TROAS",
+"Troas",
+"place:troas",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Troas\""
+],
+[
+"amtract",
+"TROPHIMUS",
+"Trophimus",
+"person:trophimus",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Trophimus\""
+],
+[
+"amtract",
+"TUBAL",
+"Tubal",
+"person:tubal",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Tubal\""
+],
+[
+"amtract",
+"TUBAL-CAIN",
+"Tubal-cain",
+"person:tubal-cain",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Tubal-cain\""
+],
+[
+"amtract",
+"TYCHICUS",
+"Tychicus",
+"person:tychicus",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Tychicus\""
+],
+[
+"amtract",
+"TYRANNUS",
+"Tyrannus",
+"person:tyrannus",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Tyrannus\""
+],
+[
+"amtract",
+"ULAI",
+"Ulai",
+"place:ulai",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Ulai\""
+],
+[
+"amtract",
+"UPHAZ",
+"Uphaz",
+"place:uphaz",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Uphaz\""
+],
+[
+"amtract",
+"UR",
+"Ur",
+"place:ur-2",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Ur 2\""
+],
+[
+"amtract",
+"URIAH",
+"Uriah",
+"person:uriah",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Uriah\""
+],
+[
+"amtract",
+"UZAL",
+"Uzal",
+"person:uzal",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Uzal\""
+],
+[
+"amtract",
+"UZZAH",
+"Uzzah",
+"person:uzzah",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Uzzah\""
+],
+[
+"amtract",
+"VASHTI",
+"Vashti",
+"person:vashti",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Vashti\""
+],
+[
+"amtract",
+"ZAANAN",
+"Zaanan",
+"place:zaanan",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Zaanan\""
+],
+[
+"amtract",
+"ZAANANNIM",
+"Zaanannim",
+"place:zaanannim",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Zaanannim\""
+],
+[
+"amtract",
+"ZABUD",
+"Zabud",
+"person:zabud",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Zabud\""
+],
+[
+"amtract",
+"ZACHARIAH",
+"Zachariah",
+"person:zachariah",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Zachariah\""
+],
+[
+"amtract",
+"ZADOK",
+"Zadok",
+"person:zadok-2973",
+"name_match",
+0.55,
+"entry title equals the name (type cue: Person); several namesakes: linked to the most-mentioned one (40 vs 4 verses)"
+],
+[
+"amtract",
+"ZAPHNATH-PAANEAH",
+"Zaphnath-paaneah",
+"person:joseph-son-of-jacob",
+"name_match",
+0.6,
+"entry title equals the name; matched an alternate name of the entity, so the entry may be about someone else; the ontology label has a qualifier, so this may be one of several namesakes"
+],
+[
+"amtract",
+"ZEBEDEE",
+"Zebedee",
+"person:zebedee",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Zebedee\""
+],
+[
+"amtract",
+"ZEBOIM",
+"Zeboim",
+"place:zeboim",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Zeboim\""
+],
+[
+"amtract",
+"ZEBUL",
+"Zebul",
+"person:zebul",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Zebul\""
+],
+[
+"amtract",
+"ZEBULUN",
+"Zebulun",
+"person:zebulun",
+"grok_match",
+0.9,
+"Checked by hand: AmTract 'ZEBULUN' starts with Zebulun, the sixth son of Jacob (Gen 30:20), then his tribe."
+],
+[
+"amtract",
+"ZEDEKIAH",
+"Zedekiah",
+"person:zedekiah-1950",
+"name_match",
+0.55,
+"entry title equals the name (type cue: Person); several namesakes: linked to the most-mentioned one (52 vs 5 verses)"
+],
+[
+"amtract",
+"ZELOPHEHAD",
+"Zelophehad",
+"person:zelophehad",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Zelophehad\""
+],
+[
+"amtract",
+"ZENAS",
+"Zenas",
+"person:zenas",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Zenas\""
+],
+[
+"amtract",
+"ZEPHATH",
+"Zephath",
+"place:zephath",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Zephath\""
+],
+[
+"amtract",
+"ZERESH",
+"Zeresh",
+"person:zeresh",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Zeresh\""
+],
+[
+"amtract",
+"ZERUIAH",
+"Zeruiah",
+"person:zeruiah",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Zeruiah\""
+],
+[
+"amtract",
+"ZIBA",
+"Ziba",
+"person:ziba",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Ziba\""
+],
+[
+"amtract",
+"ZIKLAG",
+"Ziklag",
+"place:ziklag",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Ziklag\""
+],
+[
+"amtract",
+"ZILLAH",
+"Zillah",
+"person:zillah",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Zillah\""
+],
+[
+"amtract",
+"ZILPAH",
+"Zilpah",
+"person:zilpah",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Zilpah\""
+],
+[
+"amtract",
+"ZIPPORAH",
+"Zipporah",
+"person:zipporah",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Zipporah\""
+],
+[
+"amtract",
+"ZOAN",
+"Zoan",
+"place:zoan",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Zoan\""
+],
+[
+"amtract",
+"ZOAR",
+"Zoar",
+"place:zoar",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Zoar\""
+],
+[
+"amtract",
+"ZOBAH",
+"Zobah",
+"place:zobah",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Zobah\""
+],
+[
+"amtract",
+"ZOHAR",
+"Zohar",
+"person:zohar",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Zohar\""
+],
+[
+"amtract",
+"ZOPHAR",
+"Zophar",
+"person:zophar",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Zophar\""
+],
+[
+"amtract",
+"ZORAH",
+"Zorah",
+"place:zorah",
+"name_match",
+0.9,
+"entry title equals the full ontology label \"Zorah\""
+]
+]

@@ -1,0 +1,972 @@
+{
+ "version": "be13-1.0.0",
+ "about": "BE-13: Greek (Septuagint, Swete) and Latin (Clementine Vulgate) equivalents for the divine names shown in the reader's 'Divine names (Hebrew)' column, plus the 35 DivineName entries of the ontology. Hebrew equivalents of NT-origin names are from Delitzsch's Hebrew New Testament. Open data only; no ESV text.",
+ "sources": {
+  "lxx": "Septuagint: H. B. Swete, The Old Testament in Greek according to the Septuagint (Cambridge, 1887-1894), public domain; digital text nathans/lxx-swete (from Open Greek and Latin First1KGreek, CC BY-SA 4.0).",
+  "vulgate": "Latin: Clementine Vulgate (1592; 1598 revision), public domain; digital text scrollmapper/bible_databases sources/la/VulgClementine.",
+  "delitzsch": "Hebrew NT: Franz Delitzsch, Hebrew New Testament (1877 lineage), PDF copy from findbible.net (2023); the edition is not stated in the PDF, so it is not confirmed to be the 1877 first edition. Read from page images.",
+  "gnt": "Greek NT: SBL Greek New Testament, already in this app's word data (STEPBible TAGNT/SBLGNT, CC BY 4.0). Used only for the Greek spelling of NT-origin names."
+ },
+ "psalm_numbering_note": "Swete and the Clementine Vulgate number most Psalms one lower than the Hebrew/English Bible (for example, Ps 23 is 22 there). The references below use the app's Hebrew/English numbering; the edition's own number is given in brackets.",
+ "names": [
+  {
+   "id": "divine:yhwh",
+   "chip": "YHWH",
+   "name": "YHWH (the LORD)",
+   "origin": "OT",
+   "greek": [
+    {
+     "text": "Κύριος",
+     "translit": "Kyrios",
+     "ref": "Exod.3.15",
+     "status": "verified"
+    }
+   ],
+   "latin": [
+    {
+     "text": "Dominus",
+     "ref": "Exod.3.15",
+     "status": "verified"
+    }
+   ],
+   "note": "In Clementine Exod 6:3 the name is kept as 'Adonai' (\"nomen meum Adonai non indicavi eis\")."
+  },
+  {
+   "id": "divine:yah",
+   "chip": "Yah",
+   "name": "Yah",
+   "origin": "OT",
+   "greek": [
+    {
+     "text": "Κύριος",
+     "translit": "Kyrios",
+     "ref": "Ps.68.4",
+     "edition_ref": "Ps 67:5 in Swete",
+     "status": "verified"
+    }
+   ],
+   "latin": [
+    {
+     "text": "Dominus",
+     "ref": "Ps.68.4",
+     "edition_ref": "Ps 67:5 in the Clementine",
+     "status": "verified"
+    }
+   ],
+   "note": "Varies. Swete Exod 15:2 has no word for Yah (\"βοηθὸς καὶ σκεπαστής\"); the Clementine Exod 15:2 has \"laus mea Dominus\"."
+  },
+  {
+   "id": "divine:elohim",
+   "chip": "Elohim",
+   "name": "Elohim (God)",
+   "origin": "OT",
+   "greek": [
+    {
+     "text": "θεός",
+     "translit": "theos",
+     "ref": "Gen.1.1",
+     "status": "verified"
+    }
+   ],
+   "latin": [
+    {
+     "text": "Deus",
+     "ref": "Gen.1.1",
+     "status": "verified"
+    }
+   ]
+  },
+  {
+   "id": "divine:adonai",
+   "chip": "Adonai",
+   "name": "Adonai (Lord)",
+   "origin": "OT",
+   "greek": [
+    {
+     "text": "Κύριος",
+     "translit": "Kyrios",
+     "ref": "Isa.6.1",
+     "status": "verified"
+    },
+    {
+     "text": "Δέσποτα Κύριε",
+     "translit": "Despota Kyrie",
+     "ref": "Gen.15.2",
+     "status": "verified",
+     "note": "where the Hebrew has Adonai YHWH"
+    }
+   ],
+   "latin": [
+    {
+     "text": "Dominus",
+     "ref": "Isa.6.1",
+     "status": "verified"
+    },
+    {
+     "text": "Domine Deus",
+     "ref": "Gen.15.2",
+     "status": "verified",
+     "note": "where the Hebrew has Adonai YHWH"
+    }
+   ],
+   "note": "Varies; the examples show the main renderings."
+  },
+  {
+   "id": "divine:shaddai",
+   "chip": "Shaddai",
+   "name": "Shaddai (the Almighty)",
+   "origin": "OT",
+   "greek": [
+    {
+     "text": "Παντοκράτωρ",
+     "translit": "Pantokratōr",
+     "ref": "Job.5.17",
+     "status": "verified"
+    },
+    {
+     "text": "Κύριος",
+     "translit": "Kyrios",
+     "ref": "Job.5.17",
+     "status": "verified",
+     "note": "first half of the same verse"
+    },
+    {
+     "text": "ὁ ἐπουράνιος",
+     "translit": "ho epouranios",
+     "ref": "Ps.68.14",
+     "edition_ref": "Ps 67:15 in Swete",
+     "status": "verified",
+     "note": "\"the heavenly one\""
+    }
+   ],
+   "latin": [
+    {
+     "text": "Omnipotens",
+     "ref": "Job.8.3",
+     "status": "verified"
+    },
+    {
+     "text": "Dominus",
+     "ref": "Job.5.17",
+     "status": "verified"
+    },
+    {
+     "text": "cælestis",
+     "ref": "Ps.68.14",
+     "edition_ref": "Ps 67:15 in the Clementine",
+     "status": "verified"
+    }
+   ],
+   "note": "Varies. In Job the Greek often has Παντοκράτωρ and the Latin often Omnipotens, but not always (Job 5:17 Latin: \"increpationem ergo Domini\")."
+  },
+  {
+   "id": "divine:el",
+   "chip": "El",
+   "name": "El (God, Mighty One)",
+   "origin": "OT",
+   "greek": [
+    {
+     "text": "θεός",
+     "translit": "theos",
+     "ref": "Num.23.22",
+     "status": "verified"
+    }
+   ],
+   "latin": [
+    {
+     "text": "Deus",
+     "ref": "Num.23.22",
+     "status": "verified"
+    }
+   ]
+  },
+  {
+   "id": "divine:elyon",
+   "chip": "Elyon",
+   "name": "Elyon (the Most High)",
+   "origin": "OT",
+   "greek": [
+    {
+     "text": "ὕψιστος",
+     "translit": "hypsistos",
+     "ref": "Ps.91.1",
+     "edition_ref": "Ps 90:1 in Swete",
+     "status": "verified"
+    }
+   ],
+   "latin": [
+    {
+     "text": "Altissimus",
+     "ref": "Ps.91.1",
+     "edition_ref": "Ps 90:1 in the Clementine",
+     "status": "verified"
+    }
+   ]
+  },
+  {
+   "id": "divine:sabaoth",
+   "chip": "Sabaoth",
+   "name": "YHWH Sabaoth (LORD of hosts)",
+   "origin": "OT",
+   "greek": [
+    {
+     "text": "κύριος θεὸς σαβαώθ",
+     "translit": "kyrios theos sabaōth",
+     "ref": "1Sam.1.3",
+     "status": "verified",
+     "note": "sabaōth is a transliteration of the Hebrew"
+    },
+    {
+     "text": "Κύριος, ὁ θεὸς ὁ παντοκράτωρ",
+     "translit": "Kyrios, ho theos ho pantokratōr",
+     "ref": "Amos.5.27",
+     "status": "verified"
+    }
+   ],
+   "latin": [
+    {
+     "text": "Dominus exercituum",
+     "ref": "1Sam.1.3",
+     "status": "verified"
+    },
+    {
+     "text": "Deus exercituum",
+     "ref": "Amos.5.27",
+     "status": "verified",
+     "note": "for \"the God of hosts\""
+    }
+   ],
+   "note": "Varies. The reader chip is on the Hebrew word צבאות (tseva'ot)."
+  },
+  {
+   "id": "divine:eloah",
+   "name": "Eloah",
+   "origin": "OT",
+   "greek": [
+    {
+     "text": "ὁ κύριος",
+     "translit": "ho kyrios",
+     "ref": "Job.3.4",
+     "status": "verified"
+    },
+    {
+     "text": "ὁ θεός",
+     "translit": "ho theos",
+     "ref": "Deut.32.15",
+     "status": "verified"
+    },
+    {
+     "text": "τοῦ θεοῦ Ἰακώβ",
+     "translit": "tou theou Iakōb",
+     "ref": "Ps.114.7",
+     "edition_ref": "Ps 113:7 in Swete",
+     "status": "verified"
+    }
+   ],
+   "latin": [
+    {
+     "text": "Deus",
+     "ref": "Job.3.4",
+     "status": "verified"
+    }
+   ],
+   "note": "Varies in the Greek."
+  },
+  {
+   "id": "divine:ehyeh",
+   "name": "Ehyeh asher ehyeh (I AM WHO I AM)",
+   "origin": "OT",
+   "greek": [
+    {
+     "text": "Ἐγώ εἰμι ὁ ὤν",
+     "translit": "Egō eimi ho ōn",
+     "ref": "Exod.3.14",
+     "status": "verified"
+    }
+   ],
+   "latin": [
+    {
+     "text": "Ego sum qui sum",
+     "ref": "Exod.3.14",
+     "status": "verified"
+    }
+   ]
+  },
+  {
+   "id": "divine:el-shaddai",
+   "name": "El Shaddai (God Almighty)",
+   "origin": "OT",
+   "greek": [
+    {
+     "text": "ὁ θεός σου",
+     "translit": "ho theos sou",
+     "ref": "Gen.17.1",
+     "status": "verified",
+     "note": "\"I am your God\""
+    },
+    {
+     "text": "ὁ θεός μου",
+     "translit": "ho theos mou",
+     "ref": "Gen.28.3",
+     "status": "verified"
+    }
+   ],
+   "latin": [
+    {
+     "text": "Deus omnipotens",
+     "ref": "Gen.17.1",
+     "status": "verified"
+    }
+   ],
+   "note": "Varies in the Greek: in Genesis the Swete text has no Παντοκράτωρ at these verses."
+  },
+  {
+   "id": "divine:el-elyon",
+   "name": "El Elyon (God Most High)",
+   "origin": "OT",
+   "greek": [
+    {
+     "text": "ὁ θεὸς ὁ ὕψιστος",
+     "translit": "ho theos ho hypsistos",
+     "ref": "Gen.14.20",
+     "status": "verified"
+    }
+   ],
+   "latin": [
+    {
+     "text": "Deus excelsus",
+     "ref": "Gen.14.20",
+     "status": "verified"
+    },
+    {
+     "text": "Deus altissimus",
+     "ref": "Gen.14.18",
+     "status": "verified"
+    }
+   ],
+   "note": "Latin varies within Gen 14:18-22 (excelsus, altissimus)."
+  },
+  {
+   "id": "divine:el-olam",
+   "name": "El Olam (the Everlasting God)",
+   "origin": "OT",
+   "greek": [
+    {
+     "text": "Θεὸς αἰώνιος",
+     "translit": "Theos aiōnios",
+     "ref": "Gen.21.33",
+     "status": "verified"
+    }
+   ],
+   "latin": [
+    {
+     "text": "Deus æternus",
+     "ref": "Gen.21.33",
+     "status": "verified",
+     "note": "in the genitive \"Domini Dei æterni\""
+    }
+   ]
+  },
+  {
+   "id": "divine:el-roi",
+   "name": "El Roi (the God who sees)",
+   "origin": "OT",
+   "greek": [
+    {
+     "text": "ὁ θεὸς ὁ ἐφιδών με",
+     "translit": "ho theos ho ephidōn me",
+     "ref": "Gen.16.13",
+     "status": "verified"
+    }
+   ],
+   "latin": [
+    {
+     "text": "Deus qui vidisti me",
+     "ref": "Gen.16.13",
+     "status": "verified"
+    }
+   ]
+  },
+  {
+   "id": "divine:el-elohe-israel",
+   "name": "El-Elohe-Israel",
+   "origin": "OT",
+   "greek": [
+    {
+     "text": "τὸν θεὸν Ἰσραήλ",
+     "translit": "ton theon Israēl",
+     "ref": "Gen.33.20",
+     "status": "verified"
+    }
+   ],
+   "latin": [
+    {
+     "text": "fortissimum Deum Israël",
+     "ref": "Gen.33.20",
+     "status": "verified"
+    }
+   ]
+  },
+  {
+   "id": "divine:qedosh-israel",
+   "name": "Qedosh Yisrael (the Holy One of Israel)",
+   "origin": "OT",
+   "greek": [
+    {
+     "text": "ὁ ἅγιος τοῦ Ἰσραήλ",
+     "translit": "ho hagios tou Israēl",
+     "ref": "Isa.1.4",
+     "status": "verified"
+    }
+   ],
+   "latin": [
+    {
+     "text": "Sanctus Israël",
+     "ref": "Isa.1.4",
+     "status": "verified"
+    }
+   ]
+  },
+  {
+   "id": "divine:yhwh-roi",
+   "name": "YHWH Ro'i (the LORD is my shepherd)",
+   "origin": "OT",
+   "greek": [
+    {
+     "text": "Κύριος ποιμαίνει με",
+     "translit": "Kyrios poimainei me",
+     "ref": "Ps.23.1",
+     "edition_ref": "Ps 22:1 in Swete",
+     "status": "verified"
+    }
+   ],
+   "latin": [
+    {
+     "text": "Dominus regit me",
+     "ref": "Ps.23.1",
+     "edition_ref": "Ps 22:1 in the Clementine",
+     "status": "verified"
+    }
+   ]
+  },
+  {
+   "id": "divine:yhwh-yireh",
+   "name": "YHWH Yireh (the LORD will provide)",
+   "origin": "OT",
+   "greek": [
+    {
+     "text": "κύριος ἴδεν",
+     "translit": "kyrios iden",
+     "ref": "Gen.22.14",
+     "status": "verified"
+    }
+   ],
+   "latin": [
+    {
+     "text": "Dominus videt",
+     "ref": "Gen.22.14",
+     "status": "verified"
+    }
+   ]
+  },
+  {
+   "id": "divine:yhwh-nissi",
+   "name": "YHWH Nissi (the LORD is my banner)",
+   "origin": "OT",
+   "greek": [
+    {
+     "text": "κύριος καταφυγή μου",
+     "translit": "kyrios kataphygē mou",
+     "ref": "Exod.17.15",
+     "edition_ref": "inside Exod 17:12 in the Swete digital text",
+     "status": "verified",
+     "note": "\"the Lord my refuge\""
+    }
+   ],
+   "latin": [
+    {
+     "text": "Dominus exaltatio mea",
+     "ref": "Exod.17.15",
+     "status": "verified",
+     "note": "\"the Lord my exaltation\""
+    }
+   ],
+   "note": "Neither edition says \"banner\" here."
+  },
+  {
+   "id": "divine:yhwh-rapha",
+   "name": "YHWH Rophe (the LORD who heals)",
+   "origin": "OT",
+   "greek": [
+    {
+     "text": "κύριος ὁ θεός σου ὁ ἰώμενός σε",
+     "translit": "kyrios ho theos sou ho iōmenos se",
+     "ref": "Exod.15.26",
+     "status": "verified"
+    }
+   ],
+   "latin": [
+    {
+     "text": "Dominus sanator tuus",
+     "ref": "Exod.15.26",
+     "status": "verified"
+    }
+   ]
+  },
+  {
+   "id": "divine:yhwh-shalom",
+   "name": "YHWH Shalom (the LORD is peace)",
+   "origin": "OT",
+   "greek": [
+    {
+     "text": "Εἰρήνη κυρίου",
+     "translit": "Eirēnē kyriou",
+     "ref": "Judg.6.24",
+     "status": "verified"
+    }
+   ],
+   "latin": [
+    {
+     "text": "Domini pax",
+     "ref": "Judg.6.24",
+     "status": "verified"
+    }
+   ]
+  },
+  {
+   "id": "divine:yhwh-mekaddesh",
+   "name": "YHWH Mekaddesh (the LORD who sanctifies)",
+   "origin": "OT",
+   "greek": [
+    {
+     "text": "Κύριος ὁ ἁγιάζων ὑμᾶς",
+     "translit": "Kyrios ho hagiazōn hymas",
+     "ref": "Exod.31.13",
+     "status": "verified"
+    }
+   ],
+   "latin": [
+    {
+     "text": "Dominus, qui sanctifico vos",
+     "ref": "Exod.31.13",
+     "status": "verified"
+    }
+   ]
+  },
+  {
+   "id": "divine:yhwh-tsidkenu",
+   "name": "YHWH Tsidkenu (the LORD our righteousness)",
+   "origin": "OT",
+   "greek": [
+    {
+     "text": "Κύριος Ἰωσέδεκ",
+     "translit": "Kyrios Iōsedek",
+     "ref": "Jer.23.6",
+     "status": "verified",
+     "note": "transliteration of the Hebrew"
+    }
+   ],
+   "latin": [
+    {
+     "text": "Dominus justus noster",
+     "ref": "Jer.23.6",
+     "status": "verified"
+    }
+   ]
+  },
+  {
+   "id": "divine:yhwh-shammah",
+   "name": "YHWH Shammah (the LORD is there)",
+   "origin": "OT",
+   "greek": [
+    {
+     "text": "",
+     "ref": "Ezek.48.35",
+     "status": "unverified",
+     "note": "Swete Ezek 48:35 ends \"ἔσται τὸ ὄνομα αὐτῆς\" and does not give the city's name"
+    }
+   ],
+   "latin": [
+    {
+     "text": "Dominus ibidem",
+     "ref": "Ezek.48.35",
+     "status": "verified"
+    }
+   ]
+  },
+  {
+   "id": "divine:yhwh-sabaoth-name",
+   "name": "YHWH Elohim Tseva'ot",
+   "origin": "OT",
+   "greek": [
+    {
+     "text": "Κύριος, ὁ θεὸς ὁ παντοκράτωρ",
+     "translit": "Kyrios, ho theos ho pantokratōr",
+     "ref": "Amos.5.27",
+     "status": "verified"
+    }
+   ],
+   "latin": [
+    {
+     "text": "Dominus: Deus exercituum",
+     "ref": "Amos.5.27",
+     "status": "verified"
+    }
+   ]
+  },
+  {
+   "id": "divine:attiq-yomin",
+   "name": "Ancient of Days",
+   "origin": "OT",
+   "greek": [
+    {
+     "text": "παλαιὸς ἡμερῶν",
+     "translit": "palaios hēmerōn",
+     "ref": "Dan.7.9",
+     "edition_ref": "Theodotion's Daniel in Swete",
+     "status": "verified"
+    }
+   ],
+   "latin": [
+    {
+     "text": "antiquus dierum",
+     "ref": "Dan.7.9",
+     "status": "verified"
+    }
+   ]
+  },
+  {
+   "id": "divine:theos",
+   "name": "Theos (God)",
+   "origin": "NT",
+   "greek": [
+    {
+     "text": "θεός",
+     "translit": "theos",
+     "ref": "John.1.1",
+     "status": "unverified_vs_swete",
+     "edition": "gnt",
+     "note": "New Testament Greek (SBLGNT in this app); the Septuagint does not contain the NT, so not checked against Swete"
+    }
+   ],
+   "latin": [
+    {
+     "text": "Deus",
+     "ref": "John.1.1",
+     "status": "verified"
+    }
+   ],
+   "hebrew_nt": [
+    {
+     "text": "הָאֱלֹהִים",
+     "translit": "ha-Elohim",
+     "ref": "John.1.1",
+     "status": "verified"
+    }
+   ],
+   "nt_header_translit": "Theos"
+  },
+  {
+   "id": "divine:kyrios",
+   "name": "Kyrios (Lord)",
+   "origin": "NT",
+   "greek": [
+    {
+     "text": "κύριος",
+     "translit": "kyrios",
+     "ref": "Phil.2.11",
+     "status": "unverified_vs_swete",
+     "edition": "gnt",
+     "note": "New Testament Greek (SBLGNT in this app); the Septuagint does not contain the NT, so not checked against Swete"
+    }
+   ],
+   "latin": [
+    {
+     "text": "Dominus",
+     "ref": "Phil.2.11",
+     "status": "verified"
+    }
+   ],
+   "hebrew_nt": [
+    {
+     "text": "אָדוֹן",
+     "translit": "Adon",
+     "ref": "Phil.2.11",
+     "status": "verified"
+    }
+   ],
+   "nt_header_translit": "Kyrios"
+  },
+  {
+   "id": "divine:pater",
+   "name": "Pater (Father)",
+   "origin": "NT",
+   "greek": [
+    {
+     "text": "πάτερ",
+     "translit": "pater",
+     "ref": "Matt.6.9",
+     "status": "unverified_vs_swete",
+     "edition": "gnt",
+     "note": "New Testament Greek (SBLGNT in this app); the Septuagint does not contain the NT, so not checked against Swete"
+    }
+   ],
+   "latin": [
+    {
+     "text": "Pater",
+     "ref": "Matt.6.9",
+     "status": "verified"
+    }
+   ],
+   "hebrew_nt": [
+    {
+     "text": "אָבִינוּ",
+     "translit": "Avinu",
+     "ref": "Matt.6.9",
+     "status": "verified",
+     "note": "\"our Father\""
+    }
+   ],
+   "nt_header_translit": "Pater"
+  },
+  {
+   "id": "divine:abba",
+   "name": "Abba (Father)",
+   "origin": "NT",
+   "greek": [
+    {
+     "text": "αββα, ὁ πατήρ",
+     "translit": "abba, ho patēr",
+     "ref": "Mark.14.36",
+     "status": "unverified_vs_swete",
+     "edition": "gnt",
+     "note": "New Testament Greek (SBLGNT in this app); the Septuagint does not contain the NT, so not checked against Swete"
+    }
+   ],
+   "latin": [
+    {
+     "text": "Abba pater",
+     "ref": "Mark.14.36",
+     "status": "verified"
+    }
+   ],
+   "hebrew_nt": [
+    {
+     "text": "אַבָּא אָבִי",
+     "translit": "Abba avi",
+     "ref": "Mark.14.36",
+     "status": "verified"
+    },
+    {
+     "text": "אַבָּא אָבִינוּ",
+     "translit": "Abba avinu",
+     "ref": "Rom.8.15",
+     "status": "verified"
+    }
+   ],
+   "nt_header_translit": "Abba"
+  },
+  {
+   "id": "divine:hypsistos",
+   "name": "Hypsistos (the Most High)",
+   "origin": "NT",
+   "greek": [
+    {
+     "text": "ὕψιστος",
+     "translit": "hypsistos",
+     "ref": "Luke.1.32",
+     "status": "unverified_vs_swete",
+     "edition": "gnt",
+     "note": "\"υἱὸς ὑψίστου\"; New Testament Greek (SBLGNT in this app); the Septuagint does not contain the NT, so not checked against Swete"
+    }
+   ],
+   "latin": [
+    {
+     "text": "Altissimus",
+     "ref": "Luke.1.32",
+     "status": "verified",
+     "note": "\"Filius Altissimi\""
+    }
+   ],
+   "hebrew_nt": [
+    {
+     "text": "עֶלְיוֹן",
+     "translit": "Elyon",
+     "ref": "Luke.1.32",
+     "status": "verified"
+    }
+   ],
+   "nt_header_translit": "Hypsistos"
+  },
+  {
+   "id": "divine:pantokrator",
+   "name": "Pantokrator (the Almighty)",
+   "origin": "NT",
+   "greek": [
+    {
+     "text": "παντοκράτωρ",
+     "translit": "pantokratōr",
+     "ref": "Rev.4.8",
+     "status": "unverified_vs_swete",
+     "edition": "gnt",
+     "note": "New Testament Greek (SBLGNT in this app); the Septuagint does not contain the NT, so not checked against Swete"
+    }
+   ],
+   "latin": [
+    {
+     "text": "omnipotens",
+     "ref": "Rev.4.8",
+     "status": "verified"
+    }
+   ],
+   "hebrew_nt": [
+    {
+     "text": "יְהוָה אֱלֹהִים צְבָאוֹת",
+     "translit": "YHWH Elohim Tseva'ot",
+     "ref": "Rev.4.8",
+     "status": "verified"
+    },
+    {
+     "text": "אֱלֹהֵי צְבָאוֹת",
+     "translit": "Elohei Tseva'ot",
+     "ref": "Rev.1.8",
+     "status": "verified"
+    }
+   ],
+   "nt_header_translit": "Pantokratōr"
+  },
+  {
+   "id": "divine:alpha-omega",
+   "name": "Alpha and Omega",
+   "origin": "NT",
+   "greek": [
+    {
+     "text": "τὸ ἄλφα καὶ τὸ ὦ",
+     "translit": "to alpha kai to ō",
+     "ref": "Rev.1.8",
+     "status": "unverified_vs_swete",
+     "edition": "gnt",
+     "note": "New Testament Greek (SBLGNT in this app); the Septuagint does not contain the NT, so not checked against Swete"
+    }
+   ],
+   "latin": [
+    {
+     "text": "alpha et omega",
+     "ref": "Rev.1.8",
+     "status": "verified"
+    }
+   ],
+   "hebrew_nt": [
+    {
+     "text": "הָאָלֶף וְהַתָּו",
+     "translit": "ha-Aleph ve-ha-Tav",
+     "ref": "Rev.1.8",
+     "status": "verified",
+     "note": "Aleph and Tav, the first and last Hebrew letters"
+    }
+   ],
+   "nt_header_translit": "Alpha kai Ō"
+  },
+  {
+   "id": "divine:ego-eimi",
+   "name": "Ego eimi (I am)",
+   "origin": "NT",
+   "greek": [
+    {
+     "text": "ἐγὼ εἰμί",
+     "translit": "egō eimi",
+     "ref": "John.8.58",
+     "status": "unverified_vs_swete",
+     "edition": "gnt",
+     "note": "New Testament Greek (SBLGNT in this app); the Septuagint does not contain the NT, so not checked against Swete"
+    }
+   ],
+   "latin": [
+    {
+     "text": "ego sum",
+     "ref": "John.8.58",
+     "status": "verified"
+    }
+   ],
+   "hebrew_nt": [
+    {
+     "text": "אֲנִי הוּא",
+     "translit": "ani hu",
+     "ref": "John.8.58",
+     "status": "verified"
+    }
+   ]
+  },
+  {
+   "id": "divine:immanuel",
+   "name": "Immanuel (God with us)",
+   "origin": "OT",
+   "greek": [
+    {
+     "text": "Ἐμμανουήλ",
+     "translit": "Emmanouēl",
+     "ref": "Isa.7.14",
+     "status": "verified"
+    }
+   ],
+   "latin": [
+    {
+     "text": "Emmanuel",
+     "ref": "Isa.7.14",
+     "status": "verified"
+    }
+   ],
+   "hebrew_nt": [
+    {
+     "text": "עִמָּנוּאֵל",
+     "translit": "Immanu-El",
+     "ref": "Matt.1.23",
+     "status": "verified"
+    }
+   ]
+  },
+  {
+   "id": "divine:despotes",
+   "name": "Despotēs (Master, Sovereign Lord)",
+   "origin": "NT",
+   "greek": [
+    {
+     "text": "δεσπότης",
+     "translit": "despotēs",
+     "ref": "Acts.4.24",
+     "status": "unverified_vs_swete",
+     "edition": "gnt",
+     "note": "New Testament Greek (SBLGNT in this app); the Septuagint does not contain the NT, so not checked against Swete"
+    }
+   ],
+   "latin": [
+    {
+     "text": "Domine",
+     "ref": "Acts.4.24",
+     "status": "verified"
+    },
+    {
+     "text": "Domine",
+     "ref": "Luke.2.29",
+     "status": "verified"
+    }
+   ],
+   "hebrew_nt": [
+    {
+     "text": "אֲדֹנָי",
+     "translit": "Adonai",
+     "ref": "Acts.4.24",
+     "status": "verified"
+    },
+    {
+     "text": "אֲדֹנָי",
+     "translit": "Adonai",
+     "ref": "Rev.6.10",
+     "status": "verified"
+    }
+   ],
+   "note": "Context decides whether it is God or a human master. Added in BE-13b for the reader's NT divine-name layer; not an ontology object.",
+   "nt_header_translit": "Despotēs"
+  }
+ ]
+}

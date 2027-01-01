@@ -1,0 +1,22 @@
+{
+ "books": 66,
+ "chapters_kjv": 1189,
+ "kjv_verses": 31102,
+ "kjv_ot_verses": 23145,
+ "kjv_nt_verses": 7957,
+ "asv_verses": 31086,
+ "web_verses_66": 31098,
+ "verses_outside_kjv_versification": 3,
+ "hebrew_words": 305573,
+ "greek_words": 141745,
+ "hebrew_verses_with_words": 23261,
+ "greek_verses_with_words": 7949,
+ "distinct_strongs_in_text": 16992,
+ "lexicon_entries": 21232,
+ "text_strongs_missing_from_lexicon": 31,
+ "xrefs": 344799,
+ "xref_from_not_a_verse": 1,
+ "xref_to_not_a_verse": 0,
+ "kjv_verses_without_original_words": 8,
+ "xrefs_from_John.3.16": 23
+}

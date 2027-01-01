@@ -1,0 +1,53 @@
+/* BE-27 graphics views (viz.js, viz-extra.js), Ask progress polish (14), gentle transitions (8: transform/opacity only, never layout properties) */
+.vz-bar{display:flex;flex-wrap:wrap;gap:var(--space-1);align-items:center;margin:var(--space-0) var(--space-0) var(--space-1)}
+.vz-bar label{white-space:nowrap}
+.vz-cv{position:relative;height:min(62vh,640px);min-height:300px;border:1px solid var(--border-soft);background:var(--visualization-bg);border-radius:var(--radius-sm);overflow:hidden;cursor:grab;user-select:none;touch-action:none}
+.vz-cv.vz-tall{height:min(68vh,720px)}
+#tl-view.vz-cv{max-height:none;overflow:hidden;height:min(58vh,600px)}
+.vz-cv:active{cursor:grabbing}
+.vz-host canvas{position:absolute;left:0;top:0;display:block}
+.vz-lab{pointer-events:none}
+.vz-tip{position:absolute;z-index:5;max-width:340px;padding:var(--space-1) var(--space-2);font-size:var(--fs-small);line-height:1.35;background:var(--tooltip-bg);color:var(--tooltip-fg);border:1px solid var(--tooltip-border);border-radius:var(--radius-sm);box-shadow:0 2px 8px var(--vz-tip-shadow);pointer-events:none}
+.vz-vt{margin-top:var(--space-1);font-size:var(--fs-small);opacity:1}
+.vz-det{min-height:1.4em;margin:var(--space-1) var(--space-0)}
+.vz-mode{display:inline-block;padding:var(--space-0) var(--space-1);border-radius:var(--radius-md);font-size:var(--fs-small);background:var(--visualization-mode-bg);color:var(--visualization-mode-fg);border:1px solid var(--visualization-mode-border)}
+.vz-key{white-space:nowrap;font-size:var(--fs-small)}.vz-key i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:var(--space-1);vertical-align:-1px}
+.vz-sw{display:inline-block;width:14px;height:3px;margin:var(--space-0) var(--space-1) var(--space-1) var(--space-0);vertical-align:middle}
+.vz-quotes{background:var(--relation-quotes)}.vz-fulfills{background:var(--relation-fulfills)}.vz-parallel_to{background:var(--relation-parallel)}.vz-alludes_to{background:var(--relation-alludes)}
+.hm-box{position:relative;margin:var(--space-1) var(--space-0) var(--space-3)}.hm-title{margin:var(--space-05) var(--space-0) var(--space-1)}.hm-cv{display:block;cursor:pointer}
+.vz-heat-c{margin-left:var(--space-1);font-size:var(--fs-small)}
+.jp-bar{display:inline-flex;gap:var(--space-1);align-items:center;margin-left:var(--space-1)}
+.jp-cap{padding:var(--space-1) var(--space-2);min-height:0;background:var(--journey-caption-bg);border-bottom:1px solid var(--journey-caption-border)}
+.jp-cap:empty{display:none}
+.dz-bar{display:flex;gap:var(--space-1);align-items:center;margin:var(--space-0) var(--space-0) var(--space-1)}
+.dz-wrap{position:relative;overflow:hidden;border:1px solid var(--border-soft);border-radius:var(--radius-sm);max-height:72vh;cursor:zoom-in}
+.dz-wrap.dz-on{cursor:grab}
+.dz-hd{font-size:var(--fs-small);font-weight:600;letter-spacing:.04em;text-transform:uppercase;border:1px solid var(--border-soft);border-radius:var(--radius-sm);padding:var(--space-0) var(--space-1);color:var(--accent)} /* BE-33 */
+.dz-wrap img{display:block;max-width:100%;transform-origin:0 0;will-change:transform;transition:transform .08s ease-out}
+/* (14) Ask progress: a slim moving bar under the status line while the model works; cited verses fade in */
+#ask-out .pg-l1{position:relative;padding-bottom:var(--space-1)}
+#ask-out .pg-l1::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:30%;border-radius:var(--radius-sm);background:linear-gradient(90deg,transparent,var(--progress-indicator),transparent);animation:be27-slide 1.6s ease-in-out infinite}
+@keyframes be27-slide{0%{transform:translateX(-30%)}100%{transform:translateX(330%)}}
+#ask-out .turn.ai a.cite{animation:be27-fade .5s ease-out both}
+/* (8) gentle transitions: opacity / transform only, so they never fight the panel layout (panels.js sets left/right/width) */
+#drawer:not([hidden]) #drawer-body > *{animation:be27-rise .18s ease-out both}
+.bemenu-pop:not([hidden]){animation:be27-fade .12s ease-out both}
+#side .tabp:not([hidden]) > .pb{animation:be27-fade .15s ease-out both}
+#reader-body tr.sel > td{animation:be27-pulse .9s ease-out 1}
+.vz-tip:not([hidden]){animation:be27-fade .1s ease-out both}
+@keyframes be27-fade{from{opacity:0}to{opacity:1}}
+@keyframes be27-rise{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+@keyframes be27-pulse{0%{box-shadow:inset 0 0 0 999px var(--selection-pulse-start)}100%{box-shadow:inset 0 0 0 999px var(--selection-pulse-end)}}
+@media (prefers-reduced-motion: reduce){#ask-out .pg-l1::after,#ask-out .turn.ai a.cite,#drawer-body > *,.bemenu-pop,#side .tabp > .pb,#reader-body tr.sel > td,.vz-tip,.dz-wrap img{animation:none!important;transition:none!important}}
+/* BE-34: large image frame (lightbox) opened by a quick click on the docked image or the "Full window" toolbar button */
+.dz-lb{position:fixed;inset:0;z-index:10060;display:flex;align-items:center;justify-content:center}
+.dz-lb-back{position:absolute;inset:0;background:var(--dz-lb-back-fill)}
+.dz-lb-frame{position:relative;width:93vw;height:93vh;display:flex;flex-direction:column;background:var(--panel);color:var(--fg,inherit);border:1px solid var(--border);border-radius:var(--radius-md);box-shadow:0 12px 40px var(--dz-lb-frame-shadow);overflow:hidden}
+.dz-lb-head{flex:0 0 auto;display:flex;align-items:center;gap:var(--space-1);padding:var(--space-1) var(--space-2);border-bottom:1px solid var(--border);background:var(--header-grad);font-weight:600}
+.dz-lb-title{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.dz-lb-x{font-size:15px;line-height:1;padding:var(--space-05) var(--space-2);cursor:pointer}
+.dz-lb-body{flex:1 1 auto;min-height:0;display:flex;flex-direction:column;padding:var(--space-1) var(--space-2) var(--space-2)}
+.dz-lb .dz-bar{flex:0 0 auto;flex-wrap:wrap}
+.dz-lb .dz-wrap{flex:1 1 auto;min-height:0;max-height:none!important;display:flex;align-items:center;justify-content:center}
+.dz-lb .dz-wrap img{max-width:100%!important;max-height:100%!important}
+.dz-bar .dz-full{margin-left:var(--space-1)}

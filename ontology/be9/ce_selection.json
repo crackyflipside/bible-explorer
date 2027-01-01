@@ -1,0 +1,3711 @@
+{
+ "Zabulon": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:zebulun"
+  ],
+  "cites": 16
+ },
+ "Zacharias": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:zacharias-2971",
+   "person:zacharias-3011"
+  ],
+  "cites": 6
+ },
+ "Zela": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:zela"
+  ],
+  "cites": 1
+ },
+ "Aaron": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:aaron"
+  ],
+  "cites": 0
+ },
+ "Abaddon": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:apollyon"
+  ],
+  "cites": 0
+ },
+ "Abarim": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:abarim"
+  ],
+  "cites": 0
+ },
+ "Abel (2)": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:abel",
+   "place:abel"
+  ],
+  "cites": 0
+ },
+ "Abel (1)": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:abel",
+   "place:abel"
+  ],
+  "cites": 0
+ },
+ "Abiathar": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:abiathar"
+  ],
+  "cites": 0
+ },
+ "Abila": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:abila"
+  ],
+  "cites": 0
+ },
+ "Abner": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:abner"
+  ],
+  "cites": 0
+ },
+ "Abraham": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:abraham"
+  ],
+  "cites": 0
+ },
+ "Absalom": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:absalom"
+  ],
+  "cites": 0
+ },
+ "Achaia": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:achaia"
+  ],
+  "cites": 0
+ },
+ "Achaicus": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:achaicus"
+  ],
+  "cites": 0
+ },
+ "Achaz": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:ahaz-118"
+  ],
+  "cites": 0
+ },
+ "Adam": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:adam",
+   "place:adam"
+  ],
+  "cites": 0
+ },
+ "Adullam": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:adullam"
+  ],
+  "cites": 0
+ },
+ "Ænon": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:nun"
+  ],
+  "cites": 0
+ },
+ "Agabus": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:agabus"
+  ],
+  "cites": 0
+ },
+ "Alexander (Early Bishops)": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:alexander-186",
+   "person:alexander-189",
+   "person:alexander-family-of-annas",
+   "person:alexander-jew-of-ephesus"
+  ],
+  "cites": 0
+ },
+ "Alexander": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:alexander-186",
+   "person:alexander-189",
+   "person:alexander-family-of-annas",
+   "person:alexander-jew-of-ephesus"
+  ],
+  "cites": 0
+ },
+ "St. Alexander": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:alexander-186",
+   "person:alexander-189",
+   "person:alexander-family-of-annas",
+   "person:alexander-jew-of-ephesus"
+  ],
+  "cites": 0
+ },
+ "St. Alexander (II)": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:alexander-186",
+   "person:alexander-189",
+   "person:alexander-family-of-annas",
+   "person:alexander-jew-of-ephesus"
+  ],
+  "cites": 0
+ },
+ "St. Alexander (of Alexandria)": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:alexander-186",
+   "person:alexander-189",
+   "person:alexander-family-of-annas",
+   "person:alexander-jew-of-ephesus"
+  ],
+  "cites": 0
+ },
+ "Alexandria": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:alexandria"
+  ],
+  "cites": 0
+ },
+ "Codex Alexandrinus": {
+  "reason": "cites scripture often (8 citations)",
+  "entities": [],
+  "cites": 8
+ },
+ "Ama": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:ama"
+  ],
+  "cites": 0
+ },
+ "Ammon": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:ammon"
+  ],
+  "cites": 0
+ },
+ "Ammonites": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "group:ammonites"
+  ],
+  "cites": 0
+ },
+ "St. Ammon": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:ammon"
+  ],
+  "cites": 0
+ },
+ "Amos": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "book:Amos",
+   "person:amos-238",
+   "person:amos-239"
+  ],
+  "cites": 0
+ },
+ "Amraphel": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:amraphel"
+  ],
+  "cites": 0
+ },
+ "Anathoth": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:anathoth-262",
+   "person:anathoth-263",
+   "place:anathoth"
+  ],
+  "cites": 0
+ },
+ "St. Andrew (2)": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:andrew"
+  ],
+  "cites": 0
+ },
+ "St. Andrew (1)": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:andrew"
+  ],
+  "cites": 0
+ },
+ "Guardian Angel": {
+  "reason": "cites scripture often (10 citations)",
+  "entities": [],
+  "cites": 10
+ },
+ "Anna": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:anna"
+  ],
+  "cites": 0
+ },
+ "Annas": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:annas"
+  ],
+  "cites": 0
+ },
+ "Antioch": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:antioch-pisidia",
+   "place:antioch-syria"
+  ],
+  "cites": 0
+ },
+ "Antipatris": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:antipatris"
+  ],
+  "cites": 0
+ },
+ "Apelles": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:apelles"
+  ],
+  "cites": 1
+ },
+ "Apocalypse": {
+  "reason": "cites scripture often (31 citations)",
+  "entities": [],
+  "cites": 31
+ },
+ "Apocatastasis": {
+  "reason": "cites scripture often (21 citations)",
+  "entities": [],
+  "cites": 21
+ },
+ "St. Apollonia": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:apollonia"
+  ],
+  "cites": 1
+ },
+ "Apostles": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "group:apostles",
+   "group:apostles-post-ascension",
+   "group:apostles-the-eleven"
+  ],
+  "cites": 52
+ },
+ "Apostolic Fathers": {
+  "reason": "cites scripture often (9 citations)",
+  "entities": [],
+  "cites": 9
+ },
+ "Aquila and Priscilla": {
+  "reason": "cites scripture often (8 citations)",
+  "entities": [],
+  "cites": 8
+ },
+ "Arabia": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:arabia",
+   "place:arabia-2"
+  ],
+  "cites": 11
+ },
+ "Arad": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:arad",
+   "place:arad",
+   "place:arad-2"
+  ],
+  "cites": 2
+ },
+ "Arsinoe": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:arsinoe"
+  ],
+  "cites": 2
+ },
+ "St. Asaph": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:asaph-329",
+   "person:asaph-331",
+   "person:asaph-332",
+   "person:asaph-levite",
+   "person:ebiasaph"
+  ],
+  "cites": 0
+ },
+ "Joseph, Ritter von Aschbach": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "group:tribe-of-joseph",
+   "person:barsabas-justus",
+   "person:joseph-1711",
+   "person:joseph-1713",
+   "person:joseph-1714",
+   "person:joseph-1717",
+   "person:joseph-1719",
+   "person:joseph-marys-husband",
+   "person:joseph-of-arimathea",
+   "person:joseph-son-of-asaph",
+   "person:joseph-son-of-jacob",
+   "person:joseph-son-of-judah"
+  ],
+  "cites": 0
+ },
+ "Aser": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:asher"
+  ],
+  "cites": 14
+ },
+ "Asia": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:asia"
+  ],
+  "cites": 8
+ },
+ "Assyria": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:assyria"
+  ],
+  "cites": 15
+ },
+ "Astronomy in the Bible": {
+  "reason": "cites scripture often (10 citations)",
+  "entities": [],
+  "cites": 10
+ },
+ "Day of Atonement": {
+  "reason": "cites scripture often (6 citations)",
+  "entities": [],
+  "cites": 6
+ },
+ "Doctrine of the Atonement": {
+  "reason": "cites scripture often (10 citations)",
+  "entities": [],
+  "cites": 10
+ },
+ "Attalia": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:attalia"
+  ],
+  "cites": 1
+ },
+ "Augustus": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:augustus"
+  ],
+  "cites": 1
+ },
+ "Azotus": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:azotus"
+  ],
+  "cites": 4
+ },
+ "Azymes": {
+  "reason": "cites scripture often (19 citations)",
+  "entities": [],
+  "cites": 19
+ },
+ "Baal, Baalim": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:baal-573",
+   "person:baal-574",
+   "person:baal-575",
+   "place:baal"
+  ],
+  "cites": 67
+ },
+ "Babel": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:babel"
+  ],
+  "cites": 7
+ },
+ "Tower of Babel": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "event:tower-of-babel"
+  ],
+  "cites": 8
+ },
+ "Babylon": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:babylon",
+   "place:babylon-2",
+   "place:babylon-3"
+  ],
+  "cites": 0
+ },
+ "Babylonia": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:babylonia"
+  ],
+  "cites": 25
+ },
+ "Balaam": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:balaam"
+  ],
+  "cites": 11
+ },
+ "Banaias": {
+  "reason": "cites scripture often (11 citations)",
+  "entities": [],
+  "cites": 11
+ },
+ "Baptism": {
+  "reason": "cites scripture often (53 citations)",
+  "entities": [],
+  "cites": 53
+ },
+ "St. Barnabas": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:barnabas"
+  ],
+  "cites": 13
+ },
+ "Bartholomew": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:bartholomew"
+  ],
+  "cites": 2
+ },
+ "St. Bartholomew": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:bartholomew"
+  ],
+  "cites": 5
+ },
+ "Baruch": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:baruch-407",
+   "person:baruch-408",
+   "person:baruch-409",
+   "person:baruch-410"
+  ],
+  "cites": 7
+ },
+ "Eight Beatitudes": {
+  "reason": "cites scripture often (11 citations)",
+  "entities": [],
+  "cites": 11
+ },
+ "Mount of Beatitudes": {
+  "reason": "cites scripture often (10 citations)",
+  "entities": [],
+  "cites": 10
+ },
+ "Beelzebub": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:satan"
+  ],
+  "cites": 7
+ },
+ "Benjamin": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "group:tribe-of-benjamin",
+   "person:benjamin-458",
+   "person:benjamin-459",
+   "person:benjamin-460",
+   "person:benjamin-461",
+   "person:benjamin-patriarch",
+   "place:benjamin-territory"
+  ],
+  "cites": 11
+ },
+ "Beroth": {
+  "reason": "cites scripture often (8 citations)",
+  "entities": [],
+  "cites": 8
+ },
+ "Bersabee": {
+  "reason": "cites scripture often (13 citations)",
+  "entities": [],
+  "cites": 13
+ },
+ "Bethany": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:bethany-186",
+   "place:bethany-187"
+  ],
+  "cites": 0
+ },
+ "Bethel": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:bethel-3",
+   "place:bethel-of-judah",
+   "place:bethel-of-palestine"
+  ],
+  "cites": 11
+ },
+ "Bethlehem (2)": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:bethlehem-2",
+   "place:bethlehem-218",
+   "place:bethlehem-219",
+   "place:bethlehem-3"
+  ],
+  "cites": 21
+ },
+ "Bethlehem (as used in architecture)": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:bethlehem-2",
+   "place:bethlehem-218",
+   "place:bethlehem-219",
+   "place:bethlehem-3"
+  ],
+  "cites": 0
+ },
+ "Bethlehem (1)": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:bethlehem-2",
+   "place:bethlehem-218",
+   "place:bethlehem-219",
+   "place:bethlehem-3"
+  ],
+  "cites": 3
+ },
+ "Bethsaida": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:bethsaida",
+   "place:bethsaida-2"
+  ],
+  "cites": 13
+ },
+ "Bethsan": {
+  "reason": "cites scripture often (6 citations)",
+  "entities": [],
+  "cites": 6
+ },
+ "Codex Bezae": {
+  "reason": "cites scripture often (8 citations)",
+  "entities": [],
+  "cites": 8
+ },
+ "The Bible": {
+  "reason": "cites scripture often (10 citations)",
+  "entities": [],
+  "cites": 10
+ },
+ "Manuscripts of the Bible": {
+  "reason": "cites scripture often (31 citations)",
+  "entities": [],
+  "cites": 31
+ },
+ "Blasphemy": {
+  "reason": "cites scripture often (9 citations)",
+  "entities": [],
+  "cites": 9
+ },
+ "Bl. Virgin Mary": {
+  "reason": "cites scripture often (149 citations)",
+  "entities": [],
+  "cites": 149
+ },
+ "Blessing": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "theme:blessing"
+  ],
+  "cites": 8
+ },
+ "Brethren of the Lord": {
+  "reason": "cites scripture often (58 citations)",
+  "entities": [],
+  "cites": 58
+ },
+ "Cades": {
+  "reason": "cites scripture often (30 citations)",
+  "entities": [],
+  "cites": 30
+ },
+ "Caesarea": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:caesarea"
+  ],
+  "cites": 0
+ },
+ "Caesarea Philippi": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:caesarea-philippi"
+  ],
+  "cites": 2
+ },
+ "Cain": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:cain"
+  ],
+  "cites": 4
+ },
+ "Joseph Caiphas": {
+  "reason": "cites scripture often (9 citations)",
+  "entities": [],
+  "cites": 9
+ },
+ "Caleb": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:caleb-537",
+   "person:caleb-538"
+  ],
+  "cites": 27
+ },
+ "Jewish Calendar": {
+  "reason": "cites scripture often (15 citations)",
+  "entities": [],
+  "cites": 15
+ },
+ "Mount Calvary": {
+  "reason": "cites scripture often (17 citations)",
+  "entities": [],
+  "cites": 17
+ },
+ "Cana": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:cana"
+  ],
+  "cites": 1
+ },
+ "Candace": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:candace"
+  ],
+  "cites": 2
+ },
+ "Canon of the New Testament": {
+  "reason": "cites scripture often (24 citations)",
+  "entities": [],
+  "cites": 24
+ },
+ "Canon of the Old Testament": {
+  "reason": "cites scripture often (17 citations)",
+  "entities": [],
+  "cites": 17
+ },
+ "Canticle": {
+  "reason": "cites scripture often (14 citations)",
+  "entities": [],
+  "cites": 14
+ },
+ "Canticle of Canticles": {
+  "reason": "cites scripture often (9 citations)",
+  "entities": [],
+  "cites": 9
+ },
+ "Capharnaum": {
+  "reason": "cites scripture often (6 citations)",
+  "entities": [],
+  "cites": 6
+ },
+ "Captain (In the Bible)": {
+  "reason": "cites scripture often (11 citations)",
+  "entities": [],
+  "cites": 11
+ },
+ "Carmel": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:carmel"
+  ],
+  "cites": 2
+ },
+ "Mount Carmel": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:mount-carmel"
+  ],
+  "cites": 11
+ },
+ "St. Carthage": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:carthage"
+  ],
+  "cites": 0
+ },
+ "Cedar (2)": {
+  "reason": "cites scripture often (10 citations)",
+  "entities": [],
+  "cites": 10
+ },
+ "Cedar (1)": {
+  "reason": "cites scripture often (21 citations)",
+  "entities": [],
+  "cites": 21
+ },
+ "Cedes": {
+  "reason": "cites scripture often (16 citations)",
+  "entities": [],
+  "cites": 16
+ },
+ "Brook of Cedron": {
+  "reason": "cites scripture often (6 citations)",
+  "entities": [],
+  "cites": 6
+ },
+ "Centurion": {
+  "reason": "cites scripture often (13 citations)",
+  "entities": [],
+  "cites": 13
+ },
+ "Charismata": {
+  "reason": "cites scripture often (50 citations)",
+  "entities": [],
+  "cites": 50
+ },
+ "Love (Theological Virtue)": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "theme:love"
+  ],
+  "cites": 26
+ },
+ "Cherubim": {
+  "reason": "cites scripture often (16 citations)",
+  "entities": [],
+  "cites": 16
+ },
+ "Chios": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:chios"
+  ],
+  "cites": 0
+ },
+ "The Character of Jesus Christ": {
+  "reason": "cites scripture often (68 citations)",
+  "entities": [],
+  "cites": 68
+ },
+ "Chronology of the Life of Jesus Christ": {
+  "reason": "cites scripture often (66 citations)",
+  "entities": [],
+  "cites": 66
+ },
+ "Early Historical Documents on Jesus Christ": {
+  "reason": "cites scripture often (6 citations)",
+  "entities": [],
+  "cites": 6
+ },
+ "Genealogy of Christ": {
+  "reason": "cites scripture often (10 citations)",
+  "entities": [],
+  "cites": 10
+ },
+ "Christianity": {
+  "reason": "cites scripture often (97 citations)",
+  "entities": [],
+  "cites": 97
+ },
+ "Jesus Christ": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:jesus-christ"
+  ],
+  "cites": 0
+ },
+ "Knowledge of Jesus Christ": {
+  "reason": "cites scripture often (11 citations)",
+  "entities": [],
+  "cites": 11
+ },
+ "Christology": {
+  "reason": "cites scripture often (109 citations)",
+  "entities": [],
+  "cites": 109
+ },
+ "Origin of the Name of Jesus Christ": {
+  "reason": "cites scripture often (29 citations)",
+  "entities": [],
+  "cites": 29
+ },
+ "Temptation of Christ": {
+  "reason": "cites scripture often (25 citations)",
+  "entities": [],
+  "cites": 25
+ },
+ "Virgin Birth of Christ": {
+  "reason": "cites scripture often (21 citations)",
+  "entities": [],
+  "cites": 21
+ },
+ "Biblical Chronology": {
+  "reason": "cites scripture often (25 citations)",
+  "entities": [],
+  "cites": 25
+ },
+ "Church": {
+  "reason": "cites scripture often (180 citations)",
+  "entities": [],
+  "cites": 180
+ },
+ "Cinites": {
+  "reason": "cites scripture often (12 citations)",
+  "entities": [],
+  "cites": 12
+ },
+ "Circumcision": {
+  "reason": "cites scripture often (26 citations)",
+  "entities": [],
+  "cites": 26
+ },
+ "Claudia": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:claudia"
+  ],
+  "cites": 1
+ },
+ "Cleophas": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:cleophas"
+  ],
+  "cites": 5
+ },
+ "Codex Sinaiticus": {
+  "reason": "cites scripture often (7 citations)",
+  "entities": [],
+  "cites": 7
+ },
+ "Collections": {
+  "reason": "cites scripture often (8 citations)",
+  "entities": [],
+  "cites": 8
+ },
+ "Epistle to the Colossians": {
+  "reason": "cites scripture often (19 citations)",
+  "entities": [],
+  "cites": 19
+ },
+ "The Communion of Saints": {
+  "reason": "cites scripture often (20 citations)",
+  "entities": [],
+  "cites": 20
+ },
+ "Core, Dathan, and Abiron": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:korah-levite"
+  ],
+  "cites": 11
+ },
+ "Corinth": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:corinth"
+  ],
+  "cites": 1
+ },
+ "Epistles to the Corinthians": {
+  "reason": "cites scripture often (19 citations)",
+  "entities": [],
+  "cites": 19
+ },
+ "Cornelius": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:cornelius"
+  ],
+  "cites": 5
+ },
+ "Court (in Scripture)": {
+  "reason": "cites scripture often (51 citations)",
+  "entities": [],
+  "cites": 51
+ },
+ "Creation": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "theme:creation"
+  ],
+  "cites": 14
+ },
+ "Hexaemeron": {
+  "reason": "cites scripture often (21 citations)",
+  "entities": [],
+  "cites": 21
+ },
+ "Crescens": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:crescens"
+  ],
+  "cites": 1
+ },
+ "Cursing": {
+  "reason": "cites scripture often (14 citations)",
+  "entities": [],
+  "cites": 14
+ },
+ "Cush": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:cush-son-of-ham",
+   "place:cush",
+   "place:cush-2"
+  ],
+  "cites": 9
+ },
+ "Cyprus": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:cyprus"
+  ],
+  "cites": 2
+ },
+ "Cyrene": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:cyrene"
+  ],
+  "cites": 2
+ },
+ "Ptolemais (Saint-Jean d'Acre)": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:ptolemais"
+  ],
+  "cites": 2
+ },
+ "Dagon": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:dagon"
+  ],
+  "cites": 11
+ },
+ "Dalmatia": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:dalmatia"
+  ],
+  "cites": 1
+ },
+ "Damascus": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:damascus"
+  ],
+  "cites": 10
+ },
+ "Dancing": {
+  "reason": "cites scripture often (10 citations)",
+  "entities": [],
+  "cites": 10
+ },
+ "Dan": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "group:tribe-of-dan",
+   "person:dan",
+   "place:dan-1283",
+   "place:dan-323"
+  ],
+  "cites": 23
+ },
+ "Daniel": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "book:Dan",
+   "person:danel-ezekiel",
+   "person:daniel-939",
+   "person:daniel-974",
+   "person:daniel-975"
+  ],
+  "cites": 1
+ },
+ "King David": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:david"
+  ],
+  "cites": 17
+ },
+ "St. David": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:david"
+  ],
+  "cites": 1
+ },
+ "Decapolis": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:decapolis"
+  ],
+  "cites": 3
+ },
+ "Feast of the Dedication (Scriptural)": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "event:feast-of-dedication"
+  ],
+  "cites": 3
+ },
+ "Deluge": {
+  "reason": "cites scripture often (21 citations)",
+  "entities": [],
+  "cites": 21
+ },
+ "Demetrius": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:demetrius"
+  ],
+  "cites": 3
+ },
+ "St. Demetrius": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:demetrius"
+  ],
+  "cites": 1
+ },
+ "Demoniacs": {
+  "reason": "cites scripture often (8 citations)",
+  "entities": [],
+  "cites": 8
+ },
+ "Derbe": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:derbe"
+  ],
+  "cites": 2
+ },
+ "Desert (in the Bible)": {
+  "reason": "cites scripture often (26 citations)",
+  "entities": [],
+  "cites": 26
+ },
+ "Deuteronomy": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "book:Deut"
+  ],
+  "cites": 4
+ },
+ "Devil": {
+  "reason": "cites scripture often (25 citations)",
+  "entities": [],
+  "cites": 25
+ },
+ "Diaspora": {
+  "reason": "cites scripture often (9 citations)",
+  "entities": [],
+  "cites": 9
+ },
+ "Dibon": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:dibon-3",
+   "place:dibon-331",
+   "place:dibon-332"
+  ],
+  "cites": 3
+ },
+ "Didache": {
+  "reason": "cites scripture often (15 citations)",
+  "entities": [],
+  "cites": 15
+ },
+ "St. Dionysius": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:dionysius"
+  ],
+  "cites": 0
+ },
+ "Disciple": {
+  "reason": "cites scripture often (18 citations)",
+  "entities": [],
+  "cites": 18
+ },
+ "Divination": {
+  "reason": "cites scripture often (47 citations)",
+  "entities": [],
+  "cites": 47
+ },
+ "Docetae": {
+  "reason": "cites scripture often (7 citations)",
+  "entities": [],
+  "cites": 7
+ },
+ "Doctor": {
+  "reason": "cites scripture often (7 citations)",
+  "entities": [],
+  "cites": 7
+ },
+ "Doxology": {
+  "reason": "cites scripture often (14 citations)",
+  "entities": [],
+  "cites": 14
+ },
+ "Drusilla": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:drusilla"
+  ],
+  "cites": 1
+ },
+ "Faith": {
+  "reason": "cites scripture often (27 citations)",
+  "entities": [],
+  "cites": 27
+ },
+ "Family": {
+  "reason": "cites scripture often (8 citations)",
+  "entities": [],
+  "cites": 8
+ },
+ "Firmament": {
+  "reason": "cites scripture often (6 citations)",
+  "entities": [],
+  "cites": 6
+ },
+ "First-Born": {
+  "reason": "cites scripture often (11 citations)",
+  "entities": [],
+  "cites": 11
+ },
+ "First-Fruits": {
+  "reason": "cites scripture often (8 citations)",
+  "entities": [],
+  "cites": 8
+ },
+ "Flagellation": {
+  "reason": "cites scripture often (18 citations)",
+  "entities": [],
+  "cites": 18
+ },
+ "Fringes (in Scripture)": {
+  "reason": "cites scripture often (6 citations)",
+  "entities": [],
+  "cites": 6
+ },
+ "Gabbatha": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:gabbatha"
+  ],
+  "cites": 1
+ },
+ "Gadara": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:gadara"
+  ],
+  "cites": 5
+ },
+ "Gad": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "group:tribe-of-gad",
+   "person:gad-1262",
+   "person:gad-1263",
+   "place:gad"
+  ],
+  "cites": 23
+ },
+ "Epistle to the Galatians": {
+  "reason": "cites scripture often (34 citations)",
+  "entities": [],
+  "cites": 34
+ },
+ "Galilee": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:galilee",
+   "place:galilee-2"
+  ],
+  "cites": 4
+ },
+ "Gamaliel": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:gamaliel-1276",
+   "person:gamaliel-1277"
+  ],
+  "cites": 2
+ },
+ "Gaza": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:gaza"
+  ],
+  "cites": 17
+ },
+ "Genealogy (in the Bible)": {
+  "reason": "cites scripture often (40 citations)",
+  "entities": [],
+  "cites": 40
+ },
+ "Generation": {
+  "reason": "cites scripture often (16 citations)",
+  "entities": [],
+  "cites": 16
+ },
+ "Gentiles": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "group:gentiles"
+  ],
+  "cites": 0
+ },
+ "Biblical Geography": {
+  "reason": "cites scripture often (808 citations)",
+  "entities": [],
+  "cites": 808
+ },
+ "Gerasa": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:gerasa"
+  ],
+  "cites": 3
+ },
+ "Gedeon": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:gideon"
+  ],
+  "cites": 12
+ },
+ "Gift of Tongues": {
+  "reason": "cites scripture often (7 citations)",
+  "entities": [],
+  "cites": 7
+ },
+ "Glory": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "theme:glory"
+  ],
+  "cites": 18
+ },
+ "Blessed Trinity": {
+  "reason": "cites scripture often (81 citations)",
+  "entities": [],
+  "cites": 81
+ },
+ "God": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:god",
+   "person:jesus-christ"
+  ],
+  "cites": 28
+ },
+ "Golden Calf": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "event:golden-calf"
+  ],
+  "cites": 5
+ },
+ "Gospel and Gospels": {
+  "reason": "cites scripture often (14 citations)",
+  "entities": [],
+  "cites": 14
+ },
+ "Gospel of Saint Mark": {
+  "reason": "cites scripture often (54 citations)",
+  "entities": [],
+  "cites": 54
+ },
+ "Grace": {
+  "reason": "cites scripture often (137 citations)",
+  "entities": [],
+  "cites": 137
+ },
+ "Greece": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:greece"
+  ],
+  "cites": 10
+ },
+ "Habor": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:habor"
+  ],
+  "cites": 3
+ },
+ "Haggith": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:haggith"
+  ],
+  "cites": 4
+ },
+ "Joseph, Baron von Hammer-Purgstall": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "group:tribe-of-joseph",
+   "person:barsabas-justus",
+   "person:joseph-1711",
+   "person:joseph-1713",
+   "person:joseph-1714",
+   "person:joseph-1717",
+   "person:joseph-1719",
+   "person:joseph-marys-husband",
+   "person:joseph-of-arimathea",
+   "person:joseph-son-of-asaph",
+   "person:joseph-son-of-jacob",
+   "person:joseph-son-of-judah"
+  ],
+  "cites": 0
+ },
+ "Ezechias": {
+  "reason": "cites scripture often (6 citations)",
+  "entities": [],
+  "cites": 6
+ },
+ "Heaven": {
+  "reason": "cites scripture often (28 citations)",
+  "entities": [],
+  "cites": 28
+ },
+ "Hebrew Language and Literature": {
+  "reason": "cites scripture often (15 citations)",
+  "entities": [],
+  "cites": 15
+ },
+ "Hebron": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:hebron-1475",
+   "person:hebron-1476",
+   "place:hebron"
+  ],
+  "cites": 30
+ },
+ "Heli": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:heli"
+  ],
+  "cites": 15
+ },
+ "Hell": {
+  "reason": "cites scripture often (42 citations)",
+  "entities": [],
+  "cites": 42
+ },
+ "Henoch": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:enoch-father-of-methuselah",
+   "person:henoch"
+  ],
+  "cites": 7
+ },
+ "Heresy": {
+  "reason": "cites scripture often (16 citations)",
+  "entities": [],
+  "cites": 16
+ },
+ "Hermas": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:hermas"
+  ],
+  "cites": 2
+ },
+ "St. Hermas": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:hermas"
+  ],
+  "cites": 0
+ },
+ "Hermeneutics": {
+  "reason": "cites scripture often (27 citations)",
+  "entities": [],
+  "cites": 27
+ },
+ "St. Hermes": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:hermes"
+  ],
+  "cites": 1
+ },
+ "Hermon": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:hermon"
+  ],
+  "cites": 10
+ },
+ "Herod": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:herod"
+  ],
+  "cites": 20
+ },
+ "Herodias": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:herodias"
+  ],
+  "cites": 2
+ },
+ "Hierapolis (2)": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:hierapolis"
+  ],
+  "cites": 0
+ },
+ "Hierapolis (1)": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:hierapolis"
+  ],
+  "cites": 0
+ },
+ "Hierarchy of the Early Church": {
+  "reason": "cites scripture often (282 citations)",
+  "entities": [],
+  "cites": 282
+ },
+ "High Priest": {
+  "reason": "cites scripture often (39 citations)",
+  "entities": [],
+  "cites": 39
+ },
+ "Hillel": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:hillel"
+  ],
+  "cites": 0
+ },
+ "Holiness": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "theme:holiness"
+  ],
+  "cites": 5
+ },
+ "Holocaust": {
+  "reason": "cites scripture often (21 citations)",
+  "entities": [],
+  "cites": 21
+ },
+ "Holy Ghost": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:holy-spirit"
+  ],
+  "cites": 55
+ },
+ "Holy Name of Jesus": {
+  "reason": "cites scripture often (6 citations)",
+  "entities": [],
+  "cites": 6
+ },
+ "Holy Sepulchre": {
+  "reason": "cites scripture often (14 citations)",
+  "entities": [],
+  "cites": 14
+ },
+ "Holy Week": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "event:holy-week"
+  ],
+  "cites": 1
+ },
+ "Homily": {
+  "reason": "cites scripture often (7 citations)",
+  "entities": [],
+  "cites": 7
+ },
+ "Hope": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "theme:hope"
+  ],
+  "cites": 2
+ },
+ "Hosanna": {
+  "reason": "cites scripture often (9 citations)",
+  "entities": [],
+  "cites": 9
+ },
+ "Osee": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:hosea"
+  ],
+  "cites": 0
+ },
+ "Host (Archaeological and Historical)": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:god"
+  ],
+  "cites": 4
+ },
+ "Humility": {
+  "reason": "cites scripture often (6 citations)",
+  "entities": [],
+  "cites": 6
+ },
+ "Hymn": {
+  "reason": "cites scripture often (10 citations)",
+  "entities": [],
+  "cites": 10
+ },
+ "Hyssop": {
+  "reason": "cites scripture often (13 citations)",
+  "entities": [],
+  "cites": 13
+ },
+ "Iconium": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:iconium"
+  ],
+  "cites": 2
+ },
+ "Idolatry": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "theme:idolatry"
+  ],
+  "cites": 8
+ },
+ "Idumea": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:idumea"
+  ],
+  "cites": 10
+ },
+ "Emmanuel": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:jesus-christ"
+  ],
+  "cites": 9
+ },
+ "Imposition of Hands": {
+  "reason": "cites scripture often (14 citations)",
+  "entities": [],
+  "cites": 14
+ },
+ "The Incarnation": {
+  "reason": "cites scripture often (123 citations)",
+  "entities": [],
+  "cites": 123
+ },
+ "Incense": {
+  "reason": "cites scripture often (7 citations)",
+  "entities": [],
+  "cites": 7
+ },
+ "India": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:india"
+  ],
+  "cites": 7
+ },
+ "Intercession (Mediation)": {
+  "reason": "cites scripture often (17 citations)",
+  "entities": [],
+  "cites": 17
+ },
+ "Isaac": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:isaac"
+  ],
+  "cites": 9
+ },
+ "Isaias": {
+  "reason": "cites scripture often (36 citations)",
+  "entities": [],
+  "cites": 36
+ },
+ "Israelites": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "group:israelites"
+  ],
+  "cites": 36
+ },
+ "Issachar": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "group:tribe-of-issachar",
+   "person:issachar-645",
+   "person:issachar-646",
+   "place:issachar"
+  ],
+  "cites": 13
+ },
+ "Jacob": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:jacob",
+   "person:jacob-israel"
+  ],
+  "cites": 2
+ },
+ "Jaffa": {
+  "reason": "cites scripture often (8 citations)",
+  "entities": [],
+  "cites": 8
+ },
+ "St. James the Greater": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "book:Jas",
+   "person:james-brother-of-jesus",
+   "person:james-son-of-alphaeus",
+   "person:james-son-of-zebedee",
+   "person:james-the-less"
+  ],
+  "cites": 46
+ },
+ "St. James the Less": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "book:Jas",
+   "person:james-brother-of-jesus",
+   "person:james-son-of-alphaeus",
+   "person:james-son-of-zebedee",
+   "person:james-the-less"
+  ],
+  "cites": 37
+ },
+ "Jason": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:jason"
+  ],
+  "cites": 0
+ },
+ "Jehovah": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:god"
+  ],
+  "cites": 29
+ },
+ "Jehu": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:jehu-816",
+   "person:jehu-817",
+   "person:jehu-818",
+   "person:jehu-819",
+   "person:jehu-820"
+  ],
+  "cites": 10
+ },
+ "Jeremias (the Prophet)": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:jeremiah-853"
+  ],
+  "cites": 12
+ },
+ "Jeremias": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:jeremiah-853"
+  ],
+  "cites": 7
+ },
+ "Jericho": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:jericho",
+   "place:jericho-2"
+  ],
+  "cites": 8
+ },
+ "Jeroboam": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:jeroboam-872",
+   "person:jeroboam-873"
+  ],
+  "cites": 6
+ },
+ "Jerusalem (A.D. 71-1099)": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:jerusalem"
+  ],
+  "cites": 25
+ },
+ "Jerusalem (After 1291)": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:jerusalem"
+  ],
+  "cites": 3
+ },
+ "Jerusalem (Before A.D. 71)": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:jerusalem"
+  ],
+  "cites": 101
+ },
+ "Resurrection of Jesus Christ": {
+  "reason": "cites scripture often (40 citations)",
+  "entities": [],
+  "cites": 40
+ },
+ "Jezabel": {
+  "reason": "cites scripture often (7 citations)",
+  "entities": [],
+  "cites": 7
+ },
+ "Job": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "book:Job",
+   "person:jashub-1638",
+   "person:job"
+  ],
+  "cites": 18
+ },
+ "Joel": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "book:Joel",
+   "person:joel-1647",
+   "person:joel-1648",
+   "person:joel-1649",
+   "person:joel-1650",
+   "person:joel-1651",
+   "person:joel-1652",
+   "person:joel-1653",
+   "person:joel-1654",
+   "person:joel-1655",
+   "person:joel-1656",
+   "person:joel-1657",
+   "person:joel-1658",
+   "person:joel-1659",
+   "person:joel-1660",
+   "person:shaul-2563"
+  ],
+  "cites": 3
+ },
+ "Epistles of Saint John": {
+  "reason": "cites scripture often (13 citations)",
+  "entities": [],
+  "cites": 13
+ },
+ "Gospel of St. John": {
+  "reason": "cites scripture often (14 citations)",
+  "entities": [],
+  "cites": 14
+ },
+ "St. John the Baptist": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:john-the-baptist"
+  ],
+  "cites": 76
+ },
+ "St. John the Evangelist": {
+  "reason": "cites scripture often (35 citations)",
+  "entities": [],
+  "cites": 35
+ },
+ "Jonas": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:jonah",
+   "person:jonas"
+  ],
+  "cites": 7
+ },
+ "Jonathan": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:johanan-1698",
+   "person:jonadab-1688",
+   "person:jonathan-1691",
+   "person:jonathan-1692",
+   "person:jonathan-1693",
+   "person:jonathan-1694",
+   "person:jonathan-1695",
+   "person:jonathan-1696",
+   "person:jonathan-1697",
+   "person:jonathan-1699",
+   "person:jonathan-1700",
+   "person:jonathan-1701",
+   "person:jonathan-1702"
+  ],
+  "cites": 8
+ },
+ "The Jordan": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:jordan"
+  ],
+  "cites": 9
+ },
+ "Josaphat": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:jehoshaphat-808"
+  ],
+  "cites": 5
+ },
+ "Joseph": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "group:tribe-of-joseph",
+   "person:barsabas-justus",
+   "person:joseph-1711",
+   "person:joseph-1713",
+   "person:joseph-1714",
+   "person:joseph-1717",
+   "person:joseph-1719",
+   "person:joseph-marys-husband",
+   "person:joseph-of-arimathea",
+   "person:joseph-son-of-asaph",
+   "person:joseph-son-of-jacob",
+   "person:joseph-son-of-judah"
+  ],
+  "cites": 7
+ },
+ "Joseph of Arimathea": {
+  "reason": "cites scripture often (14 citations)",
+  "entities": [],
+  "cites": 14
+ },
+ "St. Joseph": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "group:tribe-of-joseph",
+   "person:barsabas-justus",
+   "person:joseph-1711",
+   "person:joseph-1713",
+   "person:joseph-1714",
+   "person:joseph-1717",
+   "person:joseph-1719",
+   "person:joseph-marys-husband",
+   "person:joseph-of-arimathea",
+   "person:joseph-son-of-asaph",
+   "person:joseph-son-of-jacob",
+   "person:joseph-son-of-judah"
+  ],
+  "cites": 13
+ },
+ "Josias": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:josiah-1730"
+  ],
+  "cites": 1
+ },
+ "Josue (Joshua)": {
+  "reason": "cites scripture often (20 citations)",
+  "entities": [],
+  "cites": 20
+ },
+ "Year of Jubilee (Hebrew)": {
+  "reason": "cites scripture often (11 citations)",
+  "entities": [],
+  "cites": 11
+ },
+ "Juda": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:juda-1749",
+   "person:juda-1750",
+   "person:jude"
+  ],
+  "cites": 23
+ },
+ "Judaism": {
+  "reason": "cites scripture often (15 citations)",
+  "entities": [],
+  "cites": 15
+ },
+ "Judaizers": {
+  "reason": "cites scripture often (29 citations)",
+  "entities": [],
+  "cites": 29
+ },
+ "Judas Iscariot": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:judas-iscariot"
+  ],
+  "cites": 22
+ },
+ "Judea": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:judea",
+   "place:judea-2"
+  ],
+  "cites": 5
+ },
+ "Epistle of St. Jude": {
+  "reason": "cites scripture often (23 citations)",
+  "entities": [],
+  "cites": 23
+ },
+ "Judges": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "book:Judg"
+  ],
+  "cites": 21
+ },
+ "Divine Judgment": {
+  "reason": "cites scripture often (57 citations)",
+  "entities": [],
+  "cites": 57
+ },
+ "Book of Judith": {
+  "reason": "cites scripture often (10 citations)",
+  "entities": [],
+  "cites": 10
+ },
+ "Julius Africanus": {
+  "reason": "cites scripture often (6 citations)",
+  "entities": [],
+  "cites": 6
+ },
+ "Justification": {
+  "reason": "cites scripture often (14 citations)",
+  "entities": [],
+  "cites": 14
+ },
+ "St. Justus": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:justus"
+  ],
+  "cites": 0
+ },
+ "Power of the Keys": {
+  "reason": "cites scripture often (11 citations)",
+  "entities": [],
+  "cites": 11
+ },
+ "Kingdom of God": {
+  "reason": "cites scripture often (22 citations)",
+  "entities": [],
+  "cites": 22
+ },
+ "Third and Fourth Books of Kings": {
+  "reason": "cites scripture often (34 citations)",
+  "entities": [],
+  "cites": 34
+ },
+ "Laban": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:laban",
+   "place:laban"
+  ],
+  "cites": 2
+ },
+ "Laodicea": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:laodicea"
+  ],
+  "cites": 5
+ },
+ "The Last Supper": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "event:last-supper",
+   "event:the-last-supper"
+  ],
+  "cites": 5
+ },
+ "Lazarus": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:lazarus-1811",
+   "person:lazarus-1812"
+  ],
+  "cites": 7
+ },
+ "Lebanon": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:lebanon-585",
+   "place:lebanon-720"
+  ],
+  "cites": 4
+ },
+ "Levites": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "group:levites"
+  ],
+  "cites": 20
+ },
+ "Leviticus": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "book:Lev"
+  ],
+  "cites": 0
+ },
+ "Limbo": {
+  "reason": "cites scripture often (12 citations)",
+  "entities": [],
+  "cites": 12
+ },
+ "Loaves of Proposition": {
+  "reason": "cites scripture often (26 citations)",
+  "entities": [],
+  "cites": 26
+ },
+ "Lot": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:lot"
+  ],
+  "cites": 7
+ },
+ "Lucifer": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:lucifer"
+  ],
+  "cites": 6
+ },
+ "Gospel of Saint Luke": {
+  "reason": "cites scripture often (34 citations)",
+  "entities": [],
+  "cites": 34
+ },
+ "Lydda": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:lydda"
+  ],
+  "cites": 2
+ },
+ "Lystra": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:lystra"
+  ],
+  "cites": 4
+ },
+ "Machpelah": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:machpelah"
+  ],
+  "cites": 4
+ },
+ "Madianites": {
+  "reason": "cites scripture often (25 citations)",
+  "entities": [],
+  "cites": 25
+ },
+ "Magdala": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:magdala"
+  ],
+  "cites": 7
+ },
+ "Mageddo": {
+  "reason": "cites scripture often (12 citations)",
+  "entities": [],
+  "cites": 12
+ },
+ "Magi": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "group:magi"
+  ],
+  "cites": 17
+ },
+ "Magnificat": {
+  "reason": "cites scripture often (10 citations)",
+  "entities": [],
+  "cites": 10
+ },
+ "Malachias": {
+  "reason": "cites scripture often (9 citations)",
+  "entities": [],
+  "cites": 9
+ },
+ "Malchus": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:malchus"
+  ],
+  "cites": 6
+ },
+ "Malediction (in Scripture)": {
+  "reason": "cites scripture often (24 citations)",
+  "entities": [],
+  "cites": 24
+ },
+ "Mammon": {
+  "reason": "cites scripture often (8 citations)",
+  "entities": [],
+  "cites": 8
+ },
+ "St. Manahen": {
+  "reason": "cites scripture often (6 citations)",
+  "entities": [],
+  "cites": 6
+ },
+ "Manasses": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:manasseh-son-of-hezekiah",
+   "person:manasseh-son-of-joseph"
+  ],
+  "cites": 14
+ },
+ "Manna": {
+  "reason": "cites scripture often (11 citations)",
+  "entities": [],
+  "cites": 11
+ },
+ "Marcus": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:john-mark"
+  ],
+  "cites": 0
+ },
+ "St. Mark": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "book:Mark"
+  ],
+  "cites": 32
+ },
+ "St. Martha": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:martha"
+  ],
+  "cites": 5
+ },
+ "St. Mary Magdalen": {
+  "reason": "cites scripture often (16 citations)",
+  "entities": [],
+  "cites": 16
+ },
+ "Mary of Cleophas": {
+  "reason": "cites scripture often (11 citations)",
+  "entities": [],
+  "cites": 11
+ },
+ "Maspha": {
+  "reason": "cites scripture often (24 citations)",
+  "entities": [],
+  "cites": 24
+ },
+ "Sacrifice of the Mass": {
+  "reason": "cites scripture often (67 citations)",
+  "entities": [],
+  "cites": 67
+ },
+ "Gospel of St. Matthew": {
+  "reason": "cites scripture often (70 citations)",
+  "entities": [],
+  "cites": 70
+ },
+ "St. Matthew": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "book:Matt",
+   "person:matthew"
+  ],
+  "cites": 12
+ },
+ "St. Matthias": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:matthias"
+  ],
+  "cites": 4
+ },
+ "Mediator (Christ as Mediator)": {
+  "reason": "cites scripture often (11 citations)",
+  "entities": [],
+  "cites": 11
+ },
+ "Melchisedech": {
+  "reason": "cites scripture often (9 citations)",
+  "entities": [],
+  "cites": 9
+ },
+ "Memphis": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:memphis"
+  ],
+  "cites": 2
+ },
+ "Messias": {
+  "reason": "cites scripture often (30 citations)",
+  "entities": [],
+  "cites": 30
+ },
+ "Mathusala": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:methuselah"
+  ],
+  "cites": 2
+ },
+ "St. Michael the Archangel": {
+  "reason": "cites scripture often (6 citations)",
+  "entities": [],
+  "cites": 6
+ },
+ "Micheas (Micah)": {
+  "reason": "cites scripture often (11 citations)",
+  "entities": [],
+  "cites": 11
+ },
+ "Miletus": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:miletus"
+  ],
+  "cites": 1
+ },
+ "Miracle": {
+  "reason": "cites scripture often (152 citations)",
+  "entities": [],
+  "cites": 152
+ },
+ "Mitylene": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:mitylene"
+  ],
+  "cites": 2
+ },
+ "Moab, Moabites": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:moab",
+   "place:moab",
+   "place:moab-1"
+  ],
+  "cites": 26
+ },
+ "Mosaic Legislation": {
+  "reason": "cites scripture often (7 citations)",
+  "entities": [],
+  "cites": 7
+ },
+ "Moses": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:moses"
+  ],
+  "cites": 9
+ },
+ "Myra": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:myra"
+  ],
+  "cites": 2
+ },
+ "Mystery": {
+  "reason": "cites scripture often (14 citations)",
+  "entities": [],
+  "cites": 14
+ },
+ "Nahum": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "book:Nah",
+   "person:nahum"
+  ],
+  "cites": 9
+ },
+ "Hebrew Names": {
+  "reason": "cites scripture often (29 citations)",
+  "entities": [],
+  "cites": 29
+ },
+ "Nathanael": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:nathanael"
+  ],
+  "cites": 6
+ },
+ "Nathan": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:nathan-2152",
+   "person:nathan-2153",
+   "person:nathan-2154",
+   "person:nathan-2155",
+   "person:nathan-2156",
+   "person:nathan-2157"
+  ],
+  "cites": 8
+ },
+ "Nazarene": {
+  "reason": "cites scripture often (12 citations)",
+  "entities": [],
+  "cites": 12
+ },
+ "Nazareth": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:nazareth"
+  ],
+  "cites": 1
+ },
+ "Nazarite": {
+  "reason": "cites scripture often (6 citations)",
+  "entities": [],
+  "cites": 6
+ },
+ "Mount Nebo": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:mount-nebo"
+  ],
+  "cites": 7
+ },
+ "Necromancy": {
+  "reason": "cites scripture often (13 citations)",
+  "entities": [],
+  "cites": 13
+ },
+ "Nephtali": {
+  "reason": "cites scripture often (14 citations)",
+  "entities": [],
+  "cites": 14
+ },
+ "Nicodemus": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:nicodemus"
+  ],
+  "cites": 4
+ },
+ "Nicopolis (3)": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:nicopolis"
+  ],
+  "cites": 0
+ },
+ "Nicopolis (1)": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:nicopolis"
+  ],
+  "cites": 0
+ },
+ "Noe": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:noah"
+  ],
+  "cites": 11
+ },
+ "Offerings": {
+  "reason": "cites scripture often (15 citations)",
+  "entities": [],
+  "cites": 15
+ },
+ "Ointment in Scripture": {
+  "reason": "cites scripture often (6 citations)",
+  "entities": [],
+  "cites": 6
+ },
+ "Old Testament": {
+  "reason": "cites scripture often (10 citations)",
+  "entities": [],
+  "cites": 10
+ },
+ "Mount Olivet": {
+  "reason": "cites scripture often (18 citations)",
+  "entities": [],
+  "cites": 18
+ },
+ "Ophir": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:ophir",
+   "place:ophir"
+  ],
+  "cites": 9
+ },
+ "Oracle": {
+  "reason": "cites scripture often (8 citations)",
+  "entities": [],
+  "cites": 8
+ },
+ "Original Sin": {
+  "reason": "cites scripture often (10 citations)",
+  "entities": [],
+  "cites": 10
+ },
+ "Ozias": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:uzziah-375"
+  ],
+  "cites": 5
+ },
+ "Paphos": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:paphos"
+  ],
+  "cites": 1
+ },
+ "Parables": {
+  "reason": "cites scripture often (130 citations)",
+  "entities": [],
+  "cites": 130
+ },
+ "Paraclete": {
+  "reason": "cites scripture often (12 citations)",
+  "entities": [],
+  "cites": 12
+ },
+ "Terrestrial Paradise": {
+  "reason": "cites scripture often (11 citations)",
+  "entities": [],
+  "cites": 11
+ },
+ "Parallelism": {
+  "reason": "cites scripture often (10 citations)",
+  "entities": [],
+  "cites": 10
+ },
+ "Parasceve": {
+  "reason": "cites scripture often (13 citations)",
+  "entities": [],
+  "cites": 13
+ },
+ "Passions": {
+  "reason": "cites scripture often (6 citations)",
+  "entities": [],
+  "cites": 6
+ },
+ "Epistles to Timothy and Titus": {
+  "reason": "cites scripture often (107 citations)",
+  "entities": [],
+  "cites": 107
+ },
+ "Patara": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:patara"
+  ],
+  "cites": 1
+ },
+ "Patmos": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:patmos"
+  ],
+  "cites": 1
+ },
+ "Patriarch": {
+  "reason": "cites scripture often (12 citations)",
+  "entities": [],
+  "cites": 12
+ },
+ "St. Paul": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:paul"
+  ],
+  "cites": 219
+ },
+ "Pelusium": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:pelusium"
+  ],
+  "cites": 0
+ },
+ "Pentapolis": {
+  "reason": "cites scripture often (7 citations)",
+  "entities": [],
+  "cites": 7
+ },
+ "Pentateuch": {
+  "reason": "cites scripture often (158 citations)",
+  "entities": [],
+  "cites": 158
+ },
+ "Feast of Pentecost (of the Jews)": {
+  "reason": "cites scripture often (15 citations)",
+  "entities": [],
+  "cites": 15
+ },
+ "Persia": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:persia"
+  ],
+  "cites": 0
+ },
+ "St. Peter": {
+  "reason": "cites scripture often (67 citations)",
+  "entities": [],
+  "cites": 67
+ },
+ "Pharao": {
+  "reason": "cites scripture often (14 citations)",
+  "entities": [],
+  "cites": 14
+ },
+ "Pharisees": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "group:pharisees"
+  ],
+  "cites": 7
+ },
+ "Phasga": {
+  "reason": "cites scripture often (10 citations)",
+  "entities": [],
+  "cites": 10
+ },
+ "Philadelphia": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:philadelphia"
+  ],
+  "cites": 1
+ },
+ "Philemon": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "book:Phlm",
+   "person:philemon"
+  ],
+  "cites": 14
+ },
+ "Philippi (2)": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:philippi"
+  ],
+  "cites": 1
+ },
+ "Philippi (1)": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:philippi"
+  ],
+  "cites": 8
+ },
+ "St. Philip the Apostle": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:philip-the-apostle"
+  ],
+  "cites": 6
+ },
+ "Philistines": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "group:philistines"
+  ],
+  "cites": 13
+ },
+ "Pontius Pilate": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:pontius-pilate"
+  ],
+  "cites": 1
+ },
+ "Pillar of Cloud": {
+  "reason": "cites scripture often (16 citations)",
+  "entities": [],
+  "cites": 16
+ },
+ "Pisidia": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:pisidia"
+  ],
+  "cites": 3
+ },
+ "Plagues of Egypt": {
+  "reason": "cites scripture often (6 citations)",
+  "entities": [],
+  "cites": 6
+ },
+ "Plants in the Bible": {
+  "reason": "cites scripture often (247 citations)",
+  "entities": [],
+  "cites": 247
+ },
+ "Hebrew Poetry of the Old Testament": {
+  "reason": "cites scripture often (43 citations)",
+  "entities": [],
+  "cites": 43
+ },
+ "Pontus": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:pontus"
+  ],
+  "cites": 1
+ },
+ "Pools in Scripture": {
+  "reason": "cites scripture often (8 citations)",
+  "entities": [],
+  "cites": 8
+ },
+ "Demoniacal Possession": {
+  "reason": "cites scripture often (41 citations)",
+  "entities": [],
+  "cites": 41
+ },
+ "Prayer": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "theme:prayer"
+  ],
+  "cites": 35
+ },
+ "Preadamites": {
+  "reason": "cites scripture often (11 citations)",
+  "entities": [],
+  "cites": 11
+ },
+ "Predestination": {
+  "reason": "cites scripture often (29 citations)",
+  "entities": [],
+  "cites": 29
+ },
+ "The Real Presence of Christ in the Eucharist": {
+  "reason": "cites scripture often (50 citations)",
+  "entities": [],
+  "cites": 50
+ },
+ "Priesthood": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "theme:priesthood"
+  ],
+  "cites": 85
+ },
+ "St. Prisca": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:priscilla"
+  ],
+  "cites": 0
+ },
+ "Divine Promise (in Scripture)": {
+  "reason": "cites scripture often (12 citations)",
+  "entities": [],
+  "cites": 12
+ },
+ "Prophecy, Prophet, and Prophetess": {
+  "reason": "cites scripture often (24 citations)",
+  "entities": [],
+  "cites": 24
+ },
+ "Divine Providence": {
+  "reason": "cites scripture often (80 citations)",
+  "entities": [],
+  "cites": 80
+ },
+ "Psalms": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "book:Ps"
+  ],
+  "cites": 0
+ },
+ "Ptolemais": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:ptolemais"
+  ],
+  "cites": 0
+ },
+ "Purgatory": {
+  "reason": "cites scripture often (27 citations)",
+  "entities": [],
+  "cites": 27
+ },
+ "Rabbi and Rabbinism": {
+  "reason": "cites scripture often (7 citations)",
+  "entities": [],
+  "cites": 7
+ },
+ "Rachel": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:rachel"
+  ],
+  "cites": 2
+ },
+ "St. Raphael": {
+  "reason": "cites scripture often (6 citations)",
+  "entities": [],
+  "cites": 6
+ },
+ "Redemption": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "theme:redemption"
+  ],
+  "cites": 57
+ },
+ "Redemption in the Old Testament": {
+  "reason": "cites scripture often (12 citations)",
+  "entities": [],
+  "cites": 12
+ },
+ "Red Sea": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:red-sea",
+   "place:red-sea-2",
+   "place:red-sea-3"
+  ],
+  "cites": 10
+ },
+ "Regeneration": {
+  "reason": "cites scripture often (17 citations)",
+  "entities": [],
+  "cites": 17
+ },
+ "Resurrection": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "theme:resurrection"
+  ],
+  "cites": 37
+ },
+ "Revelation": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "book:Rev"
+  ],
+  "cites": 1
+ },
+ "Rhodes": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:rhodes",
+   "place:rhodes-2"
+  ],
+  "cites": 3
+ },
+ "Epistle to the Romans": {
+  "reason": "cites scripture often (34 citations)",
+  "entities": [],
+  "cites": 34
+ },
+ "Rome": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:rome"
+  ],
+  "cites": 5
+ },
+ "Ruben": {
+  "reason": "cites scripture often (14 citations)",
+  "entities": [],
+  "cites": 14
+ },
+ "Sts. Rufus": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:rufus-2448",
+   "person:rufus-2449"
+  ],
+  "cites": 1
+ },
+ "Saba and Sabeans": {
+  "reason": "cites scripture often (11 citations)",
+  "entities": [],
+  "cites": 11
+ },
+ "Sabbath": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "theme:sabbath"
+  ],
+  "cites": 49
+ },
+ "Sabbatical Year": {
+  "reason": "cites scripture often (17 citations)",
+  "entities": [],
+  "cites": 17
+ },
+ "Sacrifice": {
+  "reason": "cites scripture often (119 citations)",
+  "entities": [],
+  "cites": 119
+ },
+ "Sadducees": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "group:sadducees"
+  ],
+  "cites": 5
+ },
+ "Salamis": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:salamis"
+  ],
+  "cites": 1
+ },
+ "Salem": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:salem"
+  ],
+  "cites": 0
+ },
+ "Salome": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:salome"
+  ],
+  "cites": 7
+ },
+ "Salt": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:salt"
+  ],
+  "cites": 3
+ },
+ "Salvation": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "theme:salvation"
+  ],
+  "cites": 21
+ },
+ "Samaria": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:samaria",
+   "place:samaria-2"
+  ],
+  "cites": 25
+ },
+ "Samos": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:samos"
+  ],
+  "cites": 3
+ },
+ "Samson (2)": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:samson"
+  ],
+  "cites": 0
+ },
+ "Samson (1)": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:samson"
+  ],
+  "cites": 1
+ },
+ "St. Samson": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:samson"
+  ],
+  "cites": 0
+ },
+ "Sanhedrin": {
+  "reason": "cites scripture often (19 citations)",
+  "entities": [],
+  "cites": 19
+ },
+ "Sara": {
+  "reason": "cites scripture often (11 citations)",
+  "entities": [],
+  "cites": 11
+ },
+ "Saul": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:paul",
+   "person:saul",
+   "person:shaul-2477"
+  ],
+  "cites": 10
+ },
+ "Schism": {
+  "reason": "cites scripture often (21 citations)",
+  "entities": [],
+  "cites": 21
+ },
+ "Scribes": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "group:scribes"
+  ],
+  "cites": 7
+ },
+ "Scripture": {
+  "reason": "cites scripture often (80 citations)",
+  "entities": [],
+  "cites": 80
+ },
+ "Sem": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:shem"
+  ],
+  "cites": 6
+ },
+ "Shammai": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:shammai-2542",
+   "person:shammai-2543",
+   "person:shammai-2544"
+  ],
+  "cites": 1
+ },
+ "Sichem": {
+  "reason": "cites scripture often (18 citations)",
+  "entities": [],
+  "cites": 18
+ },
+ "Sidon (2)": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:zidon",
+   "place:sidon-1093",
+   "place:sidon-1094",
+   "place:sidon-494"
+  ],
+  "cites": 2
+ },
+ "Sidon (1)": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:zidon",
+   "place:sidon-1093",
+   "place:sidon-1094",
+   "place:sidon-494"
+  ],
+  "cites": 12
+ },
+ "Simeon": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "group:tribe-of-simeon",
+   "person:simeon-2741",
+   "person:simeon-2742",
+   "person:simeon-2743",
+   "person:simeon-2744",
+   "person:simon-peter"
+  ],
+  "cites": 6
+ },
+ "Sinai": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:sinai"
+  ],
+  "cites": 8
+ },
+ "Sin": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:sin"
+  ],
+  "cites": 33
+ },
+ "Slavery": {
+  "reason": "cites scripture often (16 citations)",
+  "entities": [],
+  "cites": 16
+ },
+ "Sodom and Gomorrha": {
+  "reason": "cites scripture often (13 citations)",
+  "entities": [],
+  "cites": 13
+ },
+ "Solomon": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:solomon"
+  ],
+  "cites": 6
+ },
+ "Son of God": {
+  "reason": "cites scripture often (30 citations)",
+  "entities": [],
+  "cites": 30
+ },
+ "Spain": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:spain"
+  ],
+  "cites": 26
+ },
+ "Sparta": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:sparta"
+  ],
+  "cites": 1
+ },
+ "St. Stephen (1)": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:stephen"
+  ],
+  "cites": 5
+ },
+ "St. Stephen (2)": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:stephen"
+  ],
+  "cites": 0
+ },
+ "Precious Stones in the Bible": {
+  "reason": "cites scripture often (71 citations)",
+  "entities": [],
+  "cites": 71
+ },
+ "Stoning in Scripture": {
+  "reason": "cites scripture often (8 citations)",
+  "entities": [],
+  "cites": 8
+ },
+ "Susa": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:susa"
+  ],
+  "cites": 0
+ },
+ "Syene": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:syene"
+  ],
+  "cites": 0
+ },
+ "Symbolism": {
+  "reason": "cites scripture often (13 citations)",
+  "entities": [],
+  "cites": 13
+ },
+ "Synagogue": {
+  "reason": "cites scripture often (38 citations)",
+  "entities": [],
+  "cites": 38
+ },
+ "Synoptics": {
+  "reason": "cites scripture often (27 citations)",
+  "entities": [],
+  "cites": 27
+ },
+ "Syria": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:syria",
+   "place:syria-1"
+  ],
+  "cites": 5
+ },
+ "Tabernacle": {
+  "reason": "cites scripture often (20 citations)",
+  "entities": [],
+  "cites": 20
+ },
+ "Feast of Tabernacles": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "event:feast-of-tabernacles"
+  ],
+  "cites": 15
+ },
+ "Talmud": {
+  "reason": "cites scripture often (36 citations)",
+  "entities": [],
+  "cites": 36
+ },
+ "Targum": {
+  "reason": "cites scripture often (12 citations)",
+  "entities": [],
+  "cites": 12
+ },
+ "Tarsus": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:tarsus"
+  ],
+  "cites": 3
+ },
+ "Temple": {
+  "reason": "cites scripture often (14 citations)",
+  "entities": [],
+  "cites": 14
+ },
+ "Temple of Jerusalem": {
+  "reason": "cites scripture often (68 citations)",
+  "entities": [],
+  "cites": 68
+ },
+ "Thebes (2)": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:thebes"
+  ],
+  "cites": 2
+ },
+ "Thebes (1)": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:thebes"
+  ],
+  "cites": 1
+ },
+ "Theocracy": {
+  "reason": "cites scripture often (6 citations)",
+  "entities": [],
+  "cites": 6
+ },
+ "Theodore of Mopsuestia": {
+  "reason": "cites scripture often (8 citations)",
+  "entities": [],
+  "cites": 8
+ },
+ "Theophilus (2)": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:theophilus"
+  ],
+  "cites": 1
+ },
+ "Theophilus (1)": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:theophilus"
+  ],
+  "cites": 1
+ },
+ "Epistles to the Thessalonians": {
+  "reason": "cites scripture often (50 citations)",
+  "entities": [],
+  "cites": 50
+ },
+ "Thessalonica": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:thessalonica"
+  ],
+  "cites": 2
+ },
+ "St. Thomas the Apostle": {
+  "reason": "cites scripture often (8 citations)",
+  "entities": [],
+  "cites": 8
+ },
+ "Throne": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:throne"
+  ],
+  "cites": 0
+ },
+ "Thyatira": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:thyatira"
+  ],
+  "cites": 3
+ },
+ "Tiberias": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:tiberias"
+  ],
+  "cites": 2
+ },
+ "Sea of Tiberias": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:sea-of-tiberias"
+  ],
+  "cites": 8
+ },
+ "Tiberius": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:tiberius"
+  ],
+  "cites": 0
+ },
+ "Tithes": {
+  "reason": "cites scripture often (7 citations)",
+  "entities": [],
+  "cites": 7
+ },
+ "Titus, Bishop of Bostra": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "book:Titus",
+   "person:titus"
+  ],
+  "cites": 1
+ },
+ "Titus": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "book:Titus",
+   "person:titus"
+  ],
+  "cites": 0
+ },
+ "Torah": {
+  "reason": "cites scripture often (19 citations)",
+  "entities": [],
+  "cites": 19
+ },
+ "Transfiguration": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "event:the-transfiguration",
+   "event:transfiguration"
+  ],
+  "cites": 5
+ },
+ "Troas": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:troas"
+  ],
+  "cites": 4
+ },
+ "St. Tychicus": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:tychicus"
+  ],
+  "cites": 4
+ },
+ "Types in Scripture": {
+  "reason": "cites scripture often (16 citations)",
+  "entities": [],
+  "cites": 16
+ },
+ "Tyre": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:tyre"
+  ],
+  "cites": 17
+ },
+ "Urim and Thummim": {
+  "reason": "cites scripture often (9 citations)",
+  "entities": [],
+  "cites": 9
+ },
+ "Wells in Scripture": {
+  "reason": "cites scripture often (15 citations)",
+  "entities": [],
+  "cites": 15
+ },
+ "Widow": {
+  "reason": "cites scripture often (11 citations)",
+  "entities": [],
+  "cites": 11
+ },
+ "Book of Wisdom": {
+  "reason": "cites scripture often (6 citations)",
+  "entities": [],
+  "cites": 6
+ },
+ "Witchcraft": {
+  "reason": "cites scripture often (9 citations)",
+  "entities": [],
+  "cites": 9
+ },
+ "Christian Worship": {
+  "reason": "cites scripture often (24 citations)",
+  "entities": [],
+  "cites": 24
+ },
+ "Ecclesiastes": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "book:Eccl"
+  ],
+  "cites": 12
+ },
+ "Ebionites": {
+  "reason": "cites scripture often (8 citations)",
+  "entities": [],
+  "cites": 8
+ },
+ "Exorcism": {
+  "reason": "cites scripture often (31 citations)",
+  "entities": [],
+  "cites": 31
+ },
+ "Jerusalem": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:jerusalem"
+  ],
+  "cites": 0
+ },
+ "Chalcis": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:chalcis"
+  ],
+  "cites": 0
+ },
+ "Egypt": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:egypt"
+  ],
+  "cites": 29
+ },
+ "Eleazar": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:eleazar-1062",
+   "person:eleazar-1063",
+   "person:eleazar-1064",
+   "person:eleazar-1065",
+   "person:eleazar-1066",
+   "person:eleazar-1067",
+   "person:eleazar-1068",
+   "person:eleazar-1069"
+  ],
+  "cites": 25
+ },
+ "Elect": {
+  "reason": "cites scripture often (14 citations)",
+  "entities": [],
+  "cites": 14
+ },
+ "Elias": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:elijah-1131"
+  ],
+  "cites": 15
+ },
+ "Eliseus": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:elisha"
+  ],
+  "cites": 22
+ },
+ "Elizabeth": {
+  "reason": "cites scripture often (6 citations)",
+  "entities": [],
+  "cites": 6
+ },
+ "Elohim": {
+  "reason": "cites scripture often (8 citations)",
+  "entities": [],
+  "cites": 8
+ },
+ "Emmaus": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:emmaus"
+  ],
+  "cites": 5
+ },
+ "Engaddi": {
+  "reason": "cites scripture often (6 citations)",
+  "entities": [],
+  "cites": 6
+ },
+ "Epistle to the Ephesians": {
+  "reason": "cites scripture often (83 citations)",
+  "entities": [],
+  "cites": 83
+ },
+ "Ephesus": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:ephesus"
+  ],
+  "cites": 9
+ },
+ "Ephod": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:ephod"
+  ],
+  "cites": 20
+ },
+ "Epiphany": {
+  "reason": "cites scripture often (10 citations)",
+  "entities": [],
+  "cites": 10
+ },
+ "Epistle": {
+  "reason": "cites scripture often (21 citations)",
+  "entities": [],
+  "cites": 21
+ },
+ "Esau": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:esau-edom",
+   "place:esau"
+  ],
+  "cites": 17
+ },
+ "Eschatology": {
+  "reason": "cites scripture often (40 citations)",
+  "entities": [],
+  "cites": 40
+ },
+ "Esther": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "book:Esth",
+   "person:esther"
+  ],
+  "cites": 1
+ },
+ "Ethiopia": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:ethiopia"
+  ],
+  "cites": 0
+ },
+ "Eucharist": {
+  "reason": "cites scripture often (63 citations)",
+  "entities": [],
+  "cites": 63
+ },
+ "Evangelist": {
+  "reason": "cites scripture often (14 citations)",
+  "entities": [],
+  "cites": 14
+ },
+ "Eve": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:eve"
+  ],
+  "cites": 11
+ },
+ "Biblical Exegesis": {
+  "reason": "cites scripture often (103 citations)",
+  "entities": [],
+  "cites": 103
+ },
+ "Exodus": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "book:Exod"
+  ],
+  "cites": 0
+ },
+ "Areopagus": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:areopagus"
+  ],
+  "cites": 2
+ },
+ "Ark": {
+  "reason": "cites scripture often (40 citations)",
+  "entities": [],
+  "cites": 40
+ },
+ "Joab": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:joab-1617",
+   "person:joab-1618",
+   "person:joab-1619",
+   "person:joab-1620"
+  ],
+  "cites": 4
+ },
+ "Host (Canonical and Liturgical)": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:god"
+  ],
+  "cites": 1
+ },
+ "Italy": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:italy"
+  ],
+  "cites": 17
+ },
+ "Gabriel": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:gabriel"
+  ],
+  "cites": 1
+ },
+ "Canon of the Holy Scriptures": {
+  "reason": "cites scripture often (41 citations)",
+  "entities": [],
+  "cites": 41
+ },
+ "Chanaan, Chanaanites": {
+  "reason": "cites scripture often (40 citations)",
+  "entities": [],
+  "cites": 40
+ },
+ "Genesis": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "book:Gen"
+  ],
+  "cites": 0
+ },
+ "Aaron (2)": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:aaron"
+  ],
+  "cites": 0
+ },
+ "Abana": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "place:abana"
+  ],
+  "cites": 0
+ },
+ "Abel (3)": {
+  "reason": "title matches ontology entity",
+  "entities": [
+   "person:abel",
+   "place:abel"
+  ],
+  "cites": 0
+ }
+}

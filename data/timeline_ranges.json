@@ -1,0 +1,68 @@
+{
+ "note": "BE-26d: hand-entered date ranges for a few events whose dating is openly debated. Each view is attributed; none is the app's verdict.",
+ "events": [
+  {
+   "match": "exodus",
+   "from": -1446,
+   "to": -1260,
+   "views": [
+    {
+     "date": "c. 1446 BC",
+     "view": "Early date: reads the 480 years of 1 Kings 6:1 literally (held by many conservative scholars, e.g. Bryant G. Wood).",
+     "refs": [
+      "1Kgs.6.1"
+     ]
+    },
+    {
+     "date": "c. 1270-1260 BC",
+     "view": "Late date: links the store city Raamses (Exod 1:11) to Ramesses II (e.g. K. A. Kitchen, On the Reliability of the Old Testament, 2003).",
+     "refs": [
+      "Exod.1.11"
+     ]
+    }
+   ]
+  },
+  {
+   "match": "birth of jesus",
+   "from": -6,
+   "to": -1,
+   "views": [
+    {
+     "date": "c. 6-4 BC",
+     "view": "Before Herod the Great's death, dated 4 BC from Josephus (e.g. Emil Schürer).",
+     "refs": [
+      "Matt.2.1"
+     ]
+    },
+    {
+     "date": "c. 3-2 BC",
+     "view": "Herod died in 1 BC, allowing a later birth (W. E. Filmer, Journal of Theological Studies, 1966).",
+     "refs": [
+      "Luke.2.1"
+     ]
+    }
+   ]
+  },
+  {
+   "match": "crucifixion",
+   "from": 30,
+   "to": 33,
+   "views": [
+    {
+     "date": "AD 30",
+     "view": "Friday 14 Nisan AD 30 (favoured by Raymond E. Brown, The Death of the Messiah, 1994).",
+     "refs": [
+      "John.19.14"
+     ]
+    },
+    {
+     "date": "AD 33",
+     "view": "Friday 14 Nisan AD 33 (C. J. Humphreys and W. G. Waddington, Nature, 1983).",
+     "refs": [
+      "Luke.3.1"
+     ]
+    }
+   ]
+  }
+ ]
+}

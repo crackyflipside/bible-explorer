@@ -1,0 +1,230 @@
+[
+ {
+  "id": "hesed",
+  "q": "Do a word study on hesed.",
+  "gold": [
+   "Exod.34.6",
+   "Ps.136.1",
+   "Mic.6.8",
+   "Lam.3.22",
+   "Ruth.1.8",
+   "Hos.6.6",
+   "Ps.23.6",
+   "Exod.20.6"
+  ]
+ },
+ {
+  "id": "melchizedek",
+  "q": "Who was Melchizedek and what does Hebrews say about him?",
+  "gold": [
+   "Gen.14.18",
+   "Gen.14.20",
+   "Ps.110.4",
+   "Heb.5.6",
+   "Heb.6.20",
+   "Heb.7.1",
+   "Heb.7.3",
+   "Heb.7.17"
+  ]
+ },
+ {
+  "id": "acts13-14",
+  "q": "Trace the itinerary of Paul and Barnabas in Acts 13-14.",
+  "gold": [
+   "Acts.13.4",
+   "Acts.13.5",
+   "Acts.13.6",
+   "Acts.13.13",
+   "Acts.13.14",
+   "Acts.13.51",
+   "Acts.14.6",
+   "Acts.14.21",
+   "Acts.14.25",
+   "Acts.14.26"
+  ]
+ },
+ {
+  "id": "isa53-nt",
+  "q": "Where does the New Testament quote Isaiah 53?",
+  "gold": [
+   "Matt.8.17",
+   "Luke.22.37",
+   "John.12.38",
+   "Acts.8.32",
+   "Rom.10.16",
+   "1Pet.2.22",
+   "1Pet.2.24"
+  ]
+ },
+ {
+  "id": "sons-jacob",
+  "q": "Who were the sons of Jacob and who were their mothers?",
+  "gold": [
+   "Gen.35.22",
+   "Gen.35.23",
+   "Gen.35.24",
+   "Gen.35.25",
+   "Gen.35.26",
+   "Gen.29.32",
+   "Gen.30.6",
+   "Gen.35.18"
+  ]
+ },
+ {
+  "id": "resurrection-harmony",
+  "q": "Harmonize the resurrection accounts in the four Gospels.",
+  "gold": [
+   "Matt.28.1",
+   "Mark.16.2",
+   "Luke.24.1",
+   "John.20.1",
+   "Matt.28.6",
+   "Mark.16.6",
+   "Luke.24.6",
+   "John.20.11"
+  ]
+ },
+ {
+  "id": "agape-phileo",
+  "q": "What is the difference between agape and phileo in John 21?",
+  "gold": [
+   "John.21.15",
+   "John.21.16",
+   "John.21.17"
+  ]
+ },
+ {
+  "id": "romans9",
+  "q": "What is Paul's argument in Romans 9 about God's choice?",
+  "gold": [
+   "Rom.9.6",
+   "Rom.9.11",
+   "Rom.9.13",
+   "Rom.9.15",
+   "Rom.9.16",
+   "Rom.9.18",
+   "Rom.9.21",
+   "Rom.9.22"
+  ]
+ },
+ {
+  "id": "hebrews-priest",
+  "q": "What does Hebrews teach about Jesus as high priest?",
+  "gold": [
+   "Heb.2.17",
+   "Heb.4.14",
+   "Heb.4.15",
+   "Heb.5.5",
+   "Heb.7.26",
+   "Heb.8.1",
+   "Heb.9.11"
+  ]
+ },
+ {
+  "id": "paul-conversion",
+  "q": "Compare the accounts of Paul's conversion on the Damascus road.",
+  "gold": [
+   "Acts.9.3",
+   "Acts.9.4",
+   "Acts.22.6",
+   "Acts.22.7",
+   "Acts.26.13",
+   "Acts.26.14"
+  ]
+ },
+ {
+  "id": "ps23-translations",
+  "q": "How do the translations render Psalm 23:4?",
+  "gold": [
+   "Ps.23.4"
+  ]
+ },
+ {
+  "id": "joseph-timeline",
+  "q": "Give a timeline of Joseph's life in Genesis.",
+  "gold": [
+   "Gen.37.2",
+   "Gen.37.28",
+   "Gen.39.1",
+   "Gen.41.46",
+   "Gen.45.4",
+   "Gen.50.26"
+  ]
+ },
+ {
+  "id": "forgiveness",
+  "q": "What does the Bible teach about forgiving others?",
+  "gold": [
+   "Matt.6.14",
+   "Matt.6.15",
+   "Matt.18.22",
+   "Eph.4.32",
+   "Col.3.13",
+   "Luke.17.4",
+   "Mark.11.25"
+  ]
+ },
+ {
+  "id": "shalom",
+  "q": "What does the Hebrew word shalom mean?",
+  "gold": [
+   "Num.6.26",
+   "Isa.9.6",
+   "Isa.26.3",
+   "Ps.29.11",
+   "Judg.6.24"
+  ]
+ },
+ {
+  "id": "ruth-david",
+  "q": "How is Ruth connected to King David?",
+  "gold": [
+   "Ruth.4.13",
+   "Ruth.4.17",
+   "Ruth.4.22",
+   "Matt.1.5"
+  ]
+ },
+ {
+  "id": "ps22-nt",
+  "q": "Which New Testament passages quote Psalm 22?",
+  "gold": [
+   "Matt.27.46",
+   "Mark.15.34",
+   "John.19.24",
+   "Heb.2.12",
+   "Matt.27.35"
+  ]
+ },
+ {
+  "id": "map-distance",
+  "q": "How far is Bethlehem from Jerusalem?",
+  "gold": [
+   "Mic.5.2",
+   "Matt.2.1",
+   "Luke.2.4",
+   "Luke.2.15"
+  ]
+ },
+ {
+  "id": "map-shipwreck",
+  "q": "Where was Paul shipwrecked on his voyage to Rome, and where did the ship stop on the way?",
+  "gold": [
+   "Acts.27.8",
+   "Acts.27.41",
+   "Acts.28.1",
+   "Acts.27.3",
+   "Acts.27.5"
+  ]
+ },
+ {
+  "id": "map-sinai",
+  "q": "Where was Mount Sinai? Show it on the map.",
+  "gold": [
+   "Exod.19.1",
+   "Exod.19.20",
+   "Gal.4.25",
+   "Exod.3.1"
+  ]
+ }
+]

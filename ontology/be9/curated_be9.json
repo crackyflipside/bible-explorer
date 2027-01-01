@@ -1,0 +1,213 @@
+{
+ "_note": "BE-9 hand-checked link corrections for the new sources (applied by linker.py). Each has a reason.",
+ "links": [
+  [
+   "schaffd",
+   "Sin (2)",
+   "place:pelusium",
+   "Checked by hand: Schaff 'Sin (2)' is the Egyptian city Sin = Pelusium (Ezek 30:15-16), not the Wilderness of Sin."
+  ],
+  [
+   "tyndale",
+   "SinPlace",
+   "place:pelusium",
+   "Checked by hand: Tyndale 'Sin (Place)' is the Egyptian city Sin = Pelusium (Ezek 30:15-16), not the Wilderness of Sin."
+  ],
+  [
+   "amtract",
+   "ZEBULUN",
+   "person:zebulun",
+   "Checked by hand: AmTract 'ZEBULUN' starts with Zebulun, the sixth son of Jacob (Gen 30:20), then his tribe."
+  ]
+ ],
+ "reject": [
+  [
+   "cathen",
+   "Thebes (1)",
+   "place:thebes"
+  ],
+  [
+   "cathen",
+   "Titus",
+   "person:titus"
+  ],
+  [
+   "tyndale",
+   "DanielPerson",
+   "person:daniel-975"
+  ],
+  [
+   "tyndale",
+   "JobPerson",
+   "person:job"
+  ],
+  [
+   "schaffd",
+   "Job",
+   "person:job"
+  ],
+  [
+   "tyndale",
+   "Sin",
+   "place:sin"
+  ],
+  [
+   "cathen",
+   "Sin",
+   "place:sin"
+  ],
+  [
+   "schaffd",
+   "Sin",
+   "place:sin"
+  ],
+  [
+   "amtract",
+   "SIN",
+   "place:sin"
+  ],
+  [
+   "tyndale",
+   "Throne",
+   "place:throne"
+  ],
+  [
+   "cathen",
+   "Throne",
+   "place:throne"
+  ],
+  [
+   "schaffd",
+   "Throne",
+   "place:throne"
+  ],
+  [
+   "amtract",
+   "THRONE",
+   "place:throne"
+  ],
+  [
+   "cathen",
+   "Chalcis",
+   "place:chalcis"
+  ],
+  [
+   "cathen",
+   "Nicopolis (1)",
+   "place:nicopolis"
+  ],
+  [
+   "schaffd",
+   "Sin (2)",
+   "place:sin"
+  ],
+  [
+   "tyndale",
+   "SinPlace",
+   "place:sin"
+  ],
+  [
+   "tyndale",
+   "BaalIdol",
+   "place:baal"
+  ],
+  [
+   "schaffd",
+   "Baal",
+   "place:baal"
+  ],
+  [
+   "schaffd",
+   "Baal (2)",
+   "place:baal"
+  ],
+  [
+   "amtract",
+   "BAAL",
+   "place:baal"
+  ],
+  [
+   "cathen",
+   "Ama",
+   "place:ama"
+  ],
+  [
+   "amtract",
+   "ZEBULUN",
+   "place:zebulun"
+  ],
+  [
+   "cathen",
+   "Samson (2)",
+   "person:samson"
+  ],
+  [
+   "cathen",
+   "Hierapolis (1)",
+   "place:hierapolis"
+  ],
+  [
+   "cathen",
+   "Revelation",
+   "book:Rev"
+  ],
+  [
+   "schaffd",
+   "Ephah (2)",
+   "place:ephah"
+  ],
+  [
+   "schaffd",
+   "Gedor",
+   "place:gedor-2"
+  ],
+  [
+   "schaffd",
+   "Gedor",
+   "place:gedor-3"
+  ],
+  [
+   "schaffd",
+   "Gedor",
+   "place:gedor-4"
+  ],
+  [
+   "schaffd",
+   "Gareb",
+   "place:gareb"
+  ]
+ ],
+ "reject_reasons": {
+  "cathen|Thebes (1)|place:thebes": "CE 'Thebes (1)' is the Greek Thebes (Boeotia, Cadmus, Oedipus); the ontology place:thebes is the Egyptian Thebes (No-Amon). CE 'Thebes (2)' is the Egyptian one and stays linked.",
+  "cathen|Titus|person:titus": "CE 'Titus' is the Roman Emperor Titus (79-81), not Paul's co-worker Titus (the ontology person:titus).",
+  "tyndale|DanielPerson|person:daniel-975": "Tyndale 'Daniel (Person)' lists David's second son first (1 Chr 3:1) and then the prophet; the ontology person:daniel-975 is the prophet Daniel.",
+  "tyndale|JobPerson|person:job": "Tyndale 'Job (Person)' is the KJV form of Iob, Issachar's son (Gen 46:13), not Job of the book of Job.",
+  "schaffd|Job|person:job": "Schaff 'Job' is the son of Issachar (Gen 46:13; Jashub), not Job of the book of Job.",
+  "tyndale|Sin|place:sin": "Tyndale 'Sin' is about the concept of sin (evildoing against God), not the Wilderness of Sin (place:sin).",
+  "cathen|Sin|place:sin": "CE 'Sin' is a theological article on sin (mortal/venial), not the Wilderness of Sin.",
+  "schaffd|Sin|place:sin": "Schaff 'Sin' is about sin as transgression; the Egyptian city is Schaff 'Sin (2)'.",
+  "amtract|SIN|place:sin": "AmTract 'SIN' is about sin as disobedience to God's law, not the Wilderness of Sin.",
+  "tyndale|Throne|place:throne": "Tyndale 'Throne' is about the throne as a symbol of kingship, not the Hall of the Throne (1 Kgs 7:7).",
+  "cathen|Throne|place:throne": "CE 'Throne' is about the bishop's throne in a church, not a Bible place.",
+  "schaffd|Throne|place:throne": "Schaff 'Throne' is about the throne as a royal seat, not the Hall of the Throne.",
+  "amtract|THRONE|place:throne": "AmTract 'THRONE' is about the throne as an emblem of kingship (Solomon's throne), not the Hall of the Throne.",
+  "cathen|Chalcis|place:chalcis": "CE 'Chalcis' is Chalcis on Euboea (Greece); the ontology place:chalcis is identified with Anjar in Lebanon.",
+  "cathen|Nicopolis (1)|place:nicopolis": "CE 'Nicopolis (1)' is Nicopolis in Armenia (founded by Pompey); the ontology place:nicopolis is the Epirus city (Titus 3:12). CE 'Nicopolis (3)' is the Epirus one and stays linked.",
+  "schaffd|Sin (2)|place:sin": "Schaff 'Sin (2)' is the Egyptian city Sin = Pelusium (Ezek 30:15-16), not the Wilderness of Sin.",
+  "tyndale|SinPlace|place:sin": "Tyndale 'Sin (Place)' is the Egyptian city Sin = Pelusium (Ezek 30:15-16), not the Wilderness of Sin.",
+  "tyndale|BaalIdol|place:baal": "Tyndale 'Baal (Idol)' is about the Canaanite god Baal, not the place Baal (Bealoth).",
+  "schaffd|Baal|place:baal": "Schaff 'Baal' is about the Canaanite/Phoenician god Baal (Bel), not the place.",
+  "schaffd|Baal (2)|place:baal": "Schaff 'Baal (2)' is about two men named Baal (Reubenite, Benjamite), not the place.",
+  "amtract|BAAL|place:baal": "AmTract 'BAAL' is about the Phoenician idol Baal, not the place.",
+  "cathen|Ama|place:ama": "CE 'Ama' is about the honorific title 'Ama/Amma' (mother, abbess) and a liturgical wine vessel, not the place Ama.",
+  "amtract|ZEBULUN|place:zebulun": "AmTract 'ZEBULUN' starts with Zebulun the son of Jacob (then his tribe and its territory); link to the person instead.",
+  "cathen|Samson (2)|person:samson": "CE 'Samson (2)' is Samson, Abbot of St Edmunds (1135-1211), not the biblical Samson.",
+  "cathen|Hierapolis (1)|place:hierapolis": "CE 'Hierapolis (1)' is Hierapolis/Mabog on the Euphrates (Syria); the ontology place:hierapolis is the Phrygian Hierapolis of Col 4:13. CE 'Hierapolis (2)' is the Phrygian one.",
+  "cathen|Revelation|book:Rev": "CE 'Revelation' is a theological article on the concept of divine revelation, not the Book of Revelation.",
+  "schaffd|Ephah (2)|place:ephah": "Schaff 'Ephah (2)' is about the ephah, a dry measure, not a place (place:ephah is in Isa 60:6).",
+  "schaffd|Gedor|place:gedor-2": "Schaff 'Gedor' is about people in the genealogies of Judah and Benjamin; the towns are in Schaff 'Gedor (2)'.",
+  "schaffd|Gedor|place:gedor-3": "Schaff 'Gedor' is about people in the genealogies of Judah and Benjamin; the towns are in Schaff 'Gedor (2)'.",
+  "schaffd|Gedor|place:gedor-4": "Schaff 'Gedor' is about people in the genealogies of Judah and Benjamin; the towns are in Schaff 'Gedor (2)'.",
+  "schaffd|Gareb|place:gareb": "Schaff 'Gareb' is only about Gareb, one of David's warriors (2 Sam 23:38; 1 Chr 11:40), not the hill Gareb (Jer 31:39). Found in the seed-95 spot check. Schaff's link to person:gareb stays."
+ }
+}

@@ -1,0 +1,20 @@
+import { spawn } from 'node:child_process'; import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path';
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+const prof = fs.mkdtempSync(path.join(os.tmpdir(), 'bshoot-'));
+const chrome = spawn('google-chrome', ['--headless=new', '--no-sandbox', '--disable-gpu', '--remote-debugging-port=0', '--user-data-dir=' + prof, '--no-first-run', 'about:blank']);
+let port; for (let i = 0; i < 100 && !port; i++) { await sleep(100); try { port = fs.readFileSync(path.join(prof, 'DevToolsActivePort'), 'utf8').split('\n')[0]; } catch {} }
+const page = (await (await fetch(`http://127.0.0.1:${port}/json/list`)).json()).find(t => t.type === 'page');
+const ws = new WebSocket(page.webSocketDebuggerUrl); await new Promise(r => ws.onopen = r);
+let id = 0; const pending = new Map(); const errors = [];
+ws.onmessage = e => { const m = JSON.parse(e.data); if (m.id && pending.has(m.id)) { pending.get(m.id)(m); pending.delete(m.id); } if (m.method === 'Runtime.exceptionThrown') errors.push(m.params.exceptionDetails?.exception?.description); };
+const send = (method, params = {}) => new Promise(r => { const i = ++id; pending.set(i, r); ws.send(JSON.stringify({ id: i, method, params })); });
+const ev = async x => { const r = await send('Runtime.evaluate', { expression: x, awaitPromise: true, returnByValue: true }); if (r.result?.exceptionDetails) errors.push(r.result.exceptionDetails.exception?.description); return r.result?.result?.value; };
+await send('Runtime.enable'); await send('Page.enable');
+await send('Emulation.setDeviceMetricsOverride', { width: 1600, height: 950, deviceScaleFactor: 1, mobile: false });
+await send('Page.navigate', { url: 'http://127.0.0.1:8797/#ref=Acts%2027' }); await sleep(4000);
+await ev('document.querySelector("#map-btn").click()'); await sleep(4000);
+console.log(await ev(`(()=>{const h=document.querySelector('#map-resize'); const b=h.getBoundingClientRect(); const e=document.elementFromPoint(b.left+b.width/2, b.top+300); return JSON.stringify({rect:[b.left,b.top,b.width,b.height], at: e && (e.id||e.className), resizeObj: !!window.BEMap, helper: !!window.BEResize})})()`));
+console.log(await ev(`(()=>{const h=document.querySelector('#ask-resize'); const b=h.getBoundingClientRect(); const e=document.elementFromPoint(b.left+b.width/2, b.top+b.height/2); return JSON.stringify({askRect:[b.left,b.top,b.width,b.height], at: e && (e.id||e.className)})})()`));
+console.log(await ev(`getComputedStyle(document.querySelector('#map-resize')).pointerEvents + ' z=' + getComputedStyle(document.querySelector('#map-resize')).zIndex`));
+if (errors.length) console.log('errors', errors);
+ws.close(); chrome.kill(); process.exit(0);

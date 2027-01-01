@@ -1,0 +1,115 @@
+{
+ "_about": "BE-23 theme seed verses: a short hand-curated list of commonly cited verses per theme, used only as retrieval candidates (the model still cites only what it is given). App data, not a statement of doctrine.",
+ "salvation": {
+  "match": "\\b(saved|salvation|save (?:us|me|them|a person|sinners)|born again|eternal life|justif\\w*|redeem\\w*|redemption)\\b",
+  "verses": [
+   "Rom.3.23",
+   "Rom.3.24",
+   "Rom.6.23",
+   "John.3.16",
+   "John.5.24",
+   "Eph.2.8",
+   "Eph.2.9",
+   "Eph.2.5",
+   "Titus.3.5",
+   "Rom.10.9",
+   "Rom.5.8",
+   "Acts.4.12",
+   "Rom.5.1",
+   "John.1.12",
+   "Acts.16.31"
+  ]
+ },
+ "assurance": {
+  "match": "\\b(assurance|assured|sure (?:of|that)|eternal security|lose (?:my|their|his|her|your) salvation|once saved|persever\\w*|kept by)\\b",
+  "verses": [
+   "Rom.8.28",
+   "Rom.8.29",
+   "Rom.8.30",
+   "Rom.8.38",
+   "Rom.8.39",
+   "Phil.1.6",
+   "1John.5.13",
+   "John.10.28",
+   "John.10.29",
+   "1John.3.2",
+   "Jude.1.24"
+  ]
+ },
+ "grace": {
+  "match": "\\b(grace|unmerited|undeserved favou?r)\\b",
+  "verses": [
+   "Eph.2.8",
+   "Rom.3.24",
+   "Titus.2.11",
+   "2Cor.12.9",
+   "Rom.5.20",
+   "Rom.11.6",
+   "John.1.16",
+   "Heb.4.16"
+  ]
+ },
+ "faith": {
+  "match": "\\b(faith|believ\\w*|trust in god)\\b",
+  "verses": [
+   "Heb.11.1",
+   "Heb.11.6",
+   "Rom.10.17",
+   "Gal.2.20",
+   "Rom.1.17",
+   "Hab.2.4",
+   "Rom.5.1",
+   "Jas.2.17"
+  ]
+ },
+ "love": {
+  "match": "\\b(love of god|god'?s love|love one another|what is love)\\b",
+  "verses": [
+   "1Cor.13.4",
+   "1John.4.8",
+   "John.13.34",
+   "1Cor.13.13",
+   "Rom.5.8",
+   "1John.4.19",
+   "Matt.22.37",
+   "Matt.22.39"
+  ]
+ },
+ "prayer": {
+  "match": "\\b(pray|prayer|praying)\\b",
+  "verses": [
+   "Phil.4.6",
+   "Phil.4.7",
+   "Matt.6.9",
+   "1Thess.5.17",
+   "Jas.5.16",
+   "Matt.7.7",
+   "1John.5.14",
+   "Luke.18.1"
+  ]
+ },
+ "holy-spirit": {
+  "match": "\\b(holy spirit|holy ghost)\\b",
+  "verses": [
+   "John.14.26",
+   "Acts.1.8",
+   "Gal.5.22",
+   "Gal.5.23",
+   "Rom.8.26",
+   "1Cor.6.19",
+   "John.16.13",
+   "Acts.2.38"
+  ]
+ },
+ "repentance": {
+  "match": "\\b(repent\\w*)\\b",
+  "verses": [
+   "Acts.3.19",
+   "Acts.2.38",
+   "2Pet.3.9",
+   "Luke.15.7",
+   "2Cor.7.10",
+   "Matt.4.17"
+  ]
+ }
+}

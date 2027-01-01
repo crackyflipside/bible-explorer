@@ -1,0 +1,363 @@
+[
+ {
+  "id": "hesed",
+  "mode": "word_study",
+  "before": "0/8",
+  "after": "6/8",
+  "b": 0.0,
+  "a": 0.75,
+  "missing": [
+   "Ps.136.1",
+   "Ruth.1.8"
+  ],
+  "tokens_before": 555,
+  "tokens_after": 4974,
+  "kinds": {
+   "word": 1,
+   "verse": 39,
+   "note": 3
+  },
+  "ms": 442
+ },
+ {
+  "id": "melchizedek",
+  "mode": "topical",
+  "before": "3/8",
+  "after": "6/8",
+  "b": 0.375,
+  "a": 0.75,
+  "missing": [
+   "Gen.14.20",
+   "Heb.7.3"
+  ],
+  "tokens_before": 566,
+  "tokens_after": 2024,
+  "kinds": {
+   "fact": 1,
+   "verse": 12,
+   "note": 5
+  },
+  "ms": 168
+ },
+ {
+  "id": "acts13-14",
+  "mode": "timeline",
+  "before": "4/10",
+  "after": "10/10",
+  "b": 0.4,
+  "a": 1.0,
+  "missing": [],
+  "tokens_before": 3372,
+  "tokens_after": 5971,
+  "kinds": {
+   "fact": 3,
+   "verse": 54,
+   "note": 3
+  },
+  "ms": 6608
+ },
+ {
+  "id": "isa53-nt",
+  "mode": "passage",
+  "before": "2/7",
+  "after": "7/7",
+  "b": 0.2857142857142857,
+  "a": 1.0,
+  "missing": [],
+  "tokens_before": 3395,
+  "tokens_after": 4188,
+  "kinds": {
+   "fact": 12,
+   "verse": 37,
+   "note": 5
+  },
+  "ms": 330
+ },
+ {
+  "id": "sons-jacob",
+  "mode": "topical",
+  "before": "0/8",
+  "after": "5/8",
+  "b": 0.0,
+  "a": 0.625,
+  "missing": [
+   "Gen.29.32",
+   "Gen.30.6",
+   "Gen.35.18"
+  ],
+  "tokens_before": 579,
+  "tokens_after": 5953,
+  "kinds": {
+   "fact": 2,
+   "verse": 53,
+   "note": 5,
+   "article": 2
+  },
+  "ms": 310
+ },
+ {
+  "id": "resurrection-harmony",
+  "mode": "harmony",
+  "before": "0/8",
+  "after": "7/8",
+  "b": 0.0,
+  "a": 0.875,
+  "missing": [
+   "John.20.11"
+  ],
+  "tokens_before": 564,
+  "tokens_after": 5373,
+  "kinds": {
+   "fact": 3,
+   "verse": 66,
+   "note": 4,
+   "article": 1
+  },
+  "ms": 878
+ },
+ {
+  "id": "agape-phileo",
+  "mode": "word_study",
+  "before": "0/3",
+  "after": "3/3",
+  "b": 0.0,
+  "a": 1.0,
+  "missing": [],
+  "tokens_before": 3361,
+  "tokens_after": 5436,
+  "kinds": {
+   "word": 3,
+   "verse": 48,
+   "note": 3
+  },
+  "ms": 310
+ },
+ {
+  "id": "romans9",
+  "mode": "passage",
+  "before": "2/8",
+  "after": "8/8",
+  "b": 0.25,
+  "a": 1.0,
+  "missing": [],
+  "tokens_before": 3150,
+  "tokens_after": 6024,
+  "kinds": {
+   "fact": 13,
+   "verse": 51,
+   "note": 5,
+   "article": 1
+  },
+  "ms": 397
+ },
+ {
+  "id": "hebrews-priest",
+  "mode": "topical",
+  "before": "0/7",
+  "after": "7/7",
+  "b": 0.0,
+  "a": 1.0,
+  "missing": [],
+  "tokens_before": 618,
+  "tokens_after": 5916,
+  "kinds": {
+   "fact": 1,
+   "verse": 49,
+   "note": 5,
+   "article": 2
+  },
+  "ms": 227
+ },
+ {
+  "id": "paul-conversion",
+  "mode": "harmony",
+  "before": "0/6",
+  "after": "5/6",
+  "b": 0.0,
+  "a": 0.8333333333333334,
+  "missing": [
+   "Acts.26.13"
+  ],
+  "tokens_before": 462,
+  "tokens_after": 6392,
+  "kinds": {
+   "fact": 4,
+   "verse": 58,
+   "note": 4,
+   "article": 1
+  },
+  "ms": 2871
+ },
+ {
+  "id": "ps23-translations",
+  "mode": "compare",
+  "before": "1/1",
+  "after": "1/1",
+  "b": 1.0,
+  "a": 1.0,
+  "missing": [],
+  "tokens_before": 1153,
+  "tokens_after": 333,
+  "kinds": {
+   "verse": 1,
+   "note": 2
+  },
+  "ms": 11
+ },
+ {
+  "id": "joseph-timeline",
+  "mode": "timeline",
+  "before": "0/6",
+  "after": "3/6",
+  "b": 0.0,
+  "a": 0.5,
+  "missing": [
+   "Gen.41.46",
+   "Gen.45.4",
+   "Gen.50.26"
+  ],
+  "tokens_before": 551,
+  "tokens_after": 5868,
+  "kinds": {
+   "fact": 2,
+   "verse": 56,
+   "note": 3
+  },
+  "ms": 2017
+ },
+ {
+  "id": "forgiveness",
+  "mode": "topical",
+  "before": "3/7",
+  "after": "6/7",
+  "b": 0.42857142857142855,
+  "a": 0.8571428571428571,
+  "missing": [
+   "Matt.18.22"
+  ],
+  "tokens_before": 693,
+  "tokens_after": 4295,
+  "kinds": {
+   "verse": 48,
+   "note": 5,
+   "article": 2
+  },
+  "ms": 83
+ },
+ {
+  "id": "shalom",
+  "mode": "word_study",
+  "before": "0/5",
+  "after": "4/5",
+  "b": 0.0,
+  "a": 0.8,
+  "missing": [
+   "Judg.6.24"
+  ],
+  "tokens_before": 699,
+  "tokens_after": 5384,
+  "kinds": {
+   "word": 3,
+   "verse": 41,
+   "note": 3
+  },
+  "ms": 179
+ },
+ {
+  "id": "ruth-david",
+  "mode": "topical",
+  "before": "1/4",
+  "after": "4/4",
+  "b": 0.25,
+  "a": 1.0,
+  "missing": [],
+  "tokens_before": 637,
+  "tokens_after": 5517,
+  "kinds": {
+   "fact": 2,
+   "verse": 43,
+   "note": 5,
+   "article": 2
+  },
+  "ms": 250
+ },
+ {
+  "id": "ps22-nt",
+  "mode": "passage",
+  "before": "2/5",
+  "after": "5/5",
+  "b": 0.4,
+  "a": 1.0,
+  "missing": [],
+  "tokens_before": 3217,
+  "tokens_after": 5357,
+  "kinds": {
+   "fact": 11,
+   "verse": 55,
+   "note": 5,
+   "article": 1
+  },
+  "ms": 340
+ },
+ {
+  "id": "map-distance",
+  "mode": "topical",
+  "before": "1/4",
+  "after": "2/4",
+  "b": 0.25,
+  "a": 0.5,
+  "missing": [
+   "Luke.2.15",
+   "Mic.5.2"
+  ],
+  "tokens_before": 449,
+  "tokens_after": 5698,
+  "kinds": {
+   "fact": 2,
+   "verse": 45,
+   "note": 5,
+   "article": 2
+  },
+  "ms": 228
+ },
+ {
+  "id": "map-shipwreck",
+  "mode": "timeline",
+  "before": "0/5",
+  "after": "4/5",
+  "b": 0.0,
+  "a": 0.8,
+  "missing": [
+   "Acts.27.41"
+  ],
+  "tokens_before": 736,
+  "tokens_after": 5883,
+  "kinds": {
+   "fact": 3,
+   "verse": 53,
+   "note": 3
+  },
+  "ms": 5100
+ },
+ {
+  "id": "map-sinai",
+  "mode": "topical",
+  "before": "0/4",
+  "after": "2/4",
+  "b": 0.0,
+  "a": 0.5,
+  "missing": [
+   "Exod.19.1",
+   "Exod.3.1"
+  ],
+  "tokens_before": 639,
+  "tokens_after": 5061,
+  "kinds": {
+   "fact": 1,
+   "verse": 49,
+   "note": 5,
+   "article": 2
+  },
+  "ms": 108
+ }
+]
