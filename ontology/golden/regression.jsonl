@@ -1,0 +1,54 @@
+{"id": "r01a", "audit": "#54", "check": "edge", "rel": "prefigures", "src": "person:john-the-baptist", "dst": "person:elijah-1131", "expect": false}
+{"id": "r01b", "audit": "#54", "check": "edge", "rel": "prefigures", "src": "person:elijah-1131", "dst": "person:john-the-baptist", "expect": true}
+{"id": "r02", "audit": "#59", "check": "edge", "rel": "prefigures", "src": "person:abraham", "dst": "person:jesus-christ", "expect": false}
+{"id": "r02b", "audit": "#59", "check": "edge", "rel": "prefigures", "src": "person:isaac", "dst": "person:jesus-christ", "expect": true}
+{"id": "r03a", "audit": "#77", "check": "edge", "rel": "participant_in", "src": "person:simon-peter", "dst": "event:chloes-report", "expect": false}
+{"id": "r03b", "audit": "#77", "check": "edge", "rel": "mentions", "src": "event:chloes-report", "dst": "person:simon-peter", "expect": true}
+{"id": "r04a", "audit": "#83", "check": "edge", "rel": "prefigures", "src": "verse:Deut.24.1", "dst": "verse:Matt.19.3", "expect": false}
+{"id": "r04b", "audit": "#83", "check": "edge", "rel": "cross_references", "src": "verse:Deut.24.1", "dst": "verse:Matt.19.3", "expect": true}
+{"id": "r05a", "audit": "4a", "check": "edge", "rel": "participant_in", "src": "person:herod", "dst": "event:peter-freed-from-prison", "expect": false}
+{"id": "r05b", "audit": "4a", "check": "edge", "rel": "participant_in", "src": "person:herod-agrippa-i", "dst": "event:peter-freed-from-prison", "expect": true}
+{"id": "r06a", "audit": "4a", "check": "edge", "rel": "succeeded_by", "src": "person:ahab-113", "dst": "person:ahaziah-121", "expect": false}
+{"id": "r06b", "audit": "4a", "check": "edge", "rel": "succeeded_by", "src": "person:ahab-113", "dst": "person:ahaziah-120", "expect": true}
+{"id": "r07a", "audit": "4a", "check": "edge", "rel": "succeeded_by", "src": "person:jehoshaphat-808", "dst": "person:joram-804", "expect": false}
+{"id": "r07b", "audit": "4a", "check": "edge", "rel": "succeeded_by", "src": "person:jehoshaphat-808", "dst": "person:jehoram-803", "expect": true}
+{"id": "r08a", "audit": "4a", "check": "edge", "rel": "succeeded_by", "src": "person:jehu-817", "dst": "person:ahaziah-121", "expect": false}
+{"id": "r08b", "audit": "4a", "check": "edge", "rel": "succeeded_by", "src": "person:jehu-817", "dst": "person:jehoahaz-784", "expect": true}
+{"id": "r09a", "audit": "4a", "check": "edge", "rel": "participant_in", "src": "person:pharaoh-of-the-exodus", "dst": "event:israel-oppressed-in-egypt", "expect": false}
+{"id": "r09b", "audit": "4a", "check": "edge", "rel": "participant_in", "src": "person:pharaoh-2330", "dst": "event:israel-oppressed-in-egypt", "expect": true}
+{"id": "r10", "audit": "4e.2", "check": "count", "rel": "prefigures", "src": "person:melchisedec", "dst": "person:jesus-christ", "n": 1, "expect": true}
+{"id": "r11a", "audit": "4b", "check": "edge", "rel": "uses_divine_name", "src": "verse:John.6.42", "dst": "divine:pater", "expect": false}
+{"id": "r11b", "audit": "4b", "check": "edge", "rel": "uses_divine_name", "src": "verse:John.8.44", "dst": "divine:pater", "expect": false}
+{"id": "r11c", "audit": "4b", "check": "edge", "rel": "uses_divine_name", "src": "verse:Matt.4.21", "dst": "divine:pater", "expect": false}
+{"id": "r11d", "audit": "4b", "check": "edge", "rel": "uses_divine_name", "src": "verse:Eph.6.2", "dst": "divine:pater", "expect": false}
+{"id": "r11e", "audit": "4b", "check": "edge", "rel": "uses_divine_name", "src": "verse:Acts.13.36", "dst": "divine:pater", "expect": false}
+{"id": "r11f", "audit": "4b", "check": "edge", "rel": "uses_divine_name", "src": "verse:1Kgs.11.33", "dst": "divine:elohim", "expect": false}
+{"id": "r11g", "audit": "4b", "check": "edge", "rel": "uses_divine_name", "src": "verse:Acts.19.37", "dst": "divine:theos", "expect": false}
+{"id": "r11h", "audit": "4b", "check": "edge", "rel": "uses_divine_name", "src": "verse:Phil.3.19", "dst": "divine:theos", "expect": false}
+{"id": "r11i", "audit": "4b", "check": "edge", "rel": "uses_divine_name", "src": "verse:Acts.14.11", "dst": "divine:theos", "expect": false}
+{"id": "r12a", "audit": "4b", "check": "edge", "rel": "uses_divine_name", "src": "verse:Matt.6.9", "dst": "divine:pater", "expect": true}
+{"id": "r12b", "audit": "4b", "check": "edge", "rel": "uses_divine_name", "src": "verse:John.3.16", "dst": "divine:theos", "expect": true}
+{"id": "r12c", "audit": "4b", "check": "edge", "rel": "uses_divine_name", "src": "verse:Matt.4.7", "dst": "divine:kyrios", "expect": true}
+{"id": "r12d", "audit": "4b", "check": "edge", "rel": "uses_divine_name", "src": "verse:Gen.1.1", "dst": "divine:elohim", "expect": true}
+{"id": "r13a", "audit": "4c", "check": "mention_ref", "rel": "mentions", "dst": "person:ephraim", "osis": "Hos.4.17", "expect": false}
+{"id": "r13b", "audit": "4c", "check": "mention_ref", "rel": "mentions", "dst": "group:kingdom-of-israel", "osis": "Hos.4.17", "expect": true}
+{"id": "r13c", "audit": "4c", "check": "occurs", "src": "person:judah-patriarch", "osis": "Exod.31.2", "expect": false}
+{"id": "r13d", "audit": "4c", "check": "occurs", "src": "group:tribe-of-judah", "osis": "Exod.31.2", "expect": true}
+{"id": "r13e", "audit": "4c", "check": "occurs", "src": "person:judah-patriarch", "osis": "Gen.38.1", "expect": true}
+{"id": "r13f", "audit": "4c", "check": "object", "obj": "group:tribe-of-ephraim", "type": "Group", "expect": true}
+{"id": "r13g", "audit": "4c", "check": "object", "obj": "group:tribe-of-manasseh", "type": "Group", "expect": true}
+{"id": "r13h", "audit": "4c", "check": "object", "obj": "group:kingdom-of-judah", "type": "Group", "expect": true}
+{"id": "r14a", "audit": "4d", "check": "occurs", "src": "person:caleb-537", "osis": "1Chr.2.46", "expect": false}
+{"id": "r14b", "audit": "4d", "check": "prop", "rel": "same_as", "src": "person:caleb-538", "dst": "person:caleb-537", "key": "status", "value": "disputed", "expect": true}
+{"id": "r14c", "audit": "4d", "check": "occurs", "src": "person:james-brother-of-jesus", "osis": "Mark.15.40", "expect": false}
+{"id": "r14d", "audit": "4d", "check": "prop", "rel": "same_as", "src": "person:james-the-less", "dst": "person:james-brother-of-jesus", "key": "status", "value": "disputed", "expect": true}
+{"id": "r15a", "audit": "4e.1", "check": "prop", "rel": "author_of", "src": "person:paul", "dst": "chapter:Heb.1", "key": "status", "value": "disputed", "expect": true}
+{"id": "r15b", "audit": "4e.1", "check": "prop", "rel": "author_of", "src": "person:moses", "dst": "chapter:Job.1", "key": "status", "value": "disputed", "expect": true}
+{"id": "r15c", "audit": "4e.1", "check": "prop", "rel": "author_of", "src": "person:moses", "dst": "chapter:Deut.34", "key": "status", "value": "disputed", "expect": true}
+{"id": "r15d", "audit": "4e.1", "check": "prop", "rel": "author_of", "src": "person:jeremiah-853", "dst": "chapter:1Kgs.1", "key": "status", "value": "disputed", "expect": true}
+{"id": "r16a", "audit": "4f", "check": "edge", "rel": "quotes", "src": "verse:Rom.9.26", "dst": "verse:Hos.2.1", "expect": false}
+{"id": "r16b", "audit": "4f", "check": "edge", "rel": "quotes", "src": "verse:Rom.9.26", "dst": "verse:Hos.1.10", "expect": true}
+{"id": "r16c", "audit": "4f", "check": "edge", "rel": "quotes", "src": "verse:1Cor.1.31", "dst": "verse:Jer.9.24", "expect": true}
+{"id": "r16d", "audit": "4f", "check": "edge", "rel": "quotes", "src": "verse:1Cor.3.19", "dst": "verse:Job.5.13", "expect": true}
+{"id": "r16e", "audit": "4f", "check": "prop", "rel": "quotes", "src": "verse:Acts.2.17", "dst": "verse:Joel.2.28", "key": "ot_end", "value": "Joel.2.32", "expect": true}
+{"id": "r17", "audit": "4g", "check": "edge_ref", "rel": "member_of", "src": "person:darius-980", "dst": "group:persians", "osis": "Dan.5.31", "expect": true}

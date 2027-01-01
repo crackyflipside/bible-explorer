@@ -1,0 +1,53 @@
+{
+ "dictionaries": {
+  "easton": {
+   "entries": 3963,
+   "entries_linked": 1442,
+   "entities_linked": 1476,
+   "refs": 23068
+  },
+  "smith": {
+   "entries": 4639,
+   "entries_linked": 1953,
+   "entities_linked": 1929,
+   "refs": 13954
+  },
+  "isbe": {
+   "entries": 9349,
+   "entries_linked": 2165,
+   "entities_linked": 2108,
+   "refs": 82464
+  },
+  "hitchcock": {
+   "entries": 2616,
+   "entries_linked": 2010,
+   "entities_linked": 3200,
+   "refs": 0
+  },
+  "nave": {
+   "entries": 5322,
+   "entries_linked": 1997,
+   "entities_linked": 2038,
+   "refs": 69147
+  },
+  "torrey": {
+   "entries": 628,
+   "entries_linked": 41,
+   "entities_linked": 42,
+   "refs": 30344
+  }
+ },
+ "wikipedia": {
+  "Event": 118,
+  "Group": 48,
+  "Person": 369,
+  "Place": 912,
+  "Theme": 43
+ },
+ "wikipedia_total": 1490,
+ "wikipedia_methods": {
+  "grok_match": 602,
+  "source_openbible_wikidata": 740,
+  "source_openbible_wikipedia": 148
+ }
+}

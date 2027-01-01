@@ -1,0 +1,84 @@
+{
+ "fix_version": "fix-1.0.0",
+ "by_category": {
+  "specific": 7,
+  "tribe-split": 2218,
+  "disputed-merge": 12,
+  "resolver": 6,
+  "membership-evidence": 899,
+  "divine-names": 4243,
+  "typology": 1296,
+  "authorship": 1192,
+  "chart-versification": 5
+ },
+ "by_category_action": {
+  "authorship/update": 1192,
+  "chart-versification/update": 5,
+  "disputed-merge/add": 3,
+  "disputed-merge/add-object": 1,
+  "disputed-merge/update": 8,
+  "divine-names/add": 612,
+  "divine-names/delete": 163,
+  "divine-names/update": 3468,
+  "membership-evidence/delete-duplicate-after-repoint": 2,
+  "membership-evidence/update": 897,
+  "resolver/update": 6,
+  "specific/add": 1,
+  "specific/delete": 3,
+  "specific/update": 3,
+  "tribe-split/add": 2,
+  "tribe-split/add-alias": 13,
+  "tribe-split/add-object": 4,
+  "tribe-split/delete": 8,
+  "tribe-split/update": 2191,
+  "typology/delete-duplicate-after-repoint": 16,
+  "typology/update": 1280
+ },
+ "tribes": {
+  "open occurs_in tribes": 1031,
+  "open occurs_in israel": 748,
+  "private mentions tribes": 367,
+  "private mentions israel": 31,
+  "private depicts tribes": 22
+ },
+ "resolver": {
+  "checked": 803,
+  "changed": 6,
+  "changed_king_or_succession": 3,
+  "king_or_succession_edges": 27
+ },
+ "membership": {
+  "re-pointed": 298,
+  "unreferenced": 592,
+  "ok-as-is": 20,
+  "anchor-only": 9
+ },
+ "divine_names": {
+  "divine:elohim kept": 2067,
+  "divine:elohim removed": 21,
+  "divine:elohim ambiguous": 2,
+  "divine:theos kept": 1159,
+  "divine:theos removed": 10,
+  "divine:pater kept": 226,
+  "divine:pater removed": 132,
+  "divine:pater ambiguous": 14,
+  "divine:kyrios added": 612
+ },
+ "typology": {
+  "esv typology": 1014,
+  "esv link": 258,
+  "esv contrast": 20,
+  "grok attribution": 4
+ },
+ "authorship": {
+  "traditional": 799,
+  "accepted": 270,
+  "disputed": 123
+ },
+ "chart": {
+  "quoted line is Job 5:13 (parse slip)": 1,
+  "Jer 9:23 is Masoretic numbering (English": 2,
+  "Masoretic -> English numbering": 1,
+  "range end re-derived from label span (3:": 1
+ }
+}

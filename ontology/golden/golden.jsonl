@@ -1,0 +1,140 @@
+{"check": "edge", "rel": "parent_of", "src": "person:abraham", "dst": "person:isaac", "expect": true, "layer": "open", "note": "", "id": "g001"}
+{"check": "edge", "rel": "parent_of", "src": "person:isaac", "dst": "person:jacob-israel", "expect": true, "layer": "open", "note": "", "id": "g002"}
+{"check": "edge", "rel": "parent_of", "src": "person:isaac", "dst": "person:esau-edom", "expect": true, "layer": "open", "note": "", "id": "g003"}
+{"check": "edge", "rel": "parent_of", "src": "person:jacob-israel", "dst": "person:joseph-son-of-jacob", "expect": true, "layer": "open", "note": "", "id": "g004"}
+{"check": "edge", "rel": "parent_of", "src": "person:jacob-israel", "dst": "person:judah-patriarch", "expect": true, "layer": "open", "note": "", "id": "g005"}
+{"check": "edge", "rel": "parent_of", "src": "person:jacob-israel", "dst": "person:benjamin-patriarch", "expect": true, "layer": "open", "note": "", "id": "g006"}
+{"check": "edge", "rel": "parent_of", "src": "person:jacob-israel", "dst": "person:levi-patriarch", "expect": true, "layer": "open", "note": "", "id": "g007"}
+{"check": "edge", "rel": "parent_of", "src": "person:abraham", "dst": "person:ishmael-son-of-hagar", "expect": true, "layer": "open", "note": "", "id": "g008"}
+{"check": "edge", "rel": "parent_of", "src": "person:terah", "dst": "person:abraham", "expect": true, "layer": "open", "note": "", "id": "g009"}
+{"check": "edge", "rel": "parent_of", "src": "person:david", "dst": "person:solomon", "expect": true, "layer": "open", "note": "", "id": "g010"}
+{"check": "edge", "rel": "parent_of", "src": "person:jesse", "dst": "person:david", "expect": true, "layer": "open", "note": "", "id": "g011"}
+{"check": "edge", "rel": "parent_of", "src": "person:boaz", "dst": "person:obed-2228", "expect": true, "layer": "open", "note": "", "id": "g012"}
+{"check": "edge", "rel": "parent_of", "src": "person:obed-2228", "dst": "person:jesse", "expect": true, "layer": "open", "note": "", "id": "g013"}
+{"check": "edge", "rel": "parent_of", "src": "person:noah", "dst": "person:shem", "expect": true, "layer": "open", "note": "", "id": "g014"}
+{"check": "edge", "rel": "parent_of", "src": "person:noah", "dst": "person:ham", "expect": true, "layer": "open", "note": "", "id": "g015"}
+{"check": "edge", "rel": "parent_of", "src": "person:noah", "dst": "person:japheth", "expect": true, "layer": "open", "note": "", "id": "g016"}
+{"check": "edge", "rel": "parent_of", "src": "person:adam", "dst": "person:cain", "expect": true, "layer": "open", "note": "", "id": "g017"}
+{"check": "edge", "rel": "parent_of", "src": "person:adam", "dst": "person:seth", "expect": true, "layer": "open", "note": "", "id": "g018"}
+{"check": "edge", "rel": "parent_of", "src": "person:amram-242", "dst": "person:moses", "expect": true, "layer": "open", "note": "", "id": "g019"}
+{"check": "edge", "rel": "parent_of", "src": "person:amram-242", "dst": "person:aaron", "expect": true, "layer": "open", "note": "", "id": "g020"}
+{"check": "edge", "rel": "parent_of", "src": "person:hannah", "dst": "person:samuel", "expect": true, "layer": "open", "note": "", "id": "g021"}
+{"check": "edge", "rel": "parent_of", "src": "person:zebedee", "dst": "person:james-son-of-zebedee", "expect": true, "layer": "open", "note": "", "id": "g022"}
+{"check": "edge", "rel": "parent_of", "src": "person:joseph-son-of-jacob", "dst": "person:ephraim", "expect": true, "layer": "open", "note": "", "id": "g023"}
+{"check": "edge", "rel": "parent_of", "src": "person:joseph-son-of-jacob", "dst": "person:manasseh-son-of-joseph", "expect": true, "layer": "open", "note": "", "id": "g024"}
+{"check": "edge", "rel": "parent_of", "src": "person:mary-mother-of-jesus", "dst": "person:jesus-christ", "expect": true, "layer": "open", "note": "", "id": "g025"}
+{"check": "edge", "rel": "parent_of", "src": "person:hezekiah-1512", "dst": "person:manasseh-son-of-hezekiah", "expect": true, "layer": "open", "note": "", "id": "g026"}
+{"check": "edge", "rel": "parent_of", "src": "person:sarah", "dst": "person:isaac", "expect": true, "layer": "open", "note": "", "id": "g027"}
+{"check": "edge", "rel": "parent_of", "src": "person:rachel", "dst": "person:joseph-son-of-jacob", "expect": true, "layer": "open", "note": "", "id": "g028"}
+{"check": "edge", "rel": "parent_of", "src": "person:leah", "dst": "person:judah-patriarch", "expect": true, "layer": "open", "note": "", "id": "g029"}
+{"check": "edge", "rel": "parent_of", "src": "person:hagar", "dst": "person:ishmael-son-of-hagar", "expect": true, "layer": "open", "note": "", "id": "g030"}
+{"check": "edge", "rel": "parent_of", "src": "person:isaac", "dst": "person:abraham", "expect": false, "layer": "open", "note": "reversed/wrong", "id": "g031"}
+{"check": "edge", "rel": "parent_of", "src": "person:jacob-israel", "dst": "person:isaac", "expect": false, "layer": "open", "note": "reversed/wrong", "id": "g032"}
+{"check": "edge", "rel": "parent_of", "src": "person:solomon", "dst": "person:david", "expect": false, "layer": "open", "note": "reversed/wrong", "id": "g033"}
+{"check": "edge", "rel": "parent_of", "src": "person:esau-edom", "dst": "person:jacob-israel", "expect": false, "layer": "open", "note": "reversed/wrong", "id": "g034"}
+{"check": "edge", "rel": "parent_of", "src": "person:moses", "dst": "person:aaron", "expect": false, "layer": "open", "note": "reversed/wrong", "id": "g035"}
+{"check": "sym", "rel": "spouse_of", "a": "person:abraham", "b": "person:sarah", "expect": true, "layer": "open", "id": "g036"}
+{"check": "sym", "rel": "spouse_of", "a": "person:isaac", "b": "person:rebekah", "expect": true, "layer": "open", "id": "g037"}
+{"check": "sym", "rel": "spouse_of", "a": "person:jacob-israel", "b": "person:rachel", "expect": true, "layer": "open", "id": "g038"}
+{"check": "sym", "rel": "spouse_of", "a": "person:jacob-israel", "b": "person:leah", "expect": true, "layer": "open", "id": "g039"}
+{"check": "sym", "rel": "spouse_of", "a": "person:boaz", "b": "person:ruth", "expect": true, "layer": "open", "id": "g040"}
+{"check": "sym", "rel": "spouse_of", "a": "person:david", "b": "person:bathsheba", "expect": true, "layer": "open", "id": "g041"}
+{"check": "sym", "rel": "spouse_of", "a": "person:moses", "b": "person:zipporah", "expect": true, "layer": "open", "id": "g042"}
+{"check": "sym", "rel": "spouse_of", "a": "person:adam", "b": "person:eve", "expect": true, "layer": "open", "id": "g043"}
+{"check": "sym", "rel": "spouse_of", "a": "person:ahab-113", "b": "person:jezebel", "expect": true, "layer": "open", "id": "g044"}
+{"check": "sym", "rel": "spouse_of", "a": "person:joseph-marys-husband", "b": "person:mary-mother-of-jesus", "expect": true, "layer": "open", "id": "g045"}
+{"check": "sym", "rel": "spouse_of", "a": "person:abraham", "b": "person:rebekah", "expect": false, "layer": "open", "id": "g046"}
+{"check": "sym", "rel": "spouse_of", "a": "person:david", "b": "person:ruth", "expect": false, "layer": "open", "id": "g047"}
+{"check": "sym", "rel": "sibling_of", "a": "person:moses", "b": "person:aaron", "expect": true, "layer": "open", "id": "g048"}
+{"check": "sym", "rel": "sibling_of", "a": "person:jacob-israel", "b": "person:esau-edom", "expect": true, "layer": "open", "id": "g049"}
+{"check": "sym", "rel": "sibling_of", "a": "person:martha", "b": "person:mary-sister-of-lazarus", "expect": true, "layer": "open", "id": "g050"}
+{"check": "sym", "rel": "sibling_of", "a": "person:simon-peter", "b": "person:andrew", "expect": true, "layer": "open", "id": "g051"}
+{"check": "sym", "rel": "sibling_of", "a": "person:moses", "b": "person:miriam-2087", "expect": true, "layer": "open", "id": "g052"}
+{"check": "edge", "rel": "occurs_in", "src": "place:bethlehem-218", "dst": "verse:Matt.2.1", "expect": true, "layer": "open", "note": "", "id": "g053"}
+{"check": "edge", "rel": "occurs_in", "src": "place:bethlehem-218", "dst": "verse:Mic.5.2", "expect": true, "layer": "open", "note": "", "id": "g054"}
+{"check": "edge", "rel": "occurs_in", "src": "place:bethlehem-218", "dst": "verse:Ruth.1.1", "expect": true, "layer": "open", "note": "", "id": "g055"}
+{"check": "edge", "rel": "occurs_in", "src": "place:bethlehem-218", "dst": "verse:Luke.2.4", "expect": true, "layer": "open", "note": "", "id": "g056"}
+{"check": "edge", "rel": "occurs_in", "src": "person:abraham", "dst": "verse:Gen.12.1", "expect": true, "layer": "open", "note": "", "id": "g057"}
+{"check": "edge", "rel": "occurs_in", "src": "person:abraham", "dst": "verse:Gen.22.1", "expect": true, "layer": "open", "note": "", "id": "g058"}
+{"check": "edge", "rel": "occurs_in", "src": "person:abraham", "dst": "verse:Rom.4.3", "expect": true, "layer": "open", "note": "", "id": "g059"}
+{"check": "edge", "rel": "occurs_in", "src": "person:abraham", "dst": "verse:Gal.3.6", "expect": true, "layer": "open", "note": "", "id": "g060"}
+{"check": "edge", "rel": "occurs_in", "src": "person:abraham", "dst": "verse:Exod.20.1", "expect": false, "layer": "open", "note": "", "id": "g061"}
+{"check": "edge", "rel": "occurs_in", "src": "place:nazareth", "dst": "verse:Luke.1.26", "expect": true, "layer": "open", "note": "", "id": "g062"}
+{"check": "edge", "rel": "occurs_in", "src": "place:nazareth", "dst": "verse:Matt.2.23", "expect": true, "layer": "open", "note": "", "id": "g063"}
+{"check": "pair", "rel": "quotes", "a": "Matt.1.23", "b": "Isa.7.14", "expect": true, "layer": "any", "id": "g064"}
+{"check": "pair", "rel": "quotes", "a": "Matt.2.6", "b": "Mic.5.2", "expect": true, "layer": "any", "id": "g065"}
+{"check": "pair", "rel": "quotes", "a": "Matt.2.15", "b": "Hos.11.1", "expect": true, "layer": "any", "id": "g066"}
+{"check": "pair", "rel": "quotes", "a": "Matt.4.4", "b": "Deut.8.3", "expect": true, "layer": "any", "id": "g067"}
+{"check": "pair", "rel": "quotes", "a": "Rom.1.17", "b": "Hab.2.4", "expect": true, "layer": "any", "id": "g068"}
+{"check": "pair", "rel": "quotes", "a": "Heb.1.5", "b": "Ps.2.7", "expect": true, "layer": "any", "id": "g069"}
+{"check": "pair", "rel": "quotes", "a": "Acts.2.25", "b": "Ps.16.8", "expect": true, "layer": "any", "id": "g070"}
+{"check": "pair", "rel": "quotes", "a": "Matt.27.46", "b": "Ps.22.1", "expect": true, "layer": "any", "id": "g071"}
+{"check": "pair", "rel": "quotes", "a": "Gal.3.6", "b": "Gen.15.6", "expect": true, "layer": "any", "id": "g072"}
+{"check": "pair", "rel": "quotes", "a": "Rom.4.3", "b": "Gen.15.6", "expect": true, "layer": "any", "id": "g073"}
+{"check": "pair", "rel": "quotes", "a": "1Pet.2.6", "b": "Isa.28.16", "expect": true, "layer": "any", "id": "g074"}
+{"check": "pair", "rel": "quotes", "a": "Mark.12.36", "b": "Ps.110.1", "expect": true, "layer": "any", "id": "g075"}
+{"check": "pair", "rel": "quotes", "a": "Acts.2.17", "b": "Joel.2.28", "expect": true, "layer": "any", "id": "g076"}
+{"check": "pair", "rel": "quotes", "a": "Rom.10.13", "b": "Joel.2.32", "expect": true, "layer": "any", "id": "g077"}
+{"check": "pair", "rel": "quotes", "a": "Matt.21.5", "b": "Zech.9.9", "expect": true, "layer": "any", "id": "g078"}
+{"check": "pair", "rel": "quotes", "a": "Matt.22.37", "b": "Deut.6.5", "expect": true, "layer": "any", "id": "g079"}
+{"check": "pair", "rel": "quotes", "a": "Matt.22.39", "b": "Lev.19.18", "expect": true, "layer": "any", "id": "g080"}
+{"check": "pair", "rel": "quotes", "a": "Heb.8.8", "b": "Jer.31.31", "expect": true, "layer": "any", "id": "g081"}
+{"check": "pair", "rel": "quotes", "a": "Luke.4.18", "b": "Isa.61.1", "expect": true, "layer": "any", "id": "g082"}
+{"check": "pair", "rel": "quotes", "a": "Matt.3.3", "b": "Isa.40.3", "expect": true, "layer": "any", "id": "g083"}
+{"check": "pair", "rel": "quotes", "a": "Matt.1.23", "b": "Mic.5.2", "expect": false, "layer": "any", "id": "g084"}
+{"check": "pair", "rel": "quotes", "a": "Rom.1.17", "b": "Gen.15.6", "expect": false, "layer": "any", "id": "g085"}
+{"check": "pair", "rel": "quotes", "a": "Matt.4.4", "b": "Deut.6.5", "expect": false, "layer": "any", "id": "g086"}
+{"check": "fulfils", "promise": "Mic.5.2", "fulfil": "Matt.2.6", "expect": true, "id": "g087"}
+{"check": "fulfils", "promise": "Isa.7.14", "fulfil": "Matt.1.23", "expect": true, "id": "g088"}
+{"check": "fulfils", "promise": "Zech.9.9", "fulfil": "Matt.21.5", "expect": true, "id": "g089"}
+{"check": "fulfils", "promise": "Isa.53.7", "fulfil": "Acts.8.32", "expect": true, "id": "g090"}
+{"check": "fulfils", "promise": "Ps.22.18", "fulfil": "John.19.24", "expect": true, "id": "g091"}
+{"check": "fulfils", "promise": "Hos.11.1", "fulfil": "Matt.2.15", "expect": true, "id": "g092"}
+{"check": "fulfils", "promise": "Isa.40.3", "fulfil": "Matt.3.3", "expect": true, "id": "g093"}
+{"check": "fulfils", "promise": "Jer.31.15", "fulfil": "Matt.2.18", "expect": true, "id": "g094"}
+{"check": "fulfils", "promise": "Zech.11.12", "fulfil": "Matt.27.9", "expect": true, "id": "g095"}
+{"check": "fulfils", "promise": "Isa.9.1", "fulfil": "Matt.4.15", "expect": true, "id": "g096"}
+{"check": "fulfils", "promise": "Ps.41.9", "fulfil": "John.13.18", "expect": true, "id": "g097"}
+{"check": "fulfils", "promise": "Joel.2.28", "fulfil": "Acts.2.17", "expect": true, "id": "g098"}
+{"check": "fulfils", "promise": "Gen.12.3", "fulfil": "Gal.3.8", "expect": true, "id": "g099"}
+{"check": "fulfils", "promise": "1Kgs.13.2", "fulfil": "2Kgs.23.16", "expect": true, "id": "g100"}
+{"check": "fulfils", "promise": "Josh.6.26", "fulfil": "1Kgs.16.34", "expect": true, "id": "g101"}
+{"check": "fulfils", "promise": "Isa.61.1", "fulfil": "Luke.4.21", "expect": true, "id": "g102"}
+{"check": "fulfils", "promise": "Mic.5.2", "fulfil": "Matt.1.23", "expect": false, "id": "g103"}
+{"check": "fulfils", "promise": "Isa.7.14", "fulfil": "John.19.24", "expect": false, "id": "g104"}
+{"check": "divine_anchor", "osis": "Gen.22.14", "name": "YHWH-yireh", "expect": true, "id": "g105"}
+{"check": "divine_anchor", "osis": "Exod.17.15", "name": "YHWH-nissi", "expect": true, "id": "g106"}
+{"check": "divine_anchor", "osis": "Judg.6.24", "name": "YHWH-shalom", "expect": true, "id": "g107"}
+{"check": "divine_anchor", "osis": "Jer.23.6", "name": "YHWH-tsidkenu", "expect": true, "id": "g108"}
+{"check": "divine_anchor", "osis": "Ezek.48.35", "name": "YHWH-shammah", "expect": true, "id": "g109"}
+{"check": "divine_anchor", "osis": "Gen.16.13", "name": "El-roi", "expect": true, "id": "g110"}
+{"check": "divine_anchor", "osis": "Gen.21.33", "name": "El-olam", "expect": true, "id": "g111"}
+{"check": "divine_anchor", "osis": "Gen.14.18", "name": "El-elyon", "expect": true, "id": "g112"}
+{"check": "divine_anchor", "osis": "Gen.17.1", "name": "El-shaddai", "expect": true, "id": "g113"}
+{"check": "edge", "rel": "uses_divine_name", "src": "verse:Gen.2.4", "dst": "divine:yhwh", "expect": true, "layer": "open", "note": "", "id": "g114"}
+{"check": "edge", "rel": "uses_divine_name", "src": "verse:Gen.1.1", "dst": "divine:elohim", "expect": true, "layer": "open", "note": "", "id": "g115"}
+{"check": "edge", "rel": "uses_divine_name", "src": "verse:Gen.1.1", "dst": "divine:yhwh", "expect": false, "layer": "open", "note": "", "id": "g116"}
+{"check": "edge", "rel": "uses_divine_name", "src": "verse:Gen.17.1", "dst": "divine:shaddai", "expect": true, "layer": "open", "note": "", "id": "g117"}
+{"check": "covenant", "party": "person:abraham", "anchor": "Gen.15.18", "expect": true, "id": "g118"}
+{"check": "covenant", "party": "person:noah", "anchor": "Gen.9.9", "expect": true, "id": "g119"}
+{"check": "covenant", "party": "person:david", "anchor": "2Sam.7.12", "expect": true, "id": "g120"}
+{"check": "covenant", "party": "person:moses", "anchor": "Exod.24.8", "expect": true, "id": "g121"}
+{"check": "covenant", "party": "person:noah", "anchor": "2Sam.7.12", "expect": false, "id": "g122"}
+{"check": "covenant_text", "anchor": "Jer.31.31", "expect": true, "id": "g123"}
+{"check": "edge", "rel": "succeeded_by", "src": "person:david", "dst": "person:solomon", "expect": true, "layer": "grok", "note": "", "id": "g124"}
+{"check": "edge", "rel": "succeeded_by", "src": "person:solomon", "dst": "person:rehoboam", "expect": true, "layer": "grok", "note": "", "id": "g125"}
+{"check": "edge", "rel": "succeeded_by", "src": "person:hezekiah-1512", "dst": "person:manasseh-son-of-hezekiah", "expect": true, "layer": "grok", "note": "", "id": "g126"}
+{"check": "edge", "rel": "succeeded_by", "src": "person:solomon", "dst": "person:david", "expect": false, "layer": "grok", "note": "", "id": "g127"}
+{"check": "pair", "rel": "parallel_to", "a": "Matt.3.13", "b": "Mark.1.9", "expect": true, "layer": "any", "id": "g128"}
+{"check": "pair", "rel": "parallel_to", "a": "2Sam.7.1", "b": "1Chr.17.1", "expect": true, "layer": "any", "id": "g129"}
+{"check": "pair", "rel": "parallel_to", "a": "2Kgs.18.13", "b": "Isa.36.1", "expect": true, "layer": "any", "id": "g130"}
+{"check": "pair", "rel": "parallel_to", "a": "Matt.14.13", "b": "John.6.1", "expect": true, "layer": "any", "id": "g131"}
+{"check": "edge", "rel": "member_of", "src": "person:simon-peter", "dst": "group:the-twelve-apostles", "expect": true, "layer": "grok", "note": "", "id": "g132"}
+{"check": "edge", "rel": "member_of", "src": "person:paul", "dst": "group:the-twelve-apostles", "expect": false, "layer": "grok", "note": "", "id": "g133"}
+{"check": "edge", "rel": "has_theme", "src": "verse:Gen.17.7", "dst": "theme:covenant", "expect": true, "layer": "grok", "note": "", "id": "g134"}
+{"check": "edge", "rel": "has_theme", "src": "verse:Heb.11.1", "dst": "theme:faith", "expect": true, "layer": "grok", "note": "", "id": "g135"}
+{"check": "edge", "rel": "has_theme", "src": "verse:Exod.6.6", "dst": "theme:redemption", "expect": true, "layer": "grok", "note": "", "id": "g136"}
+{"check": "edge", "rel": "has_theme", "src": "verse:Mark.1.15", "dst": "theme:kingdom-of-god", "expect": true, "layer": "grok", "note": "", "id": "g137"}
+{"check": "object", "id": "g138", "type": "Event", "expect": true, "obj": "event:exodus-from-egypt"}
+{"check": "object", "id": "g139", "type": "Person", "expect": true, "obj": "person:abraham"}
+{"check": "object", "id": "g140", "type": "Place", "expect": true, "obj": "place:jerusalem"}

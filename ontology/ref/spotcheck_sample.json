@@ -1,0 +1,402 @@
+[
+ {
+  "entry": 2444,
+  "source": "easton",
+  "title": "Matthias",
+  "object": "person:matthias",
+  "label": "Matthias",
+  "method": "name_match",
+  "confidence": 0.9,
+  "text": "Gift of God. Acts 1:23."
+ },
+ {
+  "entry": 2942,
+  "source": "easton",
+  "title": "Phlegon",
+  "object": "person:phlegon",
+  "label": "Phlegon",
+  "method": "name_match",
+  "confidence": 0.9,
+  "text": "Burning, a Roman Christian to whom Paul sent salutations (Rom. 16:14)."
+ },
+ {
+  "entry": 2501,
+  "source": "easton",
+  "title": "Merodach-baladan",
+  "object": "person:merodach-baladan",
+  "label": "Merodach-baladan",
+  "method": "name_match",
+  "confidence": 0.9,
+  "text": "Merodach has given a son, (Isa. 39:1), \u201cthe hereditary chief of the Chaldeans, a small tribe at that time settled in the"
+ },
+ {
+  "entry": 2442,
+  "source": "easton",
+  "title": "Matthew",
+  "object": "person:matthew",
+  "label": "Matthew",
+  "method": "name_match",
+  "confidence": 0.9,
+  "text": "Gift of God, a common Jewish name after the Exile. He was the son of Alphaeus, and was a publican or tax-gatherer at Cap"
+ },
+ {
+  "entry": 2703,
+  "source": "easton",
+  "title": "Nemuel",
+  "object": "person:nemuel",
+  "label": "Nemuel",
+  "method": "name_match",
+  "confidence": 0.9,
+  "text": "Day of God. (1.) One of Simeon\u2019s five sons (1 Chr. 4:24), called also Jemuel (Gen. 46:10). (2.) A Reubenite, a son of El"
+ },
+ {
+  "entry": 3112,
+  "source": "easton",
+  "title": "Resen",
+  "object": "place:resen",
+  "label": "Resen",
+  "method": "name_match",
+  "confidence": 0.9,
+  "text": "Head of the stream; bridle, one of Nimrod\u2019s cities (Gen. 10:12), \u201cbetween Nineveh and Calah.\u201d It has been supposed that "
+ },
+ {
+  "entry": 1146,
+  "source": "easton",
+  "title": "Eldad",
+  "object": "person:eldad",
+  "label": "Eldad",
+  "method": "name_match",
+  "confidence": 0.9,
+  "text": "Whom God has loved, one of the seventy elders whom Moses appointed (Num. 11:26, 27) to administer justice among the peop"
+ },
+ {
+  "entry": 4818,
+  "source": "smith",
+  "title": "Cabbon",
+  "object": "place:cabbon",
+  "label": "Cabbon",
+  "method": "name_match",
+  "confidence": 0.9,
+  "text": "a town in the low country of Judah. (Joshua 15:40)"
+ },
+ {
+  "entry": 7654,
+  "source": "smith",
+  "title": "Sabbath",
+  "object": "theme:sabbath",
+  "label": "Sabbath",
+  "method": "name_match",
+  "confidence": 0.9,
+  "text": "(shabbath), \"a day of rest,\" from shabath \"to cease to do to,\" \"to rest\"). The name is applied to divers great festivals"
+ },
+ {
+  "entry": 6343,
+  "source": "smith",
+  "title": "Jesher",
+  "object": "person:jesher",
+  "label": "Jesher",
+  "method": "name_match",
+  "confidence": 0.9,
+  "text": "(uprightness), one of the sons of Caleb the son of Hezron by his wife Azubah. (1\ufffdChronicles 2:18) (B.C. before 1491)."
+ },
+ {
+  "entry": 6217,
+  "source": "smith",
+  "title": "Japhia",
+  "object": "place:japhia",
+  "label": "Japhia",
+  "method": "name_match",
+  "confidence": 0.9,
+  "text": "(splended) The boundary of Zebulun ascended from Daberath to Japhia, and thence passed to Gath-hepher. (Joshua 19:12) Ya"
+ },
+ {
+  "entry": 6859,
+  "source": "smith",
+  "title": "Mehetabel",
+  "object": "person:mehetabel",
+  "label": "Mehetabel",
+  "method": "name_match",
+  "confidence": 0.9,
+  "text": "(favored of God), the daughter of Matred, and wife of Hadad king of Edom. (Genesis 36:39)"
+ },
+ {
+  "entry": 6770,
+  "source": "smith",
+  "title": "Mallothi",
+  "object": "person:mallothi",
+  "label": "Mallothi",
+  "method": "name_match",
+  "confidence": 0.9,
+  "text": "(my fullness), a Kohathite, one of the fourteen sons of Heman the singer. (1\ufffdChronicles 25:4,26)"
+ },
+ {
+  "entry": 7607,
+  "source": "smith",
+  "title": "Rezeph",
+  "object": "place:rezeph",
+  "label": "Rezeph",
+  "method": "name_match",
+  "confidence": 0.9,
+  "text": "(a hot stone), one of the places which Sennacherib mentions, in his taunting message to Hezekiah, as having been destroy"
+ },
+ {
+  "entry": 12282,
+  "source": "isbe",
+  "title": "Gebal",
+  "object": "place:gebal",
+  "label": "Gebal",
+  "method": "name_match",
+  "confidence": 0.7,
+  "text": "ge'-bal (gebhal, \"border\"; Bublos, and Biblos; Byblus, modern Jebeil):(1) An ancient Phoenician city, situated on a bluf"
+ },
+ {
+  "entry": 9970,
+  "source": "isbe",
+  "title": "Besodeiah",
+  "object": "person:besodeiah",
+  "label": "Besodeiah",
+  "method": "name_match",
+  "confidence": 0.9,
+  "text": "bes-o-de'-ya, bes-o-di'-a (becodheyah, \"in the confidence or counsel of Yah\"; compare Jer 23:18,22; and HPN, 207, 221, 2"
+ },
+ {
+  "entry": 16103,
+  "source": "isbe",
+  "title": "Salome",
+  "object": "person:salome",
+  "label": "Salome",
+  "method": "name_match",
+  "confidence": 0.9,
+  "text": "sa-lo'-me (Salome):(1) One of the holy women who companied with Jesus in Galilee, and ministered to Him (Mr 15:40,41). S"
+ },
+ {
+  "entry": 13714,
+  "source": "isbe",
+  "title": "Josias",
+  "object": "person:josiah-1730",
+  "label": "Josiah",
+  "method": "name_match",
+  "confidence": 0.6,
+  "text": "jo-si'-as (Textus Receptus, Iosias; Westcott and Hort, The New Testament in Greek Ioseias) :(1) Greek form in the King J"
+ },
+ {
+  "entry": 11271,
+  "source": "isbe",
+  "title": "Diblaim",
+  "object": "person:diblaim",
+  "label": "Diblaim",
+  "method": "name_match",
+  "confidence": 0.9,
+  "text": "dib'-la-im, dib-la'-im (dibhlayim, \"two cakes\"): A native of Northern Israel and father of Gomer, the wife of Hosea (Ho "
+ },
+ {
+  "entry": 9927,
+  "source": "isbe",
+  "title": "Bene-jaakan",
+  "object": "place:bene-jaakan",
+  "label": "Bene-jaakan",
+  "method": "name_match",
+  "confidence": 0.9,
+  "text": "ben-e-ja'-a-kan, be-ne-ja'-a-kan (bene ya`aqan: Nu 33:31,32).See BEEROTH BENE-JAAKAN."
+ },
+ {
+  "entry": 17880,
+  "source": "isbe",
+  "title": "Zeri",
+  "object": "person:izri",
+  "label": "Izri",
+  "method": "name_match",
+  "confidence": 0.6,
+  "text": "ze'-ri (tseri, meaning unknown): \"Son\" of Jeduthun, and a temple musician (1Ch 25:3) = \"Izri\" of 1Ch 25:11, which should"
+ },
+ {
+  "entry": 20917,
+  "source": "nave",
+  "title": "Ara",
+  "object": "person:ara",
+  "label": "Ara",
+  "method": "name_match",
+  "confidence": 0.9,
+  "text": "\u2192 Son of Jether 1Ch 7:38"
+ },
+ {
+  "entry": 24616,
+  "source": "nave",
+  "title": "Ramah",
+  "object": "place:ramah-7",
+  "label": "Ramah 7",
+  "method": "name_match",
+  "confidence": 0.7,
+  "text": "1. Called RAMA Mt 2:18  A city allotted to the tribe of Benjamin Jos 18:25; Jud 19:13 Attempted fortification of, by Kin"
+ },
+ {
+  "entry": 25154,
+  "source": "nave",
+  "title": "Sin",
+  "object": "place:sin",
+  "label": "Sin",
+  "method": "name_match",
+  "confidence": 0.9,
+  "text": "\u2192 MISCELLANY OF MINOR SUB-TOPICS  Paul' s discussion of the responsibility for Ro 2; 3;  4; 5; 6; 7; 8; 9 Degrees in Lu "
+ },
+ {
+  "entry": 22341,
+  "source": "nave",
+  "title": "Ezem",
+  "object": "place:ezem",
+  "label": "Ezem",
+  "method": "name_match",
+  "confidence": 0.9,
+  "text": "\u2192 Also called AZEM, a city of the tribe of Simeon Jos  15:29; 19:3; 1Ch 4:29"
+ },
+ {
+  "entry": 20682,
+  "source": "nave",
+  "title": "Adoram",
+  "object": "person:adoniram",
+  "label": "Adoniram",
+  "method": "name_match",
+  "confidence": 0.6,
+  "text": "1. Officer over the tribute 2Sa 20:24 2. See ADONIRAM"
+ },
+ {
+  "entry": 21079,
+  "source": "nave",
+  "title": "Azekah",
+  "object": "place:azekah",
+  "label": "Azekah",
+  "method": "name_match",
+  "confidence": 0.9,
+  "text": "\u2192 A town of Judah Jos 10:10,11; 15:35; 1Sa 17:1; 2Ch  11:9; Ne 11:30; Jer 34:7"
+ },
+ {
+  "entry": 21041,
+  "source": "nave",
+  "title": "Atarah",
+  "object": "person:atarah",
+  "label": "Atarah",
+  "method": "name_match",
+  "confidence": 0.9,
+  "text": "\u2192 Wife of Jerahmeel 1Ch 2:26"
+ },
+ {
+  "entry": 18076,
+  "source": "hitchcock",
+  "title": "Ahijah",
+  "object": "person:ahijah-135",
+  "label": "Ahijah",
+  "method": "name_match",
+  "confidence": 0.85,
+  "text": "same with Ahiah"
+ },
+ {
+  "entry": 18621,
+  "source": "hitchcock",
+  "title": "Dophkah",
+  "object": "place:dophkah",
+  "label": "Dophkah",
+  "method": "name_match",
+  "confidence": 0.9,
+  "text": "a knocking"
+ },
+ {
+  "entry": 18767,
+  "source": "hitchcock",
+  "title": "Eshtemoa",
+  "object": "place:eshtemoa",
+  "label": "Eshtemoa",
+  "method": "name_match",
+  "confidence": 0.7,
+  "text": "the bosom of a woman"
+ },
+ {
+  "entry": 19959,
+  "source": "hitchcock",
+  "title": "Piram",
+  "object": "person:piram",
+  "label": "Piram",
+  "method": "name_match",
+  "confidence": 0.9,
+  "text": "a wild ass of them"
+ },
+ {
+  "entry": 18059,
+  "source": "hitchcock",
+  "title": "Agee",
+  "object": "person:agee",
+  "label": "Agee",
+  "method": "name_match",
+  "confidence": 0.9,
+  "text": "a valley; deepness"
+ },
+ {
+  "entry": 20551,
+  "source": "hitchcock",
+  "title": "Zoan",
+  "object": "place:zoan",
+  "label": "Zoan",
+  "method": "name_match",
+  "confidence": 0.9,
+  "text": "motion"
+ },
+ {
+  "entry": 26315,
+  "source": "torrey",
+  "title": "Pharisees, the",
+  "object": "group:pharisees",
+  "label": "Pharisees",
+  "method": "name_match",
+  "confidence": 0.9,
+  "text": "- A sect of the JewsAc 15:5- The strictest observers of the Mosaic ritualAc 26:5- By descent, especially esteemedAc 23:6"
+ },
+ {
+  "entry": 26201,
+  "source": "torrey",
+  "title": "Jerusalem",
+  "object": "place:jerusalem",
+  "label": "Jerusalem",
+  "method": "name_match",
+  "confidence": 0.9,
+  "text": "- The ancient SalemGe 14:18; Ps 76:2- The ancient Jebusi or JebusJos 15:8; 18:28; Jud 19:10- The king of, defeated and s"
+ },
+ {
+  "entry": 26309,
+  "source": "torrey",
+  "title": "Peace",
+  "object": "theme:peace",
+  "label": "Peace (shalom)",
+  "method": "name_match",
+  "confidence": 0.8,
+  "text": "- God is the author ofPs 147:14; Isa 45:7; 1Co 14:33- RESULTS FROM. Heavenly wisdomJas 3:17. The government of ChristIsa"
+ },
+ {
+  "entry": 26391,
+  "source": "torrey",
+  "title": "Salvation",
+  "object": "theme:salvation",
+  "label": "Salvation",
+  "method": "name_match",
+  "confidence": 0.9,
+  "text": "- Is of GodPs 3:8; 37:39; Jer 3:23- Is of the purpose of God2Ti 1:9- Is of the appointment of God1Th 5:9- God is willing"
+ },
+ {
+  "entry": 26096,
+  "source": "torrey",
+  "title": "Feast of Tabernacles, the",
+  "object": "event:feast-of-tabernacles",
+  "label": "Feast of Tabernacles",
+  "method": "name_match",
+  "confidence": 0.9,
+  "text": "- Held after harvest and vintageDe 16:13- Began fifteenth of seventh monthLe 23:34,39- Lasted seven daysLe 23:34,41; De "
+ },
+ {
+  "entry": 26364,
+  "source": "torrey",
+  "title": "Repentance",
+  "object": "theme:repentance",
+  "label": "Repentance",
+  "method": "name_match",
+  "confidence": 0.9,
+  "text": "- What it isIsa 45:22; Mt 6:19-21; Ac 14:15; 2Co 5:17; Col 3:2; 1Th 1:9; Heb 12:1,2- Commanded to all by GodEze 18:30-32"
+ }
+]

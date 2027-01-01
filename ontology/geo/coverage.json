@@ -1,0 +1,252 @@
+{
+ "places": {
+  "total": 1537,
+  "certain": 916,
+  "probable": 353,
+  "possible": 230,
+  "unknown": 38,
+  "with_coords": 1499,
+  "disputed": 296,
+  "with_area_or_line": 346,
+  "regions_as_centroid": 30,
+  "pleiades_linked": 220,
+  "grok_match": 2
+ },
+ "mentions": {
+  "total": 10240,
+  "certain": 8512,
+  "probable": 931,
+  "possible": 666,
+  "unknown": 131,
+  "with_coords": 10109
+ },
+ "top_missing": [
+  {
+   "id": "place:holy-place-1",
+   "label": "Holy Place 1",
+   "mentions": 24,
+   "note": "appears in multiple locations"
+  },
+  {
+   "id": "place:holy-place-574",
+   "label": "Holy Place",
+   "mentions": 19,
+   "note": "no coordinates in any source; mobile"
+  },
+  {
+   "id": "place:eden",
+   "label": "Eden",
+   "mentions": 16,
+   "note": "OpenBible.info sources mostly read this as: unknown location (score 447 vs 178 for the best located site in Armenia); located sites kept as alternates"
+  },
+  {
+   "id": "place:harim",
+   "label": "Harim",
+   "mentions": 7,
+   "note": "OpenBible.info sources mostly read this as: not a place (person) (score 888 vs 66 for the best located site Al Haram); located sites kept as alternates"
+  },
+  {
+   "id": "place:northern-kingdom-of-israel",
+   "label": "Northern Kingdom of Israel",
+   "mentions": 5,
+   "note": "no coordinates in any source; Kingdom, -974 to -720 (2Chr.10.19 to 2Kgs.17.6); added from Digital Manna places-1256 (LPF sync 2026-10-13)"
+  },
+  {
+   "id": "place:tarshish-2",
+   "label": "Tarshish 2",
+   "mentions": 5,
+   "note": "OpenBible.info sources mostly read this as: not a proper name (a class of trading ships) (score 319 vs 215 for the best located site another name for Tarshish 1); located sites kept as alternates"
+  },
+  {
+   "id": "place:tishbe",
+   "label": "Tishbe",
+   "mentions": 4,
+   "note": "OpenBible.info sources mostly read this as: not a place (social class) (score 21 vs 16 for the best located site another name for Thisbe); located sites kept as alternates"
+  },
+  {
+   "id": "place:united-kingdom-of-israel",
+   "label": "United Kingdom of Israel",
+   "mentions": 4,
+   "note": "no coordinates in any source; Kingdom, -1094 to -974 (1Sam.10.1 to 2Chr.10.19); added from Digital Manna places-1255 (LPF sync 2026-10-13)"
+  },
+  {
+   "id": "place:most-holy-place-1",
+   "label": "Most Holy Place 1",
+   "mentions": 4,
+   "note": "in the Holy Place 1"
+  },
+  {
+   "id": "place:azazel",
+   "label": "Azazel",
+   "mentions": 3,
+   "note": "no coordinates in any source"
+  },
+  {
+   "id": "place:goiim",
+   "label": "Goiim",
+   "mentions": 3,
+   "note": "OpenBible.info sources mostly read this as: not a place (group of nations) (score 346 vs 269 for the best located site in Syria 1); located sites kept as alternates"
+  },
+  {
+   "id": "place:harosheth-hagoyim",
+   "label": "Harosheth-hagoyim",
+   "mentions": 3,
+   "note": "OpenBible.info sources mostly read this as: not a proper name (may be a term for a wooded area) (score 284 vs 104 for the best located site Tel Regev); located sites kept as alternates"
+  },
+  {
+   "id": "place:nehelam",
+   "label": "Nehelam",
+   "mentions": 3,
+   "note": "OpenBible.info sources mostly read this as: unknown location (score 396 vs 20 for the best located site another name for Helam); located sites kept as alternates"
+  },
+  {
+   "id": "place:azazel-ab9a5ec",
+   "label": "Azazel",
+   "mentions": 3,
+   "note": "not a place (being, goat, or the idea of removal)"
+  },
+  {
+   "id": "place:senaah",
+   "label": "Senaah",
+   "mentions": 3,
+   "note": "OpenBible.info sources mostly read this as: not a place (people group) (score 477 vs 243 for the best located site another name for Magdalsenna); located sites kept as alternates"
+  },
+  {
+   "id": "place:ezel",
+   "label": "Ezel",
+   "mentions": 2,
+   "note": "OpenBible.info sources mostly read this as: not a proper name (stone heap) (score 413 vs -18 for the best located site within 1 km of Gibeah 1); located sites kept as alternates"
+  },
+  {
+   "id": "place:mezahab",
+   "label": "Mezahab",
+   "mentions": 2,
+   "note": "OpenBible.info sources mostly read this as: not a place (person) (score 674 vs 213 for the best located site another name for Dizahab); located sites kept as alternates"
+  },
+  {
+   "id": "place:ai-37",
+   "label": "Ai",
+   "mentions": 1,
+   "note": "OpenBible.info sources mostly read this as: not a proper name (common noun for ruin) (score 329 vs 63 for the best located site Khirbet Ai); located sites kept as alternates"
+  },
+  {
+   "id": "place:baalah-134",
+   "label": "Baalah",
+   "mentions": 1,
+   "note": "OpenBible.info sources mostly read this as: another name for Bilhah (score 273 vs 222 for the best located site Tulul el Medbah); located sites kept as alternates"
+  },
+  {
+   "id": "place:caleb-ephrathah",
+   "label": "Caleb-Ephrathah",
+   "mentions": 1,
+   "note": "OpenBible.info sources mostly read this as: not a place (person) (score 454 vs 68 for the best located site another name for Bethlehem 1); located sites kept as alternates"
+  },
+  {
+   "id": "place:hadad-rimmon",
+   "label": "Hadad-rimmon",
+   "mentions": 1,
+   "note": "OpenBible.info sources mostly read this as: not a place (deity) (score 276 vs 242 for the best located site Rummanah); located sites kept as alternates"
+  },
+  {
+   "id": "place:hara",
+   "label": "Hara",
+   "mentions": 1,
+   "note": "OpenBible.info sources mostly read this as: not a proper name (common noun for \"mountains\" or \"cities\") (score 369 vs 182 for the best located site within 50 km of Gozan); located sites kept as alternates"
+  },
+  {
+   "id": "place:heres",
+   "label": "Heres",
+   "mentions": 1,
+   "note": "OpenBible.info sources mostly read this as: not a place (sunrise or a mountain) (score 252 vs 165 for the best located site in the Transjordan); located sites kept as alternates"
+  },
+  {
+   "id": "place:misgab",
+   "label": "Misgab",
+   "mentions": 1,
+   "note": "OpenBible.info sources mostly read this as: not a proper name (fortress) (score 514 vs 139 for the best located site in Moab 1); located sites kept as alternates"
+  },
+  {
+   "id": "place:most-holy",
+   "label": "Most Holy",
+   "mentions": 1,
+   "note": "no coordinates in any source; mobile"
+  }
+ ],
+ "top_possible": [
+  {
+   "id": "place:red-sea",
+   "label": "Red Sea",
+   "mentions": 32
+  },
+  {
+   "id": "place:judah",
+   "label": "Judah",
+   "mentions": 27
+  },
+  {
+   "id": "place:gad",
+   "label": "Gad",
+   "mentions": 21
+  },
+  {
+   "id": "place:asher",
+   "label": "Asher",
+   "mentions": 20
+  },
+  {
+   "id": "place:west-manasseh",
+   "label": "West Manasseh",
+   "mentions": 19
+  },
+  {
+   "id": "place:naphtali",
+   "label": "Naphtali",
+   "mentions": 16
+  },
+  {
+   "id": "place:zebulun",
+   "label": "Zebulun",
+   "mentions": 16
+  },
+  {
+   "id": "place:ephraim-territory",
+   "label": "Ephraim (Territory)",
+   "mentions": 15
+  },
+  {
+   "id": "place:benjamin-territory",
+   "label": "Benjamin (Territory)",
+   "mentions": 14
+  },
+  {
+   "id": "place:east-manasseh-half-tribe",
+   "label": "East Manasseh (Half-Tribe)",
+   "mentions": 14
+  },
+  {
+   "id": "place:holy-place-575",
+   "label": "Holy Place",
+   "mentions": 14
+  },
+  {
+   "id": "place:issachar",
+   "label": "Issachar",
+   "mentions": 13
+  },
+  {
+   "id": "place:jazer",
+   "label": "Jazer",
+   "mentions": 13
+  },
+  {
+   "id": "place:most-holy-place-827",
+   "label": "Most Holy Place",
+   "mentions": 12
+  },
+  {
+   "id": "place:reuben",
+   "label": "Reuben",
+   "mentions": 12
+  }
+ ]
+}

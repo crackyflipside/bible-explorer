@@ -1,0 +1,17 @@
+place:ammon
+person:nun
+place:salt-sea
+place:judah
+place:en-mishpat
+person:timotheus
+place:east
+place:gad
+person:hadarezer
+person:ornan
+place:plain
+place:dedan
+place:issachar
+place:michmas
+person:agrippa
+person:josedech
+place:greece

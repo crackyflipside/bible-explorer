@@ -1,0 +1,5 @@
+place:ammon: CE 'Ammon' is the Egyptian god - mislinked to place:ammon (skipped)
+person:lot: Easton/Smith/Nave 'Lot' entries about casting lots (and Nave 'Feast of Lot') are linked to Abraham's nephew (mislinks)
+place:caesarea: CE 'Caesarea' is the Cappadocian city (mislink; skipped in summary)
+place:judah: ISBE 'Judah (2)' is the patriarch (person), linked to the place entity (skipped)
+place:gad: ISBE/Tyndale 'Gad' idol and Nave tribe/person mixed into the place entity (skipped)
