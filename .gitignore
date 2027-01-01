@@ -1,0 +1,55 @@
+# secrets
+.env
+.env.*
+!.env.example
+*.pem
+!pc/update-signing.pub.pem
+keys-private/
+
+# private layer and user data (runtime)
+data-private/library.sqlite
+data-private/library.sqlite-*
+data-private/library-files/
+data-private/library-inbox/
+data-private/wiki-cache.sqlite
+data-private/tile-cache.sqlite
+data-private/ai-backend.json
+data-private/study.json
+data-private/study.json.bak
+data-private/view-state.json
+data-private/embed/
+data-private/*-journal
+data-private/*-wal
+data-private/*-shm
+user/
+
+# generated open databases (rebuild locally)
+data/*.sqlite
+data/*.sqlite-*
+data/embed/
+data-src/**
+!data-src/fetch.sh
+!data-src/SHA256SUMS
+
+# build output, logs, caches
+build-notes*/
+handoff/
+stage/
+shots/
+logs/
+*.log
+*.pid
+tmp/
+__pycache__/
+*.pyc
+.cache/
+box-ollama/
+venv-tools/
+tts-voices/
+exe-release/
+!data-src/**/
+!data-src/**/SHA256SUMS
+
+# derived from sources left out of this copy
+ontology/be9/links_tyndale.json
+ontology/be9/spot_tyndale.txt
