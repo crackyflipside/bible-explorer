@@ -1,0 +1,155 @@
+#!/usr/bin/env python3
+"""BE-36 data audit: set-based SQL checks of the Bible Explorer data against the schema (SCHEMA-BE36.md).
+Read-only. Prints counts and a few id/ref examples; never prints ESV or Study Bible text.
+Usage: audit_data.py [root] [--json out.json]"""
+import sqlite3, sys, json, time, os, re
+ROOT = next((a for a in sys.argv[1:] if not a.startswith('--')), '.')
+t0 = time.time()
+def ro(p): return sqlite3.connect('file:' + os.path.join(ROOT, p) + '?mode=ro', uri=True)
+c = ro('data/bible.sqlite')
+c.execute("attach ? as onto", ('file:' + os.path.join(ROOT, 'data/ontology.sqlite') + '?mode=ro',))
+priv = os.path.join(ROOT, 'data-private/ontology-esv.sqlite')
+if not os.path.exists(priv): priv = os.path.join(ROOT, 'data-private/esv.sqlite')
+HAS_PRIV = os.path.exists(priv)
+if HAS_PRIV: c.execute("attach ? as pv", ('file:' + priv + '?mode=ro',))
+for db, p in (('alt', 'data/alt.sqlite'), ('geo', 'data/geo.sqlite'), ('ref', 'data/reference.sqlite'), ('com', 'data/commentary.sqlite')):
+    if os.path.exists(os.path.join(ROOT, p)): c.execute('attach ? as ' + db, ('file:' + os.path.join(ROOT, p) + '?mode=ro',))
+R = []
+def chk(cid, what, sql, severity='error', example_sql=None):
+    try:
+        tt = time.time(); n = c.execute(sql).fetchone()[0]
+        dt = time.time() - tt
+        if dt > 2: print('SLOW', cid, round(dt, 1), flush=True)
+        ex = [tuple(r) for r in c.execute(example_sql or sql.replace('count(*)', '*', 1) + ' limit 4').fetchall()] if n else []
+    except Exception as e:
+        n, ex = -1, [str(e)]
+    R.append({'id': cid, 'check': what, 'count': n, 'severity': severity if n else 'ok', 'examples': ex})
+BK = {b: '%02d' % o for b, o in c.execute('select osis, ord from book')}
+# ---- identity / spine
+chk('V1', 'verse rows whose book/chapter/verse columns disagree with the osis id', "select count(*) from verse where osis <> book || '.' || chapter || '.' || verse")
+chk('V2', 'verse rows whose book id is not in book', "select count(*) from verse v left join book b on b.osis=v.book where b.osis is null")
+chk('V3', 'book table ids not OSIS-like or duplicated names', "select count(*) from (select name from book group by name having count(*)>1)")
+chk('V4', 'verse ord not strictly increasing in canonical order', "select count(*) from (select ord, lag(ord) over (order by rowid) p from verse) where p is not null and ord <= p", 'warn')
+for t in ('KJV', 'WEB', 'ASV'):
+    chk('T_' + t, f'{t} verse_text rows pointing to a missing verse', f"select count(*) from verse_text t left join verse v on v.osis=t.osis where t.translation='{t}' and v.osis is null")
+chk('T_src', 'verse_text rows without a source_id', "select count(*) from verse_text where source_id is null or source_id=''")
+chk('T_src2', 'verse_text source_id not in source', "select count(*) from verse_text t left join source s on s.id=t.source_id where s.id is null")
+chk('KJV_missing', 'verses flagged kjv=1 without KJV text (or kjv=0 with KJV text)', "select count(*) from verse v left join verse_text t on t.osis=v.osis and t.translation='KJV' where (v.kjv=1 and t.osis is null) or (v.kjv=0 and t.osis is not null)", 'warn')
+# ---- words / lemmas
+chk('W1', 'original-language word rows on a missing verse (excluding Psalm superscriptions Ps.N.0)', "select count(*) from word w left join verse v on v.osis=w.osis where v.osis is null and w.osis not like '%.0'")
+    chk('W1t', 'Psalm superscription word rows stored as verse 0 (Ps.N.0: Hebrew titles, a verse id class the spine does not define)', "select count(*) from word w where w.osis like '%.0'", 'info')
+chk('W2', 'word rows whose book id is not a book', "select count(*) from word w left join book b on b.osis = substr(w.osis, 1, instr(w.osis, '.')-1) where b.osis is null")
+chk('W3', 'Hebrew word in NT or Greek word in OT', "select count(*) from word w join book b on b.osis = substr(w.osis, 1, instr(w.osis, '.')-1) where (b.testament='OT' and w.lang='grc') or (b.testament='NT' and w.lang='hbo')")
+chk('W4', 'word Strong number with no lemma row', "select count(*) from word w left join lemma l on l.strong=w.strong where w.strong is not null and w.strong<>'' and l.strong is null", 'warn')
+chk('W5', 'word rows without source_id', "select count(*) from word where source_id is null or source_id=''")
+chk('W6', 'verses with no original-language words', "select count(*) from verse v where not exists (select 1 from word w where w.osis=v.osis)", 'info')
+chk('W7', 'duplicate word positions in one verse', "select count(*) from (select osis, pos from word group by osis, pos having count(*)>1)", 'warn')
+# ---- cross references (OpenBible)
+chk('X1', 'OpenBible xref rows whose from verse is missing (not counting the ESV/WEB-only 3 John 1:15)', "select count(*) from xref x left join verse v on v.osis=x.from_osis where v.osis is null and x.from_osis not in ('3John.1.15')")
+chk('X2', 'OpenBible xref rows whose target start is missing', "select count(*) from xref x left join verse v on v.osis=x.to_start where v.osis is null")
+chk('X3', 'OpenBible xref rows whose target end is missing', "select count(*) from xref x left join verse v on v.osis=x.to_end where x.to_end is not null and v.osis is null")
+chk('X4', 'OpenBible xref ranges that run backwards', "select count(*) from xref x join verse a on a.osis=x.to_start join verse b on b.osis=x.to_end where b.ord < a.ord")
+chk('X5', 'duplicate OpenBible xrefs (same from/to)', "select count(*) from (select from_osis, to_start, to_end from xref group by 1,2,3 having count(*)>1)", 'warn')
+chk('X6', 'OpenBible xref rows without source_id', "select count(*) from xref where source_id is null or source_id=''")
+# ---- ontology open layer
+chk('O1', 'open ontology objects with unknown type (not in object_type)', "select count(*) from onto.object o left join onto.object_type t on t.type=o.type where t.type is null")
+chk('O2', 'open ontology objects without source_id', "select count(*) from onto.object where source_id is null or source_id=''")
+chk('O3', 'open ontology objects whose source_id is not in source', "select count(*) from onto.object o left join onto.source s on s.id=o.source_id where s.id is null")
+chk('O4', 'open ontology objects without method', "select count(*) from onto.object where method is null or method=''")
+chk('O5', 'open ontology edges with a relation not in the closed vocabulary', "select count(*) from onto.edge e left join onto.relation r on r.rel=e.rel where r.rel is null")
+chk('O6', 'open ontology edges without source_id / method', "select count(*) from onto.edge where source_id is null or source_id='' or method is null or method=''")
+chk('O7', 'open ontology edges whose src object is missing', "select count(*) from onto.edge e left join onto.object o on o.id=e.src where o.id is null")
+chk('O8', 'open ontology edges whose dst object is missing', "select count(*) from onto.edge e left join onto.object o on o.id=e.dst where o.id is null", 'warn', "select e.rel, e.dst, count(*) from onto.edge e left join onto.object o on o.id=e.dst where o.id is null group by 1,2 limit 6")
+chk('O9', 'open ontology Verse objects that are not verses in the spine (3 John 1:15 is declared there as non-kjv-numbering)', "select count(*) from onto.object o where o.type='Verse' and not exists (select 1 from verse v where v.osis = substr(o.id, 7)) and coalesce(o.subtype,'') <> 'non-kjv-numbering'")
+chk('O10', 'spine verses missing a Verse object in the ontology', "select count(*) from verse v where not exists (select 1 from onto.object o where o.id = 'verse:' || v.osis)", 'warn')
+chk('O11', 'ontology Chapter objects whose book id is not a book', "select count(*) from onto.object o left join book b on b.osis = substr(substr(o.id,9), 1, instr(substr(o.id,9), '.')-1) where o.type='Chapter' and b.osis is null")
+chk('O12', 'edge ref_start / ref_end pointing to a missing verse (not counting the ESV/WEB-only 3 John 1:15)', "select count(*) from onto.edge e where (e.ref_start is not null and e.ref_start<>'' and not exists (select 1 from verse v where v.osis=e.ref_start) and e.ref_start not in ('3John.1.15')) or (e.ref_end is not null and e.ref_end<>'' and not exists (select 1 from verse v where v.osis=e.ref_end) and e.ref_end not in ('3John.1.15'))")
+chk('O13', 'occurs_in edges whose verse target differs from ref_start (link and provenance disagree)', "select count(*) from onto.edge where rel='occurs_in' and ref_start is not null and dst like 'verse:%' and 'verse:'||ref_start <> dst", 'warn')
+chk('O14', 'lemma_verse rows on a missing verse or lemma', "select count(*) from onto.lemma_verse lv left join verse v on v.osis=lv.osis left join onto.object o on o.id=lv.lemma_id where v.osis is null or o.id is null")
+chk('O15', 'alias / external_id rows on a missing object', "select (select count(*) from onto.alias a left join onto.object o on o.id=a.object_id where o.id is null) + (select count(*) from onto.external_id a left join onto.object o on o.id=a.object_id where o.id is null)")
+chk('O16', 'duplicate objects: same type and label', "select count(*) from (select type, lower(label) from onto.object where type in ('Person','Place','Event','Group','Theme') group by 1,2 having count(*)>1)", 'info', "select type, lower(label), count(*) from onto.object where type in ('Person','Place','Event','Group','Theme') group by 1,2 having count(*)>1 limit 6")
+chk('O17', 'cross_references edges in the ontology vs xref table rows', "select abs((select count(*) from onto.edge where rel='cross_references') - (select count(*) from xref))", 'info')
+chk('O18', 'symmetric relations stored twice (a->b and b->a)', "select count(*) from onto.edge a join onto.edge b on a.rel=b.rel and a.src=b.dst and a.dst=b.src and a.id<b.id where a.rel in ('spouse_of','sibling_of','parallel_to','same_as')", 'warn')
+# ---- places / geo / reference / commentary
+chk('P1', 'place_verse (bible.sqlite) rows on a missing verse or place', "select count(*) from place_verse pv left join verse v on v.osis=pv.osis left join place p on p.id=pv.place_id where v.osis is null or p.id is null")
+chk('P2', 'geo place_verse rows on a missing verse', "select count(*) from geo.place_verse pv left join verse v on v.osis=pv.osis where v.osis is null")
+chk('P3', 'geo place_verse book/chapter/verse columns disagreeing with osis', "select count(*) from geo.place_verse where osis <> book || '.' || chapter || '.' || verse")
+chk('P4', 'geo places not present as Place objects in the ontology', "select count(*) from geo.place g left join onto.object o on o.id=g.id where o.id is null", 'info')
+chk('R1', 'reference entry_ref rows on a missing verse', "select count(*) from ref.entry_ref r left join verse v on v.osis=r.osis where v.osis is null", 'warn')
+chk('R2', 'reference entry_ref book column disagreeing with osis', "select count(*) from ref.entry_ref where book <> substr(osis, 1, instr(osis, '.')-1)")
+chk('R3', 'reference entry_link to a missing ontology object', "select count(*) from ref.entry_link l left join onto.object o on o.id=l.object_id where o.id is null", 'warn')
+chk('C1', 'commentary rows whose start or end verse is missing', "select count(*) from com.comment m where not exists (select 1 from verse v where v.osis=m.start_osis) or not exists (select 1 from verse v where v.osis=m.end_osis)", 'warn')
+chk('C2', 'commentary book column disagreeing with start_osis', "select count(*) from com.comment where book <> substr(start_osis, 1, instr(start_osis, '.')-1)")
+# ---- alternate language texts and versification
+chk('A1', 'alt_verse rows on a verse id missing from the spine', "select count(*) from alt.alt_verse a left join verse v on v.osis=a.osis where v.osis is null", 'info', "select lang, osis, src_ref from alt.alt_verse a left join verse v on v.osis=a.osis where v.osis is null limit 6")
+chk('A2', 'alt_word rows on a verse id missing from the spine', "select count(*) from alt.alt_word a left join verse v on v.osis=a.osis where v.osis is null", 'info')
+chk('A3', 'alt rows where the source edition ref differs from the stored (KJV) ref', "select count(*) from alt.alt_verse where src_ref is not null and src_ref<>'' and replace(src_ref, ':', '.') <> osis", 'info', "select lang, osis, src_ref from alt.alt_verse where src_ref is not null and src_ref<>'' and replace(src_ref, ':', '.') <> osis limit 6")
+if HAS_PRIV:
+    chk('E1', 'ESV verses whose id is not in the KJV spine', "select count(*) from pv.esv_verse e left join verse v on v.osis=e.osis where v.osis is null", 'info', "select e.osis from pv.esv_verse e left join verse v on v.osis=e.osis where v.osis is null limit 8")
+    chk('E2', 'spine verses missing from the ESV text (ESV omits some verses)', "select count(*) from verse v left join pv.esv_verse e on e.osis=v.osis where e.osis is null", 'info', "select v.osis from verse v left join pv.esv_verse e on e.osis=v.osis where e.osis is null limit 8")
+    chk('E3', 'ESV verse book/chapter/verse columns disagreeing with osis', "select count(*) from pv.esv_verse where osis <> book || '.' || chapter || '.' || verse")
+    chk('N1', 'study notes whose start verse is missing (not counting the ESV-only 3 John 1:15)', "select count(*) from pv.study_note n left join verse v on v.osis=n.start_osis where v.osis is null and n.start_osis not in ('3John.1.15')", 'error', "select n.id, n.start_osis, n.end_osis from pv.study_note n left join verse v on v.osis=n.start_osis where v.osis is null limit 6")
+    chk('N2', 'study notes whose end verse is missing (not counting the ESV-only 3 John 1:15)', "select count(*) from pv.study_note n left join verse v on v.osis=n.end_osis where v.osis is null and n.end_osis not in ('3John.1.15')", 'error', "select n.id, n.start_osis, n.end_osis from pv.study_note n left join verse v on v.osis=n.end_osis where v.osis is null limit 6")
+    chk('N3', 'study notes whose range runs backwards', "select count(*) from pv.study_note n join verse a on a.osis=n.start_osis join verse b on b.osis=n.end_osis where b.ord < a.ord")
+    chk('N4', 'study notes whose book column differs from the book of start_osis', "select count(*) from pv.study_note n where n.book <> substr(n.start_osis, 1, instr(n.start_osis, '.')-1)", 'warn', "select n.id, n.book, n.start_osis from pv.study_note n where n.book <> substr(n.start_osis, 1, instr(n.start_osis, '.')-1) limit 6")
+    chk('N5', 'study notes whose range crosses into another book', "select count(*) from pv.study_note n where substr(n.start_osis, 1, instr(n.start_osis, '.')-1) <> substr(n.end_osis, 1, instr(n.end_osis, '.')-1)", 'info', "select n.id, n.start_osis, n.end_osis from pv.study_note n where substr(n.start_osis, 1, instr(n.start_osis, '.')-1) <> substr(n.end_osis, 1, instr(n.end_osis, '.')-1) limit 6")
+    chk('N6', 'study notes with an unknown kind', "select count(*) from pv.study_note where kind not in ('study','outline','history_of_salvation')")
+    chk('N7', 'study notes with empty text', "select count(*) from pv.study_note where text is null or trim(text)=''", 'warn')
+    chk('N8', 'duplicate study notes (same range, kind and text)', "select count(*) from (select start_osis, end_osis, kind, text from pv.study_note group by 1,2,3,4 having count(*)>1)", 'warn')
+    bad = []
+    for nid, st, en in c.execute("select id, start_osis, end_osis from pv.study_note"):
+        m = re.match(r'^note:(hs)?(\d{2})(\d{3})(\d{3})(?:-(\d{2})(\d{3})(\d{3}))?$', nid)
+        b, ch, v = st.split('.')
+        ok = bool(m) and m.group(2) == BK.get(b) and int(m.group(3)) == int(ch) and int(m.group(4)) == int(v)
+        if ok and m.group(5):
+            b2, ch2, v2 = en.split('.')
+            ok = m.group(5) == BK.get(b2) and int(m.group(6)) == int(ch2) and int(m.group(7)) == int(v2)
+        if not ok: bad.append((nid, st, en))
+    R.append({'id': 'N9', 'check': 'study note ids that do not encode their own start/end verse (note:<BBCCCVVV>[-<BBCCCVVV>], BB = book order)', 'count': len(bad), 'severity': 'warn' if bad else 'ok', 'examples': bad[:6]})
+    chk('N10', 'study notes missing a StudyNote object in the private ontology', "select count(*) from pv.study_note n left join pv.object o on o.id=n.id where o.id is null", 'warn')
+    chk('N11', 'StudyNote objects with no study_note row', "select count(*) from pv.object o left join pv.study_note n on n.id=o.id where o.type='StudyNote' and n.id is null", 'warn')
+    chk('N12', 'note scripture links (note_link) to a missing note', "select count(*) from pv.note_link l left join pv.study_note n on n.id=l.note_id where n.id is null")
+    chk('N13', 'note scripture links whose target start verse is missing', "select count(*) from pv.note_link l left join verse v on v.osis=l.to_start where v.osis is null", 'warn', "select l.note_id, l.to_start, l.to_end from pv.note_link l left join verse v on v.osis=l.to_start where v.osis is null limit 6")
+    chk('N14', 'note scripture links whose target end verse is missing', "select count(*) from pv.note_link l left join verse v on v.osis=l.to_end where l.to_end is not null and v.osis is null", 'warn')
+    import bisect
+    ords = [r[0] for r in c.execute('select ord from verse order by ord')]
+    diff = [0] * (len(ords) + 2)
+    for so, eo in c.execute('select a.ord, b.ord from pv.study_note n join verse a on a.osis=n.start_osis join verse b on b.osis=n.end_osis'):
+        diff[bisect.bisect_left(ords, so)] += 1; diff[bisect.bisect_right(ords, eo)] -= 1
+    run = 0; unc = []
+    vos = [r[0] for r in c.execute('select osis from verse order by ord')]
+    for i in range(len(ords)):
+        run += diff[i]
+        if run == 0: unc.append(vos[i])
+    R.append({'id': 'N15', 'check': 'verses covered by no study note at all (incl. outline notes)', 'count': len(unc), 'severity': 'info', 'examples': unc[:8]})
+    chk('N16', 'ESV cross references whose from verse is missing (not counting the ESV-only 3 John 1:15)', "select count(*) from pv.esv_xref x left join verse v on v.osis=x.from_osis where v.osis is null and x.from_osis not in ('3John.1.15')")
+    chk('N17', 'ESV cross references whose target start is missing', "select count(*) from pv.esv_xref x left join verse v on v.osis=x.to_start where v.osis is null", 'warn', "select x.from_osis, x.to_start from pv.esv_xref x left join verse v on v.osis=x.to_start where v.osis is null limit 6")
+    chk('M1', 'media rows whose anchor verse is missing', "select count(*) from pv.media m left join verse v on v.osis=m.anchor_osis where m.anchor_osis is not null and v.osis is null", 'warn', "select m.id, m.kind, m.anchor_osis from pv.media m left join verse v on v.osis=m.anchor_osis where m.anchor_osis is not null and v.osis is null limit 6")
+    chk('M2', 'media rows with no anchor verse', "select count(*) from pv.media where anchor_osis is null or anchor_osis=''", 'info')
+    chk('M3', 'media links to a missing media row or missing verse', "select count(*) from pv.media_link l left join pv.media m on m.id=l.media_id left join verse v on v.osis=l.to_start where m.id is null or v.osis is null", 'warn')
+    chk('M4', 'media book column differing from anchor book', "select count(*) from pv.media m where m.book is not null and m.anchor_osis is not null and m.book <> substr(m.anchor_osis, 1, instr(m.anchor_osis, '.')-1)", 'warn', "select m.id, m.book, m.anchor_osis from pv.media m where m.book is not null and m.anchor_osis is not null and m.book <> substr(m.anchor_osis, 1, instr(m.anchor_osis, '.')-1) limit 6")
+    chk('AR1', 'article sections without their article', "select count(*) from pv.article_section s left join pv.article a on a.id=s.article_id where a.id is null")
+    chk('AR2', 'article links to a missing section or verse', "select count(*) from pv.article_link l left join pv.article_section s on s.id=l.section_id left join verse v on v.osis=l.to_start where s.id is null or v.osis is null", 'warn')
+    chk('AR3', 'articles whose book column is not a book id', "select count(*) from pv.article a left join book b on b.osis=a.book where a.book is not null and a.book<>'' and b.osis is null", 'warn', "select a.id, a.kind, a.book from pv.article a left join book b on b.osis=a.book where a.book is not null and a.book<>'' and b.osis is null limit 6")
+    chk('PO1', 'private ontology objects with an empty type or type not in the vocabulary', "select count(*) from pv.object where type not in ('Book','Chapter','Verse','Passage','Person','Place','Event','Group','Theme','Lemma','DivineName','Covenant','Prophecy','CrossReference','StudyNote','Media','Article','Source')")
+    chk('PO2', 'private ontology object_type / relation tables empty (vocabulary not copied to the private layer)', "select case when (select count(*) from pv.object_type)=0 then 1 else 0 end + case when (select count(*) from pv.relation)=0 then 1 else 0 end", 'warn', "select 'object_type rows', count(*) from pv.object_type")
+    chk('PO3', 'private ontology edges with a relation outside the closed vocabulary', "select count(*) from pv.edge e left join onto.relation r on r.rel=e.rel where r.rel is null")
+    chk('PO4', 'private ontology edges without provenance', "select count(*) from pv.edge where source_id is null or source_id='' or method is null or method=''")
+    chk('PO5', 'private ontology edges whose src is missing in both layers', "select count(*) from pv.edge e left join pv.object o on o.id=e.src left join onto.object p on p.id=e.src where o.id is null and p.id is null", 'warn', "select e.rel, e.src, count(*) from pv.edge e left join pv.object o on o.id=e.src left join onto.object p on p.id=e.src where o.id is null and p.id is null group by 1,2 limit 6")
+    chk('PO6', 'private ontology edges whose dst is missing in both layers', "select count(*) from pv.edge e left join pv.object o on o.id=e.dst left join onto.object p on p.id=e.dst where o.id is null and p.id is null", 'warn', "select e.rel, e.dst, count(*) from pv.edge e left join pv.object o on o.id=e.dst left join onto.object p on p.id=e.dst where o.id is null and p.id is null group by 1,2 limit 6")
+    chk('PO7', 'private about/cites edges whose verse target is missing (not counting the ESV-only 3 John 1:15)', "select count(*) from pv.edge e where e.rel in ('about','cites') and e.dst like 'verse:%' and not exists (select 1 from verse v where v.osis = substr(e.dst, 7)) and e.dst <> 'verse:3John.1.15'", 'warn')
+    badp = []
+    VS = {r[0] for r in c.execute('select osis from verse')}
+    for (pid,) in c.execute("select id from pv.object where type='Passage'"):
+        parts = pid[len('passage:'):].split('-')
+        if len(parts) != 2 or parts[0] not in VS or parts[1] not in VS: badp.append(pid)
+    R.append({'id': 'PO8', 'check': 'Passage ids (passage:<start>-<end>) whose start or end verse is missing or malformed', 'count': len(badp), 'severity': 'warn' if badp else 'ok', 'examples': badp[:6]})
+    chk('PO9', 'private ids that collide with open-layer ids but have a different type', "select count(*) from pv.object a join onto.object b on a.id=b.id where a.type<>b.type")
+elapsed = time.time() - t0
+out = {'root': ROOT, 'private_layer': HAS_PRIV, 'checks': R, 'seconds': round(elapsed, 2),
+       'errors': sum(r['count'] for r in R if r['severity'] == 'error'), 'warnings': sum(r['count'] for r in R if r['severity'] == 'warn')}
+if '--json' in sys.argv:
+    json.dump(out, open(sys.argv[sys.argv.index('--json') + 1], 'w'), indent=1)
+for r in R:
+    print(f"{r['severity']:5} {r['id']:11} {r['count']:>8}  {r['check']}" + (f"  e.g. {r['examples']}" if r['examples'] else ''))
+print(f"{len(R)} checks in {elapsed:.2f}s; error rows {out['errors']}, warning rows {out['warnings']}")
